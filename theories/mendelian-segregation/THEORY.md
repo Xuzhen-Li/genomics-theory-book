@@ -34,10 +34,11 @@ Modern data / statistic: some of the seven pea characters
   10.1038/s41467-020-16700-z) resolved
   sex-determining-region haplotypes and a candidate
   male-sterility mutation; berry colour and seedlessness
-  are used as Mendelian markers in breeding (Kobayashi
-  et al. 2004, DOI 10.1126/science.1095011; Walker et al.
-  2007, DOI 10.1111/j.1365-313X.2006.02997.x; Royo et al.
-  2018, DOI 10.1104/pp.18.00259). Segregation
+  each trace to a small number of known mutations
+  (Kobayashi et al. 2004, DOI 10.1126/science.1095011;
+  Walker et al. 2007, DOI 10.1111/j.1365-313X.2006.02997.x;
+  Royo et al. 2018, DOI 10.1104/pp.18.00259), which can
+  serve as Mendelian markers in breeding. Segregation
   tests must use seedling families, not a vineyard of
   cuttings.
 What would falsify it: a locus whose alleles blend or

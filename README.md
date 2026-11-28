@@ -30,6 +30,7 @@ Source files: [book/README.md](book/README.md). Status table: [book/STATUS.md](b
 10. [Genetic load and the cost of domestication](https://github.com/Xuzhen-Li/genomics-theory-book/wiki/10-genetic-load-domestication)
 11. [Muller’s ratchet and the advantages of sex](https://github.com/Xuzhen-Li/genomics-theory-book/wiki/11-muller-ratchet-sex)
 12. [Introgression and hybrid speciation](https://github.com/Xuzhen-Li/genomics-theory-book/wiki/12-introgression-hybrid-speciation)
+12b. [Clines, tension zones and barriers to gene flow](https://github.com/Xuzhen-Li/genomics-theory-book/wiki/12b-clines-tension-zones-gene-flow-barriers)
 
 ### IV. Classical theory of adaptation and structure
 

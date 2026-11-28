@@ -13,7 +13,7 @@ Genome-wide tests for introgression came from human evolution. The draft Neander
 ## 12.2 What the theory predicts
 
 - **Asymmetric gene trees.** Without gene flow, incomplete lineage sorting makes ABBA and BABA site patterns equally common; gene flow between P3 and P2 creates an excess of ABBA, so D > 0 (Figure 12.2) [5].
-- **Selection sorts introgressed ancestry.** If foreign alleles are often deleterious in the new background, introgressed ancestry should be depleted in low-recombination regions and near selected genes [7, 8]. If some are adaptive, they should rise to high frequency where they help, for example along an environmental gradient (Figure 12.1) [9].
+- **Selection sorts introgressed ancestry.** If foreign alleles are often deleterious in the new background, introgressed ancestry should be depleted in low-recombination regions and near selected genes [7, 8]. If some are adaptive, they should rise to high frequency where they help, for example along an environmental gradient (Figure 12.1) [9]. How clines and hybrid zones act as barriers to gene flow is treated in [Chapter 12b](12b-clines-tension-zones-gene-flow-barriers.md).
 - **Hybrid speciation.** A homoploid hybrid species should carry a mosaic of parental genomes, be reproductively isolated from both parents, and owe that isolation to hybridization [10].
 
 ## 12.3 Evidence for

@@ -33,9 +33,9 @@ GENERATED_HEADER = (
 LINK_RE = re.compile(r"(!?\[[^\]]*\]\()([^)]+)(\))")
 SECTION_RE = re.compile(r"^## (.+)$")
 ENTRY_RE = re.compile(
-    r"^(\d+|[A-Z])\. \[([^\]]+)\]\(([^)]+)\)(?: — (.*))?$"
+    r"^(\d+[a-z]?|[A-Z])\. \[([^\]]+)\]\(([^)]+)\)(?: — (.*))?$"
 )
-PLAIN_ENTRY_RE = re.compile(r"^(\d+|[A-Z])\. (.+)$")
+PLAIN_ENTRY_RE = re.compile(r"^(\d+[a-z]?|[A-Z])\. (.+)$")
 
 
 class SyncError(Exception):
