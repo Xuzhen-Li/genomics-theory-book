@@ -2,7 +2,7 @@
 
 **地位：已验证。** 颗粒式遗传、1:1 分离以及不连锁位点的自由组合，是生物学中证据最充分的结论之一。目前已知的各种例外（连锁、分离偏离、亲本来源效应、副突变、细胞器遗传、多体分离）改变的是比例，而不是“基因是离散单位”这一点。
 
-本仓库相关条目：[mendelian-segregation](../../theories/mendelian-segregation/THEORY.md)。
+本仓库相关条目：[mendelian-segregation](../../theories/mendelian-segregation/THEORY.md)、[chimera-tunica-corpus-meristem-layers](../../theories/chimera-tunica-corpus-meristem-layers/THEORY.md)。
 
 ## 1.1 内容与历史
 
@@ -46,6 +46,7 @@ Fisher 在 1936 年重新分析孟德尔的数据，认为它们与期望比例�
 - **葡萄性别。** 野生葡萄雌雄异株，栽培葡萄为两性花。Massonnet 等解析了 20 个性别决定区（SDR）单倍型，找到 VviINP1 中的候选雄性不育突变和与 VviYABBY3 相关的可能雌性不育功能，并提出驯化中雄性与雌性单倍型之间的一次罕见重组导致了雌雄异株的丧失（图 1.1）[34]。Badouin 等组装了野生和栽培葡萄的 X、Y 和修饰型 Y（Yh）单倍型，并提出雄性和雌性不育的候选基因 [35]；Zou 等发现 SDR 边界在整个葡萄属中保守，两性单倍型至少来自两次独立的重组 [36]。因此在杂交中，性别是一个两等位基因的孟德尔系统，只是“等位基因”是一小段连锁区域的单倍型。
 - **果色与无核性** 是单位点或主效位点性状 [21, 22, 23]，在育种中作为孟德尔标记使用。
 - **克隆繁殖的多年生作物。** 一个葡萄品种就是一株实生苗经扦插繁殖而来，所以孟德尔比例只能在杂交和自交后代中看到，在葡萄园里看不到。分离检验必须用实生后代家系；同一品种不同克隆之间的体细胞变异不是分离产物。
+- **嵌合体。** 茎尖是一个分层的分生组织（meristem），外层是**原套（tunica）**（表层的一个或多个细胞层），内层是**原体（corpus）**（下方的细胞团）。当某个体细胞突变在其中一层固定下来，植株就可以作为**周缘嵌合体（periclinal chimera）**持续存在，不同的细胞层各自维持独立的基因型 [37]。在曼陀罗属（*Datura*）中，Satina、Blakeslee 和 Avery 利用周缘嵌合体中的诱导多倍体，证明了茎尖有三个细胞层（germ layers）[37]。在葡萄属（*Vitis*）中，茎尖分生组织分为两层：**L1** 是外层，**L2** 是内层 [38]。L2 产生配子。因为扦插无性繁殖会把两层同时带入新梢，周缘嵌合体可以在克隆世代间保持稳定 [38]。从整片葡萄叶提取的 DNA 混合了 L1 和 L2 的细胞。在莫尼耶皮诺（Pinot Meunier）中，叶片 DNA 在 VVS2 简单重复序列（SSR）位点上显示出三个等位基因 [38]。通过**体细胞胚胎发生（somatic embryogenesis）**（不经有性杂交，由体细胞再生植株）将两层分离后，再生植株具有各不相同的 DNA 图谱，也不同于亲本，并出现新的表型 [38]。这些遗传差异反映的是单个克隆品种内部的不同体细胞层，而不是孟德尔分离。分层结构也影响哪些变异可以遗传或被清除：局限于 L1 的突变对 L2 不可见，因而不会进入配子，而分生组织中细胞谱系之间的竞争可能清除某一层（见 11.4 节和 11.7 节）。
 
 ## 1.7 用公开数据检验
 
@@ -53,6 +54,7 @@ Fisher 在 1936 年重新分析孟德尔的数据，认为它们与期望比例�
 - **工具。** 比对与联合变异检测（例如 BWA-MEM2 加 GATK 或 bcftools），然后统计每个标记的基因型数。
 - **分析。** 对每个在一个亲本中杂合的标记，用卡方或精确检验比较观测比例与 1:1（F2 中为 1:2:1），做多重检验校正，并沿每条染色体作图。去除低深度位点后仍然存在的偏离区段，提示驱动、配子选择或结构变异。脚本 [`scripts/ch01_mendel_figures.py`](../scripts/ch01_mendel_figures.py) 展示检验功效如何随家系大小变化（图 1.3）：55:45 的偏离在 100 株的家系中多数检测不到，在 800 株的家系中多数能检测到。
 - **什么结果会推翻理论。** 某个位点的等位基因在每代都融合或改变状态，却找不到任何遗传或表观遗传原因。
+- **检验嵌合体假说。** 要检验克隆品种中多余的等位基因是否反映周缘嵌合体而非孟德尔分离，一种方法是通过体细胞胚胎发生分离分生组织各层，并将分层再生植株的基因型与亲本品种进行比较 [38]。对 L1 和 L2 进行全基因组普查，也可以检查克隆特有突变是否仅限于单一细胞层（见 11.7 节）。如果疑似嵌合品种的分层再生植株在遗传上与亲本完全相同，或者在对两层采用相同方法进行的 L1 和 L2 普查中，克隆特有突变并不局限于某一层，那么周缘嵌合体模型对该品种不成立。
 
 ## 1.8 未解决的问题
 
@@ -65,6 +67,7 @@ Fisher 在 1936 年重新分析孟德尔的数据，认为它们与期望比例�
 - 把 3:1 的表型比例当作单基因的证明：在小家系中，两个连锁基因或一个显性抑制基因也能给出同样的比例。
 - 在检查基因型检测、深度和亲缘关系之前，就把作图家系中的偏离解读为生物学现象。
 - 把同一品种克隆之间的差异叫作“分离”。
+- 把混合叶片 DNA 中某个 SSR 位点上的三个等位基因当作三个分生组织层或孟德尔分离的证据：葡萄中三等位基因的叶片图谱可能来自携带不同等位基因的两个独立细胞层（L1 和 L2），因此层数应直接测定，而不应根据混合叶片组织来假定 [38]。
 
 ## 图
 
@@ -118,3 +121,5 @@ Fisher 在 1936 年重新分析孟德尔的数据，认为它们与期望比例�
 34. Massonnet M, Cochetel N, Minio A, et al. (2020) The genetic basis of sex determination in grapes. *Nature Communications* 11:2902. https://doi.org/10.1038/s41467-020-16700-z
 35. Badouin H, Velt A, Gindraud F, et al. (2020) The wild grape genome sequence provides insights into the transition from dioecy to hermaphroditism during grape domestication. *Genome Biology* 21:223. https://doi.org/10.1186/s13059-020-02131-y
 36. Zou C, Massonnet M, Minio A, et al. (2021) Multiple independent recombinations led to hermaphroditism in grapevine. *Proceedings of the National Academy of Sciences* 118:e2023548118. https://doi.org/10.1073/pnas.2023548118
+37. Satina S, Blakeslee AF, Avery AG (1940) Demonstration of the three germ layers in the shoot apex of Datura by means of induced polyploidy in periclinal chimeras. *American Journal of Botany* 27:895-905. https://doi.org/10.1002/j.1537-2197.1940.tb13952.x
+38. Franks T, Botta R, Thomas MR, et al. (2002) Chimerism in grapevines: implications for cultivar identity, ancestry and genetic improvement. *Theoretical and Applied Genetics* 104:192-199. https://doi.org/10.1007/s001220100683

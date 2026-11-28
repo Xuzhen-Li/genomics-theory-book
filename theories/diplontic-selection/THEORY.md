@@ -2,11 +2,12 @@
 
 ```
 Theory: Diplontic / developmental selection in meristems
-Original paper (year): Klekowski EJ. 1988. Mutation, Developmental
+Monograph (year): Klekowski EJ. 1988. Mutation, Developmental
   Selection, and Plant Evolution. Columbia University Press.
-  DOI 10.7312/klek92068. Book. Cell-lineage competition in
-  meristems can purge or fix somatic mutations before they become
-  the shoot.
+  DOI 10.7312/klek92068. Book. A synthetic monograph that treats
+  diplontic selection (cell-lineage competition in meristems) as
+  part of developmental selection; that competition can purge or
+  fix somatic mutations before they become the shoot.
 One-sentence prediction: Within a growing plant, cell lineages
   that carry deleterious somatic mutations lose meristem space, so
   the transmitted shoot is cleaner than the raw somatic mutation

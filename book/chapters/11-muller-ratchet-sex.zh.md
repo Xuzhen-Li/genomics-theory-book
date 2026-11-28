@@ -2,7 +2,7 @@
 
 **地位：Muller 棘轮在不重组基因组中已验证；有性生殖的优势部分验证。** 在小的无性群体中，携带有害突变最少的那一类基因组会因漂变丢失且无法重建；这种棘轮已在 RNA 病毒、细菌和新生 Y 染色体中得到实验证明，在内共生菌、线粒体以及无性动植物中也表现为有害变化积累更快。有性生殖之所以得以维持，是因为重组帮助了选择（对抗有害突变、促进有利突变或对抗寄生者），这一点有实验支持；但在自然界中哪种机制强到足以支付有性生殖的两倍代价尚无定论，而且若干无性谱系并没有显示多余的负荷。
 
-本仓库相关条目：[muller-ratchet](../../theories/muller-ratchet/THEORY.md)、[organelle-plastid-muller-ratchet](../../theories/organelle-plastid-muller-ratchet/THEORY.md)、[two-fold-cost-of-sex](../../theories/two-fold-cost-of-sex/THEORY.md)、[hill-robertson-interference](../../theories/hill-robertson-interference/THEORY.md)、[clonal-interference](../../theories/clonal-interference/THEORY.md)、[mutation-accumulation](../../theories/mutation-accumulation/THEORY.md)、[meselson-effect](../../theories/meselson-effect/THEORY.md)、[y-chromosome-degeneration](../../theories/y-chromosome-degeneration/THEORY.md)。
+本仓库相关条目：[muller-ratchet](../../theories/muller-ratchet/THEORY.md)、[organelle-plastid-muller-ratchet](../../theories/organelle-plastid-muller-ratchet/THEORY.md)、[two-fold-cost-of-sex](../../theories/two-fold-cost-of-sex/THEORY.md)、[hill-robertson-interference](../../theories/hill-robertson-interference/THEORY.md)、[clonal-interference](../../theories/clonal-interference/THEORY.md)、[mutation-accumulation](../../theories/mutation-accumulation/THEORY.md)、[meselson-effect](../../theories/meselson-effect/THEORY.md)、[y-chromosome-degeneration](../../theories/y-chromosome-degeneration/THEORY.md)、[diplontic-selection](../../theories/diplontic-selection/THEORY.md)、[breakage-fusion-bridge](../../theories/breakage-fusion-bridge/THEORY.md)、[chimera-tunica-corpus-meristem-layers](../../theories/chimera-tunica-corpus-meristem-layers/THEORY.md)。
 
 ## 11.1 内容与历史
 
@@ -31,6 +31,7 @@ Muller 在 1964 年提出，没有重组的群体会不可逆地积累有害突�
 - **部分无性生物没有多余负荷。** 在无融合生殖的 Ranunculus auricomus 中，除少数与生殖有关的基因外，没有发现全基因组的突变积累信号 [25, 26]。在年龄从 F1 到约 30 万年不等的克隆杂种鱼中，突变随克隆年龄积累，但没有出现预测的非同义变化增加或适合度损失 [27]。Hojsgaard 和 Hörandl 认为少量兼性有性生殖就能暴露并清除有害突变 [26]。
 - **上位。** 曾经认为协同上位会让棘轮停下；用突变效应分布（而不是单一效应）做的模拟表明并非如此 [28]。
 - **哪种机制支付了两倍代价？** 棘轮只在小群体或不重组的基因组中起作用 [15]，确定性突变理论需要每个基因组的有害突变率大于 1 [6]，红皇后只在少数系统中得到实验证明 [8]。证明任何单一机制在自然群体中足够强的证据都很有限 [9, 10]。
+- **细胞谱系间的选择。** Klekowski 在 1988 年的专著中把**二倍体期选择（diplontic selection）**（分生组织内细胞谱系之间的竞争）归入发育选择。在生长中的植物体内，分生组织中携带有害体细胞突变的细胞谱系可能在竞争中把分生组织空间输给其他谱系，因此发育出的新梢所传递的突变可能少于原始体细胞突变率的预测 [34]。这一过程是克隆植物中 Muller 棘轮的一项限定性提醒，而不是它的替代，本节并未证明它会抵消棘轮。有几个条件限制了细胞谱系竞争能清除多少负荷。突变需要在细胞或扇区水平上有可见的适合度效应，而许多隐性有害突变在二倍体分生组织中被掩盖，从而逃避竞争。茎尖也是分层的分生组织，曼陀罗中即是如此 [36]（见 1.6 节），葡萄新梢可以携带周缘嵌合体，其中体细胞突变持续存在于单一细胞层（L1 或 L2）中而未被清除 [37]。芽变（bud sport）同样可能是持续存在而非被清除的体细胞重排，Tempranillo Blanco 的重排就是在体细胞生长过程中稳定下来的 [33]。苗圃对插条的选择作用于整个新梢，而不是通过 Klekowski 所说的内部细胞谱系过滤机制。在葡萄克隆中，Callipo 等报告单核苷酸多态性（SNP）和结构变异在编码序列中明显偏少 [40]。这一模式可以用来检验二倍体期选择，但不能证明它，因为纯化选择，以及与 DNA 甲基化相关的突变率差异，都是另外的解释 [38, 40]。
 
 ## 11.5 地位与理由
 
@@ -41,6 +42,7 @@ Muller 在 1964 年提出，没有重组的群体会不可逆地积累有害突�
 - **无融合生殖植物。** Boechera 显示了无融合生殖个体中预测的积累 [23]，而 Ranunculus auricomus 没有，可能与兼性有性生殖和多倍性有关 [25, 26]。
 - **克隆作物。** 木薯经过驯化和克隆繁殖后携带许多已固定的有害氨基酸变化，有限的重组使清除失效 [29]。栽培葡萄杂合状态的有害突变多于野生葡萄，部分原因是克隆繁殖保护了隐性突变 [30]。在一个黑比诺系谱中，克隆掩盖的有害变异和结构变异随后被自交清除 [31]。
 - **体细胞突变。** 克隆并不是冻结的：植物中体细胞突变会积累并可能进入配子 [32]。白色浆果的 Tempranillo Blanco 由黑色浆果的祖先经一次灾难性的体细胞重排产生，重排使 313 个基因缺失一个拷贝，其中包括浆果果皮着色所需的功能性 MYB 基因 [33]。因此，一个被繁殖了几个世纪的葡萄品种就是一个不重组的谱系，其中突变可以积累，缓慢的棘轮可以起作用。
+- **断裂的染色体末端。** McClintock 在玉米（*Zea mays*）中表明，断裂的染色体末端在某些组织中可以保持不稳定，并产生进一步的重排 [35]。在**断裂–融合–桥循环（breakage–fusion–bridge cycle）**中，断裂末端发生融合，在后期形成染色体桥，并再次断裂，反复产生重排和丢失，直到末端愈合 [35]。这一过程不同于转座元件插入，也不同于平稳的 SNP 分子钟，这类循环预期会留下倒位重复、染色体桥或波动的拷贝数等结构特征，而不仅仅是点突变。结构变异与 SNP 在葡萄克隆中被发现 [40]，也在一个包含品种和野生祖先的更广样本中被发现 [39]。Tempranillo Blanco 就是通过一次灾难性的、类染色体碎裂（chromothripsis-like）的不平衡重排产生的，该重排使 313 个基因缺失了一个拷贝 [33]。Tempranillo Blanco 的这一重排并未被证明是断裂–融合–桥循环：Carbonell-Bejerano 等描述的是类染色体碎裂模式 [33]，半合子缺失可以由单次断裂引起而无需循环，类染色体碎裂事件是一类相关现象，并不是桥循环的自动证据。对克隆谱系而言，主要的警示在于，只统计 SNP 会掩盖大型体细胞重排（包括可能存在的断裂–融合–桥循环），并低估突变变化 [33, 40]。
 
 ## 11.7 用公开数据检验
 
@@ -48,6 +50,7 @@ Muller 在 1964 年提出，没有重组的群体会不可逆地积累有害突�
 - **工具。** 用 codeml 或 HyPhy 计算谱系的 dN/dS；用 SnpEff 或 SIFT 注释衍生等位基因；用 SLiM 或本章脚本对无性群体做正向模拟。
 - **分析。** (1) 用外类群确定突变方向。(2) 比较年龄相近的有性和无性谱系中受约束位点与中性位点的突变比 [23]。(3) 检查隐蔽的有性生殖或基因转换，它们会减慢棘轮 [26]。(4) 在合理的 N、U 和 s 下模拟预期的转动次数，看观察到的过量是需要棘轮，还是只需 Ne 降低即可解释。脚本 [`scripts/ch11_muller_ratchet_figures.py`](../scripts/ch11_muller_ratchet_figures.py) 模拟三种群体大小下的转动（图 11.2）。
 - **什么结果会推翻这一理论。** 群体小、无基因转换、长期严格无性的谱系，与有性近缘种相比没有多余的有害变化。
+- **检验克隆中的细胞谱系选择与体细胞重排。** 检验二倍体期选择的一种方法，是在同一无性繁殖品种的不同克隆之间，比较克隆特有的编码区突变与基因间区或 4 倍简并位点的突变，并校正突变机会 [38, 40]。如果校正突变机会后，克隆特有的编码区突变相对于基因间区并未减少，或者嵌合负荷可以自由传递，那么细胞谱系过滤得不到支持。因为只统计 SNP 会掩盖结构变化，克隆普查应当在统计 SNP 的同时统计重排，并将断裂–融合–桥特征（倒位重复、染色体桥或波动的拷贝数）与单次断裂缺失或类染色体碎裂事件区分开来 [33, 39, 40]。在嵌合品种中，还应检查克隆特有变异在 L1 和 L2 之间是否受细胞层限制（见 1.7 节）[37]。
 
 ## 11.8 未解决的问题
 
@@ -61,6 +64,8 @@ Muller 在 1964 年提出，没有重组的群体会不可逆地积累有害突�
 - 忘记棘轮速度取决于 n0 = N exp(−U/s)，而不仅仅是 N。
 - 把克隆作物当作冻结的基因组；体细胞突变和偶尔的有性杂交都会改变它们 [32]。
 - 认为必须用单一的有性生殖优势来解释所有情况。
+- 在克隆谱系中只统计 SNP 而忽略结构重排，或者假定每一次大型体细胞重排或果色芽变都是断裂–融合–桥循环 [33]。
+- 假定二倍体期选择已清除了嵌合体中受细胞层限制的芽变，或者宣称它会抵消 Muller 棘轮 [37]。
 
 ## 图
 
@@ -107,3 +112,10 @@ Muller 在 1964 年提出，没有重组的群体会不可逆地积累有害突�
 31. Xiao H, Wang Y, Liu W, et al. (2025) Impacts of reproductive systems on grapevine genome and breeding. *Nature Communications* 16:2031. https://doi.org/10.1038/s41467-025-56817-7
 32. Schoen DJ, Schultz ST (2019) Somatic Mutation and Evolution in Plants. *Annual Review of Ecology, Evolution, and Systematics* 50:49-73. https://doi.org/10.1146/annurev-ecolsys-110218-024955
 33. Carbonell-Bejerano P, Royo C, Torres-Pérez R, et al. (2017) Catastrophic Unbalanced Genome Rearrangements Cause Somatic Loss of Berry Color in Grapevine. *Plant Physiology* 175:786-801. https://doi.org/10.1104/pp.17.00715
+34. Klekowski EJ (1988) *Mutation, Developmental Selection, and Plant Evolution*. Columbia University Press. https://doi.org/10.7312/klek92068
+35. McClintock B (1941) The stability of broken ends of chromosomes in Zea mays. *Genetics* 26:234-282. https://doi.org/10.1093/genetics/26.2.234
+36. Satina S, Blakeslee AF, Avery AG (1940) Demonstration of the three germ layers in the shoot apex of Datura by means of induced polyploidy in periclinal chimeras. *American Journal of Botany* 27:895-905. https://doi.org/10.1002/j.1537-2197.1940.tb13952.x
+37. Franks T, Botta R, Thomas MR, et al. (2002) Chimerism in grapevines: implications for cultivar identity, ancestry and genetic improvement. *Theoretical and Applied Genetics* 104:192-199. https://doi.org/10.1007/s001220100683
+38. Vondras AM, Minio A, Blanco-Ulate B, et al. (2019) The genomic diversification of grapevine clones. *BMC Genomics* 20:972. https://doi.org/10.1186/s12864-019-6211-2
+39. Zhou Y, Minio A, Massonnet M, et al. (2019) The population genetics of structural variants in grapevine domestication. *Nature Plants* 5:965-979. https://doi.org/10.1038/s41477-019-0507-8
+40. Callipo P, Robinson H, Schmidt M, et al. (2026) A dual genome-methylome map of clonal evolution in grapevine. *Genome Biology* 27:221. https://doi.org/10.1186/s13059-026-04184-x

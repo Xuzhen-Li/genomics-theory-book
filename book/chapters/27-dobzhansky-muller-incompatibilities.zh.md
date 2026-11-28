@@ -2,7 +2,7 @@
 
 **地位：Dobzhansky–Muller 不亲和作为杂种不育和不能存活的原因，已验证；快于线性的积累（雪球效应），部分验证；推动等位基因分化的进化力量，有争议。** 两个相互隔离的群体可以各自固定在自身遗传背景中运作良好的新等位基因。当两个群体相遇时，双方的衍生等位基因第一次在杂种中组合，其中一些组合不能协同工作。任何中间基因型都不必适合度低下，因此不亲和可以在不跨越适合度低谷的情况下进化。自 1990 年代以来，这一模型有了群体遗传理论、定量检验，以及在动物和植物中克隆的许多不亲和基因。
 
-本仓库相关条目：[bateson-dobzhansky-muller-incompatibilities](../../theories/bateson-dobzhansky-muller-incompatibilities/THEORY.md)、[orr-snowball-incompatibilities](../../theories/orr-snowball-incompatibilities/THEORY.md)、[orr-turelli-2001-dmi-waiting-time](../../theories/orr-turelli-2001-dmi-waiting-time/THEORY.md)、[coyne-orr-time-course-of-isolation](../../theories/coyne-orr-time-course-of-isolation/THEORY.md)、[haldane-rule](../../theories/haldane-rule/THEORY.md)、[rieseberg-complementary-gene-hybrid-speciation](../../theories/rieseberg-complementary-gene-hybrid-speciation/THEORY.md)。
+本仓库相关条目：[bateson-dobzhansky-muller-incompatibilities](../../theories/bateson-dobzhansky-muller-incompatibilities/THEORY.md)、[orr-snowball-incompatibilities](../../theories/orr-snowball-incompatibilities/THEORY.md)、[orr-turelli-2001-dmi-waiting-time](../../theories/orr-turelli-2001-dmi-waiting-time/THEORY.md)、[coyne-orr-time-course-of-isolation](../../theories/coyne-orr-time-course-of-isolation/THEORY.md)、[haldane-rule](../../theories/haldane-rule/THEORY.md)、[rieseberg-complementary-gene-hybrid-speciation](../../theories/rieseberg-complementary-gene-hybrid-speciation/THEORY.md)、[gavrilets-1999-holey-landscape-dynamics](../../theories/gavrilets-1999-holey-landscape-dynamics/THEORY.md)、[gavrilets-2000-parapatric-waiting-time](../../theories/gavrilets-2000-parapatric-waiting-time/THEORY.md)、[kondrashov-2003-structured-dmi](../../theories/kondrashov-2003-structured-dmi/THEORY.md)、[lynch-force-2000-dls](../../theories/lynch-force-2000-dls/THEORY.md)。
 
 ## 27.1 内容与历史
 
@@ -38,6 +38,15 @@ Orr 和 Turelli 随后描述了不亲和随时间的随机积累，包括替换�
 ## 27.5 地位与理由
 
 **不亲和作为杂种不育和不能存活的原因：已验证。** 正如模型所要求的，相互作用的位点已在果蝇 [6, 11, 14]、拟南芥 [7, 15]、水稻 [16, 20, 21] 和沟酸浆 [17] 中克隆。**雪球效应：部分验证**，因为两项明确的检验支持它 [9, 10]，但检验太少。**分化背后的力量：有争议**，适应、冲突、重复和漂变都有证据 [24, 25, 26]。
+
+## 27.5a 存在基因流时的物种形成与适合度景观
+
+- **大陆–岛屿模型中不亲和的限制。** 如 27.4 节所述，在大陆–岛屿模型中，有基因流时中性不亲和无法维持，可承受的最大迁移率取决于选择 [8]。本节余下部分讨论相关情形：当群体存在空间亚分化或交换迁移个体时，多孔适合度景观与邻域物种形成（parapatric speciation）的等待时间 [30, 31]；空间结构群体中每个等位基因的互作数目 [32]；以及隔离群体中，由重复基因拷贝互补丢失引起的不亲和 [33]。
+- **多孔适合度景观。** Gavrilets 提出了**多孔适合度景观（holey adaptive landscape）**上的物种形成动力学理论，将其定义为一种适合度景观，其中相对稀少的高适合度基因组合形成一个贯穿整个基因型空间的连续集合 [30]。在这样的景观上，群体可以通过突变和随机遗传漂变发生分化。交配前和交配后生殖隔离会作为累积遗传变化的结果，在异域、邻域（parapatric）、边域（peripatric）和隔离分化（vicariance）情景中产生 [30]。在被划分为许多小亚群的群体中，即使亚群每代交换若干个体，快速物种形成（包括多个新物种同时出现）也是合理的结果，且不需要针对局部适应的选择 [30]。与 27.4 节所引的 Bank 等（2012）的大陆–岛屿分析相比，这两项研究的前提不同：Bank 等分析的是大陆–岛屿模型，其中最大基因流速率受外源选择（exogenous selection）限制，中性 DMI 无法在基因流下维持 [8]；Gavrilets 的模型是多孔适合度景观，其上的隔离是累积遗传变化的结果，且不需要针对局部适应的选择 [30]。
+- **邻域物种形成的等待时间。** 对于弱迁移和弱突变下的邻域物种形成，Gavrilets 在经典的 Dobzhansky 模型及其多位点扩展下，将本地个体与迁入个体之间的平均遗传距离建模为有偏随机游走 [31]。如果少数遗传变化就足以造成完全隔离，仅靠突变和漂变就可以在隔离位点突变率倒数的 10 到 1,000 倍的时间尺度上产生物种形成。即使相对较弱的局部适应选择，也能大幅缩短这一等待时间 [31]。过渡本身，即中间类型存在的阶段，比总等待时间短几个数量级。在很宽的参数范围内，其持续时间约为突变率倒数的量级。邻域物种形成通常预期由环境变化触发 [31]。
+- **在栽培植物中如何阅读这些模型。** 第 2 章和第 12 章描述了葡萄的驯化、随后在传播中与野生葡萄发生的渐渗，以及品种的克隆繁殖。这些历史不应被读成在多孔适合度景观的脊线上游走的、分成许多小亚群的野生群体，也不应被读成弱迁移下的邻域物种形成游走。
+- **不亲和的结构化积累。** 在具有空间结构的群体中，DMI 的积累速率高度依赖于一个等位基因能参与多少负向互作 [32]。Kondrashov 的简单确定性分析预测，如果一个等位基因只能与另一个位点上的等位基因不亲和，不亲和的数目随时间线性积累 [32]。如果一个等位基因能与不同位点上的等位基因参与多个两两不亲和，不亲和的期望数目最终呈二次方增长 [32]。这一结果不同于 Orr 提出的、异域条件下互补基因的雪球效应 [1]：它针对的是具有空间结构的群体和每个等位基因的互作数目 [32]。在葡萄中检验这一理论，需要将空间分化与克隆同源相同（identity by descent）区分开来，也需要与上文所说的后期传播或多重起源区分开来。
+- **重复基因引起的不亲和。** Lynch 和 Force 提出，重复基因和其他基因组冗余可通过**分歧解决（divergent resolution）**为隔离群体中的种间不亲和提供基础 [33]。当一个祖先基因以两个拷贝的形式存在时，一个隔离群体可能使其中一个拷贝丧失功能，而另一个群体则使位于不同染色体位置上的第二个拷贝丧失功能。随后，杂种配子可能完全缺少该基因对的任何功能拷贝 [33]。因为每个群体都保留了一个有功能的拷贝，这些不亲和因子尽管源于退化性突变，却可以在几乎不造成群体内适合度损失的情况下积累，也不要求基因在杂种背景中的作用方式发生改变 [33]。Lynch 和 Force 认为这一模型是合理的，因为大多数基因组含有许多基因重复，其更替十分常见且仍在持续，而且许多基因有复杂的调控区域，有利于姐妹类群中的分歧解决 [33]。拟南芥、水稻和沟酸浆中的相关案例见 27.3 节 [15, 16, 17]。在葡萄中，检验分歧解决需要将近期位于不同染色体位置上的重复基因与 ohnolog（全基因组重复产生的旁系同源基因）区分开来（基因组论文将后者解释为一次古六倍体化的证据 [34]），并过滤掉克隆同源相同和苗圃杂种。
 
 ## 27.6 植物、作物与葡萄
 
@@ -108,3 +117,8 @@ Orr 和 Turelli 随后描述了不亲和随时间的随机积累，包括替换�
 27. Rieseberg LH, Blackman BK (2010) Speciation genes in plants. *Annals of Botany* 106:439-455. https://doi.org/10.1093/aob/mcq126
 28. Zecca G, Labra M, Grassi F (2020) Untangling the Evolution of American Wild Grapes: Admixed Species and How to Find Them. *Frontiers in Plant Science* 10:1814. https://doi.org/10.3389/fpls.2019.01814
 29. Heslop-Harrison JS, Schwarzacher T (2007) Domestication, Genomics and the Future for Banana. *Annals of Botany* 100:1073-1084. https://doi.org/10.1093/aob/mcm191
+30. Gavrilets S (1999) A dynamical theory of speciation on holey adaptive landscapes. *The American Naturalist* 154:1-22. https://doi.org/10.1086/303217
+31. Gavrilets S (2000) Waiting time to parapatric speciation. *Proceedings of the Royal Society B: Biological Sciences* 267:2483-2492. https://doi.org/10.1098/rspb.2000.1309
+32. Kondrashov AS (2003) Accumulation of Dobzhansky-Muller incompatibilities within a spatially structured population. *Evolution* 57:151-153. https://doi.org/10.1111/j.0014-3820.2003.tb00223.x
+33. Lynch M, Force AG (2000) The origin of interspecific genomic incompatibility via gene duplication. *The American Naturalist* 156:590-605. https://doi.org/10.1086/316992
+34. The French–Italian Public Consortium for Grapevine Genome Characterization (2007) The grapevine genome sequence suggests ancestral hexaploidization in major angiosperm phyla. *Nature* 449:463-467. https://doi.org/10.1038/nature06148
