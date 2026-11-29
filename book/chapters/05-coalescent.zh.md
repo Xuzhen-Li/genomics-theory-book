@@ -49,7 +49,7 @@
 
 - **数据。** 带群体标签的公开重测序数据，例如 1001 基因组数据 [23] 或已发表的葡萄群体数据 [26, 27]。
 - **工具。** 模拟用 msprime 和 ms [11, 12]；群体大小历史用 PSMC、MSMC 和 SMC++ [10, 13, 14]；谱系用 tsinfer 和 Relate [15, 16]。
-- **分析。** (1) 在远离基因的推测中性区域计算位点频率谱、Watterson θ、π 和 Tajima’s D。(2) 对来自不同亚群的若干个体运行 SMC 方法。(3) 模拟推断出的历史以及一个大小恒定的结构模型，检查二者能否都重现观察到的 SFS 和 IICR [20]。(4) 报告所用突变率和世代时间。脚本 [`scripts/ch05_coalescent_figures.py`](../scripts/ch05_coalescent_figures.py) 模拟溯祖树和频率谱（图 5.2）。
+- **分析。** (1) 在远离基因的推测中性区域计算位点频率谱、Watterson θ、π（见[附录 B](appendix-b-methods-distances-gene-flow-frequency-spectrum.zh.md)，B.3.1 节）和 Tajima’s D。(2) 对来自不同亚群的若干个体运行 SMC 方法。(3) 模拟推断出的历史以及一个大小恒定的结构模型，检查二者能否都重现观察到的 SFS 和 IICR [20]。(4) 报告所用突变率和世代时间。脚本 [`scripts/ch05_coalescent_figures.py`](../scripts/ch05_coalescent_figures.py) 模拟溯祖树和频率谱（图 5.2）。
 - **什么结果会推翻这一框架。** 数据不能证伪数学本身；数据能显示的是某个物种偏离了它的假设，例如没有任何单群体历史能拟合的频率谱。
 
 ## 5.8 未解决的问题

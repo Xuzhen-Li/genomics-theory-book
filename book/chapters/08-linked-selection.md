@@ -45,7 +45,7 @@ Hill and Robertson had shown earlier, in simulations of selection on two linked 
 ## 8.7 How to test it with public data
 
 - **Data.** Population resequencing data, a genetic map and a gene annotation for the same species; an outgroup for divergence.
-- **Tools.** Windowed π and divergence (pixy, scikit-allel), recombination maps from Chapter 7, BGS maps or composite likelihood models of linked selection [10, 13].
+- **Tools.** Windowed π and divergence (pixy, scikit-allel; see [Appendix B](appendix-b-methods-distances-gene-flow-frequency-spectrum.md), section B.3.1), recombination maps from Chapter 7, BGS maps or composite likelihood models of linked selection [10, 13].
 - **Analysis.** (1) Compute π, divergence and gene density in windows of 100 kb to 1 Mb. (2) Correlate π with recombination rate and gene density, controlling for divergence as a proxy for mutation rate [8]. (3) Fit a model with BGS only and with BGS plus sweeps and compare fits [13, 15]. (4) For demographic inference, use regions of high recombination far from genes [14]. The script [`scripts/ch08_linked_selection_figures.py`](../scripts/ch08_linked_selection_figures.py) computes expected BGS reductions (Figure 8.2).
 - **What would break the theory.** No correlation between diversity and recombination once mutation rate and gene density are accounted for, in a species with variable recombination.
 

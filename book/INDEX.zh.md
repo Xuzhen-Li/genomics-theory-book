@@ -65,3 +65,5 @@
 ## 附录
 
 A. [被否定的说法与常见误区](chapters/appendix-a-rejected-claims-pitfalls.zh.md) — 六个被否定的说法、只在较窄形式下保留的说法、各章常见误区、术语表和图索引
+
+B. [方法：距离、基因流与频率谱](chapters/appendix-b-methods-distances-gene-flow-frequency-spectrum.zh.md) — 十五种方法：等位基因数目与漂变的模型、多样性与距离的度量、分化与基因流的估计量，以及两个中性检验

@@ -64,7 +64,7 @@ Modern estimation of structure started with Weir and Cockerham’s estimator of 
 - Converting FST into a number of migrants per generation [20].
 - Reading STRUCTURE or ADMIXTURE clusters as real populations when the data reflect isolation by distance or drift [29, 32].
 - Ignoring the effect of uneven sampling on the number of clusters [28].
-- Using a non-spatial island model as the null for tests of hierarchy or outlier loci when there is isolation by distance [33].
+- Using a non-spatial island model as the null for tests of hierarchy (see [Appendix B](appendix-b-methods-distances-gene-flow-frequency-spectrum.md), section B.4.2) or outlier loci (section B.4.5) when there is isolation by distance [33].
 - Reading gradients in principal components as evidence of past migrations; similar patterns arise from continuous spatial variation alone [34].
 
 ## Figures
