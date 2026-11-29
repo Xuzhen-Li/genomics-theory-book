@@ -24,6 +24,7 @@ Each chapter gives a status label (Verified / Partly verified / Contested / Reje
 10. [Genetic load and the cost of domestication](chapters/10-genetic-load-domestication.md) — Partly verified
 11. [Muller’s ratchet and the advantages of sex](chapters/11-muller-ratchet-sex.md) — Verified (ratchet in non-recombining genomes); advantages of sex partly verified
 12. [Introgression and hybrid speciation](chapters/12-introgression-hybrid-speciation.md) — Verified (introgression); homoploid hybrid speciation partly verified
+12b. [Clines, tension zones and barriers to gene flow](chapters/12b-clines-tension-zones-gene-flow-barriers.md) — Verified (clines as a mathematical description); tension zones, barriers and reinforcement partly verified
 
 ## IV. Classical theory of adaptation and structure
 

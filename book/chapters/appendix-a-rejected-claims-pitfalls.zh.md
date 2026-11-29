@@ -46,6 +46,9 @@
 | *ρ*、*r*² | 群体重组率 4*N*e*c*；两个位点等位基因之间相关系数的平方（连锁不平衡） | 7 |
 | *F*ST | 遗传方差中群体之间部分所占的比例 | 2、14 |
 | *D*（ABBA–BABA） | 检验非姐妹谱系之间共享衍生等位基因是否过多的统计量 | 12 |
+| 渐变群；渐变群宽度 | 等位基因频率或性状值在空间上的逐渐变化；宽度为最大斜率的倒数 | 12b |
+| *σ* | 扩散距离，亲代与子代沿某一轴向距离的标准差 | 12b |
+| 张力带；杂交汇 | 由向带内扩散与针对杂种的选择之间的平衡所维持的杂交区；由不适应杂种引起的此类带内群体密度下降 | 12b |
 | dN/dS | 非同义替换速率与同义替换速率之比 | 4、11、24 |
 | DFE | 新突变的适合度效应分布 | 3、4、13 |
 | BGS | 背景选择，即针对有害突变的选择造成的连锁中性多样性的丧失 | 8、9 |
@@ -62,7 +65,7 @@
 
 ## A.6 图索引
 
-全书有 30 幅转载图，每幅都以 CC BY 4.0 发表并在图注中注明出处；另有 34 幅为本书绘制的图，脚本在 `book/scripts/` 中；此外还有下面的图 A.1。
+全书有 30 幅转载图，每幅都以 CC BY 4.0 发表并在图注中注明出处；另有 37 幅为本书绘制的图，脚本在 `book/scripts/` 中；此外还有下面的图 A.1。
 
 | 章 | 图 | 类型 | 文件 |
 |---|---|---|---|
@@ -94,6 +97,9 @@
 | [11](11-muller-ratchet-sex.zh.md) | 11.2 | 本书绘制 | [fig11_2_muller_ratchet.png](../figures/ch11/fig11_2_muller_ratchet.png) |
 | [12](12-introgression-hybrid-speciation.zh.md) | 12.1 | 转载（Calfee 2021, Fig. 2） | [calfee2021_fig2.png](../figures/ch12/published/calfee2021_fig2.png) |
 | [12](12-introgression-hybrid-speciation.zh.md) | 12.2 | 本书绘制 | [fig12_2_d_statistic.png](../figures/ch12/fig12_2_d_statistic.png) |
+| [12b](12b-clines-tension-zones-gene-flow-barriers.zh.md) | 12b.1 | 依据报道数值重绘（Mallet 1990） | [fig12b_1_heliconius_cline_widths.png](../figures/ch12b/fig12b_1_heliconius_cline_widths.png) |
+| [12b](12b-clines-tension-zones-gene-flow-barriers.zh.md) | 12b.2 | 本书绘制 | [fig12b_2_simulated_clines.png](../figures/ch12b/fig12b_2_simulated_clines.png) |
+| [12b](12b-clines-tension-zones-gene-flow-barriers.zh.md) | 12b.3 | 本书绘制 | [fig12b_3_tension_zone_schematic.png](../figures/ch12b/fig12b_3_tension_zone_schematic.png) |
 | [13](13-fisher-fundamental-theorem-geometric-model.zh.md) | 13.1 | 转载（Simon 2018, Fig. 2） | [simon2018_fig2.jpg](../figures/ch13/published/simon2018_fig2.jpg) |
 | [13](13-fisher-fundamental-theorem-geometric-model.zh.md) | 13.2 | 本书绘制 | [fig13_2_fisher_geometric_model.png](../figures/ch13/fig13_2_fisher_geometric_model.png) |
 | [14](14-population-structure.zh.md) | 14.1 | 转载（1001 Genomes Consortium 2016, Fig. 3） | [genomes2016_fig3.jpg](../figures/ch14/published/genomes2016_fig3.jpg) |

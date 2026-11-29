@@ -19,15 +19,16 @@ COLS = [bs.GREEN, bs.BLUE, bs.ORANGE, bs.RED]
 rows = []
 for line in open(src, encoding="utf-8"):
     c = [x.strip() for x in line.split("|")]
-    if len(c) > 4 and re.fullmatch(r"\d\d", c[1]):
+    if len(c) > 4 and re.fullmatch(r"\d\d[a-z]?", c[1]):
         s = c[3]
         rest = s.replace("Partly verified", "")
-        rows.append((int(c[1]), ["Verified" in rest, "Partly verified" in s, "Contested" in s, "Rejected" in s]))
+        rows.append(((int(c[1][:2]), c[1][2:]), c[1], ["Verified" in rest, "Partly verified" in s, "Contested" in s, "Rejected" in s]))
 rows.sort()
+rows = [(lab, flags) for _, lab, flags in rows]
 n = len(rows)
 counts = [sum(r[1][j] for r in rows) for j in range(4)]
 for ch, flags in rows:
-    print("%02d %s" % (ch, ", ".join(l for l, f in zip(LABELS, flags) if f) or "none"))
+    print("%s %s" % (ch, ", ".join(l for l, f in zip(LABELS, flags) if f) or "none"))
 print("chapters %d; counts %s" % (n, ", ".join("%s %d" % (l, k) for l, k in zip(LABELS, counts))))
 fig = plt.figure(figsize=(160 * bs.MM, 110 * bs.MM))
 a1 = fig.add_axes([0.09, 0.17, 0.42, 0.75])
@@ -40,7 +41,7 @@ for i, (ch, flags) in enumerate(rows):
             a1.scatter([j], [i], s=6, color=bs.GREY_BAND, zorder=2)
 a1.set_xlim(-0.6, 3.6); a1.set_ylim(n - 0.4, -0.6)
 a1.set_xticks(range(4)); a1.set_xticklabels(LABELS, rotation=30, ha="right")
-a1.set_yticks(range(n)); a1.set_yticklabels(["%02d" % r[0] for r in rows], fontsize=6)
+a1.set_yticks(range(n)); a1.set_yticklabels([r[0] for r in rows], fontsize=6)
 a1.set_ylabel("Chapter")
 a1.tick_params(axis="x", length=0)
 a2.barh(range(4), counts, color=COLS, height=0.6)

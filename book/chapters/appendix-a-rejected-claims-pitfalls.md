@@ -46,6 +46,9 @@ Several famous claims survive, but only after their scope was reduced. The neutr
 | *ρ*, *r*² | Population recombination rate 4*N*e*c*; squared correlation between alleles at two loci (linkage disequilibrium) | 7 |
 | *F*ST | Share of genetic variance found between populations | 2, 14 |
 | *D* (ABBA–BABA) | Statistic that tests for an excess of shared derived alleles between non-sister lineages | 12 |
+| Cline; cline width | Gradual change in allele frequency or trait value across space; width is the inverse of the maximum slope | 12b |
+| *σ* | Dispersal distance, the standard deviation of the distance between parent and offspring along one axis | 12b |
+| Tension zone; hybrid sink | Hybrid zone held by the balance between dispersal into it and selection against hybrids; the drop in density inside such a zone caused by unfit hybrids | 12b |
 | dN/dS | Ratio of non-synonymous to synonymous substitution rates | 4, 11, 24 |
 | DFE | Distribution of fitness effects of new mutations | 3, 4, 13 |
 | BGS | Background selection, loss of linked neutral diversity caused by selection against deleterious mutations | 8, 9 |
@@ -62,7 +65,7 @@ Several famous claims survive, but only after their scope was reduced. The neutr
 
 ## A.6 Figure index
 
-The book has 30 reproduced figures, each published under CC BY 4.0 and credited in its caption, and 34 figures drawn for the book with scripts in `book/scripts/`, plus Figure A.1 below.
+The book has 30 reproduced figures, each published under CC BY 4.0 and credited in its caption, and 37 figures drawn for the book with scripts in `book/scripts/`, plus Figure A.1 below.
 
 | Chapter | Figure | Kind | File |
 |---|---|---|---|
@@ -94,6 +97,9 @@ The book has 30 reproduced figures, each published under CC BY 4.0 and credited 
 | [11](11-muller-ratchet-sex.md) | 11.2 | Drawn for the book | [fig11_2_muller_ratchet.png](../figures/ch11/fig11_2_muller_ratchet.png) |
 | [12](12-introgression-hybrid-speciation.md) | 12.1 | Reproduced (Calfee 2021, Fig. 2) | [calfee2021_fig2.png](../figures/ch12/published/calfee2021_fig2.png) |
 | [12](12-introgression-hybrid-speciation.md) | 12.2 | Drawn for the book | [fig12_2_d_statistic.png](../figures/ch12/fig12_2_d_statistic.png) |
+| [12b](12b-clines-tension-zones-gene-flow-barriers.md) | 12b.1 | Redrawn from reported values (Mallet 1990) | [fig12b_1_heliconius_cline_widths.png](../figures/ch12b/fig12b_1_heliconius_cline_widths.png) |
+| [12b](12b-clines-tension-zones-gene-flow-barriers.md) | 12b.2 | Drawn for the book | [fig12b_2_simulated_clines.png](../figures/ch12b/fig12b_2_simulated_clines.png) |
+| [12b](12b-clines-tension-zones-gene-flow-barriers.md) | 12b.3 | Drawn for the book | [fig12b_3_tension_zone_schematic.png](../figures/ch12b/fig12b_3_tension_zone_schematic.png) |
 | [13](13-fisher-fundamental-theorem-geometric-model.md) | 13.1 | Reproduced (Simon 2018, Fig. 2) | [simon2018_fig2.jpg](../figures/ch13/published/simon2018_fig2.jpg) |
 | [13](13-fisher-fundamental-theorem-geometric-model.md) | 13.2 | Drawn for the book | [fig13_2_fisher_geometric_model.png](../figures/ch13/fig13_2_fisher_geometric_model.png) |
 | [14](14-population-structure.md) | 14.1 | Reproduced (1001 Genomes Consortium 2016, Fig. 3) | [genomes2016_fig3.jpg](../figures/ch14/published/genomes2016_fig3.jpg) |

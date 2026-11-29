@@ -24,6 +24,7 @@
 10. [遗传负荷与驯化代价](chapters/10-genetic-load-domestication.zh.md) — 部分验证
 11. [Muller 棘轮与有性生殖的优势](chapters/11-muller-ratchet-sex.zh.md) — 棘轮在不重组基因组中已验证；有性生殖的优势部分验证
 12. [渐渗与杂交物种形成](chapters/12-introgression-hybrid-speciation.zh.md) — 渐渗已验证；同倍体杂交物种形成部分验证
+12b. [渐变群、张力带与基因流屏障](chapters/12b-clines-tension-zones-gene-flow-barriers.zh.md) — 渐变群作为数学描述已验证；张力带、屏障与强化部分验证
 
 ## 四、适应与群体结构的经典理论
 

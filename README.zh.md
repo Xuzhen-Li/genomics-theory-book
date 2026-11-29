@@ -30,6 +30,7 @@
 10. [遗传负荷与驯化代价](https://github.com/Xuzhen-Li/genomics-theory-book/wiki/10-genetic-load-domestication.zh)
 11. [Muller 棘轮与有性生殖的优势](https://github.com/Xuzhen-Li/genomics-theory-book/wiki/11-muller-ratchet-sex.zh)
 12. [渐渗与杂交物种形成](https://github.com/Xuzhen-Li/genomics-theory-book/wiki/12-introgression-hybrid-speciation.zh)
+12b. [渐变群、张力带与基因流屏障](https://github.com/Xuzhen-Li/genomics-theory-book/wiki/12b-clines-tension-zones-gene-flow-barriers.zh)
 
 ### 四、适应与群体结构的经典理论
 
