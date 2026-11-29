@@ -2,7 +2,7 @@
 
 **Status: Verified.** Particulate inheritance with 1:1 segregation and independent assortment of unlinked loci is one of the best-supported results in biology. Every known exception (linkage, segregation distortion, parent-of-origin effects, paramutation, organelle inheritance, polysomic segregation) changes the ratios, not the particulate gene.
 
-Related notes in this repository: [mendelian-segregation](../../theories/mendelian-segregation/THEORY.md).
+Related notes in this repository: [mendelian-segregation](../../theories/mendelian-segregation/THEORY.md), [chimera-tunica-corpus-meristem-layers](../../theories/chimera-tunica-corpus-meristem-layers/THEORY.md).
 
 ## 1.1 Statement and history
 
@@ -46,6 +46,7 @@ No result has overturned particulate inheritance, but several classes of results
 - **Grapevine sex.** Wild Vitis are dioecious and cultivated grapevine is hermaphrodite. Massonnet and colleagues resolved twenty sex-determining-region (SDR) haplotypes, identified a candidate male-sterility mutation in VviINP1 and a potential female-sterility function linked to VviYABBY3, and proposed that dioecy was lost during domestication through a rare recombination between male and female haplotypes (Figure 1.1) [34]. Badouin and colleagues assembled the X, Y and modified Y (Yh) haplotypes of wild and cultivated grapevine and proposed candidate genes for male and female sterility [35], and Zou and colleagues found that the SDR boundaries are conserved across the genus and that at least two independent recombination events gave hermaphrodite haplotypes [36]. Sex is therefore a Mendelian two-allele system in crosses, with the alleles being haplotypes of a short linked region.
 - **Berry colour and seedlessness** are single-locus or major-locus traits [21, 22, 23]; they are used as Mendelian markers in breeding.
 - **Clonal perennials.** A grapevine cultivar is one seedling propagated by cuttings, so Mendelian ratios are seen only in crosses and selfs, not in a vineyard. Segregation tests must use seedling families, and the somatic variants found among clones of one cultivar are not segregants.
+- **Chimeras.** The shoot apex is a layered meristem, with an outer **tunica** (one or more surface cell layers) over an inner **corpus** (the underlying cell mass). When a somatic mutation becomes established in one layer, the plant can persist as a **periclinal chimera**, in which distinct cell layers maintain independent genotypes [37]. In *Datura*, Satina, Blakeslee and Avery demonstrated three germ layers in the shoot apex using induced polyploidy in periclinal chimeras [37]. In *Vitis*, the shoot apical meristem is two-layered: **L1** is the outer layer and **L2** is the inner layer [38]. L2 gives rise to gametes. Because vegetative propagation by cuttings carries both layers into the new shoot, a periclinal chimera can remain stable across clonal generations [38]. DNA extracted from a whole grapevine leaf mixes cells from both L1 and L2. In Pinot Meunier, leaf DNA displays three alleles at the VVS2 simple sequence repeat (SSR) locus [38]. When the two layers are separated by **somatic embryogenesis** (regenerating plants from somatic cells without sexual crossing), the regenerated plants have distinct DNA profiles, different from the parent’s, and novel phenotypes [38]. These genetic differences reflect separate somatic cell layers within one clonal cultivar rather than Mendelian segregation. Layer structure also affects what can be inherited or removed: mutations confined to L1 are hidden from L2 and therefore from gametes, while competition among cell lineages in the meristem can purge a layer (see section 11.4 and section 11.7).
 
 ## 1.7 How to test it with public data
 
@@ -53,6 +54,7 @@ No result has overturned particulate inheritance, but several classes of results
 - **Tools.** Read mapping and joint calling (for example BWA-MEM2 with GATK or bcftools), then per-marker genotype counts.
 - **Analysis.** For each marker heterozygous in one parent, test the observed allele ratio against 1:1 (or 1:2:1 in an F2) with a chi-square or exact test, correct for multiple testing, and plot the statistic along each chromosome. Distorted blocks that persist after removing low-depth calls point to drive, gametic selection or a structural variant. The script [`scripts/ch01_mendel_figures.py`](../scripts/ch01_mendel_figures.py) shows how power depends on family size (Figure 1.3): a 55:45 distortion is missed in most families of 100 but found in most families of 800.
 - **What would break the theory.** A locus whose alleles blend or change state in every generation without any identifiable epigenetic or genetic cause.
+- **Testing a chimera hypothesis.** One test of whether extra alleles in a clonal cultivar reflect a periclinal chimera rather than Mendelian segregation is to separate the meristem layers by somatic embryogenesis and compare the genotypes of the layer-split regenerants with the parental cultivar [38]. A genome-wide census of L1 and L2 can also check whether clone-private mutations are restricted to a single layer (see section 11.7). If layer-split regenerants of a suspected chimeric cultivar are genetically identical to the parent, or if clone-private mutations are not restricted by layer in a census of L1 and L2 made with the same methods for both layers, the periclinal-chimera model fails for that cultivar.
 
 ## 1.8 Open questions
 
@@ -65,6 +67,7 @@ No result has overturned particulate inheritance, but several classes of results
 - Treating a 3:1 phenotype ratio as proof of a single gene: two linked genes or a dominant suppressor can give the same ratio in small families.
 - Reading distortion in a mapping family as biology before checking genotype calling, depth and parentage.
 - Calling clone-to-clone differences in a cultivar “segregation”.
+- Treating three alleles at an SSR locus in mixed-leaf DNA as evidence of three meristem layers or of Mendelian segregation: a triallelic leaf profile in grapevine can arise from two distinct layers (L1 and L2) carrying different alleles, so layer count should be scored directly rather than assumed from mixed leaf tissue [38].
 
 ## Figures
 
@@ -118,3 +121,5 @@ No result has overturned particulate inheritance, but several classes of results
 34. Massonnet M, Cochetel N, Minio A, et al. (2020) The genetic basis of sex determination in grapes. *Nature Communications* 11:2902. https://doi.org/10.1038/s41467-020-16700-z
 35. Badouin H, Velt A, Gindraud F, et al. (2020) The wild grape genome sequence provides insights into the transition from dioecy to hermaphroditism during grape domestication. *Genome Biology* 21:223. https://doi.org/10.1186/s13059-020-02131-y
 36. Zou C, Massonnet M, Minio A, et al. (2021) Multiple independent recombinations led to hermaphroditism in grapevine. *Proceedings of the National Academy of Sciences* 118:e2023548118. https://doi.org/10.1073/pnas.2023548118
+37. Satina S, Blakeslee AF, Avery AG (1940) Demonstration of the three germ layers in the shoot apex of Datura by means of induced polyploidy in periclinal chimeras. *American Journal of Botany* 27:895-905. https://doi.org/10.1002/j.1537-2197.1940.tb13952.x
+38. Franks T, Botta R, Thomas MR, et al. (2002) Chimerism in grapevines: implications for cultivar identity, ancestry and genetic improvement. *Theoretical and Applied Genetics* 104:192-199. https://doi.org/10.1007/s001220100683
