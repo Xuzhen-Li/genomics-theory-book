@@ -46,7 +46,7 @@ Lynch and Conery extended the logic from single mutations to genome architecture
 ## 4.7 How to test it with public data
 
 - **Data.** Public resequencing panels for pairs of related species that differ in mating system or Ne (for example selfing and outcrossing Capsella, or wild and cultivated grapevine [30, 31]).
-- **Tools.** 0-fold and 4-fold site classes; πN and πS by population; DFE inference (polyDFE, fastDFE, DFE-alpha); deleteriousness predictors such as SIFT or GERP only as a secondary check.
+- **Tools.** 0-fold and 4-fold site classes; πN and πS by population (see [Appendix B](appendix-b-methods-distances-gene-flow-frequency-spectrum.md), section B.3.1); DFE inference (polyDFE, fastDFE, DFE-alpha); deleteriousness predictors such as SIFT or GERP only as a secondary check.
 - **Analysis.** (1) Compute πN/πS and πS per population. (2) Plot log(πN/πS) against log(πS) across species or populations, as in [12]. (3) Fit the DFE with and without a lethal class [17]. (4) Compare the share of sites with |Nes| < 1. (5) For a clonal crop, compare the derived-allele frequency spectrum of predicted deleterious variants between wild and cultivated samples and report homozygous and heterozygous counts separately. The script [`scripts/ch04_nearly_neutral_figures.py`](../scripts/ch04_nearly_neutral_figures.py) computes Kimura’s fixation probability and the nearly neutral share under gamma DFEs (Figure 4.2).
 - **What would break the theory.** No relationship between πN/πS and Ne across species once mutation rate and demography are accounted for.
 

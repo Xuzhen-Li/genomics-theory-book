@@ -65,3 +65,5 @@ Each chapter gives a status label (Verified / Partly verified / Contested / Reje
 ## Appendix
 
 A. [Rejected claims and common pitfalls](chapters/appendix-a-rejected-claims-pitfalls.md) — six rejected claims, claims kept only in a narrower form, common pitfalls across chapters, glossary and figure index
+
+B. [Methods: distances, gene flow and the frequency spectrum](chapters/appendix-b-methods-distances-gene-flow-frequency-spectrum.md) — fifteen methods: models of allele number and drift, measures of diversity and distance, estimators of differentiation and gene flow, and two neutrality tests

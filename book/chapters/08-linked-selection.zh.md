@@ -45,7 +45,7 @@ Maynard Smith 和 Haigh 表明，当一个有利替代发生时，连锁中性�
 ## 8.7 用公开数据检验
 
 - **数据。** 同一物种的群体重测序数据、遗传图谱和基因注释；一个外类群用于计算分化。
-- **工具。** 窗口 π 和分化（pixy、scikit-allel），第 7 章的重组图谱，BGS 图谱或连锁选择的复合似然模型 [10, 13]。
+- **工具。** 窗口 π 和分化（pixy、scikit-allel；见[附录 B](appendix-b-methods-distances-gene-flow-frequency-spectrum.zh.md)，B.3.1 节），第 7 章的重组图谱，BGS 图谱或连锁选择的复合似然模型 [10, 13]。
 - **分析。** (1) 在 100 kb 到 1 Mb 的窗口中计算 π、分化和基因密度。(2) 把 π 与重组率和基因密度做相关，并以分化作为突变率的代理加以控制 [8]。(3) 分别拟合只有 BGS 和 BGS 加清除的模型并比较拟合 [13, 15]。(4) 推断群体历史时使用远离基因的高重组区 [14]。脚本 [`scripts/ch08_linked_selection_figures.py`](../scripts/ch08_linked_selection_figures.py) 计算 BGS 的期望降低（图 8.2）。
 - **什么结果会推翻这一理论。** 在重组率有变化的物种中，控制突变率和基因密度后多样性与重组无相关。
 

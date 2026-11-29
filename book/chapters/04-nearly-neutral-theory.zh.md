@@ -46,7 +46,7 @@ Lynch 和 Conery 把这一逻辑从单个突变推广到基因组结构：重复
 ## 4.7 用公开数据检验
 
 - **数据。** 交配系统或 Ne 不同的近缘物种对的公开重测序数据（例如自交与异交的荠属，或野生与栽培葡萄 [30, 31]）。
-- **工具。** 0 倍和 4 倍简并位点分类；按群体计算 πN 和 πS；DFE 推断（polyDFE、fastDFE、DFE-alpha）；SIFT 或 GERP 等有害性预测只作为辅助检查。
+- **工具。** 0 倍和 4 倍简并位点分类；按群体计算 πN 和 πS（见[附录 B](appendix-b-methods-distances-gene-flow-frequency-spectrum.zh.md)，B.3.1 节）；DFE 推断（polyDFE、fastDFE、DFE-alpha）；SIFT 或 GERP 等有害性预测只作为辅助检查。
 - **分析。** (1) 计算每个群体的 πN/πS 和 πS。(2) 像 [12] 那样，在物种或群体之间把 log(πN/πS) 对 log(πS) 作图。(3) 分别在有无致死类别的情况下拟合 DFE [17]。(4) 比较 |Nes| < 1 的位点比例。(5) 对克隆作物，比较野生与栽培样本中预测有害变异的衍生等位基因频率谱，并分别报告纯合和杂合计数。脚本 [`scripts/ch04_nearly_neutral_figures.py`](../scripts/ch04_nearly_neutral_figures.py) 计算木村固定概率和 gamma DFE 下的近中性比例（图 4.2）。
 - **什么结果会推翻理论。** 在考虑突变速率和群体历史之后，物种之间 πN/πS 与 Ne 毫无关系。
 

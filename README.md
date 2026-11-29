@@ -72,6 +72,8 @@ Source files: [book/README.md](book/README.md). Status table: [book/STATUS.md](b
 
 A. [Rejected claims and common pitfalls](https://github.com/Xuzhen-Li/genomics-theory-book/wiki/appendix-a-rejected-claims-pitfalls)
 
+B. [Methods: distances, gene flow and the frequency spectrum](https://github.com/Xuzhen-Li/genomics-theory-book/wiki/appendix-b-methods-distances-gene-flow-frequency-spectrum)
+
 ## Theory notes
 
 Short notes on individual theories live in [`theories/`](theories/), one folder each (`THEORY.md`). The index is [`theories/README.md`](theories/README.md). There are 154 theory notes. Later additions (`reviews/`, `research/`, `scripts/`) stay in that theory's folder.

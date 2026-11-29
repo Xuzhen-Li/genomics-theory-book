@@ -72,6 +72,8 @@
 
 A. [被否定的说法与常见误区](https://github.com/Xuzhen-Li/genomics-theory-book/wiki/appendix-a-rejected-claims-pitfalls.zh)
 
+B. [方法：距离、基因流与频率谱](https://github.com/Xuzhen-Li/genomics-theory-book/wiki/appendix-b-methods-distances-gene-flow-frequency-spectrum.zh)
+
 ## 理论条目
 
 各理论的短条目在 [`theories/`](theories/)，每个理论一个文件夹（`THEORY.md`）。目录见 [`theories/README.md`](theories/README.md)。目前有 154 条理论条目。后续补充（`reviews/`、`research/`、`scripts/`）放在该理论自己的文件夹里。
