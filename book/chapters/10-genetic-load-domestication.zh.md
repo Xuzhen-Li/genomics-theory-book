@@ -2,7 +2,7 @@
 
 **地位：部分验证。** 反复出现的有害突变会降低平均适合度，且这种突变负荷主要取决于突变率，这是理论上已确立的结果；近交衰退表明群体携带许多隐性有害等位基因。驯化代价，即作物和家畜中有害变异的数目或频率增加，在水稻、木薯、向日葵、玉米和葡萄中得到支持，但在大豆和若干动物品种中不成立；而且常用的基因组指标统计的是预测的有害等位基因，而不是测得的适合度。
 
-本仓库相关条目：[mutational-genetic-load](../../theories/mutational-genetic-load/THEORY.md)、[mutation-selection-balance](../../theories/mutation-selection-balance/THEORY.md)、[haldane-cost-of-selection](../../theories/haldane-cost-of-selection/THEORY.md)、[inbreeding-depression](../../theories/inbreeding-depression/THEORY.md)、[kondrashov-1995-dangerous-range-vsd](../../theories/kondrashov-1995-dangerous-range-vsd/THEORY.md)。
+本仓库相关条目：[mutational-genetic-load](../../theories/mutational-genetic-load/THEORY.md)、[mutation-selection-balance](../../theories/mutation-selection-balance/THEORY.md)、[haldane-cost-of-selection](../../theories/haldane-cost-of-selection/THEORY.md)、[inbreeding-depression](../../theories/inbreeding-depression/THEORY.md)、[kondrashov-1995-dangerous-range-vsd](../../theories/kondrashov-1995-dangerous-range-vsd/THEORY.md)、[vavilov-centers-of-origin](../../theories/vavilov-centers-of-origin/THEORY.md)。
 
 ## 10.1 内容与历史
 
@@ -45,6 +45,28 @@ Haldane 认为，在处于平衡的物种中，选择清除有害基因的速度
 - **葡萄。** 栽培葡萄杂合状态的有害突变多于其野生祖先，部分原因是克隆繁殖保护了隐性突变 [9]。结构变异受到强纯化选择，倒位和易位尤甚，但仍以隐性杂合形式在克隆谱系中积累 [23]。来自欧洲野生葡萄的渐渗带来了适应性等位基因，也提高了有害负担，且大多隐藏在杂合子中 [24]。在一个黑比诺系谱中，杂交和克隆掩盖了大部分有害和结构负担，而自交则清除了它们 [25]。
 - **马铃薯。** 这是一个近交衰退严重的克隆四倍体作物：151 份二倍体马铃薯携带约 345,000 个预测有害替代，富集在着丝粒附近，F2 群体中的分离偏差定位了有害隐性等位基因 [26]。追踪纯合度和有害突变的基因组设计培育出了可育的自交系和有活力的杂种 [27]；从深层茄科系统发育推断的有害突变提高了产量的基因组预测精度 [28]。
 - **自交作物。** 在连续自交六代的玉米品系中，杂合的推定有害 SNP 优先丢失，在高重组区丢失更快 [29]。在 Eichhornia paniculata 中，自交群体的选择效率降低，同时隐性有害突变被清除 [30]。连锁累赘会把负荷带回来：向日葵自交系中的野生渐渗降低了编码序列中的负荷，但大多降低了产量和品质 [31]。
+
+## 10.6a Vavilov 起源中心与驯化综合征
+
+作物起源于何处、栽培中哪些性状发生了变化，这两个问题不同于遗传负荷。不过，它们都可能影响产生驯化代价的群体历史和选择作用 [6, 7, 22]。有两个由来已久的观点为这些问题搭起了框架。按 Vavilov 的说法，起源中心是范围较小的区域，多在山区和山麓，栽培植物在那里起源，品种多样性往往十分突出 [32]。驯化综合征，指栽培植物与其野生祖先之间反复出现的一组形态和生理差异 [33]。从这里引用的奠基性文献来看，起源中心模型的地位是已提出（待检验），并受到非中心替代观点的质疑 [32, 34]。驯化综合征作为一种描述性规律，同样是已提出（待检验）[33]。考古植物学数据显示，其性状变化缓慢，历时数百年至数千年，且速率不同 [35, 36]。对作物起源的基因组检验，包括对葡萄的检验，结论并不一致（见 10.6a.1）。
+
+### 10.6a.1 起源中心与非中心
+
+Vavilov 区分了栽培植物的七个主要世界起源中心。对他研究的大多数作物，他发现其起源区限于较小的地域，多在山区和山麓地带，并写道这七个中心是在极其丰富的野生植物区系的基础上形成的 [32]。地方品种，是指由农民而非现代育种项目维持的传统、适应当地的作物群体。野生近缘种，则是与作物亲缘关系密切的未驯化物种或群体。Harlan 则提出，农业在三个地区各自独立起源。每个地区都有一个中心和一个非中心。非中心是驯化活动分散在 5,000 至 10,000 公里范围内的区域。作物不一定起源于中心 [34]。
+
+- **多样性与起源。** 地方品种的高多样性本身并不能确定单一的驯化地点。Vavilov 本人写道，他所说的原生起源区往往（但不总是）形态多样性很高 [32]。Harlan 认为作物不一定起源于中心 [34]。对漫长驯化过程的模拟表明，即使作物有多个起源，全基因组数据也可能只指向单一地点 [37]。
+- **扩散后的基因流。** 作物扩散之后，来自当地野生近缘种的基因流可以在远离最初栽培地的地方增加变异。例如，Zea mays ssp. mexicana 渐渗到高地玉米 [10]，欧洲野生葡萄渐渗到栽培葡萄 [24]。
+- **克隆作物与葡萄。** 检验起源中心需要地方品种和野生近缘种的群体样本。葡萄是克隆繁殖的多年生作物 [9]，品种无需有性重组就能被带到远离原产地的地方。因此，仅凭葡萄园样地或现代葡萄酒产区的主成分分析，并不能检验起源中心。对葡萄的大规模重测序研究给出了两种答案。Dong 等用 3,525 份栽培和野生材料推断出两次驯化，约 11,000 年前发生在西亚和高加索 [38]。Xiao 等用 345 份样本推断出单次驯化。此后约 2,000 年间，欧洲野生葡萄与栽培葡萄之间持续发生基因流，主要是从野生葡萄流向酿酒葡萄 [24]。这两项研究本身都不是对 Vavilov 七个中心的检验。
+- **检验地理起源。** 下面是一种可能的检验思路，属于设想，尚无已发表的流程。做法是去除克隆重复、考虑距离隔离后，在完整地理分布范围内比较野生近缘种和地方品种。由此判断多样性和祖先等位基因是集中在某一有限区域，还是呈分散、多起源或距离隔离的格局。若结果指向单一区域，还须对照 [37] 中的模拟加以检查。
+- **什么结果会推翻起源中心模型。** 去除克隆重复并考虑距离隔离后，野生近缘种和地方品种的多样性没有集中在地理范围很小的区域。
+
+### 10.6a.2 驯化综合征
+
+Hammer 把驯化综合征阐述为反复将栽培植物与其野生祖先区分开来的一组性状。这个术语本身可追溯到 Faegri（1981），Hammer 在文中引用了他 [33]。他举的例子包括大麦的韧性穗轴、不再散落种子的罂粟蒴果，以及菜豆从攀缘型变为灌木型的生长型，同时荚、种子和花变大，这一例取自 Evans（1980）[33]。他把综合征看作一个往往持续数百年甚至数千年的进化过程的结果。他还把作物分为两类。一类是种子繁殖、受群体选择的大田作物。另一类是营养繁殖、受个体选择的园艺作物 [33]。
+
+这一综合征概括了许多种子作物中真实存在的平行变化 [33, 35]，但各个性状并不是作为一个整体出现的。考古植物学证据表明，多数性状变化缓慢，历时数百年至数千年 [35]。不同作物类群的顺序也不同。在禾本科中，籽粒大小和形状的增加早于不落粒穗的固定。在豆类中，种子变大可能推迟了 2,000 至 4,000 年 [36]。对 203 种食用作物的调查发现，模式作物的若干典型特征（包括落粒性丧失和多次起源）在更广的作物集合中不那么常见 [39]。在多年生果树作物中，形态变化与一年生作物相似，但交配系统的进化和繁殖方式不同 [40]。
+
+这两个框架都与驯化代价直接相关。对驯化综合征位点的选择，会通过搭便车效应将连锁有害突变带到更高的频率。同时，从有限起源地向外扩张或经历连续的奠基者效应，会降低有效群体大小并提高实现负荷 [6, 7, 10, 22]。据报道，在多年生果树作物中，克隆繁殖、多次起源和作物与野生种之间的基因流使驯化瓶颈较轻 [40]。在通过营养繁殖保留杂合谱系的克隆作物中，隐性有害变异可能会受到保护而非被清除，葡萄的模拟也显示了这一点 [9]。这让驯化地理、性状进化与突变负担之间的联系变得复杂，难以简单归结 [9, 22]。
 
 ## 10.7 用公开数据检验
 
@@ -109,3 +131,12 @@ Haldane 认为，在处于平衡的物种中，选择清除有害基因的速度
 29. Roessler K, Muyle A, Diez CM, et al. (2019) The genome-wide dynamics of purging during selfing in maize. *Nature Plants* 5:980-990. https://doi.org/10.1038/s41477-019-0508-7
 30. Arunkumar R, Ness RW, Wright SI, et al. (2015) The Evolution of Selfing Is Accompanied by Reduced Efficacy of Selection and Purging of Deleterious Mutations. *Genetics* 199:817-829. https://doi.org/10.1534/genetics.114.172809
 31. Huang K, Jahani M, Gouzy J, et al. (2023) The genomics of linkage drag in inbred lines of sunflower. *Proceedings of the National Academy of Sciences* 120:e2205783119. https://doi.org/10.1073/pnas.2205783119
+32. Vavilov NI (1932) The process of evolution in cultivated plants. *Proceedings of the Sixth International Congress of Genetics* 1:331-342. http://www.esp.org/books/6th-congress/facsimile/contents/6th-cong-p331-vavilov.pdf
+33. Hammer K (1984) Das Domestikationssyndrom. *Die Kulturpflanze* 32:11-34. https://doi.org/10.1007/BF02098682
+34. Harlan JR (1971) Agricultural origins: centers and noncenters. *Science* 174:468-474. https://doi.org/10.1126/science.174.4008.468
+35. Fuller DQ, Denham T, Arroyo-Kalin M, et al. (2014) Convergent evolution and parallelism in plant domestication revealed by an expanding archaeological record. *Proceedings of the National Academy of Sciences* 111:6147-6152. https://doi.org/10.1073/pnas.1308937110
+36. Fuller DQ (2007) Contrasting patterns in crop domestication and domestication rates: recent archaeobotanical insights from the Old World. *Annals of Botany* 100:903-924. https://doi.org/10.1093/aob/mcm048
+37. Allaby RG, Fuller DQ, Brown TA (2008) The genetic expectations of a protracted model for the origins of domesticated crops. *Proceedings of the National Academy of Sciences* 105:13982-13986. https://doi.org/10.1073/pnas.0803780105
+38. Dong Y, Duan S, Xia Q, et al. (2023) Dual domestications and origin of traits in grapevine evolution. *Science* 379:892-901. https://doi.org/10.1126/science.add8655
+39. Meyer RS, DuVal AE, Jensen HR (2012) Patterns and processes in crop domestication: an historical review and quantitative analysis of 203 global food crops. *New Phytologist* 196:29-48. https://doi.org/10.1111/j.1469-8137.2012.04253.x
+40. Miller AJ, Gross BL (2011) From forest to field: perennial fruit crop domestication. *American Journal of Botany* 98:1389-1414. https://doi.org/10.3732/ajb.1000522
