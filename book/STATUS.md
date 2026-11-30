@@ -6,7 +6,7 @@ Labels: **Verified** = core predictions hold repeatedly across data types; **Par
 
 | Ch. | Theory | Status | Reason in one line | References | Figures (published / own) |
 |---|---|---|---|---|---|
-| 01 | [Mendelian inheritance and its exceptions](chapters/01-mendelian-inheritance.md) | **Verified** | All seven of Mendel’s pea characters map to cloned genes; exceptions (linkage, drive, imprinting, paramutation, organelles, polysomy) have known causes. | 36 | 1 / 2 |
+| 01 | [Mendelian inheritance and its exceptions](chapters/01-mendelian-inheritance.md) | **Verified** | All seven of Mendel’s pea characters map to cloned genes; exceptions (linkage, drive, imprinting, paramutation, organelles, polysomy) have known causes. | 57 | 1 / 2 |
 | 02 | [The Hardy–Weinberg principle](chapters/02-hardy-weinberg.md) | **Verified (null model)** | The derivation is exact; departures are expected and diagnose selfing, structure, clonality, selection or genotyping error. | 29 | 1 / 2 |
 | 03 | [The neutral theory of molecular evolution](chapters/03-neutral-theory.md) | **Partly verified** | Constraint and the rarity of advantageous mutations hold; the share of adaptive substitution varies widely among species and is disputed. | 29 | 1 / 2 |
 | 04 | [The nearly neutral theory](chapters/04-nearly-neutral-theory.md) | **Partly verified** | Selection efficacy rises with Ne across mammals, animals, plants and mating systems; quantitative predictions depend on the DFE shape. | 31 | 1 / 1 |
