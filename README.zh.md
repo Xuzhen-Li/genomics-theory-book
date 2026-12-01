@@ -68,6 +68,10 @@
 29. [泛基因组、细胞器向核转移与水平基因转移](https://github.com/Xuzhen-Li/genomics-theory-book/wiki/29-pangenomes-organelle-transfer-hgt.zh)
 30. [遗失遗传力与全基因模型](https://github.com/Xuzhen-Li/genomics-theory-book/wiki/30-missing-heritability-omnigenic.zh)
 
+### 十、数量遗传、适合度景观与适应动态
+
+31. [数量遗传学与选择响应](https://github.com/Xuzhen-Li/genomics-theory-book/wiki/31-quantitative-genetics-response-to-selection.zh)
+
 ### 附录
 
 A. [被否定的说法与常见误区](https://github.com/Xuzhen-Li/genomics-theory-book/wiki/appendix-a-rejected-claims-pitfalls.zh)
