@@ -68,6 +68,10 @@ Source files: [book/README.md](book/README.md). Status table: [book/STATUS.md](b
 29. [Pangenomes, organelle-to-nucleus transfer and horizontal gene transfer](https://github.com/Xuzhen-Li/genomics-theory-book/wiki/29-pangenomes-organelle-transfer-hgt)
 30. [Missing heritability and the omnigenic model](https://github.com/Xuzhen-Li/genomics-theory-book/wiki/30-missing-heritability-omnigenic)
 
+### X. Quantitative genetics, fitness landscapes and the dynamics of adaptation
+
+31. [Quantitative genetics and the response to selection](https://github.com/Xuzhen-Li/genomics-theory-book/wiki/31-quantitative-genetics-response-to-selection)
+
 ### Appendix
 
 A. [Rejected claims and common pitfalls](https://github.com/Xuzhen-Li/genomics-theory-book/wiki/appendix-a-rejected-claims-pitfalls)
