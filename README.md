@@ -72,6 +72,10 @@ Source files: [book/README.md](book/README.md). Status table: [book/STATUS.md](b
 
 31. [Quantitative genetics and the response to selection](https://github.com/Xuzhen-Li/genomics-theory-book/wiki/31-quantitative-genetics-response-to-selection)
 
+### XI. Populations in space, ecology and eco-evolutionary dynamics
+
+32. [Colonisation, range expansion and metapopulations](https://github.com/Xuzhen-Li/genomics-theory-book/wiki/32-colonisation-range-expansion-metapopulations)
+
 ### Appendix
 
 A. [Rejected claims and common pitfalls](https://github.com/Xuzhen-Li/genomics-theory-book/wiki/appendix-a-rejected-claims-pitfalls)
