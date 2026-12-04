@@ -66,6 +66,7 @@
 
 31. [数量遗传学与选择响应](chapters/31-quantitative-genetics-response-to-selection.zh.md) — 自然选择进化、作为短期框架的多元选择响应、长期多元预测部分验证；Price 方程已验证（数学恒等式）
 41. [适合度景观、上位性与进化的可预测性](chapters/41-fitness-landscapes-epistasis-predictability.zh.md) — 收益递减上位性已验证；符号上位性限制可进入路径与适应的重复性部分验证
+42. [观察进化的时间过程：实验进化、时间序列与古 DNA](chapters/42-experimental-evolution-time-series-ancient-dna.zh.md) — 时间序列区分选择与漂变、进化再测序的实验室响应已验证；人类多基因适应的检测有争议
 
 ## 十一、空间中的群体、生态与生态—进化动态
 
