@@ -65,7 +65,7 @@ Each chapter gives a status label (Verified / Partly verified / Contested / Reje
 ## X. Quantitative genetics, fitness landscapes and the dynamics of adaptation
 
 31. [Quantitative genetics and the response to selection](chapters/31-quantitative-genetics-response-to-selection.md) — Partly verified (evolution by natural selection; multivariate selection response as a short-term framework; long-term multivariate prediction); Verified (Price equation as a mathematical identity)
-41. [Fitness landscapes, epistasis and the predictability of evolution](chapters/41-fitness-landscapes-epistasis-predictability.md) — Verified (diminishing-returns epistasis); sign epistasis restricting accessible paths and the repeatability of adaptation partly verified
+41. [Fitness landscapes, epistasis and the predictability of evolution](chapters/41-fitness-landscapes-epistasis-predictability.md) — Verified (diminishing-returns epistasis); Partly verified (sign epistasis restricting accessible paths; repeatability of adaptation)
 
 ## XI. Populations in space, ecology and eco-evolutionary dynamics
 
