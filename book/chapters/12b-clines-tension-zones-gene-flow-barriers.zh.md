@@ -38,7 +38,7 @@ Nicholas Barton 随后于 1979 年将张力带的动力学形式化，表明此�
 
 ### 12b.3.1 跨基因组的半透性边界
 
-Richard Harrison 与 Erica Larson 综合了物种边界具有半透性的证据，表明基因交换因基因组区域而异，正如 Key 的半透膜比喻所暗示的那样 [8, 17]。早期证据来自杂交区上的差异性渐渗，而 DNA 序列数据进一步强化了这一结论 [17]。在两个小家鼠物种（*Mus musculus* 与 *Mus domesticus*）之间的杂交区中，跨全基因组标记的渐变群分析记录到渐渗存在近 50 倍的变异，范围从极窄的渐变群到不对称的宽常染色体渐变群 [37]。
+Richard Harrison 与 Erica Larson 综合了物种边界具有半透性的证据，表明基因交换因基因组区域而异，正如 Key 的半透膜比喻所暗示的那样 [8, 17]。早期证据来自杂交区上的差异性渐渗，而 DNA 序列数据进一步强化了这一结论 [17]。在两个小家鼠物种（*Mus musculus* 与 *Mus domesticus*）之间的杂交区中，跨全基因组标记的渐变群分析记录到渐渗存在近 50 倍的变异，范围从极窄的渐变群到不对称的宽常染色体渐变群 [36]。
 
 ### 12b.3.2 玉米与大刍草沿海拔渐变群的选择分选
 
@@ -50,7 +50,7 @@ Jerry Coyne 与 H. Allen Orr 汇总了 119 对 *Drosophila* 物种的遗传距�
 
 ### 12b.3.4 野外的渐变群宽度与扩散
 
-在波兰克拉科夫附近的铃蟾 *Bombina bombina* 与 *B. variegata* 杂交区中，五个酶位点的渐变群位置重合，大部分变化发生在约 6 km 范围内，并伴有长渐渗尾部 [20]。Jacek Szymura 与 Barton 利用渐变群中心的连锁不平衡，估计扩散距离约为 0.9 km/√代，并得出结论认为该杂交区主要由分散在多个位点上的针对杂种的选择维持 [20]。在秘鲁的 *Heliconius* 蝴蝶中，James Mallet 等将 8.5–13.4 km 的体色图案渐变群宽度与连锁不平衡结合，估计出扩散距离 σ（约 2.6–3.7 km）与选择强度 s（每位点约 0.23–0.25）（图 12b.1） [14]。这两项研究均为基于遗传样本的间接估计，而非直接追踪个体。在潮间带螺 *Littorina saxatilis* 中，将全基因组 SNP 的空间渐变群分析与针对该体系的模拟相结合，检测到许多呈渐变群变化的 SNP，其中大多数与中性期望一致，而大多数非中性 SNP 位于区分海岸生态型的三个大型推定的倒位之内 [46]。
+在波兰克拉科夫附近的铃蟾 *Bombina bombina* 与 *B. variegata* 杂交区中，五个酶位点的渐变群位置重合，大部分变化发生在约 6 km 范围内，并伴有长渐渗尾部 [20]。Jacek Szymura 与 Barton 利用渐变群中心的连锁不平衡，估计扩散距离约为 0.9 km/√代，并得出结论认为该杂交区主要由分散在多个位点上的针对杂种的选择维持 [20]。在秘鲁的 *Heliconius* 蝴蝶中，James Mallet 等将 8.5–13.4 km 的体色图案渐变群宽度与连锁不平衡结合，估计出扩散距离 σ（约 2.6–3.7 km）与选择强度 s（每位点约 0.23–0.25）（图 12b.1） [14]。这两项研究均为基于遗传样本的间接估计，而非直接追踪个体。在潮间带螺 *Littorina saxatilis* 中，将全基因组 SNP 的空间渐变群分析与针对该体系的模拟相结合，检测到许多呈渐变群变化的 SNP，其中大多数与中性期望一致，而大多数非中性 SNP 位于区分海岸生态型的三个大型推定的倒位之内 [45]。
 
 ### 12b.3.5 可能滞留于密度低谷的杂交区
 
@@ -86,7 +86,7 @@ Barton 与 Michael Turelli 发现，通过与受选择性状的连锁不平衡�
 
 ### 12b.5.2 什么结果会改变判断
 
-对张力带和屏障的支持目前仍在很大程度上依赖于对扩散和选择的间接遗传估计 [14, 20]，而弱选择下的漂变 [6] 和距离隔离 [23] 能够模拟渐变群。此外，2014 年对五个物种对的一项重新分析发现，先前识别出的基因组岛中并未出现更高的绝对分化度，但在所有检验的案例中多样性均有所降低，这被解读为不支持位点间的差异性基因流 [34]。综述还指出许多当代杂交区移动的实例 [67]、监测杂交区对理解气候变化下分布区边界移动所提供的启示 [66]，以及历史移动的基因组印记 [67]。跨类群对扩散、密度和选择开展直接的野外测量，并检验在杂种不适应的陡峭渐变群附近紧密连锁的中性标记是否受阻，可能有助于阐明张力带屏障的地位是否值得提升或修正；而对交配偏好的直接检验则可能有助于阐明强化的地位。
+对张力带和屏障的支持目前仍在很大程度上依赖于对扩散和选择的间接遗传估计 [14, 20]，而弱选择下的漂变 [6] 和距离隔离 [23] 能够模拟渐变群。此外，2014 年对五个物种对的一项重新分析发现，先前识别出的基因组岛中并未出现更高的绝对分化度，但在所有检验的案例中多样性均有所降低，这被解读为不支持位点间的差异性基因流 [33]。综述还指出许多当代杂交区移动的实例 [63]、监测杂交区对理解气候变化下分布区边界移动所提供的启示 [62]，以及历史移动的基因组印记 [63]。跨类群对扩散、密度和选择开展直接的野外测量，并检验在杂种不适应的陡峭渐变群附近紧密连锁的中性标记是否受阻，可能有助于阐明张力带屏障的地位是否值得提升或修正；而对交配偏好的直接检验则可能有助于阐明强化的地位。
 
 ## 12b.6 植物、作物与葡萄
 
@@ -128,15 +128,15 @@ Yang Dong 等利用 3,525 份材料推断，葡萄约在 1.1 万年前于西亚�
 
 ### 12b.8.1 杂交区基因组学与分化的异质景观
 
-2014 年，一篇物种形成基因组学综述梳理了当时对生殖隔离积累所产生的全基因组效应的认识 [28]。随后的综述阐述了关于异质的基因组景观的多种竞争性解释：升高的分化可能反映次级接触后的差异性渐渗，也可能在无基因流的情况下由选择和重组的变异引起 [38]；可能源于与群体分化无关的连锁选择 [40]；或者由背景选择、选择性扫荡、重组率与突变率变异以及不均一的基因密度产生或修饰 [39]。区分纯亲本群体间分化的位点与杂交区中渐渗受限的位点，被提出可作为指向生殖隔离的更好指标，不过重复样线往往缺乏一致的渐渗模式 [38]。在 61 对动物群体或物种对中，处于中间阶段的物种形成的“灰色地带”跨越 0.5% 至 2% 的净同义分化，与生活史性状或生态特征无关，且频繁出现半隔离物种，在这类物种中屏障影响部分而非全部位点 [41]。
+2014 年，一篇物种形成基因组学综述梳理了当时对生殖隔离积累所产生的全基因组效应的认识 [28]。随后的综述阐述了关于异质的基因组景观的多种竞争性解释：升高的分化可能反映次级接触后的差异性渐渗，也可能在无基因流的情况下由选择和重组的变异引起 [37]；可能源于与群体分化无关的连锁选择 [39]；或者由背景选择、选择性扫荡、重组率与突变率变异以及不均一的基因密度产生或修饰 [38]。区分纯亲本群体间分化的位点与杂交区中渐渗受限的位点，被提出可作为指向生殖隔离的更好指标，不过重复样线往往缺乏一致的渐渗模式 [37]。在 61 对动物群体或物种对中，处于中间阶段的物种形成的“灰色地带”跨越 0.5% 至 2% 的净同义分化，与生活史性状或生态特征无关，且频繁出现半隔离物种，在这类物种中屏障影响部分而非全部位点 [40]。
 
-在来自持续发生杂交的群体的 124 个乌鸦基因组中，沿基因组的分化异质性最能由作用于共享基因组结构的连锁选择来解释，其上叠加了各个独立接触带特有的选择信号 [42]。在三种 *Heliconius* 蝴蝶的 92 个基因组中，渐渗率可由重组率变异预测，意味着存在高度多基因屏障；重组率较低的较长染色体平均产生了比短染色体更强的屏障 [43]。在重复的剑尾鱼杂交群体中，来自少数亲本物种的祖先成分出现在重组率较高且潜在有害基因较少的区域，这与人类基因组中尼安德特人祖先成分的分布情况一致 [44]。在 9 个沟酸浆类群中，相似的多样性（π）和分化（FST）景观强烈地由局部功能元件密度和重组率预测；模拟提示，仅凭背景选择过于微弱，不足以产生所观察到的模式，而正选择和遗传不相容性是合理的替代解释 [45]。
+在来自持续发生杂交的群体的 124 个乌鸦基因组中，沿基因组的分化异质性最能由作用于共享基因组结构的连锁选择来解释，其上叠加了各个独立接触带特有的选择信号 [41]。在三种 *Heliconius* 蝴蝶的 92 个基因组中，渐渗率可由重组率变异预测，意味着存在高度多基因屏障；重组率较低的较长染色体平均产生了比短染色体更强的屏障 [42]。在重复的剑尾鱼杂交群体中，来自少数亲本物种的祖先成分出现在重组率较高且潜在有害基因较少的区域，这与人类基因组中尼安德特人祖先成分的分布情况一致 [43]。在 9 个沟酸浆类群中，相似的多样性（π）和分化（FST）景观强烈地由局部功能元件密度和重组率预测；模拟提示，仅凭背景选择过于微弱，不足以产生所观察到的模式，而正选择和遗传不相容性是合理的替代解释 [44]。
 
 ### 12b.8.2 维持渐变群的倒位和超基因
 
-2014 年，一篇关于超基因的综述指出，染色体倒位与蝴蝶、蚂蚁和鸟类中的多态性有关，为局部重组降低提供了一种机制 [29]。综述报道，倒位在分类群中广泛存在，许多倒位历史悠久且片段较大，与适应、生殖隔离和物种形成相关，且通常在平衡选择的帮助下得以维持 [49]。在螺 *Littorina saxatilis* 中，跨越对比生境样线的连锁不平衡作图在一个地点检测到 17 个多态性重排，其中至少大多数被支持为倒位；大多数表现出渐变群式的频率变化，但似乎只有一个在不同排列方式上达到固定 [47]。在海藻蝇 *Coelopa frigida* 沿跨越 10° 纬度的生物气候梯度、盐度梯度及斑块状生境采集的 1,446 个低覆盖度基因组中，包括推定的倒位在内的大型非重组区比共线的区域更强烈地区分了群体 [58]。
+2014 年，一篇关于超基因的综述指出，染色体倒位与蝴蝶、蚂蚁和鸟类中的多态性有关，为局部重组降低提供了一种机制 [29]。综述报道，倒位在分类群中广泛存在，许多倒位历史悠久且片段较大，与适应、生殖隔离和物种形成相关，且通常在平衡选择的帮助下得以维持 [48]。在螺 *Littorina saxatilis* 中，跨越对比生境样线的连锁不平衡作图在一个地点检测到 17 个多态性重排，其中至少大多数被支持为倒位；大多数表现出渐变群式的频率变化，但似乎只有一个在不同排列方式上达到固定 [46]。在海藻蝇 *Coelopa frigida* 沿跨越 10° 纬度的生物气候梯度、盐度梯度及斑块状生境采集的 1,446 个低覆盖度基因组中，包括推定的倒位在内的大型非重组区比共线的区域更强烈地区分了群体 [55]。
 
-在鹿鼠（*Peromyscus maniculatus*）中，一个 41 Mb 的倒位与尾长和毛色连锁，在森林生态型中以 90% 的频率出现，跨越生境过渡后频率下降，并在草原生态型中缺失，尽管基因流很高，仍提示与分歧选择有关 [57]。在 *Mimulus guttatus* 物种复合群中，LG8 倒位区域内的生活史关联在一个不携带该倒位的共线的多年生近缘种（*M. tilingii*）中依然存在，且至少包含两个数量性状位点，这支持了重组抑制假说，尽管其绝对效应弱于携带该倒位的多年生个体 [53]。对来自三个 *Helianthus* 物种的 1,506 株向日葵进行的重测序识别出 37 个区分生态型的大型（1–100 Mbp）非重组单倍型区块，其中包括一个在 *H. argophyllus* 中控制 77 天开花期差异的区块；许多区块与结构变异相关，且往往似乎代表来自其他同属物种的渐渗 [54]。*Heliconius numata* 中控制拟态多态性的超基因等位基因与一个已分化的倒位染色体片段的渐渗有关 [55]；在 *Solenopsis* 火蚁中，溯祖系统发育树表明，控制多蜂后群体的一个超基因变异演化自某一物种，并通过渐渗杂交反复扩散到其他物种 [56]。
+在鹿鼠（*Peromyscus maniculatus*）中，一个 41 Mb 的倒位与尾长和毛色连锁，在森林生态型中以 90% 的频率出现，跨越生境过渡后频率下降，并在草原生态型中缺失，尽管基因流很高，仍提示与分歧选择有关 [54]。在 *Mimulus guttatus* 物种复合群中，LG8 倒位区域内的生活史关联在一个不携带该倒位的共线的多年生近缘种（*M. tilingii*）中依然存在，且至少包含两个数量性状位点，这支持了重组抑制假说，尽管其绝对效应弱于携带该倒位的多年生个体 [50]。对来自三个 *Helianthus* 物种的 1,506 株向日葵进行的重测序识别出 37 个区分生态型的大型（1–100 Mbp）非重组单倍型区块，其中包括一个在 *H. argophyllus* 中控制 77 天开花期差异的区块；许多区块与结构变异相关，且往往似乎代表来自其他同属物种的渐渗 [51]。*Heliconius numata* 中控制拟态多态性的超基因等位基因与一个已分化的倒位染色体片段的渐渗有关 [52]；在 *Solenopsis* 火蚁中，溯祖系统发育树表明，控制多蜂后群体的一个超基因变异演化自某一物种，并通过渐渗杂交反复扩散到其他物种 [53]。
 
 ## 12b.9 常见错误
 
@@ -148,27 +148,27 @@ Yang Dong 等利用 3,525 份材料推断，葡萄约在 1.1 万年前于西亚�
 
 ### 12b.10.1 张力带是长期稳定的，还是只是暂时停顿？
 
-理论表明，张力带可以移动，并可能被天然屏障或密度变化捕获 [9]，而秘鲁的 *Heliconius* 杂交区在 25 年间未发生移动 [21]。在气候与生境变迁的数千年尺度上，杂交区究竟多常被永久捕获、而非缓慢移动，仍不清楚。2019 年的一篇综述认为，数百年或数千年尺度上的历史移动可能相当普遍，并指出被取代群体留下的全基因组痕迹有望帮助判断一个杂交区自形成以来是否发生过移动 [67]。
+理论表明，张力带可以移动，并可能被天然屏障或密度变化捕获 [9]，而秘鲁的 *Heliconius* 杂交区在 25 年间未发生移动 [21]。在气候与生境变迁的数千年尺度上，杂交区究竟多常被永久捕获、而非缓慢移动，仍不清楚。2019 年的一篇综述认为，数百年或数千年尺度上的历史移动可能相当普遍，并指出被取代群体留下的全基因组痕迹有望帮助判断一个杂交区自形成以来是否发生过移动 [63]。
 
 ### 12b.10.2 多少个位点叠加才能形成全基因组屏障？
 
-只有当受选择位点在基因组上足够密集时，杂交区才能阻挡中性基因流 [11]。在野生基因组中测量屏障位点的数量、效应大小与排列方式仍然困难，尤其是在重组率沿染色体变化的情况下 [17, 18]。一种推断方法将受选择位点密度与选择系数的乘积作为复合参数进行估计 [59]，而无穷小模型理论提示，在单个强选择位点作用下的长期区块渐渗，可能难以与众多紧密连锁的弱选择位点区分 [61]。
+只有当受选择位点在基因组上足够密集时，杂交区才能阻挡中性基因流 [11]。在野生基因组中测量屏障位点的数量、效应大小与排列方式仍然困难，尤其是在重组率沿染色体变化的情况下 [17, 18]。一种推断方法将受选择位点密度与选择系数的乘积作为复合参数进行估计 [56]，而无穷小模型理论提示，在单个强选择位点作用下的长期区块渐渗，可能难以与众多紧密连锁的弱选择位点区分 [58]。
 
 ### 12b.10.3 强化在自然界中多常能够完成？
 
-强化是经常独立完成物种形成，还是需要与耦合的不相容性 [13] 或生态分化共同作用，目前尚未解决 [19, 25]。在 *Drosophila pseudoobscura* 与 *D. persimilis* 中，2001 年的一个模型提出，维持杂种不育的倒位为自然选择减少种间交配提供了更大机会 [31]。在 *Drosophila* 之外检验该模型，可能有助于阐明此类倒位是否更广泛地促进物种形成。
+强化是经常独立完成物种形成，还是需要与耦合的不相容性 [13] 或生态分化共同作用，目前尚未解决 [19, 25]。在 *Drosophila pseudoobscura* 与 *D. persimilis* 中，2001 年的一个模型提出，维持杂种不育的倒位为自然选择减少种间交配提供了更大机会 [30]。在 *Drosophila* 之外检验该模型，可能有助于阐明此类倒位是否更广泛地促进物种形成。
 
 ### 12b.10.4 沿基因组，基因流屏障的强度由什么决定？
 
-区分究竟是什么决定了沿染色体的屏障强度非常困难，因为多样性降低 [34]、连锁选择 [40] 以及背景选择或选择性扫荡 [39] 都能产生异质分化。根据耦合假说，即使在非连锁位点之间，内在不相容性也很容易与弱生态屏障耦合，因此离群位点上的环境关联可能反映内源性屏障 [35]。全基因组模拟表明，基因组间不相容会因重组而迅速瓦解，而基因组内通路相互作用即使在高迁移下也能维持物种差异，同时允许基因组其他区域发生广泛渐渗 [62]。建模与模拟提示，在多个物种中观察到的基因组内重组率与渐渗祖先成分之间的正相关，很可能是由重组对有害渐渗等位基因清除速率的影响所驱动的 [60]。尽管对预测多基因不相容性普遍存在的理论所做的经验检验仍然稀少，但一项研究在自然杂交的剑尾鱼中描述了一种三基因的线粒体—核不相容，不同遗传相互作用对存活率具有非加性效应 [64]。在多个类群中同时定位不相容性结构并结合考虑重组率的推断方法，可能有助于阐明是什么决定了局部屏障强度。
+区分究竟是什么决定了沿染色体的屏障强度非常困难，因为多样性降低 [33]、连锁选择 [39] 以及背景选择或选择性扫荡 [38] 都能产生异质分化。根据耦合假说，即使在非连锁位点之间，内在不相容性也很容易与弱生态屏障耦合，因此离群位点上的环境关联可能反映内源性屏障 [34]。全基因组模拟表明，基因组间不相容会因重组而迅速瓦解，而基因组内通路相互作用即使在高迁移下也能维持物种差异，同时允许基因组其他区域发生广泛渐渗 [59]。建模与模拟提示，在多个物种中观察到的基因组内重组率与渐渗祖先成分之间的正相关，很可能是由重组对有害渐渗等位基因清除速率的影响所驱动的 [57]。尽管对预测多基因不相容性普遍存在的理论所做的经验检验仍然稀少，但一项研究在自然杂交的剑尾鱼中描述了一种三基因的线粒体—核不相容，不同遗传相互作用对存活率具有非加性效应 [60]。在多个类群中同时定位不相容性结构并结合考虑重组率的推断方法，可能有助于阐明是什么决定了局部屏障强度。
 
 ### 12b.10.5 倒位是普遍建立屏障，还是仅在特殊情况下？
 
-2006 年的一个模型表明，在杂交群体之间捕获局部适应等位基因的倒位，即使没有漂变或上位性，也能通过抑制重组而扩散，从而预测适应性差异定位于倒位之中 [32]。特定案例符合这一作用，包括 *Drosophila pseudoobscura* 与 *D. persimilis* 中与杂种不育和雌性偏好相关的固定倒位 [31]，以及在 *Mimulus guttatus* 中经交互移植表明有助于局部适应和生殖隔离的一个倒位 [33]。综述报道，倒位在分类群中广泛存在 [49]，但由于选择、漂变、突变和重组会在倒位的生命周期和分布范围内发生变化，倒位如何演化仍不清楚 [48]。此外，群体基因组学主要关注大效应倒位和基因重复，而非结构变异的全部谱系 [50]。跨类群及各类结构变异的系统调查，结合新模型，可能有助于解决倒位是普遍建立屏障还是仅代表特殊情况这一问题。
+2006 年的一个模型表明，在杂交群体之间捕获局部适应等位基因的倒位，即使没有漂变或上位性，也能通过抑制重组而扩散，从而预测适应性差异定位于倒位之中 [31]。特定案例符合这一作用，包括 *Drosophila pseudoobscura* 与 *D. persimilis* 中与杂种不育和雌性偏好相关的固定倒位 [30]，以及在 *Mimulus guttatus* 中经交互移植表明有助于局部适应和生殖隔离的一个倒位 [32]。综述报道，倒位在分类群中广泛存在 [48]，但由于选择、漂变、突变和重组会在倒位的生命周期和分布范围内发生变化，倒位如何演化仍不清楚 [47]。此外，群体基因组学主要关注大效应倒位和基因重复，而非结构变异的全部谱系 [49]。跨类群及各类结构变异的系统调查，结合新模型，可能有助于解决倒位是普遍建立屏障还是仅代表特殊情况这一问题。
 
 ### 12b.10.6 气候变化下张力带有多稳定？
 
-一些杂交区在数十年或更长时间内显得稳定，包括秘鲁的 *Heliconius* 杂交区 [21] 和滨海阿尔卑斯山的 *Podisma pedestris* [22]。然而，2007 年的一篇综述列出了 23 个具有移动观察证据的实例和 16 个具有可解读为移动的分子渐渗模式的实例，其中气候变化是被评估的因素之一 [36]。在 *Poecile atricapillus* 与 *P. carolinensis* 中，*P. carolinensis* 的分布北界追踪了冬季最低气温，且基因组数据证实了其在十年间向北移动 [65]。综述指出，监测杂交区为理解当代气候变化下分布区边界如何移动提供了启示 [66]，而关于数百年或数千年尺度历史移动的大多数证据线索并不容易直接解读 [67]。将长期重复采样与基因组及生态调查相结合，可能有助于阐明在气候变化下张力带何时会保持被捕获状态，而非发生移动。
+一些杂交区在数十年或更长时间内显得稳定，包括秘鲁的 *Heliconius* 杂交区 [21] 和滨海阿尔卑斯山的 *Podisma pedestris* [22]。然而，2007 年的一篇综述列出了 23 个具有移动观察证据的实例和 16 个具有可解读为移动的分子渐渗模式的实例，其中气候变化是被评估的因素之一 [35]。在 *Poecile atricapillus* 与 *P. carolinensis* 中，*P. carolinensis* 的分布北界追踪了冬季最低气温，且基因组数据证实了其在十年间向北移动 [61]。综述指出，监测杂交区为理解当代气候变化下分布区边界如何移动提供了启示 [62]，而关于数百年或数千年尺度历史移动的大多数证据线索并不容易直接解读 [63]。将长期重复采样与基因组及生态调查相结合，可能有助于阐明在气候变化下张力带何时会保持被捕获状态，而非发生移动。
 
 ## 图
 
@@ -215,37 +215,37 @@ Yang Dong 等利用 3,525 份材料推断，葡萄约在 1.1 万年前于西亚�
 27. Derryberry EP, Derryberry GE, Maley JM, Brumfield RT (2014) HZAR: hybrid zone analysis using an R software package. *Molecular Ecology Resources* 14:652-663. https://doi.org/10.1111/1755-0998.12209
 [28] Seehausen O, Butlin RK, Keller I, et al. (2014) Genomics and the origin of species. *Nature Reviews Genetics* 15:176-192. https://doi.org/10.1038/nrg3644
 [29] Thompson MJ, Jiggins CD (2014) Supergenes and their role in evolution. *Heredity* 113:1-8. https://doi.org/10.1038/hdy.2014.20
-[31] Noor MAF, Grams KL, Bertucci LA, et al. (2001) Chromosomal inversions and the reproductive isolation of species. *Proceedings of the National Academy of Sciences* 98:12084-12088. https://doi.org/10.1073/pnas.221274498
-[32] Kirkpatrick M, Barton N (2006) Chromosome Inversions, Local Adaptation and Speciation. *Genetics* 173:419-434. https://doi.org/10.1534/genetics.105.047985
-[33] Lowry DB, Willis JH (2010) A Widespread Chromosomal Inversion Polymorphism Contributes to a Major Life-History Transition, Local Adaptation, and Reproductive Isolation. *PLoS Biology* 8:e1000500. https://doi.org/10.1371/journal.pbio.1000500
-[34] Cruickshank TE, Hahn MW (2014) Reanalysis suggests that genomic islands of speciation are due to reduced diversity, not reduced gene flow. *Molecular Ecology* 23:3133-3157. https://doi.org/10.1111/mec.12796
-[35] Bierne N, Welch J, Loire E, et al. (2011) The coupling hypothesis: why genome scans may fail to map local adaptation genes. *Molecular Ecology* 20:2044-2072. https://doi.org/10.1111/j.1365-294x.2011.05080.x
-[36] Buggs RJA (2007) Empirical study of hybrid zone movement. *Heredity* 99:301-312. https://doi.org/10.1038/sj.hdy.6800997
-[37] Teeter KC, Payseur BA, Harris LW, et al. (2007) Genome-wide patterns of gene flow across a house mouse hybrid zone. *Genome Research* 18:67-76. https://doi.org/10.1101/gr.6757907
-[38] Harrison RG, Larson EL (2016) Heterogeneous genome divergence, differential introgression, and the origin and structure of hybrid zones. *Molecular Ecology* 25:2454-2466. https://doi.org/10.1111/mec.13582
-[39] Ravinet M, Faria R, Butlin RK, et al. (2017) Interpreting the genomic landscape of speciation: a road map for finding barriers to gene flow. *Journal of Evolutionary Biology* 30:1450-1477. https://doi.org/10.1111/jeb.13047
-[40] Wolf JBW, Ellegren H (2016) Making sense of genomic islands of differentiation in light of speciation. *Nature Reviews Genetics* 18:87-100. https://doi.org/10.1038/nrg.2016.133
-[41] Roux C, Fraïsse C, Romiguier J, et al. (2016) Shedding Light on the Grey Zone of Speciation along a Continuum of Genomic Divergence. *PLOS Biology* 14:e2000234. https://doi.org/10.1371/journal.pbio.2000234
-[42] Vijay N, Bossu CM, Poelstra JW, et al. (2016) Evolution of heterogeneous genome differentiation across multiple contact zones in a crow species complex. *Nature Communications* 7. https://doi.org/10.1038/ncomms13195
-[43] Martin SH, Davey JW, Salazar C, et al. (2019) Recombination rate variation shapes barriers to introgression across butterfly genomes. *PLOS Biology* 17:e2006288. https://doi.org/10.1371/journal.pbio.2006288
-[44] Schumer M, Xu C, Powell DL, et al. (2018) Natural selection interacts with recombination to shape the evolution of hybrid genomes. *Science* 360:656-660. https://doi.org/10.1126/science.aar3684
-[45] Stankowski S, Chase MA, Fuiten AM, et al. (2019) Widespread selection and gene flow shape the genomic landscape during a radiation of monkeyflowers. *PLOS Biology* 17:e3000391. https://doi.org/10.1371/journal.pbio.3000391
-[46] Westram AM, Rafajlović M, Chaube P, et al. (2018) Clines on the seashore: The genomic architecture underlying rapid divergence in the face of gene flow. *Evolution Letters* 2:297-309. https://doi.org/10.1002/evl3.74
-[47] Faria R, Chaube P, Morales HE, et al. (2019) Multiple chromosomal rearrangements in a hybrid zone between Littorina saxatilis ecotypes. *Molecular Ecology* 28:1375-1393. https://doi.org/10.1111/mec.14972
-[48] Faria R, Johannesson K, Butlin RK, et al. (2019) Evolving Inversions. *Trends in Ecology & Evolution* 34:239-248. https://doi.org/10.1016/j.tree.2018.12.005
-[49] Wellenreuther M, Bernatchez L (2018) Eco-Evolutionary Genomics of Chromosomal Inversions. *Trends in Ecology & Evolution* 33:427-440. https://doi.org/10.1016/j.tree.2018.04.002
-[50] Mérot C, Oomen RA, Tigano A, et al. (2020) A Roadmap for Understanding the Evolutionary Significance of Structural Genomic Variation. *Trends in Ecology & Evolution* 35:561-572. https://doi.org/10.1016/j.tree.2020.03.002
-[53] Coughlan JM, Willis JH (2018) Dissecting the role of a large chromosomal inversion in life history divergence throughout the Mimulus guttatus species complex. *Molecular Ecology* 28:1343-1357. https://doi.org/10.1111/mec.14804
-[54] Todesco M, Owens GL, Bercovich N, et al. (2020) Massive haplotypes underlie ecotypic differentiation in sunflowers. *Nature* 584:602-607. https://doi.org/10.1038/s41586-020-2467-6
-[55] Jay P, Whibley A, Frézal L, et al. (2018) Supergene Evolution Triggered by the Introgression of a Chromosomal Inversion. *Current Biology* 28:1839-1845.e3. https://doi.org/10.1016/j.cub.2018.04.072
-[56] Stolle E, Pracana R, López-Osorio F, et al. (2022) Recurring adaptive introgression of a supergene variant that determines social organization. *Nature Communications* 13. https://doi.org/10.1038/s41467-022-28806-7
-[57] Hager ER, Harringmeyer OS, Wooldridge TB, et al. (2022) A chromosomal inversion contributes to divergence in multiple traits between deer mouse ecotypes. *Science* 377:399-405. https://doi.org/10.1126/science.abg0718
-[58] Mérot C, Berdan EL, Cayuela H, et al. (2021) Locally Adaptive Inversions Modulate Genetic Variation at Different Geographic Scales in a Seaweed Fly. *Molecular Biology and Evolution* 38:3953-3971. https://doi.org/10.1093/molbev/msab143
-[59] Aeschbacher S, Selby JP, Willis JH, et al. (2017) Population-genomic inference of the strength and timing of selection against gene flow. *Proceedings of the National Academy of Sciences* 114:7061-7066. https://doi.org/10.1073/pnas.1616755114
-[60] Veller C, Edelman NB, Muralidhar P, et al. (2023) Recombination and selection against introgressed DNA. *Evolution* 77:1131-1144. https://doi.org/10.1093/evolut/qpad021
-[61] Sachdeva H, Barton NH (2018) Introgression of a Block of Genome Under Infinitesimal Selection. *Genetics* 209:1279-1303. https://doi.org/10.1534/genetics.118.301018
-[62] Lindtke D, Buerkle CA (2015) The genetic architecture of hybrid incompatibilities and their effect on barriers to introgression in secondary contact. *Evolution* 69:1987-2004. https://doi.org/10.1111/evo.12725
-[64] Moran BM, Payne CY, Powell DL, et al. (2024) A lethal mitonuclear incompatibility in complex I of natural hybrids. *Nature* 626:119-127. https://doi.org/10.1038/s41586-023-06895-8
-[65] Taylor SA, White TA, Hochachka WM, et al. (2014) Climate-Mediated Movement of an Avian Hybrid Zone. *Current Biology* 24:671-676. https://doi.org/10.1016/j.cub.2014.01.069
-[66] Taylor SA, Larson EL, Harrison RG (2015) Hybrid zones: windows on climate change. *Trends in Ecology & Evolution* 30:398-406. https://doi.org/10.1016/j.tree.2015.04.010
-[67] Wielstra B (2019) Historical hybrid zone movement: More pervasive than appreciated. *Journal of Biogeography* 46:1300-1305. https://doi.org/10.1111/jbi.13600
+[30] Noor MAF, Grams KL, Bertucci LA, et al. (2001) Chromosomal inversions and the reproductive isolation of species. *Proceedings of the National Academy of Sciences* 98:12084-12088. https://doi.org/10.1073/pnas.221274498
+[31] Kirkpatrick M, Barton N (2006) Chromosome Inversions, Local Adaptation and Speciation. *Genetics* 173:419-434. https://doi.org/10.1534/genetics.105.047985
+[32] Lowry DB, Willis JH (2010) A Widespread Chromosomal Inversion Polymorphism Contributes to a Major Life-History Transition, Local Adaptation, and Reproductive Isolation. *PLoS Biology* 8:e1000500. https://doi.org/10.1371/journal.pbio.1000500
+[33] Cruickshank TE, Hahn MW (2014) Reanalysis suggests that genomic islands of speciation are due to reduced diversity, not reduced gene flow. *Molecular Ecology* 23:3133-3157. https://doi.org/10.1111/mec.12796
+[34] Bierne N, Welch J, Loire E, et al. (2011) The coupling hypothesis: why genome scans may fail to map local adaptation genes. *Molecular Ecology* 20:2044-2072. https://doi.org/10.1111/j.1365-294x.2011.05080.x
+[35] Buggs RJA (2007) Empirical study of hybrid zone movement. *Heredity* 99:301-312. https://doi.org/10.1038/sj.hdy.6800997
+[36] Teeter KC, Payseur BA, Harris LW, et al. (2007) Genome-wide patterns of gene flow across a house mouse hybrid zone. *Genome Research* 18:67-76. https://doi.org/10.1101/gr.6757907
+[37] Harrison RG, Larson EL (2016) Heterogeneous genome divergence, differential introgression, and the origin and structure of hybrid zones. *Molecular Ecology* 25:2454-2466. https://doi.org/10.1111/mec.13582
+[38] Ravinet M, Faria R, Butlin RK, et al. (2017) Interpreting the genomic landscape of speciation: a road map for finding barriers to gene flow. *Journal of Evolutionary Biology* 30:1450-1477. https://doi.org/10.1111/jeb.13047
+[39] Wolf JBW, Ellegren H (2016) Making sense of genomic islands of differentiation in light of speciation. *Nature Reviews Genetics* 18:87-100. https://doi.org/10.1038/nrg.2016.133
+[40] Roux C, Fraïsse C, Romiguier J, et al. (2016) Shedding Light on the Grey Zone of Speciation along a Continuum of Genomic Divergence. *PLOS Biology* 14:e2000234. https://doi.org/10.1371/journal.pbio.2000234
+[41] Vijay N, Bossu CM, Poelstra JW, et al. (2016) Evolution of heterogeneous genome differentiation across multiple contact zones in a crow species complex. *Nature Communications* 7. https://doi.org/10.1038/ncomms13195
+[42] Martin SH, Davey JW, Salazar C, et al. (2019) Recombination rate variation shapes barriers to introgression across butterfly genomes. *PLOS Biology* 17:e2006288. https://doi.org/10.1371/journal.pbio.2006288
+[43] Schumer M, Xu C, Powell DL, et al. (2018) Natural selection interacts with recombination to shape the evolution of hybrid genomes. *Science* 360:656-660. https://doi.org/10.1126/science.aar3684
+[44] Stankowski S, Chase MA, Fuiten AM, et al. (2019) Widespread selection and gene flow shape the genomic landscape during a radiation of monkeyflowers. *PLOS Biology* 17:e3000391. https://doi.org/10.1371/journal.pbio.3000391
+[45] Westram AM, Rafajlović M, Chaube P, et al. (2018) Clines on the seashore: The genomic architecture underlying rapid divergence in the face of gene flow. *Evolution Letters* 2:297-309. https://doi.org/10.1002/evl3.74
+[46] Faria R, Chaube P, Morales HE, et al. (2019) Multiple chromosomal rearrangements in a hybrid zone between Littorina saxatilis ecotypes. *Molecular Ecology* 28:1375-1393. https://doi.org/10.1111/mec.14972
+[47] Faria R, Johannesson K, Butlin RK, et al. (2019) Evolving Inversions. *Trends in Ecology & Evolution* 34:239-248. https://doi.org/10.1016/j.tree.2018.12.005
+[48] Wellenreuther M, Bernatchez L (2018) Eco-Evolutionary Genomics of Chromosomal Inversions. *Trends in Ecology & Evolution* 33:427-440. https://doi.org/10.1016/j.tree.2018.04.002
+[49] Mérot C, Oomen RA, Tigano A, et al. (2020) A Roadmap for Understanding the Evolutionary Significance of Structural Genomic Variation. *Trends in Ecology & Evolution* 35:561-572. https://doi.org/10.1016/j.tree.2020.03.002
+[50] Coughlan JM, Willis JH (2018) Dissecting the role of a large chromosomal inversion in life history divergence throughout the Mimulus guttatus species complex. *Molecular Ecology* 28:1343-1357. https://doi.org/10.1111/mec.14804
+[51] Todesco M, Owens GL, Bercovich N, et al. (2020) Massive haplotypes underlie ecotypic differentiation in sunflowers. *Nature* 584:602-607. https://doi.org/10.1038/s41586-020-2467-6
+[52] Jay P, Whibley A, Frézal L, et al. (2018) Supergene Evolution Triggered by the Introgression of a Chromosomal Inversion. *Current Biology* 28:1839-1845.e3. https://doi.org/10.1016/j.cub.2018.04.072
+[53] Stolle E, Pracana R, López-Osorio F, et al. (2022) Recurring adaptive introgression of a supergene variant that determines social organization. *Nature Communications* 13. https://doi.org/10.1038/s41467-022-28806-7
+[54] Hager ER, Harringmeyer OS, Wooldridge TB, et al. (2022) A chromosomal inversion contributes to divergence in multiple traits between deer mouse ecotypes. *Science* 377:399-405. https://doi.org/10.1126/science.abg0718
+[55] Mérot C, Berdan EL, Cayuela H, et al. (2021) Locally Adaptive Inversions Modulate Genetic Variation at Different Geographic Scales in a Seaweed Fly. *Molecular Biology and Evolution* 38:3953-3971. https://doi.org/10.1093/molbev/msab143
+[56] Aeschbacher S, Selby JP, Willis JH, et al. (2017) Population-genomic inference of the strength and timing of selection against gene flow. *Proceedings of the National Academy of Sciences* 114:7061-7066. https://doi.org/10.1073/pnas.1616755114
+[57] Veller C, Edelman NB, Muralidhar P, et al. (2023) Recombination and selection against introgressed DNA. *Evolution* 77:1131-1144. https://doi.org/10.1093/evolut/qpad021
+[58] Sachdeva H, Barton NH (2018) Introgression of a Block of Genome Under Infinitesimal Selection. *Genetics* 209:1279-1303. https://doi.org/10.1534/genetics.118.301018
+[59] Lindtke D, Buerkle CA (2015) The genetic architecture of hybrid incompatibilities and their effect on barriers to introgression in secondary contact. *Evolution* 69:1987-2004. https://doi.org/10.1111/evo.12725
+[60] Moran BM, Payne CY, Powell DL, et al. (2024) A lethal mitonuclear incompatibility in complex I of natural hybrids. *Nature* 626:119-127. https://doi.org/10.1038/s41586-023-06895-8
+[61] Taylor SA, White TA, Hochachka WM, et al. (2014) Climate-Mediated Movement of an Avian Hybrid Zone. *Current Biology* 24:671-676. https://doi.org/10.1016/j.cub.2014.01.069
+[62] Taylor SA, Larson EL, Harrison RG (2015) Hybrid zones: windows on climate change. *Trends in Ecology & Evolution* 30:398-406. https://doi.org/10.1016/j.tree.2015.04.010
+[63] Wielstra B (2019) Historical hybrid zone movement: More pervasive than appreciated. *Journal of Biogeography* 46:1300-1305. https://doi.org/10.1111/jbi.13600
