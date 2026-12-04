@@ -66,6 +66,10 @@
 
 31. [数量遗传学与选择响应](chapters/31-quantitative-genetics-response-to-selection.zh.md) — 自然选择进化、作为短期框架的多元选择响应、长期多元预测部分验证；Price 方程已验证（数学恒等式）
 
+## 十一、空间中的群体、生态与生态—进化动态
+
+32. [定殖、范围扩张与集合种群](chapters/32-colonisation-range-expansion-metapopulations.zh.md) — 等位基因冲浪与范围扩张、集合种群理论、Baker 自交亲和定殖定律部分验证
+
 ## 附录
 
 A. [被否定的说法与常见误区](chapters/appendix-a-rejected-claims-pitfalls.zh.md) — 六个被否定的说法、只在较窄形式下保留的说法、各章常见误区、术语表和图索引

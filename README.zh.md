@@ -72,6 +72,10 @@
 
 31. [数量遗传学与选择响应](https://github.com/Xuzhen-Li/genomics-theory-book/wiki/31-quantitative-genetics-response-to-selection.zh)
 
+### 十一、空间中的群体、生态与生态—进化动态
+
+32. [定殖、范围扩张与集合种群](https://github.com/Xuzhen-Li/genomics-theory-book/wiki/32-colonisation-range-expansion-metapopulations.zh)
+
 ### 附录
 
 A. [被否定的说法与常见误区](https://github.com/Xuzhen-Li/genomics-theory-book/wiki/appendix-a-rejected-claims-pitfalls.zh)

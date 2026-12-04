@@ -66,6 +66,10 @@ Each chapter gives a status label (Verified / Partly verified / Contested / Reje
 
 31. [Quantitative genetics and the response to selection](chapters/31-quantitative-genetics-response-to-selection.md) — Partly verified (evolution by natural selection; multivariate selection response as a short-term framework; long-term multivariate prediction); Verified (Price equation as a mathematical identity)
 
+## XI. Populations in space, ecology and eco-evolutionary dynamics
+
+32. [Colonisation, range expansion and metapopulations](chapters/32-colonisation-range-expansion-metapopulations.md) — Partly verified (allele surfing and range expansion; metapopulation theory; Baker’s law of self-compatible colonisation)
+
 ## Appendix
 
 A. [Rejected claims and common pitfalls](chapters/appendix-a-rejected-claims-pitfalls.md) — six rejected claims, claims kept only in a narrower form, common pitfalls across chapters, glossary and figure index
