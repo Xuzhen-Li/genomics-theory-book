@@ -72,6 +72,10 @@ Each chapter gives a status label (Verified / Partly verified / Contested / Reje
 
 32. [Colonisation, range expansion and metapopulations](chapters/32-colonisation-range-expansion-metapopulations.md) — Partly verified (allele surfing and range expansion; metapopulation theory; Baker’s law of self-compatible colonisation)
 
+## XVIII. Genomes in the long-read and machine-learning era
+
+60. [Complete genomes and structural variation](chapters/60-complete-genomes-structural-variation.md) — Verified (structural variants common and often large; repeats and centromeres evolving fast); Partly verified (graph pangenomes removing reference bias)
+
 ## Appendix
 
 A. [Rejected claims and common pitfalls](chapters/appendix-a-rejected-claims-pitfalls.md) — six rejected claims, claims kept only in a narrower form, common pitfalls across chapters, glossary and figure index

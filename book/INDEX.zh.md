@@ -72,6 +72,10 @@
 
 32. [定殖、范围扩张与集合种群](chapters/32-colonisation-range-expansion-metapopulations.zh.md) — 等位基因冲浪与范围扩张、集合种群理论、Baker 自交亲和定殖定律部分验证
 
+## 十八、长读长与机器学习时代的基因组
+
+60. [完整基因组与结构变异](chapters/60-complete-genomes-structural-variation.zh.md) — 结构变异常见且往往很大、重复序列和着丝粒进化迅速已验证；图泛基因组消除参考偏倚部分验证
+
 ## 附录
 
 A. [被否定的说法与常见误区](chapters/appendix-a-rejected-claims-pitfalls.zh.md) — 六个被否定的说法、只在较窄形式下保留的说法、各章常见误区、术语表和图索引
