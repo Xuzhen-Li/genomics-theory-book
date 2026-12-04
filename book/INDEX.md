@@ -66,6 +66,7 @@ Each chapter gives a status label (Verified / Partly verified / Contested / Reje
 
 31. [Quantitative genetics and the response to selection](chapters/31-quantitative-genetics-response-to-selection.md) — Partly verified (evolution by natural selection; multivariate selection response as a short-term framework; long-term multivariate prediction); Verified (Price equation as a mathematical identity)
 41. [Fitness landscapes, epistasis and the predictability of evolution](chapters/41-fitness-landscapes-epistasis-predictability.md) — Verified (diminishing-returns epistasis); Partly verified (sign epistasis restricting accessible paths; repeatability of adaptation)
+42. [Watching evolution in time: experimental evolution, time series and ancient DNA](chapters/42-experimental-evolution-time-series-ancient-dna.md) — Verified (time series separating selection from drift; evolve-and-resequence laboratory responses); Contested (detecting human polygenic adaptation)
 
 ## XI. Populations in space, ecology and eco-evolutionary dynamics
 
