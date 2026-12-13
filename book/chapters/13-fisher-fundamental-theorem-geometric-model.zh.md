@@ -6,61 +6,151 @@
 
 ## 13.1 内容与历史
 
-R. A. Fisher 在《自然选择的遗传理论》（1930）中提出了两个影响适应遗传学的思想。第一个是自然选择基本定理，用他的话说：“任何生物在任何时刻适合度的增长速率，等于它在该时刻适合度的遗传方差。”几十年里，人们不清楚 Fisher 是怎样推出它的，也不清楚他究竟指什么，因为平均适合度显然并不总在上升 [1]。Price 以及随后的 Ewens 阐明，Fisher 指的是一种部分变化：把各基因型的适合度换成它们的加性遗传值，并在基因频率变化时保持这些值不变，由此得到的平均适合度变化 [1, 2]。其余的变化被 Fisher 归入“环境”的恶化。这样理解时，该定理不需要对交配系统、适合度参数或位点数作限制性假设，但它只描述那部分变化 [2]。Frank 和 Slatkin 认为，教科书式的理解，即平均适合度总在增加，并不是 Fisher 的原意，误解部分来自 Fisher 与 Wright 进化观的对立 [3]。Frank 用 Price 方程推导出该定理，并说明了它与 Robertson 协方差定理、Lande–Arnold 选择回归分析和 Hamilton 法则的关系 [4]。Grafen 把定理放回 Fisher 的总适合度模型中，加入环境恶化和密度依赖项，并证明它只涉及对底层性状的定向选择，稳定化选择和新的突变方差另有对应的项 [5]。
+### 13.1.1 理论的陈述
 
-第二个思想是适应的几何模型。生物是 n 个独立性状空间中的一个点，只有一个最适点；突变是长度为 r 的随机一步。Fisher 证明，极小的一步几乎有 50% 的机会提高适合度，但随着 r 相对于到最适点的距离增大、随着 n 增大，这一机会迅速下降（图 13.2）。他由此认为适应利用的是效应极小的突变。然而大多数效应小的有利突变会因漂变而丢失 [6]，所以最终被固定的步子比 Fisher 预想的大。Orr 追踪了群体走向最适点的整个适应过程，发现被替换因子的效应大致按指数递减，少数效应大、多数效应小，而且这一结果对适合度函数和突变效应分布都不敏感 [7, 8]。Orr 还计算了适应速率，发现当突变大小相同时，独立性状更多的复杂生物适应慢得多，至少按 1/n 下降，这一复杂性代价比 Fisher 设想的更大 [9]。
+R. A. Fisher 在《自然选择的遗传理论》（1930）中提出了两个影响适应遗传学的思想。第一个是自然选择基本定理，用他的话说：“任何生物在任何时刻适合度的增长速率，等于它在该时刻适合度的遗传方差。”Price 以及随后的 Ewens 阐明，Fisher 指的是一种部分变化：把各基因型的适合度换成它们的加性遗传值，并在基因频率变化时保持这些值不变，由此得到的平均适合度变化 [1, 2]。其余的变化被 Fisher 归入“环境”的恶化。这样理解时，该定理不需要对交配系统、适合度参数或位点数作限制性假设，但它只描述那部分变化 [2]。一代中，由选择引起的平均绝对适合度的那部分变化是 VA(W)/W̄，其中 VA(W) 是绝对适合度的加性遗传方差，W̄ 是平均绝对适合度 [1]；总平均适合度整体上不一定上升，因为环境、显性和上位性也在变化 [4, 5]。
+
+第二个思想是适应的几何模型。生物是 n 个独立性状空间中的一个点，只有一个最适点；突变是长度为 r 的随机一步。Fisher 表明，极小的一步几乎有 50% 的机会提高适合度，但随着 r 相对于到最适点的距离增大、随着 n 增大，这一机会迅速下降（图 13.2）。他得出结论，适应利用的是效应极小的突变。对于离最适点距离为 d 的表型，Fisher 的大 n 近似给出随机突变有利的概率为 1 − Φ(x)，其中 x = r√n/(2d)，Φ 是标准正态分布的累积分布函数；n = 2 时近似较差，任何大于 2d 的突变都不可能有利（图 13.2）。
+
+### 13.1.2 历史与关键论文
+
+几十年里，人们不清楚 Fisher 是怎样推出它的，也不清楚他究竟指什么，因为平均适合度显然并不总在上升 [1]。1989 年，Ewens 提出一种解释，在这一解释下，尽管在多位点情形中平均适合度可能下降，该定理在数学上仍是正确的，同时他认为该定理的生物学价值低于 Fisher 所宣称的 [41]。Frank 和 Slatkin 认为，教科书式的理解，即平均适合度总在增加，并不是 Fisher 的原意，误解部分来自 Fisher 与 Wright 进化观的对立 [3]。Frank 用 Price 方程推导出该定理，并说明了它与 Robertson 协方差定理、Lande–Arnold 选择回归分析和 Hamilton 法则的关系 [4]。Queller 后来提出，Price 方程是进化中最基本的定理，因为由它可以推导出 Fisher 基本定理，以及 Fisher 的平均超额方程、Robertson 自然选择第二定理和育种者方程 [38]。Grafen 把定理放回 Fisher 的总适合度模型中，加入环境恶化和密度依赖项，并表明它只涉及对底层性状的定向选择，稳定选择和新的突变方差另有对应的项 [5]。此前在 2015 年，Grafen 曾利用繁殖值的非遗传定义以及个体对种群统计规模的贡献推导过该定理 [37]。
+
+然而大多数效应小的有利突变会因漂变而丢失 [6]，所以最终被固定的步子比 Fisher 预想的大。Orr 追踪了群体走向最适点的整个适应性行走，发现替换的效应大致按指数递减，少数效应大、多数效应小，而且这一结果对适合度函数和突变效应分布都不敏感 [7, 8]。Orr 还计算了适应速率，发现当突变大小相同时，独立性状更多的复杂生物适应慢得多，至少按 1/n 下降，这一复杂性代价比 Fisher 设想的更大 [9]。
 
 ## 13.2 预测
 
-- **适应速率由适合度的加性方差决定。** 一代中由选择引起的平均绝对适合度变化是 VA(W)/W̄，其中 VA(W) 是绝对适合度的加性遗传方差 [1, 10]。由于环境、显性和上位性也在变化，平均适合度总体上不一定上升 [4, 5]。
-- **大多数突变有害，大突变很少有利。** 在几何模型中，对于离最适点距离为 d 的群体，随机突变有利的概率约为 1 − Φ(x)，其中 x = r√n/(2d)（图 13.2）。
-- **被固定的效应近似指数分布。** 走向固定最适点的适应过程中，被固定因子的表型效应大致服从指数分布 [7]。
-- **复杂性有代价。** 适应速率随独立性状数 n 增加而下降 [9]。
-- **上位性来自几何形状。** 由于适合度是表型的弯曲函数，单独有利的突变组合起来可能不那么有利甚至有害；上位性的正负取决于群体离最适点有多远 [11]。
-- **杂种适合度。** 同一景观可预测近交系杂交的杂种优势、后代世代的杂种衰退和 Haldane 法则 [12, 13]。
+### 13.2.1 适应速率由适合度的加性方差决定
+
+一代中由选择引起的平均绝对适合度变化是 VA(W)/W̄，其中 VA(W) 是绝对适合度的加性遗传方差 [1, 10]。由于环境、显性和上位性也在变化，平均适合度总体上不一定上升 [4, 5]。
+
+### 13.2.2 大多数突变有害，大突变很少有利
+
+在几何模型中，对于离最适点距离为 d 的群体，随机突变有利的概率约为 1 − Φ(x)，其中 x = r√n/(2d)（图 13.2）。在一篇 2014 年的综述中，Bataillon 和 Bailey 指出，表型适合度景观模型根据初始适应水平和稳定选择的强度，预测所有突变的适合度效应分布 [65]。
+
+### 13.2.3 被固定的效应近似指数分布
+
+走向固定最适点的适应性行走中，被固定因子的表型效应大致服从指数分布 [7]。2006 年，Orr 表明模型中罕见的有利突变服从渐近指数分布 [48]；在最适点附近的稳定选择下，Martin 和 Lenormand 推导出有利效应和被固定效应的贝塔分布，并将指数分布作为其中的特例还原出来 [49]。
+
+### 13.2.4 复杂性有代价
+
+适应速率随独立性状数 n 增加而下降 [9]。
+
+### 13.2.5 上位性来自几何形状
+
+由于适合度是表型的弯曲函数，单独有利的突变组合起来可能不那么有利甚至有害；上位性的正负取决于群体离最适点有多远 [11]。在一个 2009 年的表型模型中，Gros 等表明，正上位性或负上位性都可能受到正向选择，这取决于生物的复杂性以及选择效率与漂变之间的平衡 [50]。
+
+### 13.2.6 杂种适合度
+
+同一景观预测近交系杂交的杂种优势、后代世代的杂种衰退和 Haldane 法则 [12, 13]。
 
 ## 13.3 支持证据
 
-- **作为数学的定理。** Price、Ewens、Lessard、Frank 和 Grafen 在非常一般的条件下给出了推导；一旦定义了这部分变化，结果本身没有争议 [1, 2, 4, 5]。
-- **适合度的加性方差真实存在且常常较大。** Sheth 等在豆科植物 *Chamaecrista fasciculata* 中发现，在原产地和分布区外的一个地点，都存在可供持续适应的显著 VA(W)，并有基因型与环境互作 [14]。Kulbaba 等在野外三年内研究了同一植物的三个有系谱的群体，所有群体和年份的 VA(W) 都显著，预测平均适合度每个体增加 0.83 到 6.12 粒种子，并在两个例子中预测衰退群体可被“进化拯救” [15]。Bonnet 等对 19 个野生鸟类和哺乳动物的长期研究发现，相对适合度的加性方差常常可观，平均为早先估计的两倍 [16]。较早的汇总认为选择使平均适合度每代提高 0.1–30%，通常为 1–10% [17]；近期基于适合度加性方差的估计几乎都低于 20%，通常低于 10% [18]。
-- **微生物中有利突变的表现符合几何模型。** 在 60 个补偿抗生素抗性代价的大肠杆菌群体中，有利突变的出现率约为每基因组每代 10⁻⁵，其平均效应取决于离最适点的距离，与模型预期一致 [19]。在铜绿假单胞菌中，当野生型适合度中等或较高时，有利的利福平抗性突变服从指数分布 [20]。被固定的有利突变的分布众数为正，因为漂变和克隆干涉清除了大多数效应小的突变 [6]。
-- **实际有效性状数少。** 当性状之间存在任意相互作用时，突变效应的分布看起来像独立性状少得多的模型；在基因数不同的物种间比较，较复杂生物的突变往往更有害、变异更小、偏斜更小，与预测一致，但差别有限 [21]。Tenaillon 总结了实验进化数据对模型的定性和定量支持 [22]。
-- **杂种。** 用类似图 13.1 的杂种基因型几何景观，可以拟合 *Mytilus* 贻贝的基因组数据以及 *Zea*、*Populus*、*Senecio*、*Mus*、*Teleogryllus* 和 *Drosophila* 的已发表数据，包括近交玉米杂交的杂种优势 [13]。
+### 13.3.1 作为数学的定理
+
+Price、Ewens、Lessard、Frank 和 Grafen 在非常一般的条件下给出了推导；一旦定义了这部分变化，结果本身没有争议 [1, 2, 4, 5]。
+
+### 13.3.2 适合度的加性方差真实存在且常常较大
+
+Sheth 等在山扁豆 *Chamaecrista fasciculata* 中发现，在原产地和分布区外的一个地点，都存在可供持续适应的可观 VA(W)，并有基因型与环境互作 [14]。Kulbaba 等在野外三年内研究了同一植物的三个有系谱的群体，所有群体和年份的 VA(W) 都显著，预测平均适合度每个体增加 0.83 到 6.12 粒种子，并在两个例子中预测衰退群体可被进化拯救 [15]。Bonnet 等对 19 个野生鸟类和哺乳动物的长期研究发现，相对适合度的加性方差常常可观，平均为早先估计的两倍 [16]。较早的汇总认为选择使平均适合度每代提高 0.1–30%，通常为 1–10% [17]；近期基于适合度加性方差的估计几乎都低于 20%，通常低于 10% [18]。
+
+### 13.3.3 微生物中有利突变的表现符合几何模型
+
+在 60 个补偿抗生素抗性代价的大肠杆菌群体中，有利突变的出现率约为每基因组每代 10⁻⁵，其平均效应取决于离最适点的距离，与模型预期一致 [19]。在铜绿假单胞菌中，当野生型适合度中等或较高时，有利的利福平抗性突变服从指数分布 [20]。被固定的有利突变的分布众数为正，因为漂变和克隆干涉清除了大多数效应小的突变 [6]。在 665 个 *Pseudomonas fluorescens* 单步突变中，有利效应在不同环境下与指数分布无法区分 [62]。在大肠杆菌中，当谱系竞争被尽量减少时，有利突变的出现率为每基因组每代 10⁻⁵ 数量级，平均选择优势为 1% [64]。
+
+### 13.3.4 实际有效性状数少
+
+当性状之间存在任意相互作用时，突变效应的分布看起来像独立性状少得多的模型；在基因数不同的物种间比较，较复杂生物的突变往往更有害、变异更小、偏斜更小，与预测一致，但差别有限 [21]。Tenaillon 总结了实验进化数据对模型的定性和定量支持 [22]。Tenaillon 等利用一个将平衡漂变负荷与表型复杂性联系起来的模型，比较了病毒进化实验中的噬菌体 X174 和水泡性口炎病毒 [55]。
+
+### 13.3.5 杂种
+
+类似图 13.1 的杂种基因型几何景观拟合了 *Mytilus* 贻贝的基因组数据以及 *Zea*、*Populus*、*Senecio*、*Mus*、*Teleogryllus* 和 *Drosophila* 的已发表数据，包括近交玉米杂交的杂种优势 [13]。
 
 ## 13.4 反面证据与难点
 
-- **定理容易被误读。** 它并不说平均适合度总在增加；它描述的那部分变化无法直接观察，因为“环境”项包括群体对自身的影响 [3, 5]。
-- **测量 VA(W) 很难。** Shaw 和 Shaw 认为，人们预期 VA(W) 可以忽略，再加上估计它的严重统计困难，是估计值如此之少的原因 [10]。
-- **复杂性代价没有被清楚看到。** Welch 和 Waxman 发现模块化多效性只能稍稍减轻 Orr 的代价，但自然界中支持或否定这一代价的证据都很少 [23]。Martin 和 Lenormand 发现，复杂程度差别很大的物种之间，突变效应的差别有限 [21]。
-- **并非都是指数分布。** 当野生型离最适点较远时，铜绿假单胞菌的有利突变偏向大效应，这由利福平结合的生化机制而不是群体遗传理论解释 [20]。
-- **上位性取决于细节。** 实验适合度景观表明上位性很常见，但取决于适合度的测量方式、所选突变和环境 [24]。在最适点附近，几何模型本身就会产生带符号上位性的崎岖景观，所以它能拟合很多模式，也就难以被证伪 [11]。
-- **移动的最适点。** 环境变化时，被固定效应的分布取决于变化速率与群体适应潜力之比，而不只取决于景观 [25]。
-- **大效应还是小效应？** 许多已鉴定的因果变异效应较大，331 个已鉴定变化中约 22% 是顺式调控变化 [26]；Rockman 认为这些容易被发现的等位基因并不具代表性，进化常常通过许多小效应变异进行 [27]。在经过 600 多代选择的有性繁殖果蝇中，适应并不伴随新的有利突变的经典清除 [28]。
+### 13.4.1 定理容易被误读
+
+它并不说平均适合度总在增加；它描述的那部分变化无法直接观察，因为“环境”项包括群体对自身的影响 [3, 5]。Okasha 认为，该定理是否具有真正的生物学意义仍未解决，并且取决于是否接受 Fisher 对环境变化的非标准概念 [39]。
+
+### 13.4.2 测量 VA(W) 很难
+
+Shaw 和 Shaw 认为，人们预期 VA(W) 可以忽略，再加上估计它的严重统计困难，是估计值如此之少的原因 [10]。Bonnet 等指出，大多数现有估计依赖不适用于适合度数据的高斯假设，并通过模拟证实了一个对数正态对应形式：在该情形下，平均相对适合度的代际变化超过潜在的加性方差 [43]。
+
+### 13.4.3 复杂性代价没有被清楚看到
+
+Welch 和 Waxman 发现模块化多效性只能稍稍减轻 Orr 的代价，但自然界中支持或否定这一代价的证据都很少 [23]。Martin 和 Lenormand 发现，复杂程度差别很大的物种之间，突变效应只有有限的差别 [21]。在小鼠中，大多数骨骼 QTL 只影响很少几个性状，而单个性状的效应量随多效性增加而增大，提示不存在复杂性代价 [57]。
+
+### 13.4.4 并非都是指数分布
+
+当野生型离最适点较远时，铜绿假单胞菌的有利突变偏向大效应，这由利福平结合的生化机制而不是群体遗传理论解释 [20]。在两种病毒中，Rokyta 等否定了指数尾分布，转而支持具有上界的右截断分布，并发现有利适合度效应与均匀分布一致 [63]。
+
+### 13.4.5 上位性取决于细节
+
+经验适合度景观表明上位性很常见，但取决于适合度的测量方式、所选突变和环境 [24]。在最适点附近，几何模型本身就会产生带符号上位性的崎岖景观，所以它能拟合很多模式，也就可能难以被证伪 [11]。此外，跨性状和跨物种的经验方差成分研究表明，即使存在基因水平的互作，加性方差通常也占总遗传方差的一半以上，且常常接近 100% [46]。
+
+### 13.4.6 移动的最适点
+
+环境变化时，被固定效应的分布取决于变化速率与群体适应潜力之比，而不只取决于景观 [25]。将 Fisher 模型扩展到多个环境峰后，Martin 和 Lenormand 表明，在具有高迁移率的双生境集合种群中，替换速率和适应速率关键取决于表型–适合度景观的几何结构 [52]。
+
+### 13.4.7 大效应还是小效应？
+
+许多已鉴定的因果变异效应较大，331 个已鉴定变化中约 22% 是顺式调控变化 [26]；Rockman 认为这些容易被发现的等位基因并不具代表性，进化常常通过许多小效应变异进行 [27]。在经过 600 多代选择的有性繁殖 *Drosophila* 中，适应并不伴随新的有利突变的经典清除 [28]。
 
 ## 13.5 地位与理由
 
+### 13.5.1 地位标签及其理由
+
 **基本定理：作为精确结果已验证；几何模型：部分验证。** 正确表述为选择所致部分变化的定理是一个已证明的恒等式 [1, 2, 5]，其关键量 VA(W) 可以测量，并且在植物和动物中常明显大于零 [15, 16]。几何模型是有用的近似：它关于有利突变比例、最适点附近效应分布和杂种适合度的预测在微生物和杂交中得到支持 [13, 19, 20]，而复杂性代价和被固定因子的指数分布只得到部分支持 [20, 21, 23]。
+
+### 13.5.2 什么结果会改变判断
+
+对基本定理而言，没有经验结果会推翻其作为数学恒等式的“已验证”地位，因为任何失败都说明那部分变化测错了。Shaw 和 Shaw 认为，估计 VA(W) 的严重统计困难是估计值如此之少的原因 [10]；“环境”项包括群体对自身的影响 [3, 5]。如果这些统计障碍持续存在，它的实际地位可能会减弱。Frank 指出，对 Price 方程应用的批评针对的是略去第二个进化分量，而不是针对等价关系本身 [36]。对几何模型而言，证伪取决于有利突变的出现率和效应不随离最适点的距离变化，或与多效性没有关系；复杂性代价没有被清楚看到 [21, 23]，而且它能拟合很多模式，可能难以被证伪 [11]。更清晰的证据可能会改变其“部分验证”地位。
 
 ## 13.6 植物、作物与葡萄
 
-- **野生植物。** 植物中对 VA(W) 最好的直接估计来自 *Chamaecrista fasciculata*，在不同群体、年份和地点都发现了终生适合度的显著加性方差 [14, 15]。在西班牙和德国以不同降水量种植的 517 个拟南芥株系中，选择在炎热干燥的地点最强，63% 的株系死亡，选择改变了全基因组约 5% 变异的频率 [29]。
-- **玉米驯化。** teosinte branched1（tb1）是控制顶端优势的大效应 QTL；玉米等位基因的表达量是大刍草等位基因的两倍 [30]，一个起增强子作用的 Hopscotch 转座子插入比驯化早至少 10,000 年，所以选择利用的是已有变异 [31]。tb1 这样的大效应位点符合适应过程的最初几步；在 18 个驯化性状中，地方品种的遗传力低于大刍草，加性方差的损失大于显性方差 [32]。
-- **杂种优势。** Simon 等表明，几何模型能解释已发表的近交玉米杂交产量数据中的杂种优势 [13]。
-- **葡萄与无性繁殖的多年生作物。** 基本定理适用于有性世代。无性繁殖的葡萄品种在代与代之间没有选择响应，所以葡萄中的选择主要发生在少有的实生世代，发生在少数优良品种之间的杂交中，这些品种组成了密集的系谱网络 [33]。栽培葡萄比野生葡萄携带更多杂合状态的有害突变，部分原因是无性繁殖庇护了隐性突变 [34]。用几何模型的话说，一种解读是：一个成功的杂合品种靠近最适点，而它的自交或实生后代会离得更远。
+### 13.6.1 野生植物
+
+植物中对 VA(W) 最好的直接估计来自 *Chamaecrista fasciculata*，在不同群体、年份和地点都发现了终生适合度的显著加性方差 [14, 15]。在西班牙和德国以不同降水量种植的 517 个拟南芥株系中，选择在炎热干燥的地点最强，63% 的株系死亡，选择改变了全基因组约 5% 变异的频率 [29]。
+
+### 13.6.2 玉米驯化
+
+teosinte branched1（tb1）位点是控制顶端优势的大效应 QTL；玉米等位基因的表达量是大刍草等位基因的两倍 [30]，一个起增强子作用的 Hopscotch 转座子插入比驯化早至少 10,000 年，所以选择利用的是现有变异 [31]。tb1 这样的大效应位点符合适应性行走的最初几步；在 18 个驯化性状中，地方品种的遗传力低于大刍草，加性方差的损失大于显性方差 [32]。
+
+### 13.6.3 杂种优势
+
+Simon 等表明，几何模型解释了已发表的近交玉米杂交产量数据中的杂种优势 [13]。
+
+### 13.6.4 葡萄与无性繁殖的多年生作物
+
+基本定理适用于有性世代。无性繁殖的葡萄品种在代与代之间没有选择响应，所以葡萄中的选择主要发生在少有的实生世代，发生在少数优良品种之间的杂交中，这些品种组成了密集的系谱网络 [33]。栽培葡萄比野生葡萄携带更多杂合状态的有害突变，部分原因是无性繁殖庇护了隐性突变 [34]。用几何模型的话说，一种解读是：一个成功的杂合品种靠近最适点，而它的自交或实生后代会离得更远。
 
 ## 13.7 用公开数据检验
 
-- **数据。** 带有终生适合度（结实与存活）的有系谱野外研究，如已发表的 *Chamaecrista* 数据 [15]；全基因组选择实验，如拟南芥降水实验 [29]；微生物实验进化中单突变体和双突变体的适合度 [19, 24]。
-- **工具。** 用 aster 模型或动物模型（MCMCglmm、ASReml、brms）估计 VA(W) [10, 16]；用 polyDFE 等工具估计适合度效应分布；几何模型的简单模拟。
-- **分析。** (1) 估计 VA(W) 和 W̄，预测平均适合度的变化 VA(W)/W̄ [10]。(2) 用单突变体和双突变体适合度拟合几何模型，估计 n 和到最适点的距离 [11, 22]。(3) 把适应品系中被固定替换的效应大小与指数分布比较 [7]。脚本 [`scripts/ch13_fisher_geometric_figures.py`](../scripts/ch13_fisher_geometric_figures.py) 把 Fisher 公式与模拟突变比较（图 13.2）。
-- **什么结果会推翻这一理论。** 对定理而言，没有经验结果可以推翻它：它是恒等式，“失败”只说明那部分变化测错了。对几何模型而言：有利突变的出现率和效应不随离最适点的距离变化，或多效性与突变效应毫无关系。
+### 13.7.1 数据
 
-## 13.8 未解决的问题
+适用的数据集包括带有终生适合度（结实与存活）的有系谱野外研究，如已发表的 *Chamaecrista* 数据 [15]；全基因组选择实验，如拟南芥降水实验 [29]；以及微生物实验进化中单突变体和双突变体的适合度测量数据 [19, 24]。
 
-- VA(W) 在年份和地点之间变化多大？它能多大程度上预测平均适合度的实际变化 [15, 18]？
-- 真实生物的有效性状数 n 是多少？植物和动物是否不同 [9, 21]？
-- 什么时候驯化 QTL 这样的大效应等位基因主导适应，什么时候是许多小效应变异 [27, 35]？
-- 几何模型能否预测葡萄等无性繁殖作物的杂种优势和近交衰退 [13, 34]？
+### 13.7.2 工具
+
+有用的工具包括用于估计 VA(W) 的 aster 模型或动物模型（MCMCglmm、ASReml、brms） [10, 16]、用于估计适合度效应分布的 polyDFE 或类似工具，以及几何模型的简单模拟。
+
+### 13.7.3 分析
+
+(1) 估计 VA(W) 和 W̄，预测平均适合度的变化 VA(W)/W̄ [10]。(2) 用单突变体和双突变体适合度拟合几何模型，估计 n 和到最适点的距离 [11, 22]。(3) 把适应品系中被固定替换的效应大小与指数分布比较 [7]。脚本 [`scripts/ch13_fisher_geometric_figures.py`](../scripts/ch13_fisher_geometric_figures.py) 把 Fisher 公式与模拟突变比较（图 13.2）。
+
+### 13.7.4 什么结果会推翻这一理论
+
+对定理而言，没有经验结果可以推翻它：它是恒等式，失败说明那部分变化测错了。对几何模型而言，若有利突变的出现率和效应不随离最适点的距离变化，或多效性与突变效应毫无关系，就会将其证伪。
+
+## 13.8 近年新发现（2015–2026）
+
+### 13.8.1 饱和 GWAS 的效应量分布与几何模型
+
+1998 年，Orr 表明，在 Fisher 几何模型中走向固定最适点的适应性行走期间，被固定的替换具有大致呈指数分布的表型效应 [7]。在对不同祖先背景的 540 万人进行的人类身高全基因组关联研究（GWAS）中，Yengo 等发现 12,111 个独立的单核苷酸多态性（SNPs）解释了几乎全部基于常见 SNP 的遗传力，它们聚集在覆盖约 21% 基因组的 7,209 个区段中 [78]。在样本外，这 12,111 个 SNPs 在欧洲祖先背景群体中解释了 40% 的表型方差（全部 HapMap 3 SNPs 为 45%），但在其他祖先背景群体中解释了约 10–20%（HapMap 3 为 14–24%），在这些群体中定位仍未饱和 [78]。Wainschtein 等利用 25,465 名无亲缘关系的欧洲祖先背景个体的全基因组序列，估计身高的遗传力为 0.68（标准误 0.10），体重指数的遗传力为 0.30（标准误 0.10），且遗传力富集于低频、低连锁不平衡、尤其是改变蛋白质的变异中，这与负选择一致 [79]。在 UK Biobank（N = 126,752）的 28 个人类复杂性状中，Zeng 等在 23 个性状中检测到显著（P < 0.05/28）的选择信号，其效应量与等位基因频率的关系与负选择一致 [80]。在 33 个性状（平均 N = 361k）中，O’Connor 等发现遗传力在常见 SNPs 中的分布比在低频 SNPs 中均匀约 4 倍，并提出负选择清除了关键区域的大效应突变，使常见变异的关联变得平缓 [81]。另外，Boyle 等提出了一个“全基因”模型，在该模型中，相互关联的调控网络使核心通路之外的基因能够解释大部分遗传力 [84]。Simons 等对多维稳定选择下性状的遗传结构进行建模，报道其预测的单参数 GWAS 方差分布与身高和体重指数数据拟合良好 [82]；而 Hayward 和 Sella 将最适点移动后的多基因适应建模为快速的微小频率偏移，随后是较长时间的稳定选择 [86]。如果负选择和稳定选择如上述研究所提示的那样塑造了这些遗传结构，那么将它们与 Fisher 几何模型关于被固定效应呈指数分布的预测相比较，可能有助于阐明适应何时采用多基因偏移而非被固定的步子。
+
+### 13.8.2 长期实验中的适应进化
+
+2013 年，Wiser 等表明，在恒定环境中经历 20 年间 50,000 代之后，来自长期进化实验的大肠杆菌群体的适合度增长没有趋于平缓的迹象，而是遵循一条取决于上位性和克隆干涉的幂律轨迹 [68]。Tenaillon 等分析了这 12 个大肠杆菌群体跨越 50,000 代的 264 个完整基因组，发现保持祖先突变率的群体支持这样一个模型：大多数被固定的突变都是有利的，有利比例随适合度上升而下降，中性突变则稳步累积 [77]。通过对这 12 个群体直至 60,000 代、每 500 代间隔进行的宏基因组测序，Good 等报道了有利变异之间的持续竞争和大多数群体中自发的准稳定共存，还报道随着上位性和历史偶然性改变对不同基因的选择，选择靶点也在变化 [69]。重新分析涵盖病毒、细菌和酵母的微生物进化数据集后，Couce 和 Tenaillon 发现适应能力与初始适合度之间存在一致的反向关系 [71]。在沿单一轨迹起始的大肠杆菌群体中，Wünsche 等发现，适应能力的下降最好由负互作下更小的有利效应量来解释，这种负互作对可用突变效应大小的影响大于对其种类的影响 [72]。然而在出芽酵母中，Bakerlee 等在六种环境下构建了 10 个错义突变的全部组合，并表明全局性的适合度相关趋势源自特定的个别互作 [76]。在三种环境中进化了约 10,000 代的 205 个 *Saccharomyces cerevisiae* 群体（124 个单倍体和 81 个二倍体）中，Johnson 等同样发现了可重复的适应能力下降和历史偶然性，但与大肠杆菌不同，既没有出现长期共存，也没有出现大幅升高的突变率 [73]。通过在细微环境变化中测定数百个适应性酵母突变体，Kinsler 等提出，适应性突变在其进化条件附近表现为局部模块化，而在较远环境中则表现为全局多效性 [75]。
 
 ## 13.9 常见错误
 
@@ -69,6 +159,36 @@ R. A. Fisher 在《自然选择的遗传理论》（1930）中提出了两个影
 - 把被固定因子的指数分布当作新突变的分布 [7]。
 - 用文献中大效应因果等位基因比例高来衡量它们在进化中的作用 [27]。
 - 以为基因数就是几何模型中的复杂性 n [21]。
+
+## 13.10 未解决的问题
+
+### 13.10.1 VA(W) 在年份和地点之间变化多大？它能多大程度上预测平均适合度的实际变化？
+
+对 *Chamaecrista fasciculata* 的野外估计在三个群体和三年中均发现了显著的 VA(W) [15]，而近期对由适合度加性方差引起的平均适合度每代变化的估计几乎都低于 20%，通常低于 10% [18]。野生群体中往往缺乏响应与预测相符的证据，作者认为这可由统计参数估计问题以及干扰响应的生物学机制来解释 [44]；许多估计依赖不适用于适合度数据的高斯假设 [43]。将非高斯模型与观察到的平均适合度变化相结合的多年、多地点有系谱研究，可能有助于阐明 VA(W) 能在多大程度上可靠地预测实际进化。
+
+### 13.10.2 真实生物的有效性状数 n 是多少？植物和动物是否不同？
+
+在 Orr 的模型中，复杂性代价与独立性状数 n 呈标度关系 [9]，但 Martin 和 Lenormand 在基因数不同的物种间仅发现有限的突变效应差别 [21]。Lourenço 等表明，当普遍多效性不成立时，相互矛盾的复杂性估计是意料之中的，而且突变累积实验只测量每个突变所影响的平均性状数，而漂变负荷只反映总性状数 [54]。比较植物和动物类群中有效性状数的标准化估计，可能有助于阐明两者之间的 n 是否存在系统性差异。
+
+### 13.10.3 什么时候驯化 QTL 这样的大效应等位基因主导适应，什么时候是许多小效应变异？
+
+大效应等位基因或许多小效应变异何时主导适应，这一问题仍未解决 [27, 35]；Rockman 认为容易被发现的大效应等位基因并不具代表性，进化常常通过许多小效应变异进行 [27]。在人类身高中，12,111 个独立的常见 SNPs 捕获了几乎全部常见变异遗传力 [78]，而全基因组序列数据提示罕见变异是剩余遗传力的主要来源之一 [79]，Barghi 等还将重复群体之间的位点异质性和非平行性描述为多基因适应的标志 [87]。比较驯化和自然选择模式下完整的效应量结构，可能有助于阐明大效应等位基因何时占主导地位。
+
+### 13.10.4 几何模型能否预测葡萄等无性繁殖作物的杂种优势和近交衰退？
+
+Simon 等表明，Fisher 几何模型拟合了多个经验数据集中的杂种适合度和杂种优势，包括近交玉米杂交 [13]。栽培葡萄比野生葡萄携带更多杂合状态的有害突变，部分原因是无性繁殖庇护了隐性突变 [34]。检验用杂交后代和自交实生苗适合度数据拟合的几何景观能否预测无性繁殖多年生作物系谱中的杂种优势和近交衰退，可能有助于阐明该模型在这类作物中的适用范围。
+
+### 13.10.5 适应性突变的效应量分布是否如几何模型所言为指数型？
+
+在 Fisher 几何模型下，适应性行走期间被固定的替换其表型效应大致服从指数分布 [7]，而罕见的有利突变服从渐近指数分布 [48]。在最适点附近的稳定选择下，Martin 和 Lenormand 推导出有利效应和被固定效应的贝塔分布，当有中等至大量弱相关性状受到选择时，指数分布作为其中的特例被还原出来 [49]。*Pseudomonas fluorescens* 中的有利效应与指数分布无法区分 [62]，而在两种病毒中，指数尾分布被否定，右截断分布更受支持，其有利效应与均匀分布一致 [63]。在人类中，身高 GWAS 提示 12,111 个常见 SNPs 与之有关 [78]，而 UK Biobank 分析在 23 个性状中检测到与负选择一致的选择信号 [80]。在离最适点距离已知的群体之间，比较现有变异结构与被固定替换的效应，可能有助于解决适应性效应何时呈指数分布的问题。
+
+### 13.10.6 考虑多效性，表型有多少有效维度？
+
+在 Orr 的模型中，适应速率随独立性状数 n 增加而下降 [9]，一些作者曾提出多效性可能阻碍进化进程，即所谓的复杂性代价 [57]。对小鼠骨骼 QTL [57] 以及酵母、线虫和小鼠缺失突变体 [56] 的分析报道了受限的多效性，Wagner 和 Zhang 得出结论认为，定量估计更支持变异模块性而非普遍多效性 [58]。相比之下，Hill 和 Zhang 表明，对所有性状都具有可变多效性效应的模型可能模拟出表观模块性，这取决于显著性阈值 [59]；而 Paaby 和 Rockman 指出，多效性的不同定义妨碍了经验检验 [60]。在酵母中，Kinsler 等提出，适应性突变在其进化条件附近表现为局部模块化，而在较远环境中则表现为全局多效性 [75]。将多环境突变体测定与不依赖阈值的统计模型相结合，可能有助于解决有多少有效表型维度支配适应的问题。
+
+### 13.10.7 基本定理的“部分变化”解读能否有实证用途？
+
+作为选择所致的平均适合度部分变化来理解，Fisher 基本定理在数学上是精确的 [1, 2]，Grafen 认为它量化了孟德尔系统中的自然选择 [37]。野外研究报道了野生动物相对适合度中可观的加性遗传方差 [16]，方差成分数据表明，对于复杂性状，加性方差通常超过总遗传方差的一半 [46]。然而 Frank 指出，在 Price 方程应用中略去进化变化的第二个分量会在动态分析中招致批评 [36]；野外常常缺乏对选择的响应 [44]；而且广义线性模型往往比高斯假设更适合适合度数据 [43]。将非高斯 VA(W) 估计与跨世代的环境变化测量相结合，可能有助于阐明“部分变化”解读是否具有实际的预测用途。
 
 ## 图
 
@@ -117,3 +237,42 @@ R. A. Fisher 在《自然选择的遗传理论》（1930）中提出了两个影
 33. Myles S, Boyko AR, Owens CL, et al. (2011) Genetic structure and domestication history of the grape. *Proceedings of the National Academy of Sciences* 108:3530-3535. https://doi.org/10.1073/pnas.1009363108
 34. Zhou Y, Massonnet M, Sanjak JS, et al. (2017) Evolutionary genomics of grape ( Vitis vinifera ssp. vinifera ) domestication. *Proceedings of the National Academy of Sciences* 114:11715-11720. https://doi.org/10.1073/pnas.1709257114
 35. Bomblies K, Peichel CL (2022) Genetics of adaptation. *Proceedings of the National Academy of Sciences* 119:e2122152119. https://doi.org/10.1073/pnas.2122152119
+[36] Frank SA (2012) Natural selection. IV. The Price equation *. *Journal of Evolutionary Biology* 25:1002-1019. https://doi.org/10.1111/j.1420-9101.2012.02498.x
+[37] Grafen A (2015) Biological Fitness and the Fundamental Theorem of Natural Selection. *The American Naturalist* 186:1-14. https://doi.org/10.1086/681585
+[38] Queller DC (2017) Fundamental Theorems of Evolution. *The American Naturalist* 189:345-353. https://doi.org/10.1086/690937
+[39] Okasha S (2008) Fisher's Fundamental Theorem of Natural Selection—A Philosophical Analysis. *The British Journal for the Philosophy of Science* 59:319-351. https://doi.org/10.1093/bjps/axn010
+[41] Ewens WJ (1989) An interpretation and proof of the fundamental theorem of natural selection. *Theoretical Population Biology* 36:167-180. https://doi.org/10.1016/0040-5809(89)90028-2
+[43] Bonnet T, Morrissey MB, Kruuk LEB (2019) Estimation of Genetic Variance in Fitness, and Inference of Adaptation, When Fitness Follows a Log-Normal Distribution. *Journal of Heredity* 110:383-395. https://doi.org/10.1093/jhered/esz018
+[44] Pujol B, Blanchet S, Charmantier A, et al. (2018) The Missing Response to Selection in the Wild. *Trends in Ecology & Evolution* 33:337-346. https://doi.org/10.1016/j.tree.2018.02.007
+[46] Hill WG, Goddard ME, Visscher PM (2008) Data and Theory Point to Mainly Additive Genetic Variance for Complex Traits. *PLoS Genetics* 4:e1000008. https://doi.org/10.1371/journal.pgen.1000008
+[48] Orr HA (2006) The distribution of fitness effects among beneficial mutations in Fisher's geometric model of adaptation. *Journal of Theoretical Biology* 238:279-285. https://doi.org/10.1016/j.jtbi.2005.05.001
+[49] Martin G, Lenormand T (2008) The Distribution of Beneficial and Fixed Mutation Fitness Effects Close to an Optimum. *Genetics* 179:907-916. https://doi.org/10.1534/genetics.108.087122
+[50] Gros PA, Le Nagard H, Tenaillon O (2009) The Evolution of Epistasis and Its Links With Genetic Robustness, Complexity and Drift in a Phenotypic Model of Adaptation. *Genetics* 182:277-293. https://doi.org/10.1534/genetics.108.099127
+[52] Martin G, Lenormand T (2015) The fitness effect of mutations across environments: Fisher's geometrical model with multiple optima. *Evolution* 69:1433-1447. https://doi.org/10.1111/evo.12671
+[54] Lourenço J, Galtier N, Glémin S (2011) COMPLEXITY, PLEIOTROPY, AND THE FITNESS EFFECT OF MUTATIONS. *Evolution* 65:1559-1571. https://doi.org/10.1111/j.1558-5646.2011.01237.x
+[55] Tenaillon O, Silander OK, Uzan JP, et al. (2007) Quantifying Organismal Complexity using a Population Genetic Approach. *PLoS ONE* 2:e217. https://doi.org/10.1371/journal.pone.0000217
+[56] Wang Z, Liao BY, Zhang J (2010) Genomic patterns of pleiotropy and the evolution of complexity. *Proceedings of the National Academy of Sciences* 107:18034-18039. https://doi.org/10.1073/pnas.1004666107
+[57] Wagner GP, Kenney-Hunt JP, Pavlicev M, et al. (2008) Pleiotropic scaling of gene effects and the ‘cost of complexity’. *Nature* 452:470-472. https://doi.org/10.1038/nature06756
+[58] Wagner GP, Zhang J (2011) The pleiotropic structure of the genotype–phenotype map: the evolvability of complex organisms. *Nature Reviews Genetics* 12:204-213. https://doi.org/10.1038/nrg2949
+[59] Hill WG, Zhang XS (2012) On the Pleiotropic Structure of the Genotype–Phenotype Map and the Evolvability of Complex Organisms. *Genetics* 190:1131-1137. https://doi.org/10.1534/genetics.111.135681
+[60] Paaby AB, Rockman MV (2013) The many faces of pleiotropy. *Trends in Genetics* 29:66-73. https://doi.org/10.1016/j.tig.2012.10.010
+[62] Kassen R, Bataillon T (2006) Distribution of fitness effects among beneficial mutations before selection in experimental populations of bacteria. *Nature Genetics* 38:484-488. https://doi.org/10.1038/ng1751
+[63] Rokyta DR, Beisel CJ, Joyce P, et al. (2008) Beneficial Fitness Effects Are Not Exponential for Two Viruses. *Journal of Molecular Evolution* 67:368-376. https://doi.org/10.1007/s00239-008-9153-x
+[64] Perfeito L, Fernandes L, Mota C, et al. (2007) Adaptive Mutations in Bacteria: High Rate and Small Effects. *Science* 317:813-815. https://doi.org/10.1126/science.1142284
+[65] Bataillon T, Bailey SF (2014) Effects of new mutations on fitness: insights from models and data. *Annals of the New York Academy of Sciences* 1320:76-92. https://doi.org/10.1111/nyas.12460
+[68] Wiser MJ, Ribeck N, Lenski RE (2013) Long-Term Dynamics of Adaptation in Asexual Populations. *Science* 342:1364-1367. https://doi.org/10.1126/science.1243357
+[69] Good BH, McDonald MJ, Barrick JE, et al. (2017) The dynamics of molecular evolution over 60,000 generations. *Nature* 551:45-50. https://doi.org/10.1038/nature24287
+[71] Couce A, Tenaillon OA (2015) The rule of declining adaptability in microbial evolution experiments. *Frontiers in Genetics* 6. https://doi.org/10.3389/fgene.2015.00099
+[72] Wünsche A, Dinh DM, Satterwhite RS, et al. (2017) Diminishing-returns epistasis decreases adaptability along an evolutionary trajectory. *Nature Ecology & Evolution* 1. https://doi.org/10.1038/s41559-016-0061
+[73] Johnson MS, Gopalakrishnan S, Goyal J, et al. (2021) Phenotypic and molecular evolution across 10,000 generations in laboratory budding yeast populations. *eLife* 10. https://doi.org/10.7554/elife.63910
+[75] Kinsler G, Geiler-Samerotte K, Petrov DA (2020) Fitness variation across subtle environmental perturbations reveals local modularity and global pleiotropy of adaptation. *eLife* 9. https://doi.org/10.7554/elife.61271
+[76] Bakerlee CW, Nguyen Ba AN, Shulgina Y, et al. (2022) Idiosyncratic epistasis leads to global fitness–correlated trends. *Science* 376:630-635. https://doi.org/10.1126/science.abm4774
+[77] Tenaillon O, Barrick JE, Ribeck N, et al. (2016) Tempo and mode of genome evolution in a 50,000-generation experiment. *Nature* 536:165-170. https://doi.org/10.1038/nature18959
+[78] Yengo L, Vedantam S, Marouli E, et al. (2022) A saturated map of common genetic variants associated with human height. *Nature* 610:704-712. https://doi.org/10.1038/s41586-022-05275-y
+[79] Wainschtein P, Jain D, Zheng Z, et al. (2022) Assessing the contribution of rare variants to complex trait heritability from whole-genome sequence data. *Nature Genetics* 54:263-273. https://doi.org/10.1038/s41588-021-00997-7
+[80] Zeng J, de Vlaming R, Wu Y, et al. (2018) Signatures of negative selection in the genetic architecture of human complex traits. *Nature Genetics* 50:746-753. https://doi.org/10.1038/s41588-018-0101-4
+[81] O'Connor LJ, Schoech AP, Hormozdiari F, et al. (2019) Extreme Polygenicity of Complex Traits Is Explained by Negative Selection. *The American Journal of Human Genetics* 105:456-476. https://doi.org/10.1016/j.ajhg.2019.07.003
+[82] Simons YB, Bullaughey K, Hudson RR, et al. (2018) A population genetic interpretation of GWAS findings for human quantitative traits. *PLOS Biology* 16:e2002985. https://doi.org/10.1371/journal.pbio.2002985
+[84] Boyle EA, Li YI, Pritchard JK (2017) An Expanded View of Complex Traits: From Polygenic to Omnigenic. *Cell* 169:1177-1186. https://doi.org/10.1016/j.cell.2017.05.038
+[86] Hayward LK, Sella G (2022) Polygenic adaptation after a sudden change in environment. *eLife* 11. https://doi.org/10.7554/elife.66697
+[87] Barghi N, Hermisson J, Schlötterer C (2020) Polygenic adaptation: a unifying framework to understand positive selection. *Nature Reviews Genetics* 21:769-781. https://doi.org/10.1038/s41576-020-0250-z
