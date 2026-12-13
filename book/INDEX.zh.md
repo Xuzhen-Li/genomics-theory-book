@@ -72,6 +72,10 @@
 
 32. [定殖、范围扩张与集合种群](chapters/32-colonisation-range-expansion-metapopulations.zh.md) — 等位基因冲浪与范围扩张、集合种群理论、Baker 自交亲和定殖定律部分验证
 
+## 十三、调控、发育与形态
+
+50. [植物发育与植物特有的创新](chapters/50-plant-development-plant-specific-innovations.zh.md) — 生长素运输和力学产生叶序、C4 光合作用经重复的步骤进化部分验证；开花是综合决策、在 FLC 位点具有冬季的表观遗传记忆已验证（在 *Arabidopsis thaliana* 中）
+
 ## 十八、长读长与机器学习时代的基因组
 
 60. [完整基因组与结构变异](chapters/60-complete-genomes-structural-variation.zh.md) — 结构变异常见且往往很大、重复序列和着丝粒进化迅速已验证；图泛基因组消除参考偏倚部分验证
