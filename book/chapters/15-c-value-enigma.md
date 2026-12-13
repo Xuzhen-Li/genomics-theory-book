@@ -6,57 +6,135 @@ Related notes in this repository: [c-value-junk-dna](../../theories/c-value-junk
 
 ## 15.1 Statement and history
 
-Mirsky and Ris found that the amount of DNA per chromosome set is constant among the cells of an organism and between egg and sperm, but varies among species in a way that is not in proportion to the number of genes and is related to cell mass [1]. Because organisms with similar complexity, and even related species, can differ many-fold in DNA content, the observation became known as the C-value paradox [2, 3]. Gregory preferred the name C-value enigma: genome size varies more than 200,000-fold among eukaryotes and bears no relation to organismal complexity, but the origins of this variation and the reasons for its clearly non-random distribution remain unclear [2].
+### 15.1.1 Statement of the theory
 
-Two families of explanation were proposed [2]. Mutation-pressure theories see most extra DNA as junk or selfish DNA, spread by its own replication [4, 5], and genome size as the balance of gains and losses (Figure 15.2) [3]. Optimal-DNA theories emphasise the strong correlation of DNA content with cell and nuclear volume. Cavalier-Smith argued that DNA has functions unrelated to coding, setting cell volume through replication origins and nuclear volume through its bulk, so that DNA content is adjusted to cell size [6]. Bennett had already shown that cell cycle and meiosis durations rise with DNA content in plants, and that annual species have less DNA than perennials [7]. Gregory concluded that the evidence favours a nucleotypic view, in which bulk DNA has direct effects on cell size and division rate that selection can act on [2]. Lynch and Conery proposed a third, non-adaptive explanation: genome expansion in eukaryotes is a passive outcome of long-term reductions in effective population size, in which selection is less able to remove slightly harmful mutations that add DNA [8, 9].
+Organisms with similar complexity, and even related species, can differ many-fold in DNA content, an observation that became known as the C-value paradox [2, 3]. Gregory preferred the name C-value enigma: genome size varies more than 200,000-fold among eukaryotes and bears no relation to organismal complexity, but the origins of this variation and the reasons for its clearly non-random distribution remain unclear [2]. Two families of explanation were proposed [2]. Mutation-pressure theories see most extra DNA as junk or selfish DNA, spread by its own replication [4, 5], and genome size as the balance of gains and losses (Figure 15.2) [3]. Optimal-DNA theories emphasise the strong correlation of DNA content with cell and nuclear volume. A third, non-adaptive explanation links eukaryotic genome expansion to long-term reductions in effective population size, under which selection is less able to remove slightly harmful insertions [8]. Sequencing shows that extra DNA sits mainly in repeats rather than genes [10]. Whole-genome duplication adds further shifts in DNA content [27]. The enigma therefore separates where extra DNA resides from why lineages retain different amounts of it through gain-and-loss mechanisms, cellular selection, polyploidy and effective population size.
+
+### 15.1.2 History and key papers
+
+Mirsky and Ris found that the amount of DNA per chromosome set is constant among the cells of an organism and between egg and sperm, but varies among species in a way that is not in proportion to the number of genes and is related to cell mass [1]. Cavalier-Smith argued that DNA has functions unrelated to coding, setting cell volume through replication origins and nuclear volume through its bulk, so that DNA content is adjusted to cell size [6]. Bennett had already shown that cell cycle and meiosis durations rise with DNA content in plants, and that annual species have less DNA than perennials [7]. Gregory concluded that the evidence favours a nucleotypic view, in which bulk DNA has direct effects on cell size and division rate that selection can act on [2]. Lynch and Conery proposed a third, non-adaptive explanation: genome expansion in eukaryotes is a passive outcome of long-term reductions in effective population size, in which selection is less able to remove slightly harmful mutations that add DNA [8, 9]. Later comparative genomics allowed direct studies of long-term gain and loss. In 2017, Kapusta, Suh and Feschotte analysed birds and mammals over the past 100 million years, reporting evidence for an ‘accordion’ model in which transposable element gains were counteracted by large segmental deletions [31]. In 2020, Blommaert reviewed the debate, noting that whether genome size is neutral or selected may remain open and highlighting combining modern sequencing with experimental evolution [30].
 
 ## 15.2 What the theory predicts
 
-- **No relation with gene number.** Genome size should vary far more than gene number, and the difference should be repeat DNA [10].
-- **Repeat dynamics.** Large genomes should contain many high-copy transposon families and recent bursts, small ones few, and DNA removal by small deletions and recombination should vary among lineages [11, 12].
-- **Nucleotype.** Genome size should correlate with cell size, cell cycle duration and the traits that depend on them, such as stomatal size and density and minimum generation time [7, 13].
-- **Population size.** If drift drives expansion, genome size should be larger in lineages with smaller effective population size, after phylogenetic correction [8, 9].
+### 15.2.1 No relation with gene number
+
+Genome size should vary far more than gene number, and the difference should be repeat DNA [10].
+
+### 15.2.2 Repeat dynamics
+
+Large genomes should contain many high-copy transposon families and recent bursts, small ones few, and DNA removal by small deletions and recombination should vary among lineages [11, 12]. Under simple repeat accumulation, the largest seed-plant genomes might be expected to consist almost entirely of repetitive sequences [33]. In birds and mammals, an accordion model links transposable element gains to counteracting large segmental deletions [31].
+
+### 15.2.3 Nucleotype
+
+Genome size should correlate with cell size, cell cycle duration and the traits that depend on them, such as stomatal size and density and minimum generation time [7, 13]. In diploid herbaceous plants, geometrical scaling constraints predict an isometric genome size–cell volume relation, giving a 1/3 exponent for cell diameter and membrane-transport-limited division processes, and no relation for metabolism-limited processes [37].
+
+### 15.2.4 Population size
+
+If drift drives expansion, genome size should be larger in lineages with smaller effective population size, after phylogenetic correction [8, 9]. Where selection efficacy falls, repeat elements should be less efficiently purged by purifying selection, as tested in subterranean asellid isopods [34].
 
 ## 15.3 Evidence for
 
-- **The range.** Eukaryotic genomes vary more than 60,000-fold in size, not explained by gene number, in comparisons of more than 500 species [10]. In plants, the record is *Paris japonica* with 1C = 152.23 pg, extending the angiosperm range to about 2,400-fold [14, 15]. The Plant DNA C-values database and its animal and fungal counterparts hold values for more than 10,000 species [16, 17].
-- **Repeats make the difference.** In maize, nested retrotransposons account for more than 60% of the *Adh1* region and at least half of the nuclear DNA [18]. *Oryza australiensis* gained more than 90,000 retrotransposon copies in the last 3 million years and doubled its genome without polyploidy [19]. In cotton (*Gossypium*), genomes from 880 to 2,460 Mb are 40–65% transposable elements, one family of gypsy-like retrotransposons, Gorge3, accounts for a major fraction of the change, and LTR retrotransposons tripled genome size over the 5–10 million years since the genus arose [20].
-- **DNA loss balances gain.** Laupala crickets, with a genome 11 times larger than *Drosophila*, lose DNA more than 40 times more slowly [12]. In rice and *Arabidopsis*, unequal homologous and illegitimate recombination remove retrotransposons quickly; most intact elements in plants are less than 3 million years old [21]. Across five angiosperms, the same mechanisms act with different relative efficiencies, and larger genomes have many families with more than 10,000 copies [11].
-- **Small genomes have little intergenic DNA.** The bladderwort *Utricularia gibba* has an 82 Mb genome with a typical number of plant genes and almost no intergenic DNA, despite at least three whole-genome duplications [22].
-- **Nucleotype effects.** Across 101 angiosperms, genome size is positively related to guard cell length and epidermal cell area and negatively to stomatal density [13]. Flowering plants alone underwent rapid genome downsizing in the early Cretaceous, which allowed smaller cells and more veins and stomata per leaf area [23]. Large-genome plant genera are less species-rich, large-genome species are rarer in extreme environments and have lower maximum photosynthetic rates [24].
-- **Selection within a species.** In maize landraces and highland teosinte, genome size and repeat content fall with altitude in parallel in Mesoamerica and South America, population structure alone cannot explain the clines, and genome size is negatively related to the rate of cell production, which affects flowering time (Figure 15.1) [25, 26].
+### 15.3.1 The range
+
+Eukaryotic genomes vary more than 60,000-fold in size, not explained by gene number, in comparisons of more than 500 species [10]. In plants, the record is *Paris japonica* with 1C = 152.23 pg, extending the angiosperm range to about 2,400-fold [14, 15]. The Plant DNA C-values database and its animal and fungal counterparts hold values for more than 10,000 species [16, 17]. Among vertebrates, assemblies now include the 32-gigabase-pair Mexican axolotl (*Ambystoma mexicanum*) genome [39]. They also include the chromosome-quality genome of the Australian lungfish (*Neoceratodus forsteri*), the largest known animal genome at about 14× the human genome [40].
+
+### 15.3.2 Repeats make the difference
+
+In maize, nested retrotransposons account for more than 60% of the *Adh1* region and at least half of the nuclear DNA [18]. *Oryza australiensis* gained more than 90,000 retrotransposon copies in the last 3 million years and doubled its genome without polyploidy [19]. In cotton (*Gossypium*), genomes from 880 to 2,460 Mb are 40–65% transposable elements, one family of gypsy-like retrotransposons, Gorge3, accounts for a major fraction of the change, and LTR retrotransposons tripled genome size over the 5–10 million years since the genus arose [20]. However, a consistent bioinformatic comparison of 101 seed-plant species spanning 0.06–148.9 Gbp revealed a shift in repeat-sequence turnover above about 10 Gbp, leaving the largest genomes only about 55% repetitive [33].
+
+### 15.3.3 DNA loss balances gain
+
+Laupala crickets, with a genome 11 times larger than *Drosophila*, lose DNA more than 40 times more slowly [12]. In rice and *Arabidopsis*, unequal homologous and illegitimate recombination remove retrotransposons quickly; most intact elements in plants are less than 3 million years old [21]. Across five angiosperms, the same mechanisms act with different relative efficiencies, and larger genomes have many families with more than 10,000 copies [11]. Over the past 100 million years in birds and mammals, transposable element gains were counteracted by large segmental deletions, with birds and bats having more compact genomes than flightless relatives yet more dynamic DNA gain and loss [31].
+
+### 15.3.4 Small genomes have little intergenic DNA
+
+The bladderwort *Utricularia gibba* has an 82 Mb genome with a typical number of plant genes and almost no intergenic DNA, despite at least three whole-genome duplications [22].
+
+### 15.3.5 Nucleotype effects
+
+Across 101 angiosperms, genome size is positively related to guard cell length and epidermal cell area and negatively to stomatal density [13]. Flowering plants alone underwent rapid genome downsizing in the early Cretaceous, which allowed smaller cells and more veins and stomata per leaf area [23]. Large-genome plant genera are less species-rich, large-genome species are rarer in extreme environments and have lower maximum photosynthetic rates [24]. Across 11 published datasets on diploid herbaceous plants, genome size scaling with cell size and S-phase duration matched geometrical predictions [37]. Across vascular plants, angiosperm genome downsizing restructured leaf mesophyll cell packing, sustaining carbon dioxide (CO₂) diffusion [38].
+
+### 15.3.6 Selection within a species
+
+In maize landraces and highland teosinte, genome size and repeat content fall with altitude in parallel in Mesoamerica and South America, population structure alone cannot explain the clines, and genome size is negatively related to the rate of cell production, which affects flowering time (Figure 15.1) [25, 26].
 
 ## 15.4 Evidence against, and difficulties
 
-- **Correlation is not cause.** Most nucleotype evidence is comparative; the relation between genome size and cell size is weak within trees and shrubs [13] and weak in a teosinte experiment, where the effect on cell production was stronger [25].
-- **Population size.** After phylogenetic correction, Whitney and Garland found no significant association of Neu (effective population size times mutation rate) with genome size, transposon number or other genomic traits across the species that Lynch and Conery used [9].
-- **Selection may not be needed.** Differences in the activity of mechanisms of amplification and deletion could explain current variation in plant genome size without selection, though they do not exclude it [21].
-- **Polyploidy confounds.** Genome size changes by whole-genome duplication, and polyploid genomes are plastic in chromosome number, transposon activity and DNA loss, so C-value comparisons must separate ploidy from repeat content [27].
+### 15.4.1 Correlation is not cause
+
+Most nucleotype evidence is comparative; the relation between genome size and cell size is weak within trees and shrubs [13] and weak in a teosinte experiment, where the effect on cell production was stronger [25]. In diploid herbaceous plants, overall cell cycle duration did not match the 1/3 geometrical scaling prediction, and the relationship consists of S-phase duration, which has the predicted 1/3 exponent, and a genome-size-independent threshold reflecting G1 and G2 phase duration [37].
+
+### 15.4.2 Population size
+
+After phylogenetic correction, Whitney and Garland found no significant association of Neu (effective population size times mutation rate) with genome size, transposon number or other genomic traits across the species that Lynch and Conery used [9]. Conversely, 11 groundwater shifts in asellid isopods showed higher dN/dS (non-synonymous to synonymous substitution ratio) and a 25% average genome size increase without a polymorphism correlation [34]. In bacteria and eukaryotes, a gene’s energetic burden generally declines in larger cells [35].
+
+### 15.4.3 Selection may not be needed
+
+Differences in the activity of mechanisms of amplification and deletion could explain current variation in plant genome size without selection, though they do not exclude it [21].
+
+### 15.4.4 Polyploidy confounds
+
+Genome size changes by whole-genome duplication, and polyploid genomes are plastic in chromosome number, transposon activity and DNA loss, so C-value comparisons must separate ploidy from repeat content [27].
 
 ## 15.5 Status and reasoning
 
+### 15.5.1 Status label and its reasons
+
 **Decoupling from gene number: verified. Causes: partly verified.** The range of genome size, its independence of gene number and its basis in repeats and polyploidy are documented by sequencing and large databases [10, 17, 18, 20]. The balance of transposon gain and DNA loss is shown directly [11, 12, 19]. Nucleotype selection has broad correlational support and a few population-level cases [13, 23, 25], while the effective population size explanation is not supported once phylogeny is controlled [9].
+
+### 15.5.2 What would change the verdict
+
+The Verified grade would be broken by close relatives showing large genome-size differences not due to repeats or ploidy, or by a strong positive gene-number–genome-size relation across eukaryotes. Reconciling the conflicting evidence could help move the causes beyond Partly verified. Whitney and Garland found no phylogenetically corrected association of Neu with genome size across Lynch and Conery’s species [9]. Conversely, 11 asellid isopod groundwater shifts linked reduced selection efficacy to a 25% average genome-size increase [34]. Seed-plant repeat turnover shifts above about 10 Gbp [33]. A study across vascular plants links angiosperm genome downsizing to leaf CO₂ diffusion [38]. Reallocation of phosphorus (and eventually nitrogen) from DNA to RNA under sustained selection for rapid growth in nutritionally limited environments has been argued to lead to genome streamlining in eukaryotes [36]. Blommaert highlighted combining sequencing with experimental evolution [30]. Multi-clade tests could help clarify these mechanisms.
 
 ## 15.6 Plants, crops and grapevine
 
-- **Plants as the best test.** Land plants span about 2,400-fold in genome size, and plant data link genome size to stomata, cell size, generation time and ecology [7, 13, 15, 24].
-- **Maize.** Maize is a classic large, repeat-rich genome [18]. Genome size is smaller in landraces than in teosintes and, in maize, falls with altitude [26]; Bilinski and colleagues connect this to selection on flowering time through the rate of cell division (Figure 15.1) [25].
-- **Rice and cotton.** Retrotransposon bursts doubled the genome of *O. australiensis* [19] and tripled genome size in *Gossypium* lineages [20].
-- **Grapevine.** The grapevine reference, from the Pinot Noir-derived line PN40024, revealed an ancestral hexaploidization shared by major groups of flowering plants [28]. The gap-free assembly of PN40024 is 69 Mb longer than the first version and 67% of it is annotated as repeats [29]. In a clonally propagated crop, a new transposon insertion or deletion in one plant is copied to all of its cuttings, so somatic changes in repeats can separate clones of one cultivar; measuring them needs long-read assemblies of several clones.
+### 15.6.1 Plants as the best test
+
+Land plants span about 2,400-fold in genome size, and plant data link genome size to stomata, cell size, generation time and ecology [7, 13, 15, 24].
+
+### 15.6.2 Maize
+
+Maize is a classic large, repeat-rich genome [18]. Genome size is smaller in landraces than in teosintes and, in maize, falls with altitude [26]; Bilinski and colleagues connect this to selection on flowering time through the rate of cell division (Figure 15.1) [25]. Assemblies of 26 diverse maize lines revealed high variation in the total gene set [50]. A complete 2,178.6 Mb assembly of Mo17 resolved all ten centromeres and a 26.8 Mb nucleolar organiser region [45].
+
+### 15.6.3 Rice and cotton
+
+Retrotransposon bursts doubled the genome of *O. australiensis* [19] and tripled genome size in *Gossypium* lineages [20]. Within cultivated rice (*Oryza sativa*), a pan-genome of 33 diverse accessions uncovered 171,072 structural variations and 25,549 gene copy number variations [52].
+
+### 15.6.4 Grapevine
+
+The grapevine reference, from the Pinot Noir-derived line PN40024, revealed an ancestral hexaploidization shared by major groups of flowering plants [28]. The gap-free assembly of PN40024 is 69 Mb longer than the first version and 67% of it is annotated as repeats [29]. In Chardonnay, Cabernet Sauvignon and wild progenitors, structural variants experience strong purifying selection yet accrue as recessive heterozygotes in clonal cultivars [55]. A super-pangenome of nine wild North American grape genomes captured haplotype variation within and across species [56]. In a clonally propagated crop, a new transposon insertion or deletion in one plant is copied to all of its cuttings, so somatic changes in repeats can separate clones of one cultivar; measuring them needs long-read assemblies of several clones.
 
 ## 15.7 How to test it with public data
 
-- **Data.** The Plant DNA C-values database [17] and animal and fungal databases [16]; genome assemblies with repeat annotations; flow cytometry and low-coverage sequencing of populations [25].
-- **Tools.** RepeatMasker, EDTA or RepeatExplorer for repeat content; LTR insertion dating from the divergence of the two long terminal repeats [21]; phylogenetic comparative methods (phylogenetic generalised least squares) [9].
-- **Analysis.** (1) Partition genome size into genes, repeat families and other DNA in related species [20]. (2) Date LTR insertions and estimate deletion rates [11, 21]. (3) Test genome size against cell size or environment within a species while controlling for population structure [25]. The script [`scripts/ch15_c_value_figures.py`](../scripts/ch15_c_value_figures.py) simulates genome size under insertion and deletion (Figure 15.2).
-- **What would break the theory.** Large genome size differences between close relatives that are not due to repeats or ploidy; a strong positive relation between gene number and genome size across eukaryotes.
+### 15.7.1 Data
 
-## 15.8 Open questions
+Public data sources include the Plant DNA C-values database [17] and animal and fungal databases [16], genome assemblies with repeat annotations, and flow cytometry and low-coverage sequencing of populations [25].
 
-- How much of plant genome size variation is shaped by selection on cell size and development, and how much by mechanism alone [21, 25]?
-- Why do some lineages lose DNA quickly and others slowly [11, 12]?
-- Does effective population size matter once phylogeny and mechanism are controlled [8, 9]?
-- How much do repeats vary among clones of one grapevine cultivar [29]?
+### 15.7.2 Tools
+
+Analyses use RepeatMasker, EDTA or RepeatExplorer for repeat content, LTR insertion dating from the divergence of the two long terminal repeats [21], and phylogenetic comparative methods such as phylogenetic generalised least squares [9].
+
+### 15.7.3 Analysis
+
+(1) Partition genome size into genes, repeat families and other DNA in related species [20]. (2) Date LTR insertions and estimate deletion rates [11, 21]. (3) Test genome size against cell size or environment within a species while controlling for population structure [25]. The script [`scripts/ch15_c_value_figures.py`](../scripts/ch15_c_value_figures.py) simulates genome size under insertion and deletion (Figure 15.2).
+
+### 15.7.4 What would break the theory
+
+The descriptive part of the theory would be broken by large genome size differences between close relatives that are not due to repeats or ploidy, or by a strong positive relation between gene number and genome size across eukaryotes.
+
+## 15.8 Recent discoveries, 2015–2026
+
+### 15.8.1 Complete assemblies resolve previously missing repeats
+
+In humans, the Telomere-to-Telomere Consortium presented T2T-CHM13, a complete 3.055 billion–base pair sequence addressing the remaining 8% left unfinished since 2000, with gapless assemblies for all chromosomes except Y; it added nearly 200 million base pairs (1956 gene predictions, 99 predicted to be protein coding) and completed centromeric satellites, recent segmental duplications and five acrocentric short arms [41]. T2T-CHM13 maps showed pericentromeric and centromeric repeats form 6.2% of the human genome (189.9 megabases), revealing multimegabase rearrangements, layered repeat expansions linked to centromere position and high chromosome X centromere variation [42]. Segmental duplications formed nearly one-third of the added sequence, raising the human estimate from 5.4% to 7.0% (218 million base pairs), while 91% of the newly resolved 68.3 Mbp better represented copy number variation across 268 human genomes [43]. Ultra-long reads resolved all five *Arabidopsis* centromeres, showing sequence homogenisation, retrotransposon disruption and repressive DNA methylation [44]. In maize line Mo17, a 2,178.6 Mb single-contig-per-chromosome assembly resolved TAG repeat arrays up to 235 kb, a 26.8 Mb nucleolar organiser region with 2,974 45S rDNA copies and transposon insertions, and all ten centromeres [45].
+
+Long reads and optical mapping assembled the 32-gigabase-pair Mexican axolotl (*Ambystoma mexicanum*) genome, with an expansion of introns and intergenic regions largely attributable to multiplication of long terminal repeat retroelements, and with evidence that intron size in developmental genes is under constraint [39]. A chromosome-quality Australian lungfish (*Neoceratodus forsteri*) assembly, about 14× the human genome, attributed its size mostly to huge intergenic regions and introns that are about 90% repetitive (mainly long interspersed nuclear elements) with active transposable elements expanding differently from salamanders [40]. Across 101 seed-plant species spanning 0.06–148.9 Gbp analysed consistently, repeat turnover shifted fundamentally above about 10 Gbp, leaving the largest genomes only about 55% repetitive [33]. Extending complete assemblies across more taxa could help clarify how repeat architecture scales with genome size.
+
+### 15.8.2 Pangenomes reveal structural variation within species
+
+A review from bacteria to humans noted that a single reference genome is inadequate for many purposes, motivating pan-genomes [48]. A plant review observed that single references omit within-species diversity and that variable gene groups are commonly enriched for biotic and abiotic stress annotations [49]. Long-read sequencing of 15 human genomes resolved 99,604 insertions, deletions and inversions [47]. The Human Pangenome Reference Consortium built a human pangenome reference from 47 phased, diploid assemblies, adding 119 million base pairs of euchromatic polymorphic sequences and 1,115 gene duplications over GRCh38, cutting short-read small-variant errors by 34% and raising structural variants per haplotype by 104% [46].
+
+Pan-genome studies in crops include the following. Twenty-six maize lines showed high gene-set variation beyond a core set and aided trait mapping [50]. A soybean pan-genome from 26 assemblies plus three earlier genomes enabled genotyping across 2,898 accessions [51]. A 33-accession rice pan-genome found 171,072 structural variations and 25,549 gene copy number variations, detecting trait-associated variants missed by single-reference SNP workflows [52]. Nanopore sequencing of 100 diverse tomato lines captured 238,490 structural variants, and combining quantitative genetics with genome editing showed how multiple structural variants that changed gene dosage and expression levels modified fruit flavour, size and production, and how epistasis among four structural variants allowed introduction of a harvesting trait [53]. Twenty barley assemblies catalogued presence/absence variants and revealed abundant large inversion polymorphisms, and whole-genome shotgun sequencing of 300 gene bank accessions was used to explore structural variants for quantitative genetic analysis [54]. In grapevine, one in seven Chardonnay genes is hemizygous based on structural variants, which accrued as recessive heterozygotes in clonal lineages despite purifying selection [55]. Nine wild North American grape genomes formed a super-pangenome capturing haplotype variation within and across species, and pangenome-wide association with it identified loci associated with salt tolerance [56]. Comparing haplotype-resolved pangenomes across populations could help clarify how structural variants contribute to within-species genome-size variation.
 
 ## 15.9 Common mistakes
 
@@ -64,6 +142,36 @@ Two families of explanation were proposed [2]. Mutation-pressure theories see mo
 - Comparing C-values across species without separating polyploidy from repeat content [27].
 - Running comparative analyses of genome size without phylogenetic correction [9].
 - Assuming that a large genome is all junk, or all functional; the C-value enigma is about the causes and effects of non-coding DNA, not a claim about its function [2].
+
+## 15.10 Open questions
+
+### 15.10.1 How much of plant genome size variation is shaped by selection on cell size and development, and how much by mechanism alone?
+
+Differences in amplification and deletion mechanisms could explain current plant genome-size variation without selection, though without excluding it [21]. Conversely, parallel altitudinal clines in maize and highland teosinte link smaller genomes to faster cell production and flowering time [25]. In diploid herbaceous plants, genome size matches geometrical scaling for cell size and S-phase duration but not total cell-cycle duration [37]. In a study across vascular plants, angiosperm genome downsizing restructured leaf mesophyll packing for CO₂ diffusion [38]. Separating neutral turnover from selection across clades could help clarify their relative contributions.
+
+### 15.10.2 Why do some lineages lose DNA quickly and others slowly?
+
+DNA loss is more than 40 times slower in Laupala crickets than in *Drosophila* [12]. Across five angiosperms, recombination and deletion mechanisms act with different relative efficiencies [11]. In birds and mammals over 100 million years, transposable element gains balanced large segmental deletions, with more dynamic turnover in compact bird and bat genomes [31]. Repeat turnover shifts above about 10 Gbp in seed plants [33]. In animals, methylation and small RNAs likely restrain transposon activity [32]. Comparing deletion pathways across lineages could help clarify these rate differences.
+
+### 15.10.3 Does effective population size matter once phylogeny and mechanism are controlled?
+
+Lynch and Conery proposed that reduced effective population size lets slightly harmful DNA insertions accumulate [8]. Yet Whitney and Garland found no significant association between Neu and genome size across that dataset after phylogenetic correction [9]. Conversely, 11 groundwater shifts in asellid isopods showed higher transcriptome-wide dN/dS and an average 25% genome size increase, without a polymorphism correlation [34]. Separately, energetic calculations found that a gene’s cost generally declines in larger cells [35]. Testing independent demographic shifts alongside repeat turnover could help settle this disagreement.
+
+### 15.10.4 How much do repeats vary among clones of one grapevine cultivar?
+
+The gap-free PN40024 assembly added 69 Mb over the first version and annotated 67% of the genome as repeats [29]. Comparisons of Chardonnay, Cabernet Sauvignon and wild progenitors showed that structural variants face strong purifying selection yet accrue as recessive heterozygotes in clonally propagated lineages [55]. A super-pangenome of nine wild North American grape genomes further captured haplotype variation within and across species [56]. Comparing long-read assemblies across somatic clones of individual cultivars could help clarify how rapidly repeats diverge during clonal propagation.
+
+### 15.10.5 Is there one causal model for why some genomes are big and others small?
+
+Gregory noted that the origins of eukaryotic genome size variation and its non-random distribution remain unclear [2]. Amplification and deletion differences could explain plant genome size variation without selection [21]. Birds and mammals fit an accordion balance between transposable element gains and large segmental deletions [31]. Seed plants above about 10 Gbp show shifting repeat turnover [33]. Across 161 animal species, genome size links to transposon dynamics balanced by deletion, methylation and small RNAs [32]. Lynch and Conery invoked effective population size [8]. Phylogenetically corrected reanalysis found no Neu link [9]. Conversely, subterranean isopods linked lower selection efficacy to repeat-driven expansion [34]. Phosphorus and nitrogen reallocation has been argued as a streamlining route in eukaryotes [36]. Blommaert noted neutrality versus selection may remain open [30]. Joint multi-clade tests could help clarify whether clade-specific models are needed.
+
+### 15.10.6 Do transposable elements or polyploidy dominate genome-size change, by clade?
+
+Both transposable element dynamics and whole-genome duplication alter genome size, yet their relative weights across clades remain unresolved. Without polyploidy, retrotransposon bursts doubled the genome of *Oryza australiensis* [19]. Retrotransposons likewise tripled genome size in *Gossypium* lineages [20]. Across five angiosperms, large genomes carry many retrotransposon families exceeding 10,000 copies [11]. In rice and *Arabidopsis*, unequal homologous and illegitimate recombination remove intact elements rapidly [21]. Conversely, whole-genome duplication changes genome size and makes polyploid genomes plastic in chromosome number, transposon activity and DNA loss [27]. Repeat turnover shifts above about 10 Gbp in seed plants [33]. Across 161 animal species, genome size links to transposon amplification or contraction [32]. In birds and mammals, transposable element gains balance large segmental deletions [31]. Partitioning polyploidy and repeat turnover across dated phylogenies could help clarify which force dominates in each clade.
+
+### 15.10.7 Is genome size an adaptation through cell size and cell-cycle duration?
+
+Plant cell-cycle and meiosis durations rise with DNA content; annuals carry less DNA than perennials [7]. Across 101 angiosperms, genome size tracks cell size positively and stomatal density negatively, weakly in trees and shrubs [13]. Large-genome species are rarer in extreme environments and have lower maximum photosynthetic rates [24]. Early Cretaceous downsizing enabled smaller cells, denser veins and stomata [23]. In a study across vascular plants, angiosperm genome downsizing restructured leaf mesophyll packing for CO₂ diffusion [38]. Maize and teosinte clines link smaller genomes to faster cell production [25]. In diploid herbaceous plants, cell-cycle duration departs from 1/3 scaling, and the relationship includes a genome-size-independent threshold reflecting G1/G2 phase duration [37]. Reallocation of phosphorus and nitrogen from DNA to RNA has been argued to lead to genome streamlining under sustained selection for rapid growth in nutritionally limited environments [36]. Experiments could help clarify adaptive causes.
 
 ## Figures
 
@@ -106,3 +214,30 @@ Two families of explanation were proposed [2]. Mutation-pressure theories see mo
 27. Leitch AR, Leitch IJ (2008) Genomic Plasticity and the Diversity of Polyploid Plants. *Science* 320:481-483. https://doi.org/10.1126/science.1153585
 28. The French–Italian Public Consortium for Grapevine Genome Characterization (2007) The grapevine genome sequence suggests ancestral hexaploidization in major angiosperm phyla. *Nature* 449:463-467. https://doi.org/10.1038/nature06148
 29. Shi X, Cao S, Wang X, et al. (2023) The complete reference genome for grapevine (Vitis vinifera L.) genetics and breeding. *Horticulture Research* 10:uhad061. https://doi.org/10.1093/hr/uhad061
+[30] Blommaert J (2020) Genome size evolution: towards new model systems for old questions. *Proceedings of the Royal Society B: Biological Sciences* 287. https://doi.org/10.1098/rspb.2020.1441
+[31] Kapusta A, Suh A, Feschotte C (2017) Dynamics of genome size evolution in birds and mammals. *Proceedings of the National Academy of Sciences* 114. https://doi.org/10.1073/pnas.1616702114
+[32] Canapa A, Barucca M, Biscotti MA, et al. (2016) Transposons, Genome Size, and Evolutionary Insights in Animals. *Cytogenetic and Genome Research* 147:217-239. https://doi.org/10.1159/000444429
+[33] Novák P, Guignard MS, Neumann P, et al. (2020) Repeat-sequence turnover shifts fundamentally in species with large genomes. *Nature Plants* 6:1325-1329. https://doi.org/10.1038/s41477-020-00785-x
+[34] Lefébure T, Morvan C, Malard F, et al. (2017) Less effective selection leads to larger genomes. *Genome Research* 27:1016-1028. https://doi.org/10.1101/gr.212589.116
+[35] Lynch M, Marinov GK (2015) The bioenergetic costs of a gene. *Proceedings of the National Academy of Sciences* 112:15690-15695. https://doi.org/10.1073/pnas.1514974112
+[36] Hessen DO, Jeyasingh PD, Neiman M, et al. (2010) Genome streamlining and the elemental costs of growth. *Trends in Ecology & Evolution* 25:75-80. https://doi.org/10.1016/j.tree.2009.08.004
+[37] Šímová I, Herben T (2012) Geometrical constraints in the scaling relationships between genome size, cell size and cell cycle length in herbaceous plants. *Proceedings of the Royal Society B: Biological Sciences* 279:867-875. https://doi.org/10.1098/rspb.2011.1284
+[38] Théroux-Rancourt G, Roddy AB, Earles JM, et al. (2021) Maximum CO 2 diffusion inside leaves is limited by the scaling of cell size and genome size. *Proceedings of the Royal Society B: Biological Sciences* 288:20203145. https://doi.org/10.1098/rspb.2020.3145
+[39] Nowoshilow S, Schloissnig S, Fei JF, et al. (2018) The axolotl genome and the evolution of key tissue formation regulators. *Nature* 554:50-55. https://doi.org/10.1038/nature25458
+[40] Meyer A, Schloissnig S, Franchini P, et al. (2021) Giant lungfish genome elucidates the conquest of land by vertebrates. *Nature* 590:284-289. https://doi.org/10.1038/s41586-021-03198-8
+[41] Nurk S, Koren S, Rhie A, et al. (2022) The complete sequence of a human genome. *Science* 376:44-53. https://doi.org/10.1126/science.abj6987
+[42] Altemose N, Logsdon GA, Bzikadze AV, et al. (2022) Complete genomic and epigenetic maps of human centromeres. *Science* 376. https://doi.org/10.1126/science.abl4178
+[43] Vollger MR, Guitart X, Dishuck PC, et al. (2022) Segmental duplications and their variation in a complete human genome. *Science* 376:eabj6965. https://doi.org/10.1126/science.abj6965
+[44] Naish M, Alonge M, Wlodzimierz P, et al. (2021) The genetic and epigenetic landscape of the Arabidopsis centromeres. *Science* 374. https://doi.org/10.1126/science.abi7489
+[45] Chen J, Wang Z, Tan K, et al. (2023) A complete telomere-to-telomere assembly of the maize genome. *Nature Genetics* 55:1221-1231. https://doi.org/10.1038/s41588-023-01419-6
+[46] Liao WW, Asri M, Ebler J, et al. (2023) A draft human pangenome reference. *Nature* 617:312-324. https://doi.org/10.1038/s41586-023-05896-x
+[47] Audano PA, Sulovari A, Graves-Lindsay TA, et al. (2019) Characterizing the Major Structural Variant Alleles of the Human Genome. *Cell* 176:663-675.e19. https://doi.org/10.1016/j.cell.2018.12.019
+[48] Sherman RM, Salzberg SL (2020) Pan-genomics in the human genome era. *Nature Reviews Genetics* 21:243-254. https://doi.org/10.1038/s41576-020-0210-7
+[49] Bayer PE, Golicz AA, Scheben A, et al. (2020) Plant pan-genomes are the new reference. *Nature Plants* 6:914-920. https://doi.org/10.1038/s41477-020-0733-0
+[50] Hufford MB, Seetharam AS, Woodhouse MR, et al. (2021) De novo assembly, annotation, and comparative analysis of 26 diverse maize genomes. *Science* 373:655-662. https://doi.org/10.1126/science.abg5289
+[51] Liu Y, Du H, Li P, et al. (2020) Pan-Genome of Wild and Cultivated Soybeans. *Cell* 182:162-176.e13. https://doi.org/10.1016/j.cell.2020.05.023
+[52] Qin P, Lu H, Du H, et al. (2021) Pan-genome analysis of 33 genetically diverse rice accessions reveals hidden genomic variations. *Cell* 184:3542-3558.e16. https://doi.org/10.1016/j.cell.2021.04.046
+[53] Alonge M, Wang X, Benoit M, et al. (2020) Major Impacts of Widespread Structural Variation on Gene Expression and Crop Improvement in Tomato. *Cell* 182:145-161.e23. https://doi.org/10.1016/j.cell.2020.05.021
+[54] Jayakodi M, Padmarasu S, Haberer G, et al. (2020) The barley pan-genome reveals the hidden legacy of mutation breeding. *Nature* 588:284-289. https://doi.org/10.1038/s41586-020-2947-8
+[55] Zhou Y, Minio A, Massonnet M, et al. (2019) The population genetics of structural variants in grapevine domestication. *Nature Plants* 5:965-979. https://doi.org/10.1038/s41477-019-0507-8
+[56] Cochetel N, Minio A, Guarracino A, et al. (2023) A super-pangenome of the North American wild grape species. *Genome Biology* 24:290. https://doi.org/10.1186/s13059-023-03133-2
