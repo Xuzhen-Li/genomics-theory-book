@@ -6,62 +6,151 @@ Related notes in this repository: [selfish-dna](../../theories/selfish-dna/THEOR
 
 ## 25.1 Statement and history
 
-Henikoff, Ahmad and Malik described the centromere paradox: chromosome segregation machinery is highly conserved, but the DNA and the proteins specific to centromeric chromatin evolve rapidly, and centromeres are thought to be specified by chromatin rather than by DNA sequence [1]. They proposed that incompatibilities between rapidly evolving centromeric components could shape centromeric regions and the reproductive isolation of new species [1]. The evidence came from adaptive evolution of the centromeric histone. Cid, the centromeric H3 of *Drosophila*, shows an excess of fixed replacement changes between *D. melanogaster* and *D. simulans*, which Malik and Henikoff explained as a response to changing satellite repeats [2]. The Arabidopsis centromeric H3 variant HTR12 shows the same pattern of adaptive evolution in its N-terminal tail [3], and CENP-C proteins evolve adaptively in plants and mammals, though not in yeast [4].
+### 25.1.1 Statement of the theory
 
-Talbert, Bryson and Henikoff proposed that CENP-C and some CenH3s suppress meiotic drive of centromeres in female meiosis, which would account for the rapid evolution and complexity of centromeric DNA in plants and animals compared with fungi [4]. Centromeric DNA repeats can thus be thought of as selfish elements competing to reach the egg [5]. Malik summarized the model: centromeres are locked in a conflict over transmission in asymmetric meiosis, cheating centromeres can cause skewed sex ratios or male sterility, and centromeric proteins evolve to suppress these costs [6].
+Henikoff, Ahmad and Malik described the centromere paradox: chromosome segregation machinery is highly conserved, but the DNA and the proteins specific to centromeric chromatin evolve rapidly, and centromeres are thought to be specified by chromatin rather than by DNA sequence [1]. They proposed that incompatibilities between rapidly evolving centromeric components could shape centromeric regions and the reproductive isolation of new species [1]. Building on this paradox, Talbert, Bryson and Henikoff proposed that CENP-C and some CenH3s suppress meiotic drive of centromeres in female meiosis, which would account for the rapid evolution and complexity of centromeric DNA in plants and animals compared with fungi [4]. Centromeric DNA repeats can thus be thought of as selfish elements competing to reach the egg [5]. Malik summarized the model: centromeres are locked in a conflict over transmission in asymmetric meiosis, cheating centromeres can cause skewed sex ratios or male sterility, and centromeric proteins evolve to suppress these costs [6]. In most organisms, centromeres are epigenetically specified by nucleosomes containing the centromere-specific histone H3 variant CENP-A, which the hypothesis places in an evolutionary tug-of-war with selfish centromeric DNA, with recent evidence also implicating CENP-A chaperones [46]. Under this framework, fitness costs from non-Mendelian segregation during asymmetric female meiosis generate genomic conflict and impose selective pressure on centromeric proteins to adapt by suppressing those costs [47].
 
-The idea joined an older literature on meiotic drive. Pardo-Manuel de Villena and Sapienza reviewed nonrandom segregation and set out three requirements: an asymmetric meiotic division, functional asymmetry of the spindle poles, and functional heterozygosity at a locus that mediates attachment to the spindle [7]. In maize, the abnormal chromosome 10 drive system was proposed to have spread heterochromatic knobs through the genome [8].
+### 25.1.2 History and key papers
+
+Early evidence for the hypothesis came from adaptive evolution of the centromeric histone. Cid, the centromeric H3 of *Drosophila*, shows an excess of fixed replacement changes between *D. melanogaster* and *D. simulans*, which Malik and Henikoff explained as a response to changing satellite repeats [2]. The Arabidopsis centromeric H3 variant HTR12 shows the same pattern of adaptive evolution in its N-terminal tail [3], and CENP-C proteins evolve adaptively in plants and mammals, though not in yeast [4]. The idea joined an older literature on meiotic drive. Pardo-Manuel de Villena and Sapienza reviewed nonrandom segregation and set out three requirements: an asymmetric meiotic division, functional asymmetry of the spindle poles, and functional heterozygosity at a locus that mediates attachment to the spindle [7]. In maize, the abnormal chromosome 10 drive system was proposed to have spread heterochromatic knobs through the genome [8]. In 2009, Malik and Henikoff posited that ancestral centromeres were epigenetically defined, that point centromeres such as those of budding yeast derived from selfish plasmid partitioning elements, and that larger plant and animal centromeres and rapidly evolving centromeric proteins reflect competition in asymmetric female meiosis [60]. Later phylogenomic work showed centromeric histone loss in multiple insect lineages, duplication in multiple plant lineages, and at least four independent *Cid* duplications in *Drosophila* [51].
 
 ## 25.2 What the theory predicts
 
-- **Biased transmission.** In female meiosis, a centromere with more satellite repeats or more kinetochore protein should go to the egg more often than its weaker homologue [9, 10].
-- **A spindle asymmetry.** The two poles of the female meiotic spindle should differ, so that one side retains chromosomes in the egg [7, 11].
-- **Costs and balance.** Driving centromeres should carry fitness costs that limit their spread (Figure 25.2) [12, 13].
-- **Adaptive evolution of centromeric proteins.** CenH3 and CENP-C should show recurrent positive selection in lineages with asymmetric female meiosis [2, 4].
-- **Karyotype change.** Drive should bias which chromosomal rearrangements are fixed and shape karyotype evolution [14, 15].
-- **Hybrid problems.** Divergent centromere components should cause segregation errors in hybrids [1, 16].
+### 25.2.1 Biased transmission
+
+In female meiosis, a centromere with more satellite repeats or more kinetochore protein should go to the egg more often than its weaker homologue [9, 10]. More generally, female meiotic drive occurs when a selfish element biases chromosome segregation into the egg beyond Mendelian expectation [42], and the hypothesis treats centromeric DNA as such a driver [47].
+
+### 25.2.2 A spindle asymmetry
+
+The two poles of the female meiotic spindle should differ, so that one side retains chromosomes in the egg [7, 11]. In F1 hybrid mouse oocytes, greater tubulin and microtubule organising centre density in the cortex-facing spindle-half may explain how asymmetric microtubule forces act on differently sized centromeres and kinetochores [48].
+
+### 25.2.3 Costs and balance
+
+Driving centromeres should carry fitness costs that limit their spread (Figure 25.2) [12, 13]. Across eukaryotes from plants to mammals, meiotic drivers often incur high fertility costs [39], which under the selfish centromere model select on interacting kinetochore proteins to restore Mendelian inheritance [53].
+
+### 25.2.4 Adaptive evolution of centromeric proteins
+
+CenH3 and CENP-C should show recurrent positive selection in lineages with asymmetric female meiosis [2, 4]. In *Mimulus guttatus*, a recent CenH3A sweep implicates a driving centromere [53], while in *Drosophila* co-evolution of CENP-A loop 1 with CAL1 suggests an alternative suppression route [52].
+
+### 25.2.5 Karyotype change
+
+Drive should bias which chromosomal rearrangements are fixed and shape karyotype evolution [14, 15]. Karyotype shifts can also occur via centromere repositioning: in the *Drosophila obscura* group, metacentrics arose by de novo centromere seeding in gene-rich regions independently of rearrangements and later reverted to telocentrics via repositioning and pericentric inversion [59].
+
+### 25.2.6 Hybrid problems
+
+Divergent centromere components should cause segregation errors in hybrids [1, 16]. In 2009, a *Drosophila melanogaster*-specific 359-bp X-chromosomal satellite block was shown to cause mitotic lagging and hybrid lethality with *D. simulans* [61]; in *Drosophila* cells, heterospecific CENP-A fails to localise without its matching CAL1 chaperone [52].
 
 ## 25.3 Evidence for
 
-- **Mice: centromere strength decides the direction of drive.** Stronger centromeres, with more kinetochore protein and altered interactions with spindle microtubules, are preferentially kept in the egg. In laboratory mice, Robertsonian fusions with weaker centromeres go to the polar body, whereas in wild house mouse populations that have accumulated fusions the fusion centromeres are stronger [10].
-- **More repeats, more CENP-A.** Centromeres with more satellite repeats house more CENP-A nucleosomes and bias their segregation to the egg [9].
-- **The spindle is asymmetric.** CDC42 signalling from the oocyte cortex changes microtubule tyrosination on one side of the spindle, and non-Mendelian segregation depends on this asymmetry [11]. Expanded centromeres recruit microtubule-destabilizing factors that detach them from microtubules that would direct them to the polar body, and drive depends on slow meiotic progression [17, 18].
-- **A driving centromere in a wild plant.** In monkeyflower hybrids, a *Mimulus guttatus* allele, D, is transmitted through female meiosis at 98:2, most likely because of divergence in centromere-associated repeats. Within *M. guttatus*, D has a 58:42 advantage, and homozygotes have reduced pollen viability, suggesting balancing selection [12]. In the Iron Mountain population, D is at 32–40%; recessive seed-set costs measured in the wild, together with male costs, predict an equilibrium of 38%, close to the observed value [13].
-- **Maize knobs.** Ab10 converts heterochromatic knobs into neocentromeres that are preferentially transmitted to the egg; a cluster of kinesin genes, Kindr, is required for this, and Ab10 drive has been linked to more than 500 Mb of knob repeats [19]. Knob size, frequency and position in wild *Zea* fit the meiotic drive model [8].
-- **Karyotypes.** Analysis of 1170 mammalian karyotypes suggests that karyotype evolution is driven by nonrandom segregation in female meiosis [14]. In over 1000 mammals, chromosome number evolves more slowly in species with all-bibrachial or all-monobrachial karyotypes, consistent with drive that switches polarity [15].
+### 25.3.1 Mice: centromere strength decides the direction of drive
+
+Stronger centromeres, with more kinetochore protein and altered interactions with spindle microtubules, are preferentially kept in the egg. In laboratory mice, Robertsonian fusions with weaker centromeres go to the polar body, whereas in wild house mouse populations that have accumulated fusions the fusion centromeres are stronger [10]. In hybrid mouse models, selfish centromere DNA exploits a kinetochore pathway to recruit microtubule-destabilising effectors, whereas a parallel heterochromatin pathway equalises centromeres; disrupting CENP-C reduces functional differences, while deleting CENP-B amplifies them [49].
+
+### 25.3.2 More repeats, more CENP-A
+
+Centromeres with more satellite repeats house more CENP-A nucleosomes and bias their segregation to the egg [9].
+
+### 25.3.3 The spindle is asymmetric
+
+CDC42 signalling from the oocyte cortex changes microtubule tyrosination on one side of the spindle, and non-Mendelian segregation depends on this asymmetry [11]. Expanded centromeres recruit microtubule-destabilizing factors that detach them from microtubules that would direct them to the polar body, and drive depends on slow meiotic progression [17, 18]. In F1 hybrid mouse oocytes, asymmetric bivalents rotate during prometaphase in an aurora-kinase-dependent process, with denser tubulin and microtubule organising centres in the cortex-facing spindle-half [48].
+
+### 25.3.4 A driving centromere in a wild plant
+
+In monkeyflower hybrids, a *Mimulus guttatus* allele, D, is transmitted through female meiosis at 98:2, most likely because of divergence in centromere-associated repeats. Within *M. guttatus*, D has a 58:42 advantage, and homozygotes have reduced pollen viability, suggesting balancing selection [12]. In the Iron Mountain population, D is at 32–40%; recessive seed-set costs measured in the wild, together with male costs, predict an equilibrium of 38%, close to the observed value [13]. The distinct *D* haplotype swept to high stable frequency within the past 1,500 years, and an unlinked drive modifier maps to CenH3A, which shows a sweep younger than 1,000 years [53].
+
+### 25.3.5 Maize knobs
+
+Ab10 converts heterochromatic knobs into neocentromeres that are preferentially transmitted to the egg; a cluster of kinesin genes, Kindr, is required for this, and Ab10 drive has been linked to more than 500 Mb of knob repeats [19]. Knob size, frequency and position in wild *Zea* fit the meiotic drive model [8]. A second Ab10 kinesin-14 gene, *Trkin*, mobilises *TR-1* neocentromeres, localises earlier in prophase than KINDR and is suggested to facilitate drive of the KINDR/*knob180* system [50].
+
+### 25.3.6 Karyotypes
+
+Analysis of 1170 mammalian karyotypes suggests that karyotype evolution is driven by nonrandom segregation in female meiosis [14]. In over 1000 mammals, chromosome number evolves more slowly in species with all-bibrachial or all-monobrachial karyotypes, consistent with drive that switches polarity [15].
 
 ## 25.4 Evidence against, and difficulties
 
-- **Adaptive evolution without asymmetric centromeres.** Holocentric chromosomes were expected to prevent centromere drive, but CenH3 in 35 species of holocentric Cyperaceae shows positive selection at a frequency comparable to monocentric clades [20]. Either drive also acts on holocentric chromosomes or CenH3 evolves for other reasons.
-- **Other causes of satellite turnover.** In Arabidopsis, centromeres evolve through cycles of satellite homogenization and invasion by ATHILA retrotransposons [21, 22]. Turnover by gene conversion, unequal exchange and transposon invasion does not require drive.
-- **Drive is shown for few cases.** Direct measurements of centromere drive come from mouse models and from *Mimulus*; for most species the inference rests on molecular evolution [6, 13].
-- **The hybrid link is indirect.** Divergent CENH3 causes segregation errors and genome elimination in Arabidopsis crosses [16, 23], but this shows that centromere divergence can cause hybrid problems, not that drive caused the divergence.
+### 25.4.1 Adaptive evolution without asymmetric centromeres
+
+Holocentric chromosomes were expected to prevent centromere drive, but CenH3 in 35 species of holocentric Cyperaceae shows positive selection at a frequency comparable to monocentric clades [20]. In *Rhynchospora pubera*, centromere-specific repeats intersperse euchromatin [58], and three *Rhynchospora* genomes distribute centromere function across thousands of repeat-based units [55]. Either drive also acts on holocentric chromosomes or CenH3 evolves for other reasons.
+
+### 25.4.2 Other causes of satellite turnover
+
+In Arabidopsis, centromeres evolve through cycles of satellite homogenization and invasion by ATHILA retrotransposons [21, 22]. In maize, inbreeding is identified as a major driver of centromeric repeat replacement [37]; in the *Drosophila obscura* group, centromere movements accompany rapid satellite turnover [59], and human centromere-associated DNA evolves via layered repeat expansions [30]. Turnover by gene conversion, unequal exchange and transposon invasion does not require drive.
+
+### 25.4.3 Drive is shown for few cases
+
+Direct measurements of centromere drive come from mouse models and from *Mimulus*; for most species the inference rests on molecular evolution [6, 13]. Meiotic drive can potentially occur whenever a diploid produces a haploid stage [38], yet well-studied cases include killer drivers across eukaryotes [40] and *Drosophila* sperm killers [41], rather than measured centromere drive.
+
+### 25.4.4 The hybrid link is indirect
+
+Divergent CENH3 causes segregation errors and genome elimination in Arabidopsis crosses [16, 23], but this shows that centromere divergence can cause hybrid problems, not that drive caused the divergence.
 
 ## 25.5 Status and reasoning
 
+### 25.5.1 Status label and its reasons
+
 **Centromere drive in female meiosis: partly verified. As the general explanation of rapid centromere evolution: contested.** The parts of the mechanism have been demonstrated: satellite expansion raises CENP-A and biases segregation [9], the spindle is asymmetric [11], and a centromere-associated driver is held at equilibrium by measured costs in a wild plant [13]. The claim that drive and its suppression explain the adaptive evolution of CenH3 and CENP-C across eukaryotes remains an inference [4, 6], and positive selection on CenH3 in holocentric plants [20] and transposon-driven centromere cycles [22] show that other forces also act.
+
+### 25.5.2 What would change the verdict
+
+Direct measurements of centromere drive come from mouse models and *Mimulus* [6, 13]. Upgrading the general explanation from contested would depend on direct measurements of biased female transmission beyond these systems, paired with direct links between driving centromeres and adaptive evolution of centromeric proteins. Such links are illustrated by the CenH3A selective sweep tied to the *D* driver in *Mimulus guttatus* [53] and adaptive evolution in Murinae kinetochore and heterochromatin effector pathways [49]. Conversely, the general claim would weaken if crosses across many lineages with size-divergent centromeres gave Mendelian ratios, while non-drive processes—such as ATHILA retrotransposon cycles in Arabidopsis [21, 22], inbreeding-driven repeat replacement in maize [37] and CenH3 positive selection in holocentric Cyperaceae [20]—explained rapid centromere turnover.
 
 ## 25.6 Plants, crops and grapevine
 
-- **Monkeyflower and maize.** The two best plant cases of drive are a centromere-associated driver in *Mimulus* [12, 13] and the Ab10 knob system in maize [8, 19].
-- **CENH3 and haploid induction.** Altered CENH3 in Arabidopsis produces haploids when crossed to wild type, because the mutant’s chromosomes are eliminated; this can speed up plant breeding [23]. CENH3 from a species as distant as maize can replace the Arabidopsis protein, but variants cause segregation errors and genome elimination in crosses, driven by the fast-evolving N-terminal tail (Figure 25.1) [16].
-- **Centromere landscapes.** Long-read assemblies resolve plant centromeres as megabase-scale satellite arrays that are densely methylated and invaded by retrotransposons [21, 22]. Tandem repeats from 282 species show that high-copy centromere repeats occur in almost all animal and plant genomes, with little sequence conservation beyond about 50 million years [24].
-- **Grapevine.** Telomere-to-telomere assemblies of the grapevine reference PN40024 annotate 19 centromeres [25], and the gap-free Thompson Seedless assembly predicts all telomeres and centromeres [26]. Among 23 Pinot noir clones, structural variation is largely associated with repetitive DNA, including centromeric repeats [27].
-- **Clonal propagation.** Drive acts only in female meiosis. A grapevine cultivar kept by cuttings goes through no meiosis, so centromeres cannot drive in the clone; they can drive only in the seedling generations of breeding, and centromeric differences among clones, such as those found among Pinot noir clones, must arise in mitosis [27].
+### 25.6.1 Monkeyflower and maize
+
+The two best plant cases of drive are a centromere-associated driver in *Mimulus* [12, 13] and the Ab10 knob system in maize [8, 19]. In *Mimulus guttatus*, the *D* haplotype swept within 1,500 years alongside a <1,000-year sweep at CenH3A [53], while maize Ab10 also encodes *Trkin*, mobilising *TR-1* neocentromeres [50].
+
+### 25.6.2 CENH3 and haploid induction
+
+Altered CENH3 in Arabidopsis produces haploids when crossed to wild type, because the mutant’s chromosomes are eliminated; this can speed up plant breeding [23]. CENH3 from a species as distant as maize can replace the Arabidopsis protein, but variants cause segregation errors and genome elimination in crosses, driven by the fast-evolving N-terminal tail (Figure 25.1) [16].
+
+### 25.6.3 Centromere landscapes
+
+Long-read assemblies resolve plant centromeres as megabase-scale satellite arrays that are densely methylated and invaded by retrotransposons [21, 22]. Tandem repeats from 282 species show that high-copy centromere repeats occur in almost all animal and plant genomes, with little sequence conservation beyond about 50 million years [24]. In maize and wild relatives (*Z. mays parviglumis*, *Z. mays mexicana*, *Z. mays huehuetenangensis*), many ~2 Mb centromeres are complex and stably positioned [36], whereas inbreeding is identified as a major driver of maize centromeric repeat replacement [37].
+
+### 25.6.4 Grapevine
+
+Telomere-to-telomere assemblies of the grapevine reference PN40024 annotate 19 centromeres [25], and the gap-free Thompson Seedless assembly predicts all telomeres and centromeres [26]. Among 23 Pinot noir clones, structural variation is largely associated with repetitive DNA, including centromeric repeats [27].
+
+### 25.6.5 Clonal propagation
+
+Drive acts only in female meiosis. A grapevine cultivar kept by cuttings goes through no meiosis, so centromeres cannot drive in the clone; they can drive only in the seedling generations of breeding, and centromeric differences among clones, such as those found among Pinot noir clones, must arise in mitosis [27].
 
 ## 25.7 How to test it with public data
 
-- **Data.** Telomere-to-telomere and long-read genome assemblies with resolved centromeres [21, 22, 25]; tandem repeat catalogues [24]; CenH3 and CENP-C sequences across species [4, 20]; published segregation data from crosses [12].
-- **Tools.** Centromere and telomere identification in assemblies, for example quarTeT’s CentroMiner [28]; codon substitution models for positive selection [20]; phylogenetic models of chromosome number [15].
-- **Analysis.** (1) Compare satellite array sizes between homologous centromeres and test whether the larger array is overtransmitted in crosses [9, 12]. (2) Test CenH3 for positive selection in clades with and without asymmetric female meiosis [4, 20]. (3) Relate karyotype change to centromere type across a phylogeny [15]. The script [`scripts/ch25_centromere_drive_figures.py`](../scripts/ch25_centromere_drive_figures.py) computes the frequency at which a driver settles when homozygotes pay a fitness cost (Figure 25.2).
-- **What would refute it.** Mendelian segregation of homologous centromeres that differ greatly in size in many species, and adaptive evolution of CenH3 that is as common in lineages without asymmetric meiosis.
+### 25.7.1 Data
 
-## 25.8 Open questions
+Public data for testing centromere drive include telomere-to-telomere and long-read genome assemblies with resolved centromeres [21, 22, 25], tandem repeat catalogues [24], CenH3 and CENP-C sequences across species [4, 20], and published segregation data from crosses [12].
 
-- How common is centromere drive outside mice, *Mimulus* and maize [6]?
-- Do holocentric plants experience drive, and if not, why does their CenH3 evolve adaptively [20]?
-- How do drive and transposon invasion interact in centromere turnover [22]?
-- Do divergent centromeres contribute to reproductive isolation between species [1, 16]?
+### 25.7.2 Tools
+
+Relevant tools include centromere and telomere identification software for genome assemblies, for example quarTeT’s CentroMiner [28], codon substitution models for positive selection [20], and phylogenetic models of chromosome number [15].
+
+### 25.7.3 Analysis
+
+(1) Compare satellite array sizes between homologous centromeres and test whether the larger array is overtransmitted in crosses [9, 12]. (2) Test CenH3 for positive selection in clades with and without asymmetric female meiosis [4, 20]. (3) Relate karyotype change to centromere type across a phylogeny [15]. The script [`scripts/ch25_centromere_drive_figures.py`](../scripts/ch25_centromere_drive_figures.py) computes the frequency at which a driver settles when homozygotes pay a fitness cost (Figure 25.2).
+
+### 25.7.4 What would refute it
+
+The hypothesis would be refuted by Mendelian segregation of homologous centromeres that differ greatly in size in many species, and adaptive evolution of CenH3 that is as common in lineages without asymmetric meiosis.
+
+## 25.8 Recent discoveries, 2015–2026
+
+### 25.8.1 Complete centromere sequences
+
+Long-read sequencing has resolved complete centromeric satellite arrays that earlier references left unfinished. In humans, ultra-long-read nanopore sequencing of the complete hydatidiform mole CHM13 produced a gapless telomere-to-telomere X chromosome, closing 29 gaps in GRCh38, reconstructing an approximately 3.1 Mb centromeric satellite array and enabling methylation mapping across tandem repeats [32]. A complete human chromosome 8 resolved five gaps, including a 2.08-Mb α-satellite array that is generally methylated except for a 73-kb hypomethylated region enriched with CENP-A nucleosomes, consistent with the kinetochore location [31]. Comparing this locus with orthologous chromosome 8 centromere assemblies from chimpanzee, orangutan and macaque showed that higher-order α-satellite structure evolved in the great ape ancestor with a layered symmetry, and estimated a more than 2.2-fold acceleration in centromeric satellite mutation rate over unique sequence [31].
+
+The Telomere-to-Telomere Consortium then completed the 3.055 billion–base pair human genome T2T-CHM13, addressing the remaining 8% of the genome with gapless assemblies for all chromosomes except Y and completing all centromeric satellite arrays [29]. Maps of T2T-CHM13 showed that pericentromeric and centromeric repeats comprise 6.2% of the human genome (189.9 megabases), revealed multimegabase structural rearrangements including in active arrays, linked centromere position to layered repeat expansions in adjacent DNA, and documented high structural, epigenetic and sequence variation across human X centromeres in a diverse individual panel [30].
+
+Gapless assemblies now also cover non-human apes. Complete X and Y assemblies for bonobo, chimpanzee, western lowland gorilla, Bornean orangutan, Sumatran orangutan and siamang gibbon showed size-variable, highly rearranged Y chromosomes enriched in satellites, palindromes, transposable elements and amplicons alongside more stable X chromosomes [34]. Haplotype-resolved genomes of those six ape species completed 215 gapless chromosomes (<1 error in 2.7 megabases), enabling reference-unbiased comparisons of centromeric DNA [33]. Outside primates, long-read assemblies resolve Arabidopsis [21, 22] and grapevine centromeres [25, 26]. Although these human and ape assemblies do not measure centromere drive, complete sequences establish baselines that could help test how centromere variation affects transmission.
+
+### 25.8.2 Prevalence of meiotic drive
+
+A central question is how common meiotic drive is across sexual eukaryotes. Lindholm and colleagues note that genomic conflict from meiotic drivers can potentially occur whenever a diploid organism produces a haploid stage, with possible evolutionary impacts on gametogenesis, fertility, individual behaviour, mating systems, population survival and reproductive isolation [38]. Across eukaryotes from plants to mammals, meiotic drivers force transmission into more than half—sometimes all—of functional gametes, often incurring high fertility costs [39].
+
+Recent reviews highlight that documented meiotic drivers span diverse mechanisms rather than centromere competition alone. Killer meiotic drivers, classified across a wide spectrum of eukaryotes, gain transmission advantage in heterozygotes by destroying otherwise viable meiotic products lacking the driver [40]. In *Drosophila*, where meiotic drive is particularly prominent, male sperm killers often evolve from gene duplications, target heterochromatin-linked loci, and converge on heterochromatin regulation, small RNA pathways and nuclear transport pathways [41]. By contrast, female meiotic drive alters chromosome segregation towards the egg during female meiosis; while examples have been known for decades, molecular mechanisms in animal and plant models have only recently begun to emerge [42].
+
+House mouse studies now demonstrate that a female meiotic driver can sweep rapidly despite fitness costs [44]. On mouse Chromosome 2 (76.9–86.2 Mb), maternal transmission ratio distortion in females heterozygous for the WSB/EiJ allele is caused by copy-number gain of a 127 kb segment at *R2d2*, varying from zero copies in classical strains to more than 30 in wild-derived strains; deleting most *R2d2* copies restores Mendelian segregation, while distortion depends on genetic background and unlinked distorter loci and correlates inversely with litter size [43]. High-copy *R2d2* alleles show signatures consistent with a selfish sweep in natural house mouse populations and fix in most closed outbred breeding populations faster than genetic drift can explain, despite reducing maternal litter size [44]. Alongside centromere-associated drive in *Mimulus* [13] and knob drive in maize [19], these results show that diverse drivers can reshape populations, while leaving open what share of natural drive involves centromeres.
 
 ## 25.9 Common mistakes
 
@@ -69,6 +158,36 @@ The idea joined an older literature on meiotic drive. Pardo-Manuel de Villena an
 - Forgetting that drive needs an asymmetric meiosis and a spindle asymmetry [7, 11].
 - Ignoring fitness costs, which can keep a driver at an intermediate frequency [13].
 - Treating haploid induction by CENH3 as drive; it is genome elimination after fertilization [23].
+
+## 25.10 Open questions
+
+### 25.10.1 How common is centromere drive outside mice, *Mimulus* and maize?
+
+Direct measurements of centromere drive remain scarce, leaving broader claims dependent on molecular evolution [6]. Although meiotic drive can potentially occur whenever a diploid produces a haploid stage [38], much of the documented diversity consists of killer drivers destroying non-inheriting gametes [40] and *Drosophila* sperm killers [41]. Measuring transmission ratios across crosses in additional animal and plant clades with asymmetric female meiosis could help clarify how common centromere drive is.
+
+### 25.10.2 Do holocentric plants experience drive, and if not, why does their CenH3 evolve adaptively?
+
+CenH3 shows positive selection in 35 holocentric Cyperaceae species at a frequency comparable to monocentric clades, leaving open whether holocentric chromosomes experience drive or whether CenH3 evolves for other reasons [20]. In *Rhynchospora pubera*, repeat-based centromeric units intersperse euchromatin [58]; three *Rhynchospora* genomes distribute centromere function across thousands of repeat-based units [55], and holocentric chromosomes can undergo inverted meiosis [56]. Direct transmission measurements in holocentric plant crosses could help clarify whether drive operates in these lineages.
+
+### 25.10.3 How do drive and transposon invasion interact in centromere turnover?
+
+In Arabidopsis, centromeres cycle through satellite homogenisation and ATHILA retrotransposon invasion [22]. Complete human assemblies such as T2T-CHM13 resolve all centromeric satellite arrays [29] and reveal multimegabase rearrangements and layered repeat expansions [30], while *Drosophila obscura* group centromere movements accompany rapid satellite turnover [59]. Comparing complete centromere assemblies across related lineages with and without measured female meiotic drive could help clarify how transposon invasion, repeat homogenisation and drive interact.
+
+### 25.10.4 Do divergent centromeres contribute to reproductive isolation between species?
+
+Henikoff, Ahmad and Malik proposed that incompatibilities between rapidly evolving centromeric components could contribute to reproductive isolation [1], and natural CENH3 differences cause segregation errors and genome elimination in Arabidopsis hybrids [16]. In 2009, a *Drosophila melanogaster*-specific 359-bp X-chromosomal satellite block was shown to cause mitotic defects and hybrid lethality with *D. simulans* [61], while co-evolving CENP-A and CAL1 domains mediate lineage-specific deposition across *Drosophila* [52]. Determining whether such incompatibilities arose via drive or independent divergence would clarify their role in speciation.
+
+### 25.10.5 Is centromere drive the general cause of fast centromere evolution?
+
+Yellow monkeyflower and mouse models demonstrate female centromere drive [47], and mechanistic studies identify cortical CDC42 signalling, preferential detachment of stronger centromeres near the cortex, and enhanced protein recruitment by expanded satellites [45]. Yet it remains unclear whether centromere drive elicits rapid evolution of centromeric proteins [45], and the general hypothesis across eukaryotes remains an inference [4, 6]. Other forces also act: repair of frequent centromere-proximal breaks probably contributes to rapid sequence evolution across diverse centromere architectures [54], holocentric Cyperaceae show CenH3 positive selection [20], and Arabidopsis centromeres cycle through satellite homogenisation and ATHILA invasion [22]. Comparative studies contrasting centromere turnover and protein divergence in symmetric versus asymmetric meiosis could help settle how broadly drive explains fast centromere evolution.
+
+### 25.10.6 How do holocentric species avoid centromere drive?
+
+Holocentric chromosomes carry multiple kinetochores along the chromosomal axis, evolved several times across plants, insects, arachnids and nematodes (about 800 species currently reported), and may restrict chiasma number and cause inverted meiosis [56]. Phylogenetic analyses of over 50,000 eukaryotic species infer holocentric-to-monocentric transitions at two orders of magnitude higher rates than the reverse, with an ambiguous ancestral state [57]. In *Rhynchospora*, repeat-based centromeric units intersperse euchromatin [58], span thousands of units genome-wide and facilitate chromosome fusions [55]. However, these architectural studies do not test whether holocentric species avoid drive, and CenH3 shows positive selection in 35 holocentric Cyperaceae species [20]. Measuring female meiotic transmission in holocentric hybrids differing in repeat-unit abundance could help resolve whether holocentric organisation prevents centromere drive.
+
+### 25.10.7 How does CENH3 evolve under drive?
+
+Adaptive evolution of *Drosophila* Cid [2], the Arabidopsis HTR12 N-terminal tail [3] and plant and mammalian CENP-C [4], alongside hybrid segregation errors from divergent CENH3 N-terminal tails in Arabidopsis [16], demonstrates rapid change at centromeric histones. Recent findings reveal distinct routes. In *Mimulus guttatus*, a drive modifier maps to CenH3A, whose <1,000-year selective sweep implicates co-evolution with the *D* driver [53]. In *Drosophila*, co-evolution of CENP-A loop 1 with its chaperone CAL1 mediates lineage-specific deposition, suggesting an alternative suppression route [52], while at least four independent *Cid* duplications generated retained paralogues with distinct N-terminal tails, only some under positive selection [51]. Low-level transcription and non-B DNA formation are also proposed to promote centromeric nucleosome loading [54]. Functional assays paired with population genomics across taxa could help clarify which paths predominate under drive.
 
 ## Figures
 
@@ -110,3 +229,35 @@ The idea joined an older literature on meiotic drive. Pardo-Manuel de Villena an
 26. Wang X, Tu M, Wang Y, et al. (2024) Telomere-to-telomere and gap-free genome assembly of a susceptible grapevine species (Thompson Seedless) to facilitate grape functional genomics. *Horticulture Research* 11:uhad260. https://doi.org/10.1093/hr/uhad260
 27. Callipo P, Robinson H, Schmidt M, et al. (2026) A dual genome-methylome map of clonal evolution in grapevine. *Genome Biology* 27:221. https://doi.org/10.1186/s13059-026-04184-x
 28. Lin Y, Ye C, Li X, et al. (2023) quarTeT: a telomere-to-telomere toolkit for gap-free genome assembly and centromeric repeat identification. *Horticulture Research* 10:uhad127. https://doi.org/10.1093/hr/uhad127
+[29] Nurk S, Koren S, Rhie A, et al. (2022) The complete sequence of a human genome. *Science* 376:44-53. https://doi.org/10.1126/science.abj6987
+[30] Altemose N, Logsdon GA, Bzikadze AV, et al. (2022) Complete genomic and epigenetic maps of human centromeres. *Science* 376:eabl4178. https://doi.org/10.1126/science.abl4178
+[31] Logsdon GA, Vollger MR, Hsieh P, et al. (2021) The structure, function and evolution of a complete human chromosome 8. *Nature* 593:101-107. https://doi.org/10.1038/s41586-021-03420-7
+[32] Miga KH, Koren S, Rhie A, et al. (2020) Telomere-to-telomere assembly of a complete human X chromosome. *Nature* 585:79-84. https://doi.org/10.1038/s41586-020-2547-7
+[33] Yoo D, Rhie A, Hebbar P, et al. (2025) Complete sequencing of ape genomes. *Nature* 641:401-418. https://doi.org/10.1038/s41586-025-08816-3
+[34] Makova KD, Pickett BD, Harris RS, et al. (2024) The complete sequence and comparative analysis of ape sex chromosomes. *Nature* 630:401-411. https://doi.org/10.1038/s41586-024-07473-2
+[36] Gent JI, Wang N, Dawe RK (2017) Stable centromere positioning in diverse sequence contexts of complex and satellite centromeres of maize and wild relatives. *Genome Biology* 18:121. https://doi.org/10.1186/s13059-017-1249-4
+[37] Schneider KL, Xie Z, Wolfgruber TK, et al. (2016) Inbreeding drives maize centromere evolution. *Proceedings of the National Academy of Sciences* 113:E987-E996. https://doi.org/10.1073/pnas.1522008113
+[38] Lindholm AK, Dyer KA, Firman RC, et al. (2016) The Ecology and Evolutionary Dynamics of Meiotic Drive. *Trends in Ecology & Evolution* 31:315-326. https://doi.org/10.1016/j.tree.2016.02.001
+[39] Zanders SE, Unckless RL (2019) Fertility Costs of Meiotic Drivers. *Current Biology* 29:R512-R520. https://doi.org/10.1016/j.cub.2019.03.046
+[40] Bravo Núñez MA, Nuckolls NL, Zanders SE (2018) Genetic Villains: Killer Meiotic Drivers. *Trends in Genetics* 34:424-433. https://doi.org/10.1016/j.tig.2018.02.003
+[41] Courret C, Chang CH, Wei KHC, et al. (2019) Meiotic drive mechanisms: lessons from Drosophila. *Proceedings of the Royal Society B: Biological Sciences* 286:20191430. https://doi.org/10.1098/rspb.2019.1430
+[42] Clark FE, Akera T (2021) Unravelling the mystery of female meiotic drive: where we are. *Open Biology* 11:210074. https://doi.org/10.1098/rsob.210074
+[43] Didion JP, Morgan AP, Clayshulte AMF, et al. (2015) A Multi-Megabase Copy Number Gain Causes Maternal Transmission Ratio Distortion on Mouse Chromosome 2. *PLOS Genetics* 11:e1004850. https://doi.org/10.1371/journal.pgen.1004850
+[44] Didion JP, Morgan AP, Yadgary L, et al. (2016) R2d2 Drives Selfish Sweeps in the House Mouse. *Molecular Biology and Evolution* 33:1381-1395. https://doi.org/10.1093/molbev/msw036
+[45] Kursel LE, Malik HS (2018) The cellular mechanisms and consequences of centromere drive. *Current Opinion in Cell Biology* 52:58-65. https://doi.org/10.1016/j.ceb.2018.01.011
+[46] Rosin LF, Mellone BG (2017) Centromeres Drive a Hard Bargain. *Trends in Genetics* 33:101-117. https://doi.org/10.1016/j.tig.2016.12.001
+[47] Dudka D, Lampson MA (2022) Centromere drive: model systems and experimental progress. *Chromosome Research* 30:187-203. https://doi.org/10.1007/s10577-022-09696-3
+[48] Wu T, Lane SIR, Morgan SL, et al. (2018) Spindle tubulin and MTOC asymmetries may explain meiotic drive in oocytes. *Nature Communications* 9:2952. https://doi.org/10.1038/s41467-018-05338-7
+[49] Kumon T, Ma J, Akins RB, et al. (2021) Parallel pathways for recruiting effector proteins determine centromere drive and suppression. *Cell* 184:4904-4918.e11. https://doi.org/10.1016/j.cell.2021.07.037
+[50] Swentowsky KW, Gent JI, Lowry EG, et al. (2020) Distinct kinesin motors drive two types of maize neocentromeres. *Genes & Development* 34:1239-1251. https://doi.org/10.1101/gad.340679.120
+[51] Kursel LE, Malik HS (2017) Recurrent Gene Duplication Leads to Diverse Repertoires of Centromeric Histones in Drosophila Species. *Molecular Biology and Evolution* 34:1445-1462. https://doi.org/10.1093/molbev/msx091
+[52] Rosin L, Mellone BG (2016) Co-evolving CENP-A and CAL1 Domains Mediate Centromeric CENP-A Deposition across Drosophila Species. *Developmental Cell* 37:136-147. https://doi.org/10.1016/j.devcel.2016.03.021
+[53] Finseth FR, Nelson TC, Fishman L (2021) Selfish chromosomal drive shapes recent centromeric histone evolution in monkeyflowers. *PLOS Genetics* 17:e1009418. https://doi.org/10.1371/journal.pgen.1009418
+[54] Talbert PB, Henikoff S (2020) What makes a centromere? *Experimental Cell Research* 389:111895. https://doi.org/10.1016/j.yexcr.2020.111895
+[55] Hofstatter PG, Thangavel G, Lux T, et al. (2022) Repeat-based holocentromeres influence genome architecture and karyotype evolution. *Cell* 185:3153-3168.e18. https://doi.org/10.1016/j.cell.2022.06.045
+[56] Mandrioli M, Manicardi GC (2020) Holocentric chromosomes. *PLOS Genetics* 16:e1008918. https://doi.org/10.1371/journal.pgen.1008918
+[57] Escudero M, Márquez-Corro JI, Hipp AL (2016) The Phylogenetic Origins and Evolutionary History of Holocentric Chromosomes. *Systematic Botany* 41:580-585. https://doi.org/10.1600/036364416x692442
+[58] Marques A, Ribeiro T, Neumann P, et al. (2015) Holocentromeres in Rhynchospora are associated with genome-wide centromere-specific repeat arrays interspersed among euchromatin. *Proceedings of the National Academy of Sciences* 112:13633-13638. https://doi.org/10.1073/pnas.1512255112
+[59] Bracewell R, Chatla K, Nalley MJ, et al. (2019) Dynamic turnover of centromeres drives karyotype evolution in Drosophila. *eLife* 8:e49002. https://doi.org/10.7554/elife.49002
+[60] Malik HS, Henikoff S (2009) Major Evolutionary Transitions in Centromere Complexity. *Cell* 138:1067-1082. https://doi.org/10.1016/j.cell.2009.08.036
+[61] Ferree PM, Barbash DA (2009) Species-Specific Heterochromatin Prevents Mitotic Chromosome Segregation to Cause Hybrid Lethality in Drosophila. *PLoS Biology* 7:e1000234. https://doi.org/10.1371/journal.pbio.1000234
