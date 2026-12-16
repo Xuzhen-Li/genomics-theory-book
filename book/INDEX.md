@@ -71,6 +71,7 @@ Each chapter gives a status label (Verified / Partly verified / Contested / Reje
 ## XI. Populations in space, ecology and eco-evolutionary dynamics
 
 32. [Colonisation, range expansion and metapopulations](chapters/32-colonisation-range-expansion-metapopulations.md) — Partly verified (allele surfing and range expansion; metapopulation theory; Baker’s law of self-compatible colonisation)
+43. [Local adaptation, climate and evolutionary rescue](chapters/43-local-adaptation-climate-evolutionary-rescue.md) — Verified (local adaptation shown by reciprocal transplants and common gardens); Partly verified (evolutionary rescue; genomic offset predicting maladaptation to new climates)
 
 ## XIII. Regulation, development and form
 
