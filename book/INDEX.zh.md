@@ -73,6 +73,11 @@
 32. [定殖、范围扩张与集合种群](chapters/32-colonisation-range-expansion-metapopulations.zh.md) — 等位基因冲浪与范围扩张、集合种群理论、Baker 自交亲和定殖定律部分验证
 43. [局部适应、气候与进化拯救](chapters/43-local-adaptation-climate-evolutionary-rescue.zh.md) — 互惠移植和同质园显示的局部适应已验证；进化拯救、基因组偏移预测对新气候的失适应部分验证
 
+
+## 十二、社会进化、协同进化与免疫
+
+33. [协同进化、红皇后与植物—病原体军备竞赛](chapters/33-coevolution-red-queen-plant-pathogen-arms-races.zh.md) — 快速的宿主—寄生虫相互适应的直接检验已验证；病原体维持植物抗性基因多样性部分验证；与寄生虫的协同进化维持有性生殖有争议
+
 ## 十三、调控、发育与形态
 
 50. [植物发育与植物特有的创新](chapters/50-plant-development-plant-specific-innovations.zh.md) — 生长素运输和力学产生叶序、C4 光合作用经重复的步骤进化部分验证；开花是综合决策、在 FLC 位点具有冬季的表观遗传记忆已验证（在 *Arabidopsis thaliana* 中）
