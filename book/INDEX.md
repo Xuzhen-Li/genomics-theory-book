@@ -79,6 +79,7 @@ Each chapter gives a status label (Verified / Partly verified / Contested / Reje
 ## XVIII. Genomes in the long-read and machine-learning era
 
 60. [Complete genomes and structural variation](chapters/60-complete-genomes-structural-variation.md) — Verified (structural variants common and often large; repeats and centromeres evolving fast); Partly verified (graph pangenomes removing reference bias)
+61. [Genealogies at scale, machine learning and protein evolution](chapters/61-genealogies-at-scale-machine-learning-protein-evolution.md) — Partly verified (whole-genome genealogies for thousands of genomes; supervised learning compared with summary statistics); Contested (deep models capturing causal regulatory logic)
 
 ## Appendix
 

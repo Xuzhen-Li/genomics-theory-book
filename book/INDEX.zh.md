@@ -79,6 +79,7 @@
 ## 十八、长读长与机器学习时代的基因组
 
 60. [完整基因组与结构变异](chapters/60-complete-genomes-structural-variation.zh.md) — 结构变异常见且往往很大、重复序列和着丝粒进化迅速已验证；图泛基因组消除参考偏倚部分验证
+61. [大规模谱系、机器学习与蛋白进化](chapters/61-genealogies-at-scale-machine-learning-protein-evolution.zh.md) — 数千个基因组的全基因组谱系、与基于汇总统计量的方法相比的监督学习部分验证；深度模型捕捉因果调控逻辑有争议
 
 ## 附录
 
