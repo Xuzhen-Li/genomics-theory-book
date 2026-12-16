@@ -77,6 +77,7 @@ Each chapter gives a status label (Verified / Partly verified / Contested / Reje
 ## XII. Social evolution, coevolution and immunity
 
 33. [Coevolution, the Red Queen and plant–pathogen arms races](chapters/33-coevolution-red-queen-plant-pathogen-arms-races.md) — Verified (direct tests of rapid reciprocal host–parasite adaptation); Partly verified (pathogens maintaining diversity at plant resistance genes); Contested (coevolution with parasites maintaining sex)
+34. [Clonal selection and innate recognition: somatic evolution of immune receptors](chapters/34-clonal-selection-innate-recognition-immune-receptors.md) — Verified (somatic diversification and clonal selection of lymphocyte receptors; transposon origin of jawed-vertebrate RAG recombinase; germline-encoded pattern recognition of conserved microbial features)
 
 ## XIII. Regulation, development and form
 
