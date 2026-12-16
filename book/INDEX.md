@@ -73,6 +73,11 @@ Each chapter gives a status label (Verified / Partly verified / Contested / Reje
 32. [Colonisation, range expansion and metapopulations](chapters/32-colonisation-range-expansion-metapopulations.md) — Partly verified (allele surfing and range expansion; metapopulation theory; Baker’s law of self-compatible colonisation)
 43. [Local adaptation, climate and evolutionary rescue](chapters/43-local-adaptation-climate-evolutionary-rescue.md) — Verified (local adaptation shown by reciprocal transplants and common gardens); Partly verified (evolutionary rescue; genomic offset predicting maladaptation to new climates)
 
+
+## XII. Social evolution, coevolution and immunity
+
+33. [Coevolution, the Red Queen and plant–pathogen arms races](chapters/33-coevolution-red-queen-plant-pathogen-arms-races.md) — Verified (direct tests of rapid reciprocal host–parasite adaptation); Partly verified (pathogens maintaining diversity at plant resistance genes); Contested (coevolution with parasites maintaining sex)
+
 ## XIII. Regulation, development and form
 
 50. [Plant development and plant-specific innovations](chapters/50-plant-development-plant-specific-innovations.md) — Partly verified (auxin transport and mechanics producing phyllotaxis; C4 photosynthesis evolving in recurrent steps); Verified (flowering as an integrated decision, with epigenetic memory of winter at FLC, in *Arabidopsis thaliana*)
