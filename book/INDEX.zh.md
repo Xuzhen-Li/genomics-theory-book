@@ -72,6 +72,7 @@
 
 32. [定殖、范围扩张与集合种群](chapters/32-colonisation-range-expansion-metapopulations.zh.md) — 等位基因冲浪与范围扩张、集合种群理论、Baker 自交亲和定殖定律部分验证
 43. [局部适应、气候与进化拯救](chapters/43-local-adaptation-climate-evolutionary-rescue.zh.md) — 互惠移植和同质园显示的局部适应已验证；进化拯救、基因组偏移预测对新气候的失适应部分验证
+44. [群落构建、共存与生物多样性](chapters/44-community-assembly-coexistence-biodiversity.zh.md) — 选择、漂变、扩散和生态位差异各自均有实证支持，但严格等价缺乏普遍支持且多度格局无法区分机制部分验证；更高的植物丰富度在实验中提高了生物量生产力和时间稳定性，在野生生态系统综合分析中提高了生物量，而推演至更大幅度仍未解决已验证；质量与温度模型拟合广泛的平均速率，而比较研究在 3/4 尺度关系、2/3 尺度关系和对数曲率上相互冲突有争议
 
 
 ## 十二、社会进化、协同进化与免疫
