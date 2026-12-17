@@ -81,6 +81,7 @@ Each chapter gives a status label (Verified / Partly verified / Contested / Reje
 
 ## XIII. Regulation, development and form
 
+35. [Gene regulation theory: the operon, the central dogma and regulatory networks](chapters/35-gene-regulation-theory-operon-central-dogma-regulatory-networks.md) — Verified (repressor–operator control of the lac operon in *Escherichia coli*, and sequence-specific transcription-factor binding in eukaryotes); Partly verified (translation and mRNA–protein coupling; reverse transcription and the absence of protein-to-nucleic-acid sequence flow lack direct experimental tests among the cited studies); Partly verified (combinatorial lac control and synthetic circuits; network motifs rest mainly on statistical surveys, and eukaryotic distal enhancer logic remains poorly predicted)
 50. [Plant development and plant-specific innovations](chapters/50-plant-development-plant-specific-innovations.md) — Partly verified (auxin transport and mechanics producing phyllotaxis; C4 photosynthesis evolving in recurrent steps); Verified (flowering as an integrated decision, with epigenetic memory of winter at FLC, in *Arabidopsis thaliana*)
 
 ## XVIII. Genomes in the long-read and machine-learning era
