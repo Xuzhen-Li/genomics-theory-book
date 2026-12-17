@@ -72,6 +72,7 @@ Each chapter gives a status label (Verified / Partly verified / Contested / Reje
 
 32. [Colonisation, range expansion and metapopulations](chapters/32-colonisation-range-expansion-metapopulations.md) — Partly verified (allele surfing and range expansion; metapopulation theory; Baker’s law of self-compatible colonisation)
 43. [Local adaptation, climate and evolutionary rescue](chapters/43-local-adaptation-climate-evolutionary-rescue.md) — Verified (local adaptation shown by reciprocal transplants and common gardens); Partly verified (evolutionary rescue; genomic offset predicting maladaptation to new climates)
+44. [Community assembly, coexistence and biodiversity](chapters/44-community-assembly-coexistence-biodiversity.md) — Partly verified (selection, drift, dispersal and niche differences each have empirical support, yet strict equivalence lacks general support and abundance patterns cannot separate mechanisms); Verified (higher plant richness increases biomass productivity and temporal stability in experiments and biomass in wild-ecosystem syntheses, while scaling to larger extents remains open); Contested (mass-and-temperature models fit broad average rates, whereas comparative studies conflict over 3/4 scaling, 2/3 scaling and logarithmic curvature)
 
 
 ## XII. Social evolution, coevolution and immunity
