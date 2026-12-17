@@ -81,6 +81,7 @@
 
 ## 十三、调控、发育与形态
 
+35. [基因调控理论：操纵子、中心法则与调控网络](chapters/35-gene-regulation-theory-operon-central-dogma-regulatory-networks.zh.md) — Escherichia coli 中 lac 操纵子的阻遏物–操纵基因控制以及真核生物中序列特异性的转录因子结合已验证；翻译与 mRNA–蛋白质耦合部分验证，逆转录以及蛋白质向核酸不存在序列信息流动在所引研究中缺乏直接实验检验；组合式 lac 调控与合成电路部分验证，网络模体主要基于统计调查，且真核生物远端增强子逻辑的预测仍然较差
 50. [植物发育与植物特有的创新](chapters/50-plant-development-plant-specific-innovations.zh.md) — 生长素运输和力学产生叶序、C4 光合作用经重复的步骤进化部分验证；开花是综合决策、在 FLC 位点具有冬季的表观遗传记忆已验证（在 *Arabidopsis thaliana* 中）
 
 ## 十八、长读长与机器学习时代的基因组
