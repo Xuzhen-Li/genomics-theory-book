@@ -90,6 +90,7 @@ Each chapter gives a status label (Verified / Partly verified / Contested / Reje
 ## XIV. Origins, major transitions and the evolution of complexity
 
 39. [The RNA world, quasispecies and the origin of the genetic code](chapters/39-rna-world-quasispecies-genetic-code-origin.md) — Partly verified (ribozyme-catalysed RNA polymerisation and an RNA peptidyl transferase; autonomous self-replication remains unachieved and RNA-first origins unresolved); Verified (quasispecies effects or fitness loss in poliovirus, coxsackievirus B3, alphaviruses and ExoN-deficient coronaviruses; theory separates lethal mutagenesis from error catastrophe); Partly verified (non-random single-base error tolerance; optimality is contested and its route remains open)
+40. [Domains of life, endosymbiosis and major evolutionary transitions](chapters/40-domains-of-life-endosymbiosis-major-evolutionary-transitions.md) — Verified (bacterial endosymbiotic origins of mitochondria and plastids and gene transfer to the nucleus supported by independent phylogenomic and genomic tests, whereas mitochondrial timing remains debated); Partly verified (heterogeneous-model phylogenomics places eukaryotic core genes within Archaea, near Asgard archaea, yet topology varies with gene, taxon and model choice and three-domain views persist); Contested (supported by models, syntheses and yeast experiments, yet comparative analyses infer minor roles for competition repression or that conflict reduction was unnecessary at origins)
 
 ## XVIII. Genomes in the long-read and machine-learning era
 
