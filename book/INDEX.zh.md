@@ -84,6 +84,10 @@
 35. [基因调控理论：操纵子、中心法则与调控网络](chapters/35-gene-regulation-theory-operon-central-dogma-regulatory-networks.zh.md) — Escherichia coli 中 lac 操纵子的阻遏物–操纵基因控制以及真核生物中序列特异性的转录因子结合已验证；翻译与 mRNA–蛋白质耦合部分验证，逆转录以及蛋白质向核酸不存在序列信息流动在所引研究中缺乏直接实验检验；组合式 lac 调控与合成电路部分验证，网络模体主要基于统计调查，且真核生物远端增强子逻辑的预测仍然较差
 50. [植物发育与植物特有的创新](chapters/50-plant-development-plant-specific-innovations.zh.md) — 生长素运输和力学产生叶序、C4 光合作用经重复的步骤进化部分验证；开花是综合决策、在 FLC 位点具有冬季的表观遗传记忆已验证（在 *Arabidopsis thaliana* 中）
 
+## 十四、起源、大转变与复杂性的进化
+
+39. [RNA 世界、准种与遗传密码的起源](chapters/39-rna-world-quasispecies-genetic-code-origin.zh.md) — 核酶催化的 RNA 聚合与 RNA 肽基转移酶部分验证，自主自我复制仍未实现，且 RNA 优先起源尚未解决；脊髓灰质炎病毒、柯萨奇病毒 B3、甲病毒和 ExoN 缺陷型冠状病毒中的准种效应或适合度损失已验证，尽管理论将致死诱变与误差灾变区分开来；非随机的单碱基误差耐受性部分验证，最优性有争议且其路径仍未确定
+
 ## 十八、长读长与机器学习时代的基因组
 
 60. [完整基因组与结构变异](chapters/60-complete-genomes-structural-variation.zh.md) — 结构变异常见且往往很大、重复序列和着丝粒进化迅速已验证；图泛基因组消除参考偏倚部分验证

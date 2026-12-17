@@ -84,6 +84,10 @@ Each chapter gives a status label (Verified / Partly verified / Contested / Reje
 35. [Gene regulation theory: the operon, the central dogma and regulatory networks](chapters/35-gene-regulation-theory-operon-central-dogma-regulatory-networks.md) — Verified (repressor–operator control of the lac operon in *Escherichia coli*, and sequence-specific transcription-factor binding in eukaryotes); Partly verified (translation and mRNA–protein coupling; reverse transcription and the absence of protein-to-nucleic-acid sequence flow lack direct experimental tests among the cited studies); Partly verified (combinatorial lac control and synthetic circuits; network motifs rest mainly on statistical surveys, and eukaryotic distal enhancer logic remains poorly predicted)
 50. [Plant development and plant-specific innovations](chapters/50-plant-development-plant-specific-innovations.md) — Partly verified (auxin transport and mechanics producing phyllotaxis; C4 photosynthesis evolving in recurrent steps); Verified (flowering as an integrated decision, with epigenetic memory of winter at FLC, in *Arabidopsis thaliana*)
 
+## XIV. Origins, major transitions and the evolution of complexity
+
+39. [The RNA world, quasispecies and the origin of the genetic code](chapters/39-rna-world-quasispecies-genetic-code-origin.md) — Partly verified (ribozyme-catalysed RNA polymerisation and an RNA peptidyl transferase; autonomous self-replication remains unachieved and RNA-first origins unresolved); Verified (quasispecies effects or fitness loss in poliovirus, coxsackievirus B3, alphaviruses and ExoN-deficient coronaviruses; theory separates lethal mutagenesis from error catastrophe); Partly verified (non-random single-base error tolerance; optimality is contested and its route remains open)
+
 ## XVIII. Genomes in the long-read and machine-learning era
 
 60. [Complete genomes and structural variation](chapters/60-complete-genomes-structural-variation.md) — Verified (structural variants common and often large; repeats and centromeres evolving fast); Partly verified (graph pangenomes removing reference bias)
