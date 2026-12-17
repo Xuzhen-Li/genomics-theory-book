@@ -82,6 +82,7 @@
 ## 十三、调控、发育与形态
 
 35. [基因调控理论：操纵子、中心法则与调控网络](chapters/35-gene-regulation-theory-operon-central-dogma-regulatory-networks.zh.md) — Escherichia coli 中 lac 操纵子的阻遏物–操纵基因控制以及真核生物中序列特异性的转录因子结合已验证；翻译与 mRNA–蛋白质耦合部分验证，逆转录以及蛋白质向核酸不存在序列信息流动在所引研究中缺乏直接实验检验；组合式 lac 调控与合成电路部分验证，网络模体主要基于统计调查，且真核生物远端增强子逻辑的预测仍然较差
+36. [调控与形态的进化：顺式调控变化、深层同源与沙漏模型](chapters/36-evolution-of-regulation-and-form-cis-regulatory-deep-homology-hourglass.zh.md) — 顺式调控突变改变果蝇和三刺鱼的形态，并在一项调查中在物种以上水平数量超过编码变化，但编码变化同样改变形态，且其主导地位存在争议，有争议；在果蝇、小鼠、鱿鱼和斑马鱼中的功能检验发现，保守的调控基因和增强子在非同源的眼和附肢中发挥作用，尽管保守网络并不意味着同源神经索，已验证；动物和植物中均出现胚胎中期的转录组或增强子保守性，而脊椎动物形态、多性状分析和系统发育方面的质疑挑战了其普遍性，部分验证
 50. [植物发育与植物特有的创新](chapters/50-plant-development-plant-specific-innovations.zh.md) — 生长素运输和力学产生叶序、C4 光合作用经重复的步骤进化部分验证；开花是综合决策、在 FLC 位点具有冬季的表观遗传记忆已验证（在 *Arabidopsis thaliana* 中）
 
 ## 十四、起源、大转变与复杂性的进化
