@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="453.543307pt" height="215.433071pt" viewBox="0 0 453.543307 215.433071" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-18T14:35:57.499613</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.1, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 215.433071 
+L 453.543307 215.433071 
+L 453.543307 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 24.309921 106.387696 
+L 107.03622 106.387696 
+" clip-path="url(#pd2ef3a34b4)" style="fill: none; stroke: #222222; stroke-width: 1.4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 107.03622 120.239841 
+L 107.03622 40.590007 
+" clip-path="url(#pd2ef3a34b4)" style="fill: none; stroke: #222222; stroke-width: 1.3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 107.03622 40.590007 
+L 279.019843 40.590007 
+" clip-path="url(#pd2ef3a34b4)" style="fill: none; stroke: #a34f00; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 107.03622 120.239841 
+L 139.691339 120.239841 
+" clip-path="url(#pd2ef3a34b4)" style="fill: none; stroke: #222222; stroke-width: 1.3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 139.691339 129.763191 
+L 139.691339 62.233983 
+" clip-path="url(#pd2ef3a34b4)" style="fill: none; stroke: #222222; stroke-width: 1.3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 139.691339 62.233983 
+L 279.019843 62.233983 
+" clip-path="url(#pd2ef3a34b4)" style="fill: none; stroke: #a34f00; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 139.691339 129.763191 
+L 174.523465 129.763191 
+" clip-path="url(#pd2ef3a34b4)" style="fill: none; stroke: #222222; stroke-width: 1.3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 174.523465 145.346854 
+L 174.523465 83.87796 
+" clip-path="url(#pd2ef3a34b4)" style="fill: none; stroke: #222222; stroke-width: 1.3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 174.523465 83.87796 
+L 279.019843 83.87796 
+" clip-path="url(#pd2ef3a34b4)" style="fill: none; stroke: #a34f00; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 174.523465 145.346854 
+L 211.532598 145.346854 
+" clip-path="url(#pd2ef3a34b4)" style="fill: none; stroke: #222222; stroke-width: 1.3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 211.532598 176.514181 
+L 211.532598 107.253455 
+" clip-path="url(#pd2ef3a34b4)" style="fill: none; stroke: #1f72ae; stroke-width: 1.3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_12">
+    <path d="M 211.532598 107.253455 
+L 279.019843 107.253455 
+" clip-path="url(#pd2ef3a34b4)" style="fill: none; stroke: #1f72ae; stroke-width: 1.4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_13">
+    <path d="M 211.532598 124.568636 
+L 279.019843 124.568636 
+" clip-path="url(#pd2ef3a34b4)" style="fill: none; stroke: #1f72ae; stroke-width: 1.4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_14">
+    <path d="M 211.532598 141.883818 
+L 279.019843 141.883818 
+" clip-path="url(#pd2ef3a34b4)" style="fill: none; stroke: #1f72ae; stroke-width: 1.4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_15">
+    <path d="M 211.532598 159.198999 
+L 279.019843 159.198999 
+" clip-path="url(#pd2ef3a34b4)" style="fill: none; stroke: #1f72ae; stroke-width: 1.4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_16">
+    <path d="M 211.532598 176.514181 
+L 279.019843 176.514181 
+" clip-path="url(#pd2ef3a34b4)" style="fill: none; stroke: #1f72ae; stroke-width: 1.4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_17">
+    <path d="M 396.578268 86.475237 
+L 403.109291 86.475237 
+L 403.109291 37.992729 
+L 396.578268 37.992729 
+" clip-path="url(#pd2ef3a34b4)" style="fill: none; stroke: #a34f00; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_18">
+    <path d="M 396.578268 179.111458 
+L 403.109291 179.111458 
+L 403.109291 104.656178 
+L 396.578268 104.656178 
+" clip-path="url(#pd2ef3a34b4)" style="fill: none; stroke: #1f72ae; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: start; fill: #a34f00" x="285.550866" y="42.40153" transform="rotate(-0 285.550866 42.40153)">Amborellales</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: start; fill: #a34f00" x="285.550866" y="64.045507" transform="rotate(-0 285.550866 64.045507)">Nymphaeales</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: start; fill: #a34f00" x="285.550866" y="85.689484" transform="rotate(-0 285.550866 85.689484)">Austrobaileyales</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: start; fill: #1f72ae" x="285.550866" y="109.064978" transform="rotate(-0 285.550866 109.064978)">Chloranthales</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: start; fill: #1f72ae" x="285.550866" y="126.38016" transform="rotate(-0 285.550866 126.38016)">Magnoliids</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: start; fill: #1f72ae" x="285.550866" y="143.695341" transform="rotate(-0 285.550866 143.695341)">Monocots</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: start; fill: #1f72ae" x="285.550866" y="161.010523" transform="rotate(-0 285.550866 161.010523)">Ceratophyllales</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: start; fill: #1f72ae" x="285.550866" y="178.325704" transform="rotate(-0 285.550866 178.325704)">Eudicots (incl. Pentapetalae)</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; fill: #cc312c" transform="translate(31.298633 86.881598)">Angiosperm WGD</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; fill: #cc312c" transform="translate(23.964571 93.420426)">(epsilon, before crown)</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; fill: #0b6e52" transform="translate(228.029568 188.77758)">gamma WGT</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; fill: #0b6e52" transform="translate(225.860193 195.316408)">(Pentapetalae)</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 6.6px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; fill: #a34f00" transform="translate(407.463307 60.345636)">ANA</text>
+    <text style="font-weight: 700; font-size: 6.6px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; fill: #a34f00" transform="translate(407.463307 67.528936)">grade</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 6.6px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; fill: #1f72ae" transform="translate(407.463307 139.99547)">Mesangio-</text>
+    <text style="font-weight: 700; font-size: 6.6px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; fill: #1f72ae" transform="translate(407.463307 147.188181)">sperms</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 6.1px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; fill: #444444" transform="translate(190.91488 91.947329)">rapid mesangiosperm</text>
+    <text style="font-size: 6.1px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; fill: #444444" transform="translate(201.764302 98.58644)">diversification</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; fill: #444444" transform="translate(24.309921 120.728917)">Seed plant</text>
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; fill: #444444" transform="translate(24.309921 127.25919)">outgroup</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: middle" x="226.771654" y="17.543307" transform="rotate(-0 226.771654 17.543307)">Deep angiosperm phylogeny, early-diverging ANA grade and genome duplications</text>
+   </g>
+   <g id="line2d_19">
+    <path d="M 56.965039 106.387696 
+" clip-path="url(#pd2ef3a34b4)" style="fill: none; stroke: #cc312c; stroke-width: 1.5; stroke-linecap: square"/>
+    <defs>
+     <path id="m50c54071b3" d="M -0 4.242641 
+L 4.242641 0 
+L 0 -4.242641 
+L -4.242641 -0 
+z
+" style="stroke: #222222; stroke-width: 0.6; stroke-linejoin: miter"/>
+    </defs>
+    <g clip-path="url(#pd2ef3a34b4)">
+     <use xlink:href="#m50c54071b3" x="56.965039" y="106.387696" style="fill: #cc312c; stroke: #222222; stroke-width: 0.6; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_20">
+    <path d="M 246.364724 176.514181 
+" clip-path="url(#pd2ef3a34b4)" style="fill: none; stroke: #0b6e52; stroke-width: 1.5; stroke-linecap: square"/>
+    <defs>
+     <path id="m65314b1559" d="M -0 4.242641 
+L 4.242641 0 
+L 0 -4.242641 
+L -4.242641 -0 
+z
+" style="stroke: #222222; stroke-width: 0.6; stroke-linejoin: miter"/>
+    </defs>
+    <g clip-path="url(#pd2ef3a34b4)">
+     <use xlink:href="#m65314b1559" x="246.364724" y="176.514181" style="fill: #0b6e52; stroke: #222222; stroke-width: 0.6; stroke-linejoin: miter"/>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pd2ef3a34b4">
+   <rect x="9.070866" y="21.543307" width="435.401575" height="185.272441"/>
+  </clipPath>
+ </defs>
+</svg>

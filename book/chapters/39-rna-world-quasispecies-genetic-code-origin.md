@@ -28,9 +28,19 @@ Quasispecies theory describes RNA virus populations as mutant clouds of related 
 
 The error threshold is the critical copying fidelity below which the fittest genotype deterministically disappears, limiting the genome length that selection can maintain [34]. Primordial replication must have been error-prone, so early replicators are thought to have been short [34]. However, the threshold depends on the fitness landscape (see Chapter 41): neutral and compensatory mutations can raise the phenotypic error threshold so that a functional phenotype persists [34]. Theoretical studies also examine multilevel selection and compartmentalisation for maintaining information [35], while experiments show RNA fragments forming cooperative networks that outgrow selfish cycles [40].
 
+![Figure 39.1](../figures/ch39/fig39_1_quasispecies_error_catastrophe.png)
+
+**Figure 39.1. Viral quasispecies, error catastrophe and fitness landscapes.** Panel (a) Schematic of a viral quasispecies as a mutant cloud clustered about a consensus genotype below the error threshold, contrasted with infectivity collapse when ribavirin pushes poliovirus across the threshold (a 9.7-fold increase in mutagenesis accompanying a 99.3% loss in genome infectivity). Panel (b) Conceptual comparison of single-nucleotide mutational fitness landscapes in poliovirus with the formal distinction between deterministic error catastrophe and ecological lethal mutagenesis. Schematic drawn for this book with illustrative values, not an empirical dataset; made with [`scripts/ch39_rna_world_figures.py`](../scripts/ch39_rna_world_figures.py).
+Data source: [36, 64, 70, 136]; [NEEDS SOURCE: public dataset for this panel].
+
 ### 39.2.3 The code as a frozen accident, stereochemical or adaptive
 
 The standard genetic code—matching mRNA codons and cognate tRNAs [43] to amino acids [44]—is nearly universal and non-random [44, 45]. Four hypotheses address its origin [44]. Under the frozen accident hypothesis, the code was fixed in a common ancestor, with later codon reassignments mostly precluded by deleterious effects [44] and inhibition of horizontal gene transfer [45]. Under the stereochemical theory, assignments reflect physicochemical affinity between amino acids and cognate codons or anticodons [44]. Under the coevolution theory, code structure coevolved with amino acid biosynthesis pathways [44]. Under the error-minimisation theory, selection minimised adverse effects of point mutations and translation errors [44], so erroneous codons are synonymous or encode chemically similar amino acids [41]. These mechanisms are not mutually exclusive [44, 47].
+
+![Figure 39.2](../figures/ch39/fig39_2_genetic_code_error_tolerance.png)
+
+**Figure 39.2. Error tolerance in the standard genetic code.** Panel (a) Standard codon table arranged by its four-column structure (second codon position), highlighting hydrophobic U-second-position codons and hydrophilic A-second-position codons. Panel (b) Comparison of single-base error costs in the natural code against random alternative codes under polar-requirement and translation-bias weightings, alongside partial-optimisation trajectories on a rugged fitness landscape. Schematic drawn for this book with illustrative values, not an empirical dataset; made with [`scripts/ch39_rna_world_figures.py`](../scripts/ch39_rna_world_figures.py).
+Data source: [41, 42, 43, 50]; [NEEDS SOURCE: public dataset for this panel].
 
 ## 39.3 Evidence for
 
@@ -39,6 +49,10 @@ The standard genetic code—matching mRNA codons and cognate tRNAs [43] to amino
 In vitro selection from random-sequence RNA pools isolated ligase ribozymes forming 3′,5′-phosphodiester bonds 7 million times faster than the uncatalysed reaction [23]. Evolved polymerase ribozymes extended RNA primers on templates using nucleoside triphosphates, adding up to six mononucleotides with up to 1,000-fold higher efficiency for complementary than mismatched nucleotides [24], and up to 14 nucleotides on general templates (1088 of 1100 sequenced nucleotides matched) [25].
 
 Recombining separate lineages yielded a polymerase ribozyme synthesising RNAs up to 95 nucleotides long, including an active hammerhead endonuclease ribozyme [26]. Two cross-replicating ligase ribozymes catalysed each other’s synthesis from four oligonucleotide substrates, amplifying exponentially with a doubling time of about 1 hour [27]. Later ribozymes amplified short RNAs [28], copied structured templates using triplets [29], performed rolling-circle synthesis [55], reverse-transcribed up to 32 deoxynucleotides [32] and synthesised long products in eutectic ice [57].
+
+![Figure 39.3](../figures/ch39/published/kristoffersen2022_fig6.jpg)
+
+**Figure 39.3.** Steps of a viroid-like replication cycle catalysed by RNA alone. (A) Illustration of the µHHz (−) and (+) strand. (B) Schematic illustration of RNA-catalysed viroid-like replication comprising RNA-catalysed rolling-circle synthesis (steps 1–3), resection (steps 4–5) and self-circularisation (steps 6–7), alongside (C–D) gel analysis of RNA-catalysed circularisation and replication products. Reproduced unchanged from Kristoffersen EL, Burman M, Noy A, Holliger P (2022) Rolling circle RNA synthesis catalyzed by RNA. *eLife* 11:e75186. https://doi.org/10.7554/eLife.75186 (Figure 6; PMC8937235). Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
 ### 39.3.2 The ribosome peptidyl transferase is RNA
 
@@ -136,6 +150,11 @@ In 2015, ultraviolet-driven reductive homologation of hydrogen cyanide with hydr
 
 Electric discharges and laser plasma impacts in an NH₃–CO–H₂O reducing atmosphere produced RNA nucleobases via formamide [88], and flow chemistry achieved uninterrupted multistep synthesis of 2-aminooxazole [138]. Warm little ponds [87], volcanic hot springs with wet–dry cycles [139] and mineral-guided post-impact paths [86] were proposed. Meanwhile, ferrous iron drove pyruvate and glyoxylate to form 9 of 11 Krebs-cycle intermediates (including all 5 universal precursors), plus four amino acids with hydroxylamine and metallic iron [141]; greigite, magnetite and awaruite catalysed CO₂ fixation with H₂ at 100 °C to formate (up to 200 mM), acetate (up to 100 µM), pyruvate (up to 10 µM), methanol (up to 100 µM) and methane [140]; and metabolic analyses identified reflexively autocatalytic food-generated networks suggesting autocatalytic networks preceded RNA and proteins [142].
 
+![Figure 39.4](../figures/ch39/fig39_4_prebiotic_chemistry_ribozymes.png)
+
+**Figure 39.4. From prebiotic nucleotide chemistry to protocell copying and evolved polymerase ribozymes.** Panel (a) Unified prebiotic pathways from simple feedstocks to purine and pyrimidine ribonucleotides and coexisting purine deoxyribonucleosides under cyanosulfidic or wet–dry regimes. Panel (b) Non-enzymatic template copying via imidazolium-bridged dinucleotides and helper oligomers inside citrate-chelated fatty acid or oleic acid/phospholipid blended vesicles. Panel (c) Milestones in directed evolution of RNA polymerase ribozymes, including triplet-based segment synthesis, rolling-circle synthesis and high-fidelity propagation of a hammerhead ribozyme. Schematic drawn for this book with illustrative values, not an empirical dataset; made with [`scripts/ch39_rna_world_figures.py`](../scripts/ch39_rna_world_figures.py).
+Data source: [29, 55, 56, 81, 83, 84, 144, 148, 150]; [NEEDS SOURCE: public dataset for this panel].
+
 ### 39.8.2 Non-enzymatic copying inside model protocells
 
 In 2013, protocell experiments showed that magnesium chelators—including citrate, isocitrate and oxalate—stabilise fatty acid vesicles in Mg²⁺ while permitting Mg²⁺-dependent non-enzymatic RNA synthesis and protecting RNA from degradation [92].
@@ -185,17 +204,6 @@ Metabolism-first models link alkaline hydrothermal vents to the Wood–Ljungdahl
 How early systems advanced to coupled nucleic-acid–protein biology remains open [91, 164]. Wet–dry cycles with α-hydroxy acids and α-amino acids form depsipeptides enriched in amide linkages [165], and non-canonical nucleobases in tRNAs and rRNAs mediate peptide growth directly on RNA, creating peptide-decorated RNA chimeras [91].
 
 Lysine-rich or ribosomal-core peptides enhance RNA polymerase ribozyme activity at near-physiological Mg²⁺ inside protocells [154], while short ornithine-containing peptides transition from phase separation to specific double-stranded DNA binding [166]. Ribosomal structures indicate unstructured proto-peptides near the peptidyl transferase centre lengthened into folded domains alongside exit-tunnel maturation [59, 61, 167], and 40 conserved fragments across ancient non-homologous folds are enriched for nucleic-acid and iron–sulphur binding [168]. Opposite-strand synthetase coding motivates a reciprocal peptide–RNA partnership [163], whereas an RNA-world model invokes early nonspecific chaperones [15]. Experimental systems coupling RNA-templated peptide synthesis to RNA replication fidelity and folding would clarify how and when RNA–peptide coevolution began.
-
-## Figures
-
-**Figure 39.1. Viral quasispecies, error catastrophe and fitness landscapes.** Panel (a) Schematic of a viral quasispecies as a mutant cloud clustered about a consensus genotype below the error threshold, contrasted with infectivity collapse when ribavirin pushes poliovirus across the threshold (a 9.7-fold increase in mutagenesis accompanying a 99.3% loss in genome infectivity). Panel (b) Conceptual comparison of single-nucleotide mutational fitness landscapes in poliovirus with the formal distinction between deterministic error catastrophe and ecological lethal mutagenesis.
-Data source: [36, 64, 70, 136]; [NEEDS SOURCE: public dataset for this panel].
-
-**Figure 39.2. From prebiotic nucleotide chemistry to protocell copying and evolved polymerase ribozymes.** Panel (a) Unified prebiotic pathways from simple feedstocks to purine and pyrimidine ribonucleotides and coexisting purine deoxyribonucleosides under cyanosulfidic or wet–dry regimes. Panel (b) Non-enzymatic template copying via imidazolium-bridged dinucleotides and helper oligomers inside citrate-chelated fatty acid or oleic acid/phospholipid blended vesicles. Panel (c) Milestones in directed evolution of RNA polymerase ribozymes, including triplet-based segment synthesis, rolling-circle synthesis and high-fidelity propagation of a hammerhead ribozyme.
-Data source: [29, 55, 56, 81, 83, 84, 144, 148, 150]; [NEEDS SOURCE: public dataset for this panel].
-
-**Figure 39.3. Error tolerance in the standard genetic code.** Panel (a) Standard codon table arranged by its four-column structure (second codon position), highlighting hydrophobic U-second-position codons and hydrophilic A-second-position codons. Panel (b) Comparison of single-base error costs in the natural code against random alternative codes under polar-requirement and translation-bias weightings, alongside partial-optimisation trajectories on a rugged fitness landscape.
-Data source: [41, 42, 43, 50]; [NEEDS SOURCE: public dataset for this panel].
 
 ## References
 

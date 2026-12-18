@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="453.543307pt" height="221.102362pt" viewBox="0 0 453.543307 221.102362" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-18T14:35:26.374510</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.1, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 221.102362 
+L 453.543307 221.102362 
+L 453.543307 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 26.486929 74.467276 
+L 56.965039 74.467276 
+" clip-path="url(#p8c863b79cd)" style="fill: none; stroke: #222222; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 56.965039 94.897134 
+L 56.965039 54.037417 
+" clip-path="url(#p8c863b79cd)" style="fill: none; stroke: #222222; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 56.965039 54.037417 
+L 144.045354 54.037417 
+" clip-path="url(#p8c863b79cd)" style="fill: none; stroke: #1f72ae; stroke-width: 1.3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 56.965039 94.897134 
+L 91.797165 94.897134 
+" clip-path="url(#p8c863b79cd)" style="fill: none; stroke: #222222; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 91.797165 104.183433 
+L 91.797165 81.896315 
+" clip-path="url(#p8c863b79cd)" style="fill: none; stroke: #222222; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 91.797165 81.896315 
+L 144.045354 81.896315 
+" clip-path="url(#p8c863b79cd)" style="fill: none; stroke: #a34f00; stroke-width: 1.3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 91.797165 104.183433 
+L 144.045354 104.183433 
+" clip-path="url(#p8c863b79cd)" style="fill: none; stroke: #0b6e52; stroke-width: 1.3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 15.60189 118.112882 
+L 220.24063 118.112882 
+" clip-path="url(#p8c863b79cd)" style="fill: none; stroke-dasharray: 2.59,1.12; stroke-dashoffset: 0; stroke: #cccccc; stroke-width: 0.7"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 26.486929 165.473008 
+L 56.965039 165.473008 
+" clip-path="url(#p8c863b79cd)" style="fill: none; stroke: #222222; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 56.965039 184.045606 
+L 56.965039 143.18589 
+" clip-path="url(#p8c863b79cd)" style="fill: none; stroke: #222222; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 56.965039 143.18589 
+L 144.045354 143.18589 
+" clip-path="url(#p8c863b79cd)" style="fill: none; stroke: #1f72ae; stroke-width: 1.3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_12">
+    <path d="M 56.965039 184.045606 
+L 87.44315 184.045606 
+" clip-path="url(#p8c863b79cd)" style="fill: none; stroke: #a34f00; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_13">
+    <path d="M 87.44315 185.902866 
+L 87.44315 163.615748 
+" clip-path="url(#p8c863b79cd)" style="fill: none; stroke: #a34f00; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_14">
+    <path d="M 87.44315 163.615748 
+L 144.045354 163.615748 
+" clip-path="url(#p8c863b79cd)" style="fill: none; stroke: #a34f00; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_15">
+    <path d="M 87.44315 185.902866 
+L 113.567244 185.902866 
+" clip-path="url(#p8c863b79cd)" style="fill: none; stroke: #a34f00; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_16">
+    <path d="M 113.567244 197.046425 
+L 113.567244 177.545197 
+" clip-path="url(#p8c863b79cd)" style="fill: none; stroke: #a34f00; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_17">
+    <path d="M 113.567244 177.545197 
+L 144.045354 177.545197 
+" clip-path="url(#p8c863b79cd)" style="fill: none; stroke: #a34f00; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_18">
+    <path d="M 113.567244 197.046425 
+L 144.045354 197.046425 
+" clip-path="url(#p8c863b79cd)" style="fill: none; stroke: #0b6e52; stroke-width: 1.3; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 6.5px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: start" x="13.424882" y="39.004208" transform="rotate(-0 13.424882 39.004208)">Three domains (monophyletic Archaea)</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 6.5px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: start; fill: #1f72ae" x="148.39937" y="55.719546" transform="rotate(-0 148.39937 55.719546)">Bacteria</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 6.5px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: start; fill: #a34f00" x="148.39937" y="83.578444" transform="rotate(-0 148.39937 83.578444)">Archaea</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 6.5px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: start; fill: #0b6e52" x="148.39937" y="105.865562" transform="rotate(-0 148.39937 105.865562)">Eucarya</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 6.5px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: start" x="13.424882" y="129.08131" transform="rotate(-0 13.424882 129.08131)">Two domains (Eukarya inside Archaea)</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 6.5px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: start; fill: #1f72ae" x="148.39937" y="144.868019" transform="rotate(-0 148.39937 144.868019)">Bacteria</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 6.2px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: start; fill: #a34f00" x="148.39937" y="165.22024" transform="rotate(-0 148.39937 165.22024)">Other Archaea</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 6.2px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: start; fill: #a34f00" x="148.39937" y="179.145269" transform="rotate(-0 148.39937 179.145269)">TACK / Asgard</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 6.5px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: start; fill: #0b6e52" x="148.39937" y="198.728554" transform="rotate(-0 148.39937 198.728554)">Eukarya (core)</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: middle" x="117.92126" y="22.32126" transform="rotate(-0 117.92126 22.32126)">Three-domain vs two-domain topologies</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_2">
+    <path d="M 246.274016 112.355376 
+L 434.040945 112.355376 
+Q 436.961764 112.355376 436.961764 109.755213 
+L 436.961764 46.608378 
+Q 436.961764 44.008214 434.040945 44.008214 
+L 246.274016 44.008214 
+Q 243.353197 44.008214 243.353197 46.608378 
+L 243.353197 109.755213 
+Q 243.353197 112.355376 246.274016 112.355376 
+z
+" clip-path="url(#p26b6667ebf)" style="fill: #dee4f0; stroke: #1f72ae; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 246.274016 192.21755 
+L 434.040945 192.21755 
+Q 436.961764 192.21755 436.961764 189.617386 
+L 436.961764 126.470551 
+Q 436.961764 123.870387 434.040945 123.870387 
+L 246.274016 123.870387 
+Q 243.353197 123.870387 243.353197 126.470551 
+L 243.353197 189.617386 
+Q 243.353197 192.21755 246.274016 192.21755 
+z
+" clip-path="url(#p26b6667ebf)" style="fill: #fcead7; stroke: #a34f00; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: middle; fill: #1f72ae" x="340.15748" y="56.720965" transform="rotate(-0 340.15748 56.720965)">Bacteria (GTDB &amp; metagenomic trees)</text>
+   </g>
+   <g id="patch_4">
+    <path d="M 254.619213 98.611654 
+L 338.071181 98.611654 
+L 338.071181 67.038236 
+L 254.619213 67.038236 
+z
+" clip-path="url(#p26b6667ebf)" style="fill: #ffffff; stroke: #1f72ae; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 344.330079 98.611654 
+L 425.695748 98.611654 
+L 425.695748 67.038236 
+L 344.330079 67.038236 
+z
+" clip-path="url(#p26b6667ebf)" style="fill: #ffffff; stroke-dasharray: 2.96,1.28; stroke-dashoffset: 0; stroke: #cc312c; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: middle; fill: #a34f00" x="340.15748" y="136.583138" transform="rotate(-0 340.15748 136.583138)">Archaea (GTDB &amp; metagenomic trees)</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 254.619213 179.402457 
+L 306.776693 179.402457 
+L 306.776693 147.829039 
+L 254.619213 147.829039 
+z
+" clip-path="url(#p26b6667ebf)" style="fill: #ffffff; stroke: #a34f00; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 313.035591 179.402457 
+L 365.193071 179.402457 
+L 365.193071 147.829039 
+L 313.035591 147.829039 
+z
+" clip-path="url(#p26b6667ebf)" style="fill: #ffffff; stroke-dasharray: 2.96,1.28; stroke-dashoffset: 0; stroke: #cc312c; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 371.451969 179.402457 
+L 425.695748 179.402457 
+L 425.695748 147.829039 
+L 371.451969 147.829039 
+z
+" clip-path="url(#p26b6667ebf)" style="fill: #ffffff; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #0b6e52; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'" transform="translate(277.001759 77.847406)">Cultured phyla</text>
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'" transform="translate(275.002541 84.377679)">(Proteobacteria,</text>
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'" transform="translate(275.010978 90.907953)">Firmicutes, etc.)</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; fill: #cc312c" transform="translate(361.675257 77.847406)">Candidate Phyla</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; fill: #cc312c" transform="translate(361.513538 84.377679)">Radiation (CPR /</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; fill: #cc312c" transform="translate(362.001976 90.907953)">Patescibacteria)</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'" transform="translate(269.359359 158.638209)">Cultured</text>
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'" transform="translate(271.86389 165.168482)">Eury- /</text>
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'" transform="translate(272.919515 171.698756)">TACK</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; fill: #cc312c" transform="translate(328.669643 158.638209)">DPANN</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; fill: #cc312c" transform="translate(329.946518 165.168482)">super-</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; fill: #cc312c" transform="translate(328.447924 171.698756)">phylum</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; fill: #0b6e52" transform="translate(388.23839 158.633932)">Asgard</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; fill: #0b6e52" transform="translate(385.905421 165.17276)">(sister to</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; fill: #0b6e52" transform="translate(385.900733 171.703033)">Eukarya)</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: middle; fill: #444444" x="340.15748" y="203.242309" transform="rotate(-0 340.15748 203.242309)">Dashed boxes: major lineages discovered mostly from MAGs / SAGs</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: middle" x="340.15748" y="22.32126" transform="rotate(-0 340.15748 22.32126)">Uncultured diversity in metagenomic trees</text>
+   </g>
+  </g>
+  <g id="text_20">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: start" x="5.44252" y="15.583697" transform="rotate(-0 5.44252 15.583697)">a</text>
+  </g>
+  <g id="text_21">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: start" x="229.03937" y="15.583697" transform="rotate(-0 229.03937 15.583697)">b</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p8c863b79cd">
+   <rect x="9.070866" y="24.32126" width="217.700787" height="185.725984"/>
+  </clipPath>
+  <clipPath id="p26b6667ebf">
+   <rect x="235.84252" y="24.32126" width="208.629921" height="185.725984"/>
+  </clipPath>
+ </defs>
+</svg>
