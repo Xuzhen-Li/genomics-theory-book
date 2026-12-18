@@ -80,6 +80,7 @@
 
 33. [协同进化、红皇后与植物—病原体军备竞赛](chapters/33-coevolution-red-queen-plant-pathogen-arms-races.zh.md) — 快速的宿主—寄生虫相互适应的直接检验已验证；病原体维持植物抗性基因多样性部分验证；与寄生虫的协同进化维持有性生殖有争议
 34. [克隆选择与先天识别：免疫受体的体细胞进化](chapters/34-clonal-selection-innate-recognition-immune-receptors.zh.md) — 淋巴细胞受体的体细胞多样化与克隆选择、有颌脊椎动物 RAG 重组酶的转座子起源、对保守微生物特征的胚系编码模式识别已验证
+46. [社会进化、合作与基因组冲突](chapters/46-social-evolution-cooperation-genomic-conflict.zh.md) — A 部分验证（实证参数化、系统发育比较、蚂蚁性比和 *Dictyostelium discoideum* 实验支持亲缘选择，而直接收益与广义适合度的普适性仍存在争议）；B 有争议（基因簇表型和小鼠—人类图谱与亲代冲突一致，但许多位点缺乏功能检验且替代理论仍然存在）；C 部分验证（已表明存在选择性清除、核—线粒体冲突、孢子杀手和笼养基因驱动，而自然发生率与野外扩散仍未解决）
 
 ## 十三、调控、发育与形态
 
