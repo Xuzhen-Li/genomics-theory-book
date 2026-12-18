@@ -89,6 +89,7 @@
 36. [调控与形态的进化：顺式调控变化、深层同源与沙漏模型](chapters/36-evolution-of-regulation-and-form-cis-regulatory-deep-homology-hourglass.zh.md) — 顺式调控突变改变果蝇和三刺鱼的形态，并在一项调查中在物种以上水平数量超过编码变化，但编码变化同样改变形态，且其主导地位存在争议，有争议；在果蝇、小鼠、鱿鱼和斑马鱼中的功能检验发现，保守的调控基因和增强子在非同源的眼和附肢中发挥作用，尽管保守网络并不意味着同源神经索，已验证；动物和植物中均出现胚胎中期的转录组或增强子保守性，而脊椎动物形态、多性状分析和系统发育方面的质疑挑战了其普遍性，部分验证
 37. [稳健性、渠限化与遗传同化](chapters/37-robustness-canalization-genetic-assimilation.zh.md) — Drosophila melanogaster、拟南芥、Saccharomyces cerevisiae、Caenorhabditis elegans、Astyanax mexicanus 以及人类致病突变体中的实验报道了发育缓冲以及 Hsp90 对现存变异的缓冲，不过 Hsp90 也促发变异并增强自发突变，已验证；由 D. melanogaster 选择实验表明，并在岛屿虎蛇和锄足蟾中得到支持，但自然界中的发生频率仍有争议，已验证；得到模型、小鼠和酵母转录因子结合位点以及实验室大分子进化的支持，但取决于层次与参数，部分验证
 38. [花器官特征的 ABC 模型](chapters/38-abc-model-floral-organ-identity.zh.md) — 拟南芥和Antirrhinum majus中的同源异型突变体与异位表达，已验证；体外四聚体重组、花蛋白质组学及拟南芥中的体内解偶联实验，其中四聚化是花分生组织确定性所必需的，但在器官发生中的作用较小，部分验证；B 和 C 功能在真双子叶植物和禾本科植物中均经过检验，而 A 功能在十字花科特异性解释与水稻AP1/FUL类突变体之间存在争议，且四聚体保守性主要依赖于序列保守性和祖先蛋白重建，部分验证
+48. [三维基因组、染色质状态、凝聚体与非编码 RNA](chapters/48-3d-genome-chromatin-states-condensates-noncoding-rna.zh.md) — A 已验证（在哺乳动物细胞及体外条件下，黏连蛋白介导并在 CTCF 位点停止的环挤出与区室分离并行运作，而果蝇和拟南芥等非哺乳类真核生物则有所不同）；B 存在争议（体外以及哺乳动物、果蝇和拟南芥细胞中均有相分离液滴和凝聚体的报道，但液—液相分离是否在活细胞内源水平上驱动其形成与功能仍存争议）；C 部分验证（特定的长非编码 RNA 在人类、小鼠和拟南芥实验中显示出分子或发育作用，而大多数已注释转录本缺乏转录本水平功能的证据，且诱饵或竞争性内源 RNA 机制存在争议）
 50. [植物发育与植物特有的创新](chapters/50-plant-development-plant-specific-innovations.zh.md) — 生长素运输和力学产生叶序、C4 光合作用经重复的步骤进化部分验证；开花是综合决策、在 FLC 位点具有冬季的表观遗传记忆已验证（在 *Arabidopsis thaliana* 中）
 
 ## 十四、起源、大转变与复杂性的进化
