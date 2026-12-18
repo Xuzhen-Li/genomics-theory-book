@@ -56,6 +56,9 @@ python -B ch31_quantitative_figures.py ../figures/ch31
 python -B ch32_colonisation_figures.py ../figures/ch32
 python -B ch33_coevolution_figures.py ../figures/ch33
 python -B ch34_immune_receptor_figures.py ../figures/ch34
+python -B ch35_gene_regulation_figures.py ../figures/ch35
+python -B ch36_regulation_form_figures.py ../figures/ch36
+python -B ch37_robustness_figures.py ../figures/ch37
 python -B appA_status_figures.py ../figures/appA
 ```
 
