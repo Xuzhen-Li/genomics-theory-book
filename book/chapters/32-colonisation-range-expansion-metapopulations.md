@@ -24,9 +24,19 @@ Population bottlenecks reduce genetic variability [20], and range expansions com
 
 Simulations show that mutations arising near the front can surf with it—gene surfing [4, 18]—generating mutant populations far larger and wider than stationary ones [2, 4]. In a two-dimensional stepping-stone model, surfing increases the rate of evolution in expanding populations [4]. Spatially explicit models further predict steep allele-frequency gradients, low-diversity sectors, and massive introgression of local genes into an invading genome [15]. When beneficial and deleterious variants cosegregate, simulations predict steady accumulation of deleterious mutations at the front—an expansion load lowering mean fitness across newly colonised territory for thousands of generations [6]. For recessive standing variation, simulations predict faster fitness decline at the front and rising deleterious homozygosity along the expansion axis even when average deleterious mutations per individual remain nearly constant [19].
 
+![Figure 32.1](../figures/ch32/fig32_1_allele_surfing_expansion_load.png)
+
+**Figure 32.1. Allele surfing and expansion load along a spatial range expansion.** Panel (a) shows the final frequencies of simulated neutral and mildly deleterious mutations arising at the advancing front versus behind the front in a one-dimensional chain of demes, showing how front-origin mutations surf to high frequency across newly colonised territory. Panel (b) plots the deleterious-allele burden in the core, middle and margin of the range, contrasting expansion load in the expanding range against a stationary population. Schematic drawn for this book; made with [`scripts/ch32_colonisation_figures.py`](../scripts/ch32_colonisation_figures.py).
+Data source: Conceptual and simulation framework from [2, 4, 6].
+
 ### 32.2.3 Metapopulation balance of extinction and colonisation
 
 In Levins’s model, regional persistence requires the colonisation rate c of empty patches to exceed the local extinction rate e, leaving an equilibrium occupied fraction p* = 1 − e/c and unoccupied suitable habitat e/c [5]. Spatially realistic models predict that persistence depends on patch area, connectivity, and extinction–colonisation thresholds [3]. Coalescent theory for metapopulations is treated in [30] (see Chapter 5). A general model of subdivision with extinction and colonisation found that the usual effect of subdivision is to decrease Ne relative to a panmictic population on the same resource [29]. In finite-island metapopulations, turnover can either increase or decrease FST depending on colonisation mode, while recurrent extinction and recolonisation is expected always to reduce within-deme diversity πS and species-wide diversity πT through shortened mean coalescent times [31].
+
+![Figure 32.2](../figures/ch32/fig32_2_patch_occupancy_metapopulation.png)
+
+**Figure 32.2. Patch-occupancy dynamics in a metapopulation.** Panel (a) plots the Levins patch-occupancy equilibrium (p* = 1 − e/c) against the extinction-to-colonisation ratio (e/c), showing the persistence threshold, e/c = 1, above which the metapopulation collapses while suitable habitat patches remain. Panel (b) depicts a patch network of varying patch areas and connectivities with occupied patches, empty suitable patches, local extinction events, and recolonisation routes. Schematic drawn for this book; made with [`scripts/ch32_colonisation_figures.py`](../scripts/ch32_colonisation_figures.py).
+Data source: [3, 5].
 
 ## 32.3 Evidence for
 
@@ -47,6 +57,11 @@ Across 80 animal, plant, and fungal species, introduced populations showed signi
 ### 32.4.1 Expansion load versus adaptation at range edges
 
 Although simulations show allele surfing and expansion load at low-density fronts [6, 19], their weight against natural selection in natural genomes remains debated. Large local carrying capacities, rapid gene flow behind the front, or strong purifying selection can suppress surfing and purge deleterious alleles [需补引: empirical critiques showing rapid purging of expansion load or limited surfing in natural genomes]. Even in humans [13, 14], deleterious classes respond differently to drift versus purifying selection [13], and recessive models show load rising through homozygosity without raising total deleterious alleles per individual [19]. Theory links range limits to competitive exclusion, Allee effects, gene swamping, and limits to marginal evolution [27, 28]; natural range edges show elevated genetic isolation, differentiation, and performance variability, but evidence for decreased abundance and fitness is lacking [28].
+
+![Figure 32.3](../figures/ch32/fig32_3_core_to_margin_baker_law.png)
+
+**Figure 32.3. Core-to-margin genomic signatures of range expansion and Baker’s law.** Panel (a) shows the expected decline in nucleotide diversity alongside change in the deleterious-to-synonymous allele ratio from core to margin. Panel (b) compares the proportion of self-compatible versus self-incompatible lineages in long-distance colonised habitats (such as oceanic islands or range margins) versus source regions. Schematic drawn for this book with illustrative values, not an empirical dataset; made with [`scripts/ch32_colonisation_figures.py`](../scripts/ch32_colonisation_figures.py).
+Data source: Conceptual expectation from [1, 6]; empirical panels [需补引: public georeferenced core-to-margin range-expansion genomic dataset] and [需补引: comparative angiosperm mating-system dataset contrasting island or range-margin colonisers with mainland relatives].
 
 ### 32.4.2 Selection and gene flow mimic serial-founder signals
 
@@ -129,17 +144,6 @@ Why species stop expanding instead of adapting continuously at range margins rem
 ### 32.10.4 Do invaders purge load through admixture?
 
 Whether intraspecific admixture rescues bottlenecked invaders by masking or purging deleterious load, or disrupts local adaptation, remains open. Across 80 animal, plant, and fungal species, introduced populations lose nuclear allelic richness and heterozygosity on average, yet multiple introductions were associated with higher diversity [21], and bottlenecked invaders still thrive and adapt [22]. Admixture is suspected to aid colonisation, but selection favouring locally adapted genotypes can act against admixed individuals [23], and multiple introductions of *Verbascum thapsus* may persist as a ‘mosaic of maladaptation’ [21]. Relatedly, how shifts towards selfing under Baker’s law at range margins interact with expansion load by exposing recessive deleterious alleles to purging while reducing effective recombination remains unresolved (see Chapters 11 and 31) [需补引: theoretical and empirical studies on the interaction between selfing evolution, purging, and expansion load at range margins]. Longitudinal genomic sampling and fitness assays comparing admixed, single-source, and selfing invasions would settle both questions.
-
-## Figures
-
-**Figure 32.1. Allele surfing and expansion load along a spatial range expansion.** Panel (a) contrasts simulated trajectories of neutral and mildly deleterious mutations arising at the advancing front versus behind the front across a one-dimensional chain of demes, showing how front-origin mutations surf to high frequency across newly colonised territory. Panel (b) plots mean fitness and deleterious-allele burden from core to range margin, contrasting expansion load against a stationary population.
-Data source: Conceptual and simulation framework from [2, 4, 6].
-
-**Figure 32.2. Patch-occupancy dynamics in a metapopulation.** Panel (a) plots the Levins patch-occupancy equilibrium (p* = 1 − e/c) against the extinction-to-colonisation ratio (e/c), showing the persistence threshold, e/c = 1, above which the metapopulation collapses while suitable habitat patches remain. Panel (b) depicts a patch network of varying patch areas and connectivities with occupied patches, empty suitable patches, local extinction events, and recolonisation routes.
-Data source: [3, 5].
-
-**Figure 32.3. Core-to-margin genomic signatures of range expansion and Baker’s law.** Panel (a) shows the decline in nucleotide diversity alongside change in the deleterious-to-synonymous allele ratio from core to margin across a georeferenced range-expansion dataset. Panel (b) compares the proportion of self-compatible versus self-incompatible lineages in long-distance colonised habitats (such as oceanic islands or range margins) versus source regions.
-Data source: Conceptual expectation from [1, 6]; empirical panels [需补引: public georeferenced core-to-margin range-expansion genomic dataset] and [需补引: comparative angiosperm mating-system dataset contrasting island or range-margin colonisers with mainland relatives].
 
 ## References
 
