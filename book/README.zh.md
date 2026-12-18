@@ -13,7 +13,7 @@
 ## 写作规则
 
 - 每篇参考文献都在 Crossref 或 OpenAlex 上核对过题目、作者、年份、期刊和 DOI，并在引用前读过摘要或全文。文中的说法只限于这些来源报告的内容。
-- 只要有开放许可（CC BY 或 CC0）的发表图，每章的图 1 就用发表图，原样转载，图注写明作者、年份、题目、期刊、图号、DOI 和许可。没有开放图时，用标明“Redrawn after”出处的重绘图，或本书自绘的示意图和模拟图。
+- 第 1–30 章将插图放在章末，凡有开放许可（CC BY 或 CC0）的发表图时以发表图为图 1；第 31 章起将插图直接嵌在对应正文小节中，并按阅读顺序编号。转载的发表图原样转载，图注写明作者、年份、题目、期刊、图号、DOI 和许可。没有开放图时，用标明“Redrawn after”出处的重绘图，或本书自绘的示意图和模拟图。
 - 自绘图统一风格：字号不小于 6 pt，文字对比度不低于 4.5:1，文字不压边框。每个脚本固定随机种子（20261126），可以重跑。
 - 每章都链接到 [`../theories/`](../theories/) 中相关的理论短笔记。
 
@@ -52,6 +52,7 @@ python -B ch27_dmi_figures.py ../figures/ch27
 python -B ch28_epigenetic_inheritance_figures.py ../figures/ch28
 python -B ch29_pangenome_figures.py ../figures/ch29
 python -B ch30_missing_heritability_figures.py ../figures/ch30
+python -B ch31_quantitative_figures.py ../figures/ch31
 python -B appA_status_figures.py ../figures/appA
 ```
 

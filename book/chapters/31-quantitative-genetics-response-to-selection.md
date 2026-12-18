@@ -28,6 +28,11 @@ Under natural selection, heritable traits increasing survival or reproduction sh
 
 where Cov(w, z)/w̄ is the covariance between relative fitness (w/w̄) and trait value (selection), and E(wΔz)/w̄ is the fitness-weighted parent–offspring difference (transmission bias, including mutation, recombination, or environmental shifts) [5, 6]. When E(wΔz) = 0, Δz̄ equals Cov(w, z)/w̄ [5]. Queller proposed the Price equation as evolution’s most fundamental theorem, deriving Fisher’s average-excess equation, Robertson’s secondary theorem, the breeder’s equation, and Fisher’s fundamental theorem [11], while Frank showed that selection-to-transmission bias ratios provide a unifying framework for diverse problems, including multilevel selection [10].
 
+![Figure 31.1](../figures/ch31/fig31_1_price_equation_partition.png)
+
+**Figure 31.1. The Price equation partition of evolutionary change.** A two-panel schematic decomposing a single-generation change in mean trait value (Δz̄) into the selection term (Cov(w, z)/w̄, driven by differential reproductive success) and the transmission term (E(wΔz)/w̄, driven by non-zero parent–offspring deviation such as mutation, recombination, or environmental shift). Schematic drawn for this book; made with [`scripts/ch31_quantitative_figures.py`](../scripts/ch31_quantitative_figures.py).
+Data source: Conceptual model from Price (1970) and Price (1972).
+
 ### 31.2.2 Breeder’s equation and Lande’s multivariate response
 
 Lande’s equation predicts single-generation response for m correlated traits [3], with mean phenotypes z̄, m × m additive genetic matrix G, and selection gradient β:
@@ -37,6 +42,11 @@ Lande’s equation predicts single-generation response for m correlated traits [
 where β = P⁻¹s, P is the phenotypic matrix, and s is the selection differential [3, 4]. Off-diagonal entries of G accelerate, slow, or deflect evolution from β, letting traits with βᵢ = 0 evolve via correlation [3, 4]. Lande and Arnold added quadratic gradients (γ) for stabilising, disruptive, and correlational selection [4].
 
 Barton, Etheridge, and Véber proved that as additive loci M → ∞, within-family genetic values are normal with variance independent of ancestral traits up to an error of order 1∕M, with simulations suggesting convergence in some cases as fast as 1∕M [21]. Houle argued narrow-sense heritability is almost always an inappropriate comparative measure of evolvability, proposing mean-standardised additive genetic coefficients of variation; across 842 estimates, fitness-related traits had higher additive genetic and nongenetic variability [12]. Hansen and Houle derived multivariate evolvability and conditional evolvability from Lande’s equation [13]. Lande’s linked-loci model (*Drosophila*, maize, mice) concluded mutation can maintain large variation under stabilising selection [17], whereas Turelli showed equilibrium variance depends on mutation rates, effects, and selection intensity, concluding that Lande’s hypothesis was not refuted but that its validity can only be determined with additional data and mathematics [18].
+
+![Figure 31.2](../figures/ch31/fig31_2_g_matrix_deflection.png)
+
+**Figure 31.2. Direct selection gradients and genetic-covariance deflection in two-trait evolution.** A two-dimensional trait space illustrating the additive genetic variance–covariance ellipse (G), the directional selection gradient vector (β), and the resulting single-generation response vector (Δz̄ = Gβ), showing how strong positive or negative genetic covariance deflects the evolutionary trajectory away from β. Schematic drawn for this book; made with [`scripts/ch31_quantitative_figures.py`](../scripts/ch31_quantitative_figures.py).
+Data source: Conceptual model from Lande (1979) and Lande and Arnold (1983).
 
 ### 31.2.3 The G matrix and evolution along lines of least resistance
 
@@ -60,6 +70,10 @@ Multi-decade individual-based studies enable lifetime fitness estimation and gen
 
 In *Drosophila melanogaster*, 55 generations of wing-tip height selection gave responses of 8.6 ± 1.8, 15.1 ± 1.3, and 19.8 ± 1.5 mils in small (40), medium (200), and large (1,000) lines [55]; >600 generations for accelerated development gave ∼20% faster development via incomplete or soft sweeps [56]. In *Drosophila simulans* (10 replicates), thermal adaptation involved 99 selected alleles (mean s = 0.059) increasing in replicate subsets, demonstrating polygenic redundancy [57].
 
+![Figure 31.3](../figures/ch31/published/barghi2019_fig2.jpg)
+
+**Figure 31.3.** Adaptive response and phenotypic convergence in evolved replicates. (A) Triglyceride content and (B) resting metabolic rate (CO2 emission) of females and males in the ancestral population and in evolved replicates; (C) triglyceride content and (D) resting metabolic rate of females in each of 10 evolved replicates, compared with the ancestral population (dark khaki bands: 95% confidence intervals of the ancestral least-squares means). Bars show least-squares means and error bars 95% confidence intervals. Reproduced unchanged from Barghi N, Tobler R, Nolte V, et al. (2019) Genetic redundancy fuels polygenic adaptation in Drosophila. *PLOS Biology* 17:e3000128, Figure 2. https://doi.org/10.1371/journal.pbio.3000128. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
 ## 31.4 Evidence against, and difficulties
 
 ### 31.4.1 Instability of the G matrix over generations
@@ -67,6 +81,11 @@ In *Drosophila melanogaster*, 55 generations of wing-tip height selection gave r
 Lande’s equation assumes multivariate normality, weak or constant selection, and stable G, yet finite population size, strong selection, linkage disequilibrium, and allele-frequency shifts alter G [3, 4]. Arnold et al. noted in 2008 that no equations had been derived relating G stability to selection, population size, migration, and architecture [23]. Roff argued drift alone can change G proportionally, and a survey could not reject drift as the main source of G variation [24].
 
 Over 25 years (almost 7,000 collared flycatcher, *Ficedula albicollis*, breeding attempts), Björklund, Husby, and Gustafsson found significant, unpredictable changes in G [27]. Merilä, Sheldon, and Kruuk highlighted the paradox of stasis: wild populations rarely show expected microevolution despite heritability and strong selection [32]. Across >8,000 vertebrate body-size measurements, Uyeda et al. found bounded fluctuations (<1 Myr) and rare bursts (1–360 Myr) [31].
+
+![Figure 31.4](../figures/ch31/fig31_4_predicted_vs_observed_response.png)
+
+**Figure 31.4. Predicted versus observed multivariate response to selection in an empirical system.** A comparison of observed phenotypic shifts against predictions from Δz̄ = Gβ across multiple correlated traits, highlighting both agreement in short-term response and discrepancies caused by environmental covariance or G-matrix change. Schematic drawn for this book with illustrative values, not an empirical dataset; made with [`scripts/ch31_quantitative_figures.py`](../scripts/ch31_quantitative_figures.py).
+Data source: [NEEDS SOURCE: public empirical dataset with estimated G matrix, selection gradients, and observed multi-trait response].
 
 ### 31.4.2 Omitted traits and environmental covariance bias selection gradients
 
@@ -168,17 +187,6 @@ Evolution can be predicted in the short term from selection and inheritance, as 
 ### 31.10.4 Can selection gradients in the wild be tied to specific genes?
 
 Separating environmental covariances and omitted traits from direct selection gradients in wild populations remains difficult [4, 42]. Wild GWAS identifies trait-associated regions in nature but faces challenges from spatial and temporal population structure [101]. Rockman argued that discoverable large-effect quantitative trait nucleotides may be unrepresentative of the small-effect polygenes often driving evolution [99], and Barrett and Hoekstra cautioned against labelling loci adaptive without testing fitness consequences in a genomic context [100]. Although de novo *Agouti* mutations drove rapid coat-colour adaptation in deer mice [102], most adaptive traits are polygenic [57]. Closing this gap requires combining wild genomic quantitative genetics [98] with experimental fitness tests of individual alleles [100].
-
-## Figures
-
-**Figure 31.1. Direct selection gradients and genetic-covariance deflection in two-trait evolution.** A two-dimensional trait space illustrating the additive genetic variance–covariance ellipse (G), the directional selection gradient vector (β), and the resulting single-generation response vector (Δz̄ = Gβ), showing how strong positive or negative genetic covariance deflects the evolutionary trajectory away from β.
-Data source: Conceptual model from Lande (1979) and Lande and Arnold (1983).
-
-**Figure 31.2. The Price equation partition of evolutionary change.** A two-panel schematic decomposing a single-generation change in mean trait value (Δz̄) into the selection term (Cov(w, z)/w̄, driven by differential reproductive success) and the transmission term (E(wΔz)/w̄, driven by non-zero parent–offspring deviation such as mutation, recombination, or environmental shift).
-Data source: Conceptual model from Price (1970) and Price (1972).
-
-**Figure 31.3. Predicted versus observed multivariate response to selection in an empirical system.** A comparison of observed phenotypic shifts against predictions from Δz̄ = Gβ across multiple correlated traits, highlighting both agreement in short-term response and discrepancies caused by environmental covariance or G-matrix change.
-Data source: [NEEDS SOURCE: public empirical dataset with estimated G matrix, selection gradients, and observed multi-trait response].
 
 ## References
 
