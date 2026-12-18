@@ -1,0 +1,299 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="453.543307pt" height="209.76378pt" viewBox="0 0 453.543307 209.76378" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-18T14:35:25.565348</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.1, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 209.76378 
+L 453.543307 209.76378 
+L 453.543307 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 20.101039 71.655307 
+L 135.917858 71.655307 
+Q 137.572384 71.655307 137.572384 69.641575 
+L 137.572384 44.469921 
+Q 137.572384 42.456189 135.917858 42.456189 
+L 20.101039 42.456189 
+Q 18.446513 42.456189 18.446513 44.469921 
+L 18.446513 69.641575 
+Q 18.446513 71.655307 20.101039 71.655307 
+z
+" clip-path="url(#p23fb42e884)" style="fill: #f2f2f2; stroke: #444444; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 20.101039 125.354835 
+L 135.917858 125.354835 
+Q 137.572384 125.354835 137.572384 123.341102 
+L 137.572384 94.813228 
+Q 137.572384 92.799496 135.917858 92.799496 
+L 20.101039 92.799496 
+Q 18.446513 92.799496 18.446513 94.813228 
+L 18.446513 123.341102 
+Q 18.446513 125.354835 20.101039 125.354835 
+z
+" clip-path="url(#p23fb42e884)" style="fill: #fcead7; stroke: #a34f00; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 20.101039 180.732472 
+L 135.917858 180.732472 
+Q 137.572384 180.732472 137.572384 178.71874 
+L 137.572384 148.512756 
+Q 137.572384 146.499024 135.917858 146.499024 
+L 20.101039 146.499024 
+Q 18.446513 146.499024 18.446513 148.512756 
+L 18.446513 178.71874 
+Q 18.446513 180.732472 20.101039 180.732472 
+z
+" clip-path="url(#p23fb42e884)" style="fill: #dee4f0; stroke: #1f72ae; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 6.2px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'" transform="translate(52.854886 55.286266)">Simple feedstocks</text>
+    <text style="font-size: 6.2px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'" transform="translate(39.245886 62.034215)">(HCN, H2S, phosphate, UV)</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 6.2px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; fill: #a34f00" transform="translate(56.644636 107.307683)">Cyanosulfidic &amp;</text>
+    <text style="font-size: 6.2px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; fill: #a34f00" transform="translate(55.961183 114.055632)">wet-dry regimes</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; fill: #1f72ae" transform="translate(51.999449 158.638209)">Purine &amp; pyrimidine</text>
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; fill: #1f72ae" transform="translate(46.073511 165.168482)">ribonucleotides + purine</text>
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; fill: #1f72ae" transform="translate(49.159761 171.698756)">deoxyribonucleosides</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: middle" x="78.009449" y="27.366929" transform="rotate(-0 78.009449 27.366929)">Prebiotic chemistry</text>
+   </g>
+   <g id="patch_5">
+    <path d="M 78.009449 72.15874 
+Q 78.009449 82.227402 78.009449 91.289832 
+" clip-path="url(#p23fb42e884)" style="fill: none; stroke: #333333; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 79.609449 88.089832 
+L 78.009449 91.289832 
+L 76.409449 88.089832 
+z
+" clip-path="url(#p23fb42e884)" style="fill: #333333; stroke: #333333; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 78.009449 125.858268 
+Q 78.009449 135.926929 78.009449 144.98936 
+" clip-path="url(#p23fb42e884)" style="fill: none; stroke: #1f72ae; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 79.609449 141.78936 
+L 78.009449 144.98936 
+L 76.409449 141.78936 
+z
+" clip-path="url(#p23fb42e884)" style="fill: #1f72ae; stroke: #1f72ae; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_7">
+    <path d="M 226.771654 163.615748 
+C 239.02108 163.615748 250.77045 157.692403 259.432103 147.15026 
+C 268.093755 136.608117 272.960504 122.307896 272.960504 107.399055 
+C 272.960504 92.490214 268.093755 78.189993 259.432103 67.64785 
+C 250.77045 57.105708 239.02108 51.182362 226.771654 51.182362 
+C 214.522227 51.182362 202.772857 57.105708 194.111204 67.64785 
+C 185.449552 78.189993 180.582803 92.490214 180.582803 107.399055 
+C 180.582803 122.307896 185.449552 136.608117 194.111204 147.15026 
+C 202.772857 157.692403 214.522227 163.615748 226.771654 163.615748 
+z
+" clip-path="url(#p39ea74732f)" style="fill: #ddf2ec; stroke: #0b6e52; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 226.771654 156.903307 
+C 237.558462 156.903307 247.904922 151.687227 255.532348 142.403847 
+C 263.159773 133.120468 267.445417 120.527736 267.445417 107.399055 
+C 267.445417 94.270374 263.159773 81.677642 255.532348 72.394263 
+C 247.904922 63.110883 237.558462 57.894803 226.771654 57.894803 
+C 215.984845 57.894803 205.638385 63.110883 198.010959 72.394263 
+C 190.383534 81.677642 186.09789 94.270374 186.09789 107.399055 
+C 186.09789 120.527736 190.383534 133.120468 198.010959 142.403847 
+C 205.638385 151.687227 215.984845 156.903307 226.771654 156.903307 
+z
+" clip-path="url(#p39ea74732f)" style="fill: #ffffff; stroke-dasharray: 2.59,1.12; stroke-dashoffset: 0; stroke: #0b6e52; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 6.1px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: middle; fill: #0b6e52" x="226.771654" y="43.531369" transform="rotate(-0 226.771654 43.531369)">Fatty-acid / blended vesicle</text>
+   </g>
+   <g id="line2d_1">
+    <path d="M 196.438677 114.111496 
+L 257.10463 114.111496 
+" clip-path="url(#p39ea74732f)" style="fill: none; stroke: #222222; stroke-width: 1.4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 196.438677 104.042835 
+L 222.635339 104.042835 
+" clip-path="url(#p39ea74732f)" style="fill: none; stroke: #1f72ae; stroke-width: 1.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 225.392882 104.042835 
+L 239.869984 104.042835 
+" clip-path="url(#p39ea74732f)" style="fill: none; stroke: #cc312c; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 242.627528 104.042835 
+L 256.415244 104.042835 
+" clip-path="url(#p39ea74732f)" style="fill: none; stroke: #a34f00; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: middle; fill: #222222" x="226.771654" y="125.732892" transform="rotate(-0 226.771654 125.732892)">RNA template</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: middle; fill: #1f72ae" x="209.537008" y="96.701585" transform="rotate(-0 209.537008 96.701585)">primer</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; fill: #cc312c" transform="translate(216.449553 78.836889)">imidazolium</text>
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; fill: #cc312c" transform="translate(216.275646 85.367162)">dinucleotide</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: middle; fill: #a34f00" x="251.589543" y="96.701585" transform="rotate(-0 251.589543 96.701585)">helper</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: middle; fill: #444444" x="226.771654" y="140.835884" transform="rotate(-0 226.771654 140.835884)">citrate-Mg2+</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 6.2px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; fill: #222222" transform="translate(193.34881 180.305478)">Non-enzymatic template</text>
+    <text style="font-size: 6.2px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; fill: #222222" transform="translate(195.240294 187.053427)">copying inside vesicles</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: middle" x="226.771654" y="27.366929" transform="rotate(-0 226.771654 27.366929)">Protocell copying</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_9">
+    <path d="M 316.246677 76.689638 
+L 434.821039 76.689638 
+Q 436.475565 76.689638 436.475565 74.675906 
+L 436.475565 45.308976 
+Q 436.475565 43.295244 434.821039 43.295244 
+L 316.246677 43.295244 
+Q 314.592151 43.295244 314.592151 45.308976 
+L 314.592151 74.675906 
+Q 314.592151 76.689638 316.246677 76.689638 
+z
+" clip-path="url(#pf61a5d78a2)" style="fill: #dee4f0; stroke: #1f72ae; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 316.246677 127.872 
+L 434.821039 127.872 
+Q 436.475565 127.872 436.475565 125.858268 
+L 436.475565 96.491339 
+Q 436.475565 94.477606 434.821039 94.477606 
+L 316.246677 94.477606 
+Q 314.592151 94.477606 314.592151 96.491339 
+L 314.592151 125.858268 
+Q 314.592151 127.872 316.246677 127.872 
+z
+" clip-path="url(#pf61a5d78a2)" style="fill: #fcead7; stroke: #a34f00; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 316.246677 179.893417 
+L 434.821039 179.893417 
+Q 436.475565 179.893417 436.475565 177.879685 
+L 436.475565 146.834646 
+Q 436.475565 144.820913 434.821039 144.820913 
+L 316.246677 144.820913 
+Q 314.592151 144.820913 314.592151 146.834646 
+L 314.592151 177.879685 
+Q 314.592151 179.893417 316.246677 179.893417 
+z
+" clip-path="url(#pf61a5d78a2)" style="fill: #ddf2ec; stroke: #0b6e52; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; fill: #1f72ae" transform="translate(350.971358 58.196133)">Triplet polymerase</text>
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; fill: #1f72ae" transform="translate(339.35714 64.726407)">(structured RNA segments)</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; fill: #a34f00" transform="translate(345.025265 109.546306)">Rolling-circle synthesis</text>
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; fill: #a34f00" transform="translate(343.198546 116.07658)">(viroid-like circular RNA)</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; fill: #0b6e52" transform="translate(343.183546 160.560857)">High-fidelity propagation</text>
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; fill: #0b6e52" transform="translate(339.01964 167.091131)">of a hammerhead ribozyme</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: middle" x="375.533858" y="27.366929" transform="rotate(-0 375.533858 27.366929)">Evolved ribozymes</text>
+   </g>
+   <g id="patch_12">
+    <path d="M 375.533858 77.193071 
+Q 375.533858 85.583622 375.533858 92.967943 
+" clip-path="url(#pf61a5d78a2)" style="fill: none; stroke: #333333; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 377.133858 89.767943 
+L 375.533858 92.967943 
+L 373.933858 89.767943 
+z
+" clip-path="url(#pf61a5d78a2)" style="fill: #333333; stroke: #333333; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 375.533858 128.375433 
+Q 375.533858 136.346457 375.533858 143.31125 
+" clip-path="url(#pf61a5d78a2)" style="fill: none; stroke: #333333; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 377.133858 140.11125 
+L 375.533858 143.31125 
+L 373.933858 140.11125 
+z
+" clip-path="url(#pf61a5d78a2)" style="fill: #333333; stroke: #333333; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+  </g>
+  <g id="patch_14">
+   <path d="M 144.410138 109.077165 
+Q 151.483076 109.077165 157.326176 109.077165 
+" style="fill: none; stroke: #6b6b6b; stroke-width: 1.1; stroke-linecap: round"/>
+   <path d="M 153.726176 107.277165 
+L 157.326176 109.077165 
+L 153.726176 110.877165 
+z
+" style="fill: #6b6b6b; stroke: #6b6b6b; stroke-width: 1.1; stroke-linecap: round"/>
+  </g>
+  <g id="patch_15">
+   <path d="M 293.172343 109.077165 
+Q 300.245281 109.077165 306.088381 109.077165 
+" style="fill: none; stroke: #6b6b6b; stroke-width: 1.1; stroke-linecap: round"/>
+   <path d="M 302.488381 107.277165 
+L 306.088381 109.077165 
+L 302.488381 110.877165 
+z
+" style="fill: #6b6b6b; stroke: #6b6b6b; stroke-width: 1.1; stroke-linecap: round"/>
+  </g>
+  <g id="text_17">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: start" x="5.44252" y="18.871886" transform="rotate(-0 5.44252 18.871886)">a</text>
+  </g>
+  <g id="text_18">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: start" x="154.204724" y="18.871886" transform="rotate(-0 154.204724 18.871886)">b</text>
+  </g>
+  <g id="text_19">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: start" x="302.966929" y="18.871886" transform="rotate(-0 302.966929 18.871886)">c</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p23fb42e884">
+   <rect x="9.070866" y="29.366929" width="137.877165" height="167.811024"/>
+  </clipPath>
+  <clipPath id="p39ea74732f">
+   <rect x="157.833071" y="29.366929" width="137.877165" height="167.811024"/>
+  </clipPath>
+  <clipPath id="pf61a5d78a2">
+   <rect x="306.595276" y="29.366929" width="137.877165" height="167.811024"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -59,6 +59,9 @@ python -B ch34_immune_receptor_figures.py ../figures/ch34
 python -B ch35_gene_regulation_figures.py ../figures/ch35
 python -B ch36_regulation_form_figures.py ../figures/ch36
 python -B ch37_robustness_figures.py ../figures/ch37
+python -B ch38_floral_abc_figures.py ../figures/ch38
+python -B ch39_rna_world_figures.py ../figures/ch39
+python -B ch40_domains_endosymbiosis_figures.py ../figures/ch40
 python -B appA_status_figures.py ../figures/appA
 ```
 
