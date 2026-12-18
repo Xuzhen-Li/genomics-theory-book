@@ -22,11 +22,21 @@ Under sign epistasis, the sign of a mutation’s fitness effect depends on its g
 
 Generalising pairwise epistasis to arbitrary mutation subsets revealed substantial higher-order epistasis in almost every published landscape examined [7]. On a multi-peak landscape of seven trimethoprim-resistance mutations in dihydrofolate reductase, however, epistasis restricted direct paths yet generated indirect paths involving adaptive gain and subsequent loss or change, increasing peak accessibility and delaying commitment to genotypic fate [9].
 
+![Figure 41.1](../figures/ch41/fig41_1_sign_epistasis_paths.png)
+
+**Figure 41.1. Accessible and inaccessible mutational paths under sign epistasis.** Panel (a) contrasts direct mutational paths on an additive landscape with the five-mutation β-lactamase landscape in which 102 of 120 trajectories are inaccessible to Darwinian selection. Panel (b) illustrates how indirect paths involving adaptive gain and subsequent loss of mutations can bypass blocked direct trajectories on seven-site dihydrofolate reductase and four-site protein GB1 landscapes. Schematic drawn for this book with illustrative values, not an empirical dataset; made with [`scripts/ch41_fitness_landscapes_figures.py`](../scripts/ch41_fitness_landscapes_figures.py).
+Data source: [3, 9, 18]; [NEEDS SOURCE: public dataset for this panel].
+
 ### 41.2.2 Diminishing-returns epistasis shapes adaptive trajectories
 
 In an *Escherichia coli* population, epistasis among the first five fixed beneficial mutations became more negative with larger expected benefits, tending towards diminishing returns and supporting models of declining adaptation rates [10]. In a bacterium with a newly introduced metabolic pathway, the proportional selective benefit of three of four loci decreased on fitter backgrounds, matching a benefit–cost model [11].
 
 In yeast lines from distinct single genotypes, lower-fitness populations adapted faster than fitter ones, reaching similar final fitness [12]. In *E. coli* populations started along one trajectory, declining adaptability reflected smaller beneficial effects on fitter backgrounds without greater similarity in new beneficial mutations, supporting global epistasis and predictable phenotypic trajectories [13]. A statistical model mapping simple mutational contributions to an unobserved trait nonlinearly onto the observed trait fitted three proteins closely [14].
+
+![Figure 41.2](../figures/ch41/fig41_2_diminishing_returns_epistasis.png)
+
+**Figure 41.2. Diminishing-returns epistasis across genetic backgrounds.** Panel (a) plots the selective benefit of introduced beneficial mutations against background fitness, showing declining proportional benefits on fitter backgrounds in *Escherichia coli* and in a bacterium carrying an engineered metabolic pathway. Panel (b) compares fitness gains across replicate yeast populations founded from distinct initial genotypes, showing faster adaptation from lower-fitness starting backgrounds. Schematic drawn for this book with illustrative values, not an empirical dataset; made with [`scripts/ch41_fitness_landscapes_figures.py`](../scripts/ch41_fitness_landscapes_figures.py).
+Data source: [10, 11, 12, 13]; [NEEDS SOURCE: public dataset for this panel].
 
 ### 41.2.3 Repeatability rises with selection strength and mutation supply
 
@@ -67,6 +77,10 @@ At least three clades coexisted >10,000 generations before tandem duplication ca
 Empirical landscapes have been constructed from all combinations of small mutation sets observed in phylogenies or experiments [6], or confined to single and double mutants near wild-type sequences or two-amino-acid subgraphs [18]. In reality, protein sequence space has higher dimensionality (20 to the power of L, for L sites) and there may be higher-order interactions among more than two sites [18]. Across all 20⁴ = 160,000 four-site protein GB1 variants, reciprocal sign epistasis blocked many direct paths, yet indirect paths involving gain and loss circumvented those traps [18].
 
 Fluorescence assays of tens of thousands of *Aequorea victoria* green fluorescent protein (avGFP) derivatives showed a narrow landscape—3/4 of single mutants reduced fluorescence and half of four-mutation derivatives were non-fluorescent—and a model of orthologous sequence divergence predicted the extent of the epistasis detected in these data [48]. One review identifies methodological issues [6], and another describes landscape models increasingly integrated into an applicable statistical framework [17].
+
+![Figure 41.3](../figures/ch41/published/wu2016_fig1.jpg)
+
+**Figure 41.3.** Direct paths of adaptation are constrained by pairwise epistasis in the four-site protein GB1 fitness landscape. (A) Example subgraph connecting wild-type VDGV to the quadruple mutant WLFA and all intermediates, with bold arrows marking the single accessible direct path. (B) Number of accessible direct paths across subgraphs. (C) Prevalence of magnitude, sign and reciprocal sign epistasis across sequence-space neighbourhoods. Reproduced unchanged from Wu NC, Dai L, Olson CA, Lloyd-Smith JO, Sun R (2016) Adaptation in protein fitness landscapes is facilitated by indirect paths. *eLife* 5:e16965. https://doi.org/10.7554/eLife.16965 (Figure 1; PMC4985287). Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
 ### 41.4.3 Landscapes change with the environment
 
@@ -132,6 +146,11 @@ Metagenomic sequencing of the 12 *E. coli* populations at 500-generation interva
 
 In 205 *Saccharomyces cerevisiae* populations (124 haploid, 81 diploid) evolved for ~10,000 generations in three environments, researchers found repeatable declining adaptability coupled with steady mutation accumulation, widespread genetic parallelism and historical contingency [30]. Unlike *E. coli*, yeast populations showed neither long-term coexistence nor highly elevated mutation rates, while diploid adaptation involved heterozygous fixation and frequent loss of heterozygosity [30].
 
+![Figure 41.4](../figures/ch41/fig41_4_long_term_fitness_trajectories.png)
+
+**Figure 41.4. Long-term fitness trajectories and molecular evolution in experimental populations.** Panel (a) depicts sustained power-law fitness gains without a plateau in 12 *Escherichia coli* populations over 50,000 generations alongside metagenomic signatures of competing beneficial variants and coexisting clades through 60,000 generations. Panel (b) summarises repeatable declining adaptability and genetic parallelism across 205 haploid and diploid *Saccharomyces cerevisiae* populations over ~10,000 generations. Schematic drawn for this book with illustrative values, not an empirical dataset; made with [`scripts/ch41_fitness_landscapes_figures.py`](../scripts/ch41_fitness_landscapes_figures.py).
+Data source: [26, 27, 30]; [NEEDS SOURCE: public dataset for this panel].
+
 ### 41.8.2 Genetic causes of convergent evolution
 
 In 2013, a review distinguished parallel evolution—independent similar or identical mutations—from collateral genetic evolution via shared alleles, noting an emerging hypothesis that reused targets minimise pleiotropy while maximising adaptation [24]. A 2015 synthesis argued that higher-level predictability can emerge over long periods despite mutation-level unpredictability, noting that similar phenotypes across animals, plants and yeasts often involve independent mutations in the same genes [25].
@@ -181,17 +200,6 @@ Neural-network models trained on millions of random *Saccharomyces cerevisiae* p
 Multicellular locus reuse includes >2-million-year-old *Eda* haplotypes [62] and recurrent *Pitx1* enhancer deletions [63] in sticklebacks, partly shared sweep variants in killifish [64], and 47 climate-associated genes shared by lodgepole pine and interior spruce across 140 million years [65]. Yet lake–stream sticklebacks span a continuum shaped by environment and gene flow [66], other *Timema* morph frequencies remained unpredictable beyond one morph [67], and 10 *Drosophila simulans* replicates converged on several phenotypes although each of 99 selected alleles (mean s = 0.059) increased in frequency in only a subset of the replicates [69], a pattern of heterogeneity among loci and non-parallelism between replicates that a review describes as characteristic of polygenic adaptation, where many allele combinations can achieve the same outcome [70].
 
 The contribution of epistasis versus additive effects to trait variation is also controversial (see Chapter 31) [71, 72]. Variance-component data and theory find additive variance typically accounts for over half, and often close to 100%, of genetic variance despite non-additive gene action [72]. Conversely, additivity can emerge from epistatic networks causing hidden variation [71]: in *Drosophila melanogaster*, life-history SNPs failed to replicate between the outbred Flyland population and the inbred lines of the *Drosophila* Genetic Reference Panel (DGRP), yet the majority participated in DGRP epistatic interactions [73], and accounting for interactions often improved multilocus phenotype modelling in yeast [74]. Wild genomic time series paired with crosses could help settle how far predictability extends in multicellular species.
-
-## Figures
-
-**Figure 41.1. Accessible and inaccessible mutational paths under sign epistasis.** Panel (a) contrasts direct mutational paths on an additive landscape with the five-mutation β-lactamase landscape in which 102 of 120 trajectories are inaccessible to Darwinian selection. Panel (b) illustrates how indirect paths involving adaptive gain and subsequent loss of mutations can bypass blocked direct trajectories on seven-site dihydrofolate reductase and four-site protein GB1 landscapes.
-Data source: [3, 9, 18]; [NEEDS SOURCE: public dataset for this panel].
-
-**Figure 41.2. Diminishing-returns epistasis across genetic backgrounds.** Panel (a) plots the selective benefit of introduced beneficial mutations against background fitness, showing declining proportional benefits on fitter backgrounds in *Escherichia coli* and in a bacterium carrying an engineered metabolic pathway. Panel (b) compares fitness gains across replicate yeast populations founded from distinct initial genotypes, showing faster adaptation from lower-fitness starting backgrounds.
-Data source: [10, 11, 12, 13]; [NEEDS SOURCE: public dataset for this panel].
-
-**Figure 41.3. Long-term fitness trajectories and molecular evolution in experimental populations.** Panel (a) depicts sustained power-law fitness gains without a plateau in 12 *Escherichia coli* populations over 50,000 generations alongside metagenomic signatures of competing beneficial variants and coexisting clades through 60,000 generations. Panel (b) summarises repeatable declining adaptability and genetic parallelism across 205 haploid and diploid *Saccharomyces cerevisiae* populations over ~10,000 generations.
-Data source: [26, 27, 30]; [NEEDS SOURCE: public dataset for this panel].
 
 ## References
 
