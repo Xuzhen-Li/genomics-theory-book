@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="453.543307pt" height="226.771654pt" viewBox="0 0 453.543307 226.771654" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-18T12:52:09.235441</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.1, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 226.771654 
+L 453.543307 226.771654 
+L 453.543307 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: start" x="7.075276" y="30.021917" transform="rotate(-0 7.075276 30.021917)">Bacterial CBASS defence island</text>
+   </g>
+   <g id="patch_2">
+    <path d="M 12.154961 55.958173 
+L 78.190866 55.958173 
+L 78.190866 42.188598 
+L 12.154961 42.188598 
+z
+" clip-path="url(#p5da93b9d95)" style="fill: #e8e8e8; stroke: #555555; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 88.350236 55.958173 
+L 144.226772 55.958173 
+L 144.226772 42.188598 
+L 88.350236 42.188598 
+z
+" clip-path="url(#p5da93b9d95)" style="fill: #dee4f0; stroke: #1f72ae; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: start" x="151.846299" y="44.496617" transform="rotate(-0 151.846299 44.496617)">cyclic dinucleotide →</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: start" x="151.846299" y="57.014412" transform="rotate(-0 151.846299 57.014412)">TIR effector, NAD+ loss</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: start" x="7.075276" y="71.742911" transform="rotate(-0 7.075276 71.742911)">Oyster Crassostrea gigas</text>
+   </g>
+   <g id="patch_4">
+    <path d="M 12.154961 97.684157 
+L 57.872126 97.684157 
+L 57.872126 83.914583 
+L 12.154961 83.914583 
+z
+" clip-path="url(#p5da93b9d95)" style="fill: #f6dede; stroke: #cc312c; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 57.872126 97.684157 
+L 113.748661 97.684157 
+L 113.748661 83.914583 
+L 57.872126 83.914583 
+z
+" clip-path="url(#p5da93b9d95)" style="fill: #dee4f0; stroke: #1f72ae; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: start" x="121.368189" y="92.481499" transform="rotate(-0 121.368189 92.481499)">TIR–STING fusion</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: start" x="7.075276" y="113.473886" transform="rotate(-0 7.075276 113.473886)">Metazoan STING</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 12.154961 139.410142 
+L 68.031496 139.410142 
+L 68.031496 125.640567 
+L 12.154961 125.640567 
+z
+" clip-path="url(#p5da93b9d95)" style="fill: #dee4f0; stroke: #1f72ae; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: start" x="75.651024" y="127.948586" transform="rotate(-0 75.651024 127.948586)">cyclic dinucleotide →</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: start" x="75.651024" y="140.466381" transform="rotate(-0 75.651024 140.466381)">antiviral transcription, autophagy</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; fill: #333333" transform="translate(12.154961 167.379466)">Shared STING domain links bacterial antiphage defence</text>
+    <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; fill: #333333" transform="translate(12.154961 175.309593)">and animal innate immunity.</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: start" x="4.535433" y="11.501807" transform="rotate(-0 4.535433 11.501807)">a</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: middle" x="131.527559" y="7.606299" transform="rotate(-0 131.527559 7.606299)">STING-family signalling</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: middle" x="45.172913" y="50.755515" transform="rotate(-0 45.172913 50.755515)">CD-NTase</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: middle" x="116.288504" y="50.755515" transform="rotate(-0 116.288504 50.755515)">STING</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: middle" x="35.013543" y="92.481499" transform="rotate(-0 35.013543 92.481499)">TIR</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: middle" x="85.810394" y="92.481499" transform="rotate(-0 85.810394 92.481499)">STING</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: middle" x="40.093228" y="134.207483" transform="rotate(-0 40.093228 134.207483)">STING</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="line2d_1">
+    <path d="M 374.71748 70.752756 
+L 392.405669 70.752756 
+" clip-path="url(#pbd6c75716f)" style="fill: none; stroke-dasharray: 2.96,1.28; stroke-dashoffset: 0; stroke: #777777; stroke-width: 0.8"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 374.71748 103.407874 
+L 392.405669 103.407874 
+" clip-path="url(#pbd6c75716f)" style="fill: none; stroke-dasharray: 2.96,1.28; stroke-dashoffset: 0; stroke: #777777; stroke-width: 0.8"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 374.71748 136.062992 
+L 392.405669 136.062992 
+" clip-path="url(#pbd6c75716f)" style="fill: none; stroke-dasharray: 2.96,1.28; stroke-dashoffset: 0; stroke: #777777; stroke-width: 0.8"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 374.71748 168.71811 
+L 392.405669 168.71811 
+" clip-path="url(#pbd6c75716f)" style="fill: none; stroke-dasharray: 2.96,1.28; stroke-dashoffset: 0; stroke: #777777; stroke-width: 0.8"/>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 6.5px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: middle" x="353.491654" y="47.03646" transform="rotate(-0 353.491654 47.03646)">bacteria</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 6.5px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: middle" x="413.631496" y="47.03646" transform="rotate(-0 413.631496 47.03646)">animals</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'" transform="translate(273.894803 69.415939)">Thoeris</text>
+    <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'" transform="translate(273.894803 76.648713)">TIR</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 334.388409 80.730709 
+L 372.594898 80.730709 
+Q 374.71748 80.730709 374.71748 78.553701 
+L 374.71748 62.951811 
+Q 374.71748 60.774803 372.594898 60.774803 
+L 334.388409 60.774803 
+Q 332.265827 60.774803 332.265827 62.951811 
+L 332.265827 78.553701 
+Q 332.265827 80.730709 334.388409 80.730709 
+z
+" clip-path="url(#pbd6c75716f)" style="fill: #e8e8e8; stroke: #555555; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 394.528252 80.730709 
+L 432.73474 80.730709 
+Q 434.857323 80.730709 434.857323 78.553701 
+L 434.857323 62.951811 
+Q 434.857323 60.774803 432.73474 60.774803 
+L 394.528252 60.774803 
+Q 392.405669 60.774803 392.405669 62.951811 
+L 392.405669 78.553701 
+Q 392.405669 80.730709 394.528252 80.730709 
+z
+" clip-path="url(#pbd6c75716f)" style="fill: #dee4f0; stroke: #1f72ae; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: start" x="273.894803" y="105.088733" transform="rotate(-0 273.894803 105.088733)">gasdermin</text>
+   </g>
+   <g id="patch_9">
+    <path d="M 334.388409 113.385827 
+L 372.594898 113.385827 
+Q 374.71748 113.385827 374.71748 111.208819 
+L 374.71748 95.606929 
+Q 374.71748 93.429921 372.594898 93.429921 
+L 334.388409 93.429921 
+Q 332.265827 93.429921 332.265827 95.606929 
+L 332.265827 111.208819 
+Q 332.265827 113.385827 334.388409 113.385827 
+z
+" clip-path="url(#pbd6c75716f)" style="fill: #e8e8e8; stroke: #555555; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 394.528252 113.385827 
+L 432.73474 113.385827 
+Q 434.857323 113.385827 434.857323 111.208819 
+L 434.857323 95.606929 
+Q 434.857323 93.429921 432.73474 93.429921 
+L 394.528252 93.429921 
+Q 392.405669 93.429921 392.405669 95.606929 
+L 392.405669 111.208819 
+Q 392.405669 113.385827 394.528252 113.385827 
+z
+" clip-path="url(#pbd6c75716f)" style="fill: #dee4f0; stroke: #1f72ae; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: start" x="273.894803" y="137.743852" transform="rotate(-0 273.894803 137.743852)">viperin</text>
+   </g>
+   <g id="patch_11">
+    <path d="M 334.388409 146.040945 
+L 372.594898 146.040945 
+Q 374.71748 146.040945 374.71748 143.863937 
+L 374.71748 128.262047 
+Q 374.71748 126.085039 372.594898 126.085039 
+L 334.388409 126.085039 
+Q 332.265827 126.085039 332.265827 128.262047 
+L 332.265827 143.863937 
+Q 332.265827 146.040945 334.388409 146.040945 
+z
+" clip-path="url(#pbd6c75716f)" style="fill: #e8e8e8; stroke: #555555; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 394.528252 146.040945 
+L 432.73474 146.040945 
+Q 434.857323 146.040945 434.857323 143.863937 
+L 434.857323 128.262047 
+Q 434.857323 126.085039 432.73474 126.085039 
+L 394.528252 126.085039 
+Q 392.405669 126.085039 392.405669 128.262047 
+L 392.405669 143.863937 
+Q 392.405669 146.040945 394.528252 146.040945 
+z
+" clip-path="url(#pbd6c75716f)" style="fill: #dee4f0; stroke: #1f72ae; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'" transform="translate(273.894803 167.295474)">NACHT</text>
+    <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'" transform="translate(273.894803 173.805122)">receptor</text>
+   </g>
+   <g id="patch_13">
+    <path d="M 334.388409 178.696063 
+L 372.594898 178.696063 
+Q 374.71748 178.696063 374.71748 176.519055 
+L 374.71748 160.917165 
+Q 374.71748 158.740157 372.594898 158.740157 
+L 334.388409 158.740157 
+Q 332.265827 158.740157 332.265827 160.917165 
+L 332.265827 176.519055 
+Q 332.265827 178.696063 334.388409 178.696063 
+z
+" clip-path="url(#pbd6c75716f)" style="fill: #e8e8e8; stroke: #555555; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 394.528252 178.696063 
+L 432.73474 178.696063 
+Q 434.857323 178.696063 434.857323 176.519055 
+L 434.857323 160.917165 
+Q 434.857323 158.740157 432.73474 158.740157 
+L 394.528252 158.740157 
+Q 392.405669 158.740157 392.405669 160.917165 
+L 392.405669 176.519055 
+Q 392.405669 178.696063 394.528252 178.696063 
+z
+" clip-path="url(#pbd6c75716f)" style="fill: #dee4f0; stroke: #1f72ae; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: start" x="268.588346" y="21.47976" transform="rotate(-0 268.588346 21.47976)">b</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: middle" x="360.566929" y="21.212598" transform="rotate(-0 360.566929 21.212598)">Other homologous modules</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: middle" x="353.491654" y="72.433615" transform="rotate(-0 353.491654 72.433615)">antiphage</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: middle" x="413.631496" y="73.075998" transform="rotate(-0 413.631496 73.075998)">innate</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: middle" x="353.491654" y="105.088733" transform="rotate(-0 353.491654 105.088733)">antiphage</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: middle" x="413.631496" y="105.731116" transform="rotate(-0 413.631496 105.731116)">innate</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: middle" x="353.491654" y="137.743852" transform="rotate(-0 353.491654 137.743852)">antiphage</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: middle" x="413.631496" y="138.386234" transform="rotate(-0 413.631496 138.386234)">innate</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: middle" x="353.491654" y="170.39897" transform="rotate(-0 353.491654 170.39897)">antiphage</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 6.5px; font-family: 'Liberation Sans', 'Noto Sans CJK SC'; text-anchor: middle" x="413.631496" y="171.041352" transform="rotate(-0 413.631496 171.041352)">innate</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p5da93b9d95">
+   <rect x="4.535433" y="13.606299" width="253.984252" height="208.629921"/>
+  </clipPath>
+  <clipPath id="pbd6c75716f">
+   <rect x="272.125984" y="27.212598" width="176.88189" height="181.417323"/>
+  </clipPath>
+ </defs>
+</svg>
