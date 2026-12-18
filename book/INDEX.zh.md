@@ -73,6 +73,7 @@
 32. [定殖、范围扩张与集合种群](chapters/32-colonisation-range-expansion-metapopulations.zh.md) — 等位基因冲浪与范围扩张、集合种群理论、Baker 自交亲和定殖定律部分验证
 43. [局部适应、气候与进化拯救](chapters/43-local-adaptation-climate-evolutionary-rescue.zh.md) — 互惠移植和同质园显示的局部适应已验证；进化拯救、基因组偏移预测对新气候的失适应部分验证
 44. [群落构建、共存与生物多样性](chapters/44-community-assembly-coexistence-biodiversity.zh.md) — 选择、漂变、扩散和生态位差异各自均有实证支持，但严格等价缺乏普遍支持且多度格局无法区分机制部分验证；更高的植物丰富度在实验中提高了生物量生产力和时间稳定性，在野生生态系统综合分析中提高了生物量，而推演至更大幅度仍未解决已验证；质量与温度模型拟合广泛的平均速率，而比较研究在 3/4 尺度关系、2/3 尺度关系和对数曲率上相互冲突有争议
+45. [可塑性、生态位构建与扩展综合之争](chapters/45-plasticity-niche-construction-extended-synthesis.zh.md) — A 部分验证（Drosophila 和 Manduca 中的实验室选择以及野生群体支持遗传顺应，而自然界检验仍然稀少，且热可塑性选择缺乏总体支持）；B 部分验证（模型以及孔雀鱼和野生蚜虫实验表明生物体驱动的生态系统和群体反馈，而核心检验匮乏且其过程地位存在争议）；C 部分验证（啮齿动物、刺鱼和 Drosophilidae 中出现发育偏向，同时蝴蝶表现出灵活性，且错配修复保护基因或外显子，而受约束基因中较低的突变率存在争议）
 
 
 ## 十二、社会进化、协同进化与免疫
