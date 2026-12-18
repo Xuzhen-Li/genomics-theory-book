@@ -62,6 +62,9 @@ python -B ch37_robustness_figures.py ../figures/ch37
 python -B ch38_floral_abc_figures.py ../figures/ch38
 python -B ch39_rna_world_figures.py ../figures/ch39
 python -B ch40_domains_endosymbiosis_figures.py ../figures/ch40
+python -B ch41_fitness_landscapes_figures.py ../figures/ch41
+python -B ch42_time_series_adna_figures.py ../figures/ch42
+python -B ch43_local_adaptation_rescue_figures.py ../figures/ch43
 python -B appA_status_figures.py ../figures/appA
 ```
 
