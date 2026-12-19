@@ -53,6 +53,8 @@ python -B ch22_fractionation_figures.py ../figures/ch22
 python -B fig22_3_te_methylation_dosage.py ../figures/ch22
 python -B fig22_4_class_bias_ratios.py ../figures/ch22
 python -B ch23_gbgc_figures.py ../figures/ch23
+python -B fig23_3_gc_transmission.py ../figures/ch23
+python -B fig23_4_har_gbgc_classes.py ../figures/ch23
 python -B ch24_codon_usage_figures.py ../figures/ch24
 python -B ch25_centromere_drive_figures.py ../figures/ch25
 python -B ch26_sex_chromosome_figures.py ../figures/ch26

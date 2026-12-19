@@ -8,11 +8,11 @@ Related notes in this repository: [gc-biased-gene-conversion](../../theories/gc-
 
 ### 23.1.1 Statement of the theory
 
-Nagylaki showed that biased gene conversion changes allele frequencies in a large population much as selection does: if conversion is biased within a pair of alleles, the disfavoured allele is driven to low frequency, and this can make populations diverge [1]. Most biased conversion events probably happen during meiosis, and they affect the base composition of yeast, invertebrate and mammalian genomes [2]. Galtier and colleagues proposed that biased gene conversion explains the large-scale variation in GC content of mammalian genomes, the isochores [3]. In the population-genetic formulation, the population-scaled strength of biased conversion is B = 4Ne·b, where Ne is the effective population size and b is the conversion bias, and equilibrium GC content is GC* = 1 / (1 + λe^(−B)), where λ is the ratio of mutation from G or C to A or T relative to the reverse (Figure 23.2). Across phylogenetically diverse genomes, although genomic G + C composition is strongly driven by mutation bias, it is also substantially modified by direct selection and/or as a by-product of biased gene conversion [61].
+Nagylaki showed that biased gene conversion changes allele frequencies in a large population much as selection does: if conversion is biased within a pair of alleles, the disfavoured allele is driven to low frequency, and this can make populations diverge [1]. Most biased conversion events probably happen during meiosis, and they affect the base composition of yeast, invertebrate and mammalian genomes; the bias is a preference when heteroduplex mismatches formed during recombination are repaired [2]. Galtier and colleagues proposed that biased gene conversion explains the large-scale variation in GC content of mammalian genomes, the isochores [3]. In the population-genetic formulation, the population-scaled strength of biased conversion is B = 4Ne·b, where Ne is the effective population size and b is the conversion bias, and equilibrium GC content is GC* = 1 / (1 + λe^(−B)), where λ is the ratio of mutation from G or C to A or T relative to the reverse (Figure 23.2). The same coefficient B = 4Ne b is estimated from derived allele frequency spectra when mutation bias and polarization error are fitted jointly [11]. Across phylogenetically diverse genomes, although genomic G + C composition is strongly driven by mutation bias, it is also substantially modified by direct selection and/or as a by-product of biased gene conversion [61].
 
 ### 23.1.2 History and key papers
 
-The decisive tests of the biased gene conversion hypothesis came from substitution patterns. In 14.3 Mb of primate noncoding DNA, the GC content towards which sequences are evolving correlates strongly with crossover rate [4]. In 1 Gb of primate noncoding DNA, equilibrium GC content correlates with crossover rate and is more strongly correlated with male than female crossover rate, which rules out selectionist models of the isochores; the effect is most probably due to biased gene conversion in recombination hotspots [5]. Duret and Galtier summarized the evidence that AT/GC heterozygotes produce more GC than AT gametes, giving GC alleles an advantage in highly recombining regions, and that this both shapes the isochores and promotes the fixation of deleterious AT→GC mutations [6]. In 2014, an analysis of high-coverage whole-genome sequences from African hunter-gatherer and agricultural human populations with primate outgroups estimated the strength of gene conversion at Nb ≈ 0.05 to 0.09 [60]. In 2015, a comparative review noted that the evolutionary dynamics of the recombination landscape and the association between larger population sizes and higher GC content both agree with the gBGC hypothesis [57].
+The decisive tests of the biased gene conversion hypothesis came from substitution patterns. In 14.3 Mb of primate noncoding DNA, the GC content towards which sequences are evolving correlates strongly with crossover rate [4]. In 1 Gb of primate noncoding DNA, equilibrium GC content correlates with crossover rate and is more strongly correlated with male than female crossover rate, which rules out selectionist models of the isochores; the effect is most probably due to biased gene conversion in recombination hotspots [5]. Duret and Galtier summarized the evidence that AT/GC heterozygotes produce more GC than AT gametes, giving GC alleles an advantage in highly recombining regions, and that this both shapes the isochores and promotes the fixation of deleterious AT→GC mutations [6]. In 2014, an analysis of high-coverage whole-genome sequences from African hunter-gatherer and agricultural human populations with primate outgroups estimated the strength of gene conversion at Nb ≈ 0.05 to 0.09 [60]. In 2015, a comparative review noted that the evolutionary dynamics of the recombination landscape and the association between larger population sizes and higher GC content both agree with the gBGC hypothesis [57]. Genome-wide tetrad maps in yeast found a detectable GC bias in converted sequences, with GC content 1.4% higher than expected at converted marker sites [74]. Capra and colleagues then fitted a model that jointly allows selection and gBGC, and predicted tracts covering about 0.3% of the human and chimpanzee genomes and accounting for 1.2% of human–chimpanzee nucleotide differences [69]. Kostka and colleagues asked how much of the fastest human evolution, including HAR1, is explained by gBGC rather than by a change in selection [73].
 
 ## 23.2 What the theory predicts
 
@@ -22,7 +22,7 @@ Equilibrium GC content should increase with local crossover rate, in coding and 
 
 ### 23.2.2 Transmission bias
 
-In meioses of AT/GC heterozygotes, GC alleles should be transmitted more than half of the time at conversion tracts [7, 8].
+In meioses of AT/GC heterozygotes, GC alleles should be transmitted more than half of the time at conversion tracts [7, 8]. The bias need not be equal for crossovers and non-crossovers: in yeast it is concentrated on crossovers [18], whereas at some human hotspots it is confined to non-crossovers [70] (Figure 23.3).
 
 ### 23.2.3 Population size and mating
 
@@ -34,13 +34,13 @@ Weak-to-strong (AT→GC) mutations should segregate at higher frequencies than s
 
 ### 23.2.5 Interference with selection
 
-gBGC should accelerate substitutions in hotspots, including AT→GC changes that harm proteins, and mimic positive selection [12, 13].
+gBGC should accelerate substitutions in hotspots, including AT→GC changes that harm proteins, and mimic positive selection [12, 13]. A weak-to-strong excess in a fast-evolving region is therefore not, by itself, evidence of adaptation (Figure 23.4) [73].
 
 ## 23.3 Evidence for
 
 ### 23.3.1 Direct transmission in humans
 
-Non-crossover gene conversions in 98 human meioses transmit GC alleles at 68% of AT/GC heterozygous sites [7]. Sequencing single crossover molecules from sperm at two hotspots shows that GC alleles are preferentially transmitted during crossing over, opposing the mutational bias of recombination [8]. A larger human study identifying 3,176 SNP and 61 indel gene conversions similarly estimated a 67.6% GC bias at non-crossover events, with a conversion rate 2.17 times greater in mothers than in fathers [40].
+Non-crossover gene conversions in 98 human meioses transmit GC alleles at 68% of AT/GC heterozygous sites [7]. Sequencing single crossover molecules from sperm at two hotspots shows that GC alleles are preferentially transmitted during crossing over, opposing the mutational bias of recombination [8]. A larger human study identifying 3,176 SNP and 61 indel gene conversions similarly estimated a 67.6% GC bias at non-crossover events, with a conversion rate 2.17 times greater in mothers than in fathers [40]. At two sperm hotspots, non-crossovers spanning the central heterozygous marker transmitted the G or C allele in 71% and 68% of events, whereas crossovers at the same markers stayed near 50% [70] (Figure 23.3).
 
 ### 23.3.2 Mammals
 
@@ -48,11 +48,11 @@ Across 33 mammalian genomes, GC-content evolution at third codon positions depen
 
 ### 23.3.3 Birds and other vertebrates
 
-In 48 bird genomes, lineages with large populations and short generations have higher GC content in coding and noncoding sites, and GC content rises with recombination rate [16]. In 44 vertebrates, GC content at third codon positions is governed by karyotype in a way that fits gBGC, including in reptiles [17]. In a collared flycatcher pedigree, 267 non-crossovers showed a 0.18 transmission bias favouring G and C over A and T [58]. In finches lacking PRDM9, recombination localises to gene promoters and remains conserved over millions of years [59].
+In 48 bird genomes, lineages with large populations and short generations have higher GC content in coding and noncoding sites, and GC content rises with recombination rate [16]. In 44 vertebrates, GC content at third codon positions is governed by karyotype in a way that fits gBGC, including in reptiles [17]. In a collared flycatcher pedigree, 267 non-crossovers showed a 0.18 transmission bias favouring G and C over A and T [58]. In finches lacking PRDM9, recombination localises to gene promoters and remains conserved over millions of years [59]. In the chicken genome, microchromosomes and distal regions of macrochromosomes have elevated substitution rates and a more GC-biased substitution pattern, consistent with biased gene conversion [75]. In zebra finch, equilibrium GC content at third codon positions correlates with recombination rate, and subtelomeric genes, including genes on microchromosomes shorter than 15 Mb, are more GC-rich than subcentromeric genes [76]. In 8,423 genes of the Ficedula flycatcher lineage, the weak-to-strong substitution rate rises with recombination rate and the strong-to-weak rate falls, the pattern expected under gBGC rather than under Hill–Robertson interference alone [71].
 
 ### 23.3.4 Yeast and eukaryotes generally
 
-In yeast, the over-transmission of GC alleles is specific to crossovers and points to mismatch repair [18]. Among 17 eukaryotes with a significant relation between GC content and chromosome size, 15 fit gBGC, in all four major groups studied [19]. Conversely, in the yeast *Saccharomyces cerevisiae*, constructing *URA3* gene variants with 63% GC content instead of 31% or 43% substantially elevated mutation rates and mitotic and meiotic recombination rates [62].
+In yeast tetrads, converted sequences showed a 1.4% GC increase relative to the marker sites involved in recombination [74]. In yeast, the over-transmission of GC alleles is specific to crossovers and points to mismatch repair [18]. Among 17 eukaryotes with a significant relation between GC content and chromosome size, 15 fit gBGC, in all four major groups studied [19]. Conversely, in the yeast *Saccharomyces cerevisiae*, constructing *URA3* gene variants with 63% GC content instead of 31% or 43% substantially elevated mutation rates and mitotic and meiotic recombination rates [62].
 
 ### 23.3.5 Asexuals
 
@@ -60,7 +60,7 @@ Obligately asexual stick insects show arrested gBGC compared with their sexual r
 
 ### 23.3.6 Spurious selection
 
-Human exons with accelerated evolution contain clusters of weak-to-strong substitutions in regions of high male recombination [12]. gBGC can produce false signals of positive selection in genome scans [13], and it promotes the fixation of deleterious amino acid changes in primates [20] and the spread of disease-causing alleles in human populations [21]. In birds, the expected relation between life-history traits and dN/dS appears only after changes affected by gBGC are separated out [22]. Across six fowl species (Galloanserae) and six catarrhine primates, recombination and gBGC together decrease dN/dS, whereas gBGC leads to an overestimation of the adaptive substitution rate of AT→GC mutations [56].
+Human exons with accelerated evolution contain clusters of weak-to-strong substitutions in regions of high male recombination [12]. gBGC can produce false signals of positive selection in genome scans [13], and it promotes the fixation of deleterious amino acid changes in primates [20] and the spread of disease-causing alleles in human populations [21]. Of 202 human accelerated regions, 154 are best explained by acceleration without gBGC, 38 by gBGC alone, and 10 by both; HAR1 and HAR3 fall in the gBGC class [73] (Figure 23.4). Predicted gBGC tracts are also enriched for disease-associated polymorphisms, with 2.4-fold and 1.9-fold enrichments in two catalogues of pathogenic sites [69]. In great tits and zebra finches, the estimated share of adaptive substitutions at 0-fold sites falls from 48% to 22% and from 64% to 53% when only GC-conservative changes are counted [72]. In birds, the expected relation between life-history traits and dN/dS appears only after changes affected by gBGC are separated out [22]. Across six fowl species (Galloanserae) and six catarrhine primates, recombination and gBGC together decrease dN/dS, whereas gBGC leads to an overestimation of the adaptive substitution rate of AT→GC mutations [56].
 
 ## 23.4 Evidence against, and difficulties
 
@@ -82,7 +82,7 @@ In grasses most preferred codons end in G or C, so gBGC and codon selection must
 
 ### 23.4.5 Fitness effects
 
-gBGC can create a fixation load independent of population size and keep recessive deleterious mutations at intermediate frequency [28]. This makes it a non-adaptive force that is easy to mistake for selection.
+gBGC can create a fixation load independent of population size and keep recessive deleterious mutations at intermediate frequency [28]. This makes it a non-adaptive force that is easy to mistake for selection. In five human populations, derived alleles favoured by gBGC are 42.2% to 62.8% more often homozygous than derived alleles at unbiased sites, which raises the predicted burden of recessive disease [60]. Ignoring gBGC can also inflate estimates of adaptive substitution, and fitting a demographic model to neutral variants does not remove that bias [72].
 
 ## 23.5 Status and reasoning
 
@@ -102,7 +102,7 @@ GC content of genes varies continuously across more than 200 seed plants, from G
 
 ### 23.6.2 Mating system
 
-In plants, selfing reduces effective population size and effective recombination and makes heterozygous sites rare, so biased conversion towards GC should act less often [9]. In *Oryza*, equilibrium GC content correlates positively with recombination, and the selfing species *O. sativa* and *O. glaberrima* have lower equilibrium GC content than more outcrossing species [27].
+In plants, selfing reduces effective population size and effective recombination and makes heterozygous sites rare, so biased conversion towards GC should act less often [9]. In *Oryza*, equilibrium GC content correlates positively with recombination at both third codon positions and noncoding sites, and the selfing species *O. sativa* and *O. glaberrima* have lower equilibrium GC content than more outcrossing species [27]. The noncoding correlation matters because most preferred grass codons end in G or C, so a coding-only pattern could be selection on codon usage rather than gBGC [27].
 
 ### 23.6.3 Grapevine and perennial crops
 
@@ -124,7 +124,7 @@ The main tools are population genetics models that jointly estimate gBGC, select
 
 ### 23.7.3 Analysis
 
-(1) Count weak-to-strong and strong-to-weak polymorphisms and compare their frequency spectra; a shift towards higher frequencies for weak-to-strong changes indicates gBGC [11]. (2) Correlate equilibrium GC content of noncoding regions with local recombination rate [4, 27]. (3) Compare selfing and outcrossing relatives, or sexual and asexual ones [10, 27]. The script [`scripts/ch23_gbgc_figures.py`](../scripts/ch23_gbgc_figures.py) computes equilibrium GC content under mutation bias and gBGC (Figure 23.2).
+(1) Count weak-to-strong and strong-to-weak polymorphisms and compare their frequency spectra; a shift towards higher frequencies for weak-to-strong changes indicates gBGC [11]. (2) Correlate equilibrium GC content of noncoding regions with local recombination rate [4, 27]. (3) Compare selfing and outcrossing relatives, or sexual and asexual ones [10, 27]. (4) Separate GC-changing substitutions from GC-conservative ones before reading dN/dS or the share of adaptive substitutions [71, 72]. The script [`scripts/ch23_gbgc_figures.py`](../scripts/ch23_gbgc_figures.py) computes equilibrium GC content under mutation bias and gBGC (Figure 23.2). Published transmission shares and the classification of human accelerated regions are drawn by [`scripts/fig23_3_gc_transmission.py`](../scripts/fig23_3_gc_transmission.py) and [`scripts/fig23_4_har_gbgc_classes.py`](../scripts/fig23_4_har_gbgc_classes.py) (Figures 23.3 and 23.4).
 
 ### 23.7.4 What would refute it
 
@@ -193,6 +193,14 @@ Divergence-based dating assumes stable substitution rates, yet both gBGC and mut
 
 **Figure 23.2.** (a) Equilibrium GC content as a function of the population-scaled strength of biased conversion, B = 4Ne·b, for mutation from G or C to A or T one, two or four times as frequent as the reverse. GC* = 1 / (1 + λe^(−B)), where λ is the mutation bias. (b) What the model shows. Made with [`scripts/ch23_gbgc_figures.py`](../scripts/ch23_gbgc_figures.py); the calculation is deterministic.
 
+![Figure 23.3](../figures/ch23/fig23_3_gc_transmission.png)
+
+**Figure 23.3.** Published GC transmission at converted heterozygous sites. (a) Share of converted products carrying the G or C allele. The dashed line marks Mendelian transmission at 50%. Human non-crossover conversions transmit GC alleles at 68% [7] and 67.6% [40]. At sperm hotspots F and K, non-crossovers transmit the G or C allele at 71% and 68%, whereas crossovers at the same markers transmit it at 51% and 48% [70]. (b) What the comparison shows. Made with [`scripts/fig23_3_gc_transmission.py`](../scripts/fig23_3_gc_transmission.py).
+
+![Figure 23.4](../figures/ch23/fig23_4_har_gbgc_classes.png)
+
+**Figure 23.4.** Human accelerated regions and the path from conversion bias to a false selection signal. (a) Classification of 202 human accelerated regions: 154 acceleration without gBGC, 38 gBGC alone, and 10 both [73]. (b) Schematic: repair that favours G or C raises weak-to-strong substitution and can fix deleterious GC alleles, so a fast GC-biased region can look like positive selection [12, 20, 73]. Made with [`scripts/fig23_4_har_gbgc_classes.py`](../scripts/fig23_4_har_gbgc_classes.py).
+
 ## References
 
 1. Nagylaki T (1983) Evolution of a large population under gene conversion. *Proceedings of the National Academy of Sciences* 80:5941-5945. https://doi.org/10.1073/pnas.80.19.5941
@@ -260,3 +268,11 @@ Divergence-based dating assumes stable substitution rates, yet both gBGC and mut
 [65] Rodgers-Melnick E, Bradbury PJ, Elshire RJ, et al. (2015) Recombination in diverse maize is stable, predictable, and associated with genetic load. *Proceedings of the National Academy of Sciences* 112:3823-3828. https://doi.org/10.1073/pnas.1413864112
 [66] Wu CS, Chaw SM (2015) Evolutionary Stasis in Cycad Plastomes and the First Case of Plastome GC-Biased Gene Conversion. *Genome Biology and Evolution* 7:2000-2009. https://doi.org/10.1093/gbe/evv125
 [68] Romiguier J, Roux C (2017) Analytical Biases Associated with GC-Content in Molecular Evolution. *Frontiers in Genetics* 8:16. https://doi.org/10.3389/fgene.2017.00016
+[69] Capra JA, Hubisz MJ, Kostka D, et al. (2013) A Model-Based Analysis of GC-Biased Gene Conversion in the Human and Chimpanzee Genomes. *PLoS Genetics* 9:e1003684. https://doi.org/10.1371/journal.pgen.1003684
+[70] Odenthal-Hesse L, Berg IL, Veselis A, et al. (2014) Transmission Distortion Affecting Human Noncrossover but Not Crossover Recombination: A Hidden Source of Meiotic Drive. *PLoS Genetics* 10:e1004106. https://doi.org/10.1371/journal.pgen.1004106
+[71] Bolívar P, Mugal CF, Nater A, et al. (2016) Recombination Rate Variation Modulates Gene Sequence Evolution Mainly via GC-Biased Gene Conversion, Not Hill–Robertson Interference, in an Avian System. *Molecular Biology and Evolution* 33:216-227. https://doi.org/10.1093/molbev/msv214
+[72] Corcoran P, Gossmann TI, Barton HJ, et al. (2017) Determinants of the Efficacy of Natural Selection on Coding and Noncoding Variability in Two Passerine Species. *Genome Biology and Evolution* 9:2987-3007. https://doi.org/10.1093/gbe/evx213
+[73] Kostka D, Hubisz MJ, Siepel A, et al. (2012) The Role of GC-Biased Gene Conversion in Shaping the Fastest Evolving Regions of the Human Genome. *Molecular Biology and Evolution* 29:1047-1057. https://doi.org/10.1093/molbev/msr279
+[74] Mancera E, Bourgon R, Brozzi A, et al. (2008) High-resolution mapping of meiotic crossovers and non-crossovers in yeast. *Nature* 454:479-485. https://doi.org/10.1038/nature07135
+[75] Webster MT, Axelsson E, Ellegren H (2006) Strong Regional Biases in Nucleotide Substitution in the Chicken Genome. *Molecular Biology and Evolution* 23:1203-1216. https://doi.org/10.1093/molbev/msk008
+[76] Nabholz B, Künstner A, Wang R, et al. (2011) Dynamic Evolution of Base Composition: Causes and Consequences in Avian Phylogenomics. *Molecular Biology and Evolution* 28:2197-2210. https://doi.org/10.1093/molbev/msr047
