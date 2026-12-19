@@ -245,12 +245,12 @@ def main():
         j = int(np.argmin(np.abs(RS - 0.05)))
         print("4Ns=%.0f at r/s=0.05: p_nr %.4f, pi/pi0 %.4f" % (four_ns, p2[j], pi[j]))
 
-    fig = plt.figure(figsize=(160 * bs.MM, 158 * bs.MM))
+    fig = plt.figure(figsize=(160 * bs.MM, 182 * bs.MM))
     axes = [
-        fig.add_axes([0.10, 0.71, 0.84, 0.22]),
-        fig.add_axes([0.10, 0.40, 0.84, 0.22]),
-        fig.add_axes([0.10, 0.10, 0.40, 0.22]),
-        fig.add_axes([0.58, 0.10, 0.36, 0.22]),
+        fig.add_axes([0.10, 0.735, 0.84, 0.195]),
+        fig.add_axes([0.10, 0.425, 0.84, 0.195]),
+        fig.add_axes([0.10, 0.075, 0.40, 0.195]),
+        fig.add_axes([0.58, 0.075, 0.36, 0.195]),
     ]
 
     sh_mask = (hard["pi"] > 0.25) & (hard["pi"] < 0.75)
@@ -265,7 +265,7 @@ def main():
         ax.set_xlim(0.0, 0.20)
         ax.set_xticks([0.00, 0.05, 0.10, 0.15, 0.20])
         xpos = -0.08 if ax in axes[:2] else -0.16
-        ax.text(xpos, 1.04, let, transform=ax.transAxes,
+        ax.text(xpos, 1.02, let, transform=ax.transAxes,
                 fontsize=10, fontweight="bold", va="bottom")
 
     axes[0].plot(RS, hard["pi"], color=bs.RED, lw=1.4, label="Hard sweep")

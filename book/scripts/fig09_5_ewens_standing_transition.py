@@ -165,9 +165,9 @@ def main():
                 % (alpha, freq, lam, float(p_soft_standing(lam)))
             )
 
-    fig = plt.figure(figsize=(160 * bs.MM, 158 * bs.MM))
+    fig = plt.figure(figsize=(160 * bs.MM, 188 * bs.MM))
 
-    a1 = fig.add_axes([0.10, 0.71, 0.84, 0.22])
+    a1 = fig.add_axes([0.10, 0.755, 0.84, 0.175])
     a1.plot(theta, p1, color=bs.RED, lw=1.4, label="K = 1")
     a1.plot(theta, p2, color=bs.BLUE, lw=1.4, label="K = 2")
     a1.plot(theta, p3, color=bs.ORANGE, lw=1.4, label="K = 3")
@@ -191,7 +191,7 @@ def main():
     top.minorticks_off()
     top.set_xlabel(r"Diploid scaling, $\Theta_u = 4N_e u = 2\Theta$", fontsize=8)
 
-    a2 = fig.add_axes([0.10, 0.40, 0.84, 0.22])
+    a2 = fig.add_axes([0.10, 0.445, 0.84, 0.175])
     a2.plot(theta, ek20, color=bs.BLUE, lw=1.4, label="E[K], n = 20")
     a2.plot(theta, ek50, color=bs.PURPLE, lw=1.4, label="E[K], n = 50")
     a2.set_xscale("log")
@@ -199,14 +199,14 @@ def main():
     a2.set_xlim(1e-3, 10 ** 1.2)
     a2.set_xticks([1e-3, 1e-2, 0.1, 1, 10])
     a2.set_xticklabels(["0.001", "0.01", "0.1", "1", "10"])
-    a2.set_ylim(0, 12.5)
-    a2.set_yticks([0, 2, 4, 6, 8, 10, 12])
+    a2.set_ylim(0, 26)
+    a2.set_yticks([0, 5, 10, 15, 20, 25])
     a2.set_xlabel(r"Haploid beneficial mutation rate, $\Theta = 2N_e u$")
     a2.set_ylabel("Expected number of haplotypes")
     a2.legend(frameon=False, loc="upper left", fontsize=7)
     a2.text(-0.10, 1.06, "b", transform=a2.transAxes, fontsize=10, fontweight="bold", va="bottom")
 
-    a3 = fig.add_axes([0.10, 0.10, 0.40, 0.22])
+    a3 = fig.add_axes([0.10, 0.085, 0.40, 0.195])
     cols = [bs.BLUE, bs.ORANGE, bs.GREEN, bs.RED]
     for alpha, col in zip(two_nes, cols):
         lam = alpha * x
@@ -215,7 +215,7 @@ def main():
     a3.minorticks_off()
     a3.set_xlim(1e-5, 0.5)
     a3.set_xticks([1e-5, 1e-4, 1e-3, 1e-2, 1e-1])
-    a3.set_xticklabels(["1e-5", "1e-4", "0.001", "0.01", "0.1"])
+    a3.set_xticklabels([r"$10^{-5}$", r"$10^{-4}$", r"$10^{-3}$", r"$10^{-2}$", r"$10^{-1}$"])
     a3.set_ylim(0, 1.18)
     a3.set_yticks([0, 0.25, 0.5, 0.75, 1])
     a3.set_xlabel(r"Initial frequency, $x$")
@@ -223,7 +223,7 @@ def main():
     a3.legend(frameon=False, loc="upper left", fontsize=7)
     a3.text(-0.20, 1.06, "c", transform=a3.transAxes, fontsize=10, fontweight="bold", va="bottom")
 
-    a4 = fig.add_axes([0.58, 0.10, 0.36, 0.22])
+    a4 = fig.add_axes([0.58, 0.085, 0.36, 0.195])
     a4.axvspan(1e-3, 0.01, color=bs.RED_BG, lw=0, zorder=0)
     a4.axvspan(0.01, 1.0, color=bs.GREY_LIGHT, lw=0, zorder=0)
     a4.axvspan(1.0, 10 ** 1.2, color=bs.BLUE_BG, lw=0, zorder=0)
@@ -244,7 +244,7 @@ def main():
     a4.text(0.0032, 1.18, "rare", ha="center", va="top", fontsize=7)
     a4.text(0.10, 1.18, "transitional", ha="center", va="top", fontsize=7)
     a4.text(4.0, 1.18, "soft", ha="center", va="top", fontsize=7)
-    a4.text(-0.22, 1.06, "d", transform=a4.transAxes, fontsize=10, fontweight="bold", va="bottom")
+    a4.text(-0.22, 1.02, "d", transform=a4.transAxes, fontsize=10, fontweight="bold", va="bottom")
 
     path = os.path.join(out, "fig09_5_ewens_standing_transition")
     bs.save(fig, path)
