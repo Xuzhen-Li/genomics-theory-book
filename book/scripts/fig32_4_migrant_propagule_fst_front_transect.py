@@ -197,11 +197,12 @@ def main():
     ax_b3.set_xticklabels(["core", "front"])
     ax_b3.set_xlabel("Position along the expanding range")
     ax_b1.set_title("Core-to-front transect", fontsize=8)
-    ax_b2.text(0.6, 0.42, "allele introduced\nat dotted line", fontsize=6.5,
-               color=bs.GREY_TXT, ha="left", va="bottom", linespacing=1.15)
+    # Keep the note in the open band under the frequency plateau, clear of the dotted line.
+    ax_b2.text(20.5, 0.28, "allele introduced\nat dotted line", fontsize=6.5,
+               color=bs.GREY_TXT, ha="left", va="center", linespacing=1.15)
 
     ax_a.text(-0.16, 1.05, "a", transform=ax_a.transAxes, fontsize=10, fontweight="bold", va="bottom")
-    ax_b1.text(-0.16, 1.08, "b", transform=ax_b1.transAxes, fontsize=10, fontweight="bold", va="bottom")
+    ax_b1.text(-0.16, 1.16, "b", transform=ax_b1.transAxes, fontsize=10, fontweight="bold", va="bottom")
 
     stem = os.path.join(out, "fig32_4_migrant_propagule_fst_front_transect")
     bs.save(fig, stem)
