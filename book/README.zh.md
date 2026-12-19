@@ -107,6 +107,8 @@ python -B ch26_sex_chromosome_figures.py ../figures/ch26
 python -B fig26_3_faster_x_ne_scaling.py ../figures/ch26
 python -B fig26_4_strata_degeneration.py ../figures/ch26
 python -B ch27_dmi_figures.py ../figures/ch27
+python -B fig27_3_bdmi_fitness_ridge.py ../figures/ch27
+python -B fig27_4_higher_order_snowball.py ../figures/ch27
 python -B ch28_epigenetic_inheritance_figures.py ../figures/ch28
 python -B fig28_3_inter_vs_transgenerational.py ../figures/ch28
 python -B fig28_4_sequence_vs_epiallele.py ../figures/ch28

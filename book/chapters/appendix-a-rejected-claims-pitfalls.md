@@ -34,6 +34,7 @@ Several famous claims survive, but only after their scope was reduced. The neutr
 - **Small first studies overestimate.** The first association study often reports a stronger effect than later ones [14] ([Chapter 30](30-missing-heritability-omnigenic.md)).
 - **Heritability depends on the estimator.** Family designs can be inflated by shared environment or interactions [18, 19], and variance explained by significant hits is not the whole genetic contribution ([Chapter 30](30-missing-heritability-omnigenic.md)).
 - **Clonal crops are special.** Clone-to-clone differences are not segregation ([Chapter 1](01-mendelian-inheritance.md)); somatic variants among clones are not population polymorphisms ([Chapter 6](06-molecular-clock.md)); clonal crops are not frozen genomes ([Chapter 11](11-muller-ratchet-sex.md)); in Chardonnay one gene in seven is hemizygous because of structural variants [20] ([Chapter 29](29-pangenomes-organelle-transfer-hgt.md)); and methylation contexts differ in how well they track clonal lineage ([Chapter 28](28-transgenerational-epigenetic-inheritance.md)).
+- **A hybrid incompatibility does not start in a fitness valley.** The Bateson–Dobzhansky–Muller model lets each lineage stay fit while the unfit combination appears only in hybrids ([Chapter 27](27-dobzhansky-muller-incompatibilities.md)). A quadratic decline of hybrid fitness is also not by itself a snowball, because heterosis among young species pairs can produce a lag. Illustrative snowball probabilities in the chapter figures are not the Orr and Turelli estimate of about 10⁻⁶ per pair.
 
 ## A.5 Glossary of terms and symbols
 
@@ -146,6 +147,8 @@ The book has 30 reproduced figures, each published under CC BY 4.0 and credited 
 | [26](26-sex-chromosomes-y-degeneration-haldane.md) | 26.2 | Drawn for the book | [fig26_2_haldane_dominance.png](../figures/ch26/fig26_2_haldane_dominance.png) |
 | [27](27-dobzhansky-muller-incompatibilities.md) | 27.1 | Reproduced (Zuellig 2018, Fig. 7) | [zuellig2018_fig7.png](../figures/ch27/published/zuellig2018_fig7.png) |
 | [27](27-dobzhansky-muller-incompatibilities.md) | 27.2 | Drawn for the book | [fig27_2_dmi_snowball.png](../figures/ch27/fig27_2_dmi_snowball.png) |
+| [27](27-dobzhansky-muller-incompatibilities.md) | 27.3 | Drawn for the book | [fig27_3_bdmi_fitness_ridge.png](../figures/ch27/fig27_3_bdmi_fitness_ridge.png) |
+| [27](27-dobzhansky-muller-incompatibilities.md) | 27.4 | Drawn for the book | [fig27_4_higher_order_snowball.png](../figures/ch27/fig27_4_higher_order_snowball.png) |
 | [28](28-transgenerational-epigenetic-inheritance.md) | 28.1 | Reproduced (Hagmann 2015, Fig. 2) | [hagmann2015_fig2.png](../figures/ch28/published/hagmann2015_fig2.png) |
 | [28](28-transgenerational-epigenetic-inheritance.md) | 28.2 | Drawn for the book | [fig28_2_epiallele_decay.png](../figures/ch28/fig28_2_epiallele_decay.png) |
 | [29](29-pangenomes-organelle-transfer-hgt.md) | 29.1 | Reproduced (Golicz 2016, Fig. 2) | [golicz2016_fig2.png](../figures/ch29/published/golicz2016_fig2.png) |

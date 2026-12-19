@@ -34,6 +34,7 @@
 - **小型的首个研究会高估。** 首个关联研究报告的效应常常比后来的研究强 [14]（[第 30 章](30-missing-heritability-omnigenic.zh.md)）。
 - **遗传力取决于估计方法。** 家系设计可能因共享环境或互作而偏高 [18, 19]，显著位点解释的方差也不是全部遗传贡献（[第 30 章](30-missing-heritability-omnigenic.zh.md)）。
 - **无性繁殖作物有其特殊性。** 克隆之间的差异不是分离（[第 1 章](01-mendelian-inheritance.zh.md)）；克隆之间的体细胞变异不是群体多态（[第 6 章](06-molecular-clock.zh.md)）；无性繁殖作物不是冻结的基因组（[第 11 章](11-muller-ratchet-sex.zh.md)）；在霞多丽中，每七个基因就有一个因结构变异而处于半合子状态 [20]（[第 29 章](29-pangenomes-organelle-transfer-hgt.zh.md)）；不同的甲基化序列背景追踪克隆谱系的能力也不同（[第 28 章](28-transgenerational-epigenetic-inheritance.zh.md)）。
+- **杂种不亲和并不从适合度低谷开始。** Bateson–Dobzhansky–Muller 模型允许每个谱系保持适合，不适合的组合只在杂种中出现（[第 27 章](27-dobzhansky-muller-incompatibilities.zh.md)）。杂种适合度的二次方下降本身也不是雪球效应，因为年轻物种对之间的杂种优势可以造成滞后。章内图中的示意性雪球概率也不是 Orr 和 Turelli 估计的每对约 10⁻⁶。
 
 ## A.5 术语与符号表
 
@@ -146,6 +147,8 @@
 | [26](26-sex-chromosomes-y-degeneration-haldane.zh.md) | 26.2 | 本书绘制 | [fig26_2_haldane_dominance.png](../figures/ch26/fig26_2_haldane_dominance.png) |
 | [27](27-dobzhansky-muller-incompatibilities.zh.md) | 27.1 | 转载（Zuellig 2018, Fig. 7） | [zuellig2018_fig7.png](../figures/ch27/published/zuellig2018_fig7.png) |
 | [27](27-dobzhansky-muller-incompatibilities.zh.md) | 27.2 | 本书绘制 | [fig27_2_dmi_snowball.png](../figures/ch27/fig27_2_dmi_snowball.png) |
+| [27](27-dobzhansky-muller-incompatibilities.zh.md) | 27.3 | 本书绘制 | [fig27_3_bdmi_fitness_ridge.png](../figures/ch27/fig27_3_bdmi_fitness_ridge.png) |
+| [27](27-dobzhansky-muller-incompatibilities.zh.md) | 27.4 | 本书绘制 | [fig27_4_higher_order_snowball.png](../figures/ch27/fig27_4_higher_order_snowball.png) |
 | [28](28-transgenerational-epigenetic-inheritance.zh.md) | 28.1 | 转载（Hagmann 2015, Fig. 2） | [hagmann2015_fig2.png](../figures/ch28/published/hagmann2015_fig2.png) |
 | [28](28-transgenerational-epigenetic-inheritance.zh.md) | 28.2 | 本书绘制 | [fig28_2_epiallele_decay.png](../figures/ch28/fig28_2_epiallele_decay.png) |
 | [29](29-pangenomes-organelle-transfer-hgt.zh.md) | 29.1 | 转载（Golicz 2016, Fig. 2） | [golicz2016_fig2.png](../figures/ch29/published/golicz2016_fig2.png) |
