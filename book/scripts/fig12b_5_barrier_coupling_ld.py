@@ -182,7 +182,7 @@ def main():
     ax_a.set_ylabel("Barrier strength B / σ")
     ax_a.set_xlim(0.0, 5.2)
     ax_a.set_xticks([0, 1, 2, 3, 4, 5])
-    ax_a.set_ylim(0.0, 110.0)
+    ax_a.set_ylim(-5.0, 110.0)
     ax_a.set_yticks([0, 20, 40, 60, 80, 100])
     ax_a.axvline(1.0, color="#333333", lw=0.7, ls=":")
     ax_a.text(1.12, 100.0, "θ = 1", fontsize=7, color="#333333", va="top")

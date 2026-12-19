@@ -290,29 +290,29 @@ L 244.913386 21.770079
 " style="fill: none; stroke: #000000; stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_14">
-    <text style="font-size: 6.5px; font-family: 'Liberation Sans'; text-anchor: end; fill: #333333" x="241.99775" y="137.960584" transform="rotate(-0 241.99775 137.960584)">σ = 1, s = 0.05</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: end; fill: #333333" x="241.99775" y="137.855359" transform="rotate(-0 241.99775 137.855359)">σ = 1, s = 0.05</text>
    </g>
    <g id="text_15">
     <text style="font-weight: 700; font-size: 10px; font-family: 'Liberation Sans'; text-anchor: start" x="8.16378" y="13.134563" transform="rotate(-0 8.16378 13.134563)">a</text>
    </g>
    <g id="legend_1">
     <g id="line2d_14">
-     <path d="M 46.668898 30.077256 
-L 53.818898 30.077256 
-L 60.968898 30.077256 
+     <path d="M 47.118898 30.71627 
+L 54.818898 30.71627 
+L 62.518898 30.71627 
 " style="fill: none; stroke: #1f72ae; stroke-width: 1.5; stroke-linecap: square"/>
     </g>
     <g id="text_16">
-     <text style="font-size: 6.5px; font-family: 'Liberation Sans'; text-anchor: start" x="66.168898" y="32.352256" transform="rotate(-0 66.168898 32.352256)">environmental step</text>
+     <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: start" x="68.118898" y="33.16627" transform="rotate(-0 68.118898 33.16627)">environmental step</text>
     </g>
     <g id="line2d_15">
-     <path d="M 46.668898 39.427354 
-L 53.818898 39.427354 
-L 60.968898 39.427354 
+     <path d="M 47.118898 40.785606 
+L 54.818898 40.785606 
+L 62.518898 40.785606 
 " style="fill: none; stroke-dasharray: 5.55,2.4; stroke-dashoffset: 0; stroke: #f77e12; stroke-width: 1.5"/>
     </g>
     <g id="text_17">
-     <text style="font-size: 6.5px; font-family: 'Liberation Sans'; text-anchor: start" x="66.168898" y="41.702354" transform="rotate(-0 66.168898 41.702354)">heterozygote disadvantage</text>
+     <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: start" x="68.118898" y="43.235606" transform="rotate(-0 68.118898 43.235606)">heterozygote disadvantage</text>
     </g>
    </g>
   </g>
@@ -680,31 +680,31 @@ z
    </g>
    <g id="legend_2">
     <g id="line2d_36">
-     <path d="M 301.787008 30.487188 
-L 308.937008 30.487188 
-L 316.087008 30.487188 
+     <path d="M 302.237008 31.157735 
+L 309.937008 31.157735 
+L 317.637008 31.157735 
 " style="fill: none; stroke: #1f72ae; stroke-width: 1.1; stroke-linecap: square"/>
     </g>
     <g id="text_32">
-     <text style="font-size: 6.5px; font-family: 'Liberation Sans'; text-anchor: start" x="321.287008" y="32.762188" transform="rotate(-0 321.287008 32.762188)">√3 σ / √s</text>
+     <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: start" x="323.237008" y="33.607735" transform="rotate(-0 323.237008 33.607735)">√3 σ / √s</text>
     </g>
     <g id="line2d_37">
-     <path d="M 301.787008 40.247217 
-L 308.937008 40.247217 
-L 316.087008 40.247217 
+     <path d="M 302.237008 41.668536 
+L 309.937008 41.668536 
+L 317.637008 41.668536 
 " style="fill: none; stroke-dasharray: 4.07,1.76; stroke-dashoffset: 0; stroke: #f77e12; stroke-width: 1.1"/>
     </g>
     <g id="text_33">
-     <text style="font-size: 6.5px; font-family: 'Liberation Sans'; text-anchor: start" x="321.287008" y="42.522217" transform="rotate(-0 321.287008 42.522217)">√8 σ / √s</text>
+     <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: start" x="323.237008" y="44.118536" transform="rotate(-0 323.237008 44.118536)">√8 σ / √s</text>
     </g>
     <g id="line2d_38">
-     <path d="M 301.787008 50.007247 
-L 308.937008 50.007247 
-L 316.087008 50.007247 
+     <path d="M 302.237008 52.179337 
+L 309.937008 52.179337 
+L 317.637008 52.179337 
 " style="fill: none; stroke-dasharray: 0.8,1.32; stroke-dashoffset: 0; stroke: #333333; stroke-width: 0.8"/>
     </g>
     <g id="text_34">
-     <text style="font-size: 6.5px; font-family: 'Liberation Sans'; text-anchor: start" x="321.287008" y="52.282247" transform="rotate(-0 321.287008 52.282247)">σ / √s</text>
+     <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: start" x="323.237008" y="54.629337" transform="rotate(-0 323.237008 54.629337)">σ / √s</text>
     </g>
    </g>
   </g>
@@ -1378,40 +1378,40 @@ L 489.826772 195.930709
    </g>
    <g id="legend_3">
     <g id="line2d_56">
-     <path d="M 46.668898 204.237886 
-L 53.818898 204.237886 
-L 60.968898 204.237886 
+     <path d="M 47.118898 204.8769 
+L 54.818898 204.8769 
+L 62.518898 204.8769 
 " style="fill: none; stroke: #1f72ae; stroke-width: 1.6; stroke-linecap: square"/>
     </g>
     <g id="text_51">
-     <text style="font-size: 6.5px; font-family: 'Liberation Sans'; text-anchor: start" x="66.168898" y="206.512886" transform="rotate(-0 66.168898 206.512886)">selected locus</text>
+     <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: start" x="68.118898" y="207.3269" transform="rotate(-0 68.118898 207.3269)">selected locus</text>
     </g>
     <g id="line2d_57">
-     <path d="M 46.668898 213.587984 
-L 53.818898 213.587984 
-L 60.968898 213.587984 
+     <path d="M 47.118898 214.946236 
+L 54.818898 214.946236 
+L 62.518898 214.946236 
 " style="fill: none; stroke: #119b76; stroke-width: 1.25; stroke-linecap: square"/>
     </g>
     <g id="text_52">
-     <text style="font-size: 6.5px; font-family: 'Liberation Sans'; text-anchor: start" x="66.168898" y="215.862984" transform="rotate(-0 66.168898 215.862984)">marker, r = 0.50</text>
+     <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: start" x="68.118898" y="217.396236" transform="rotate(-0 68.118898 217.396236)">marker, r = 0.50</text>
     </g>
     <g id="line2d_58">
-     <path d="M 124.865929 204.237886 
-L 132.015929 204.237886 
-L 139.165929 204.237886 
+     <path d="M 131.331085 204.8769 
+L 139.031085 204.8769 
+L 146.731085 204.8769 
 " style="fill: none; stroke-dasharray: 4.625,2; stroke-dashoffset: 0; stroke: #595594; stroke-width: 1.25"/>
     </g>
     <g id="text_53">
-     <text style="font-size: 6.5px; font-family: 'Liberation Sans'; text-anchor: start" x="144.365929" y="206.512886" transform="rotate(-0 144.365929 206.512886)">marker, r = 0.02</text>
+     <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: start" x="152.331085" y="207.3269" transform="rotate(-0 152.331085 207.3269)">marker, r = 0.02</text>
     </g>
     <g id="line2d_59">
-     <path d="M 124.865929 213.587984 
-L 132.015929 213.587984 
-L 139.165929 213.587984 
+     <path d="M 131.331085 214.946236 
+L 139.031085 214.946236 
+L 146.731085 214.946236 
 " style="fill: none; stroke-dasharray: 8,2,1.25,2; stroke-dashoffset: 0; stroke: #cc312c; stroke-width: 1.25"/>
     </g>
     <g id="text_54">
-     <text style="font-size: 6.5px; font-family: 'Liberation Sans'; text-anchor: start" x="144.365929" y="215.862984" transform="rotate(-0 144.365929 215.862984)">marker, r = 0.005</text>
+     <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: start" x="152.331085" y="217.396236" transform="rotate(-0 152.331085 217.396236)">marker, r = 0.005</text>
     </g>
    </g>
   </g>

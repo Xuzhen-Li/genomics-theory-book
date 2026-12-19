@@ -160,8 +160,8 @@ def main():
     ax_a.set_ylim(-0.04, 1.16)
     ax_a.set_xlabel("Distance from centre (units of σ)")
     ax_a.set_ylabel("Allele frequency")
-    ax_a.legend(frameon=False, loc="upper left", fontsize=6.5, handlelength=2.2)
-    ax_a.text(27.2, 0.08, "σ = 1, s = 0.05", ha="right", va="bottom", fontsize=6.5, color="#333333")
+    ax_a.legend(frameon=False, loc="upper left", fontsize=7, handlelength=2.2)
+    ax_a.text(27.2, 0.08, "σ = 1, s = 0.05", ha="right", va="bottom", fontsize=7, color="#333333")
 
     ratios = []
     env_w = []
@@ -190,7 +190,7 @@ def main():
     ax_b.set_ylim(0.0, 26.5)
     ax_b.set_xlabel("σ / √s")
     ax_b.set_ylabel("Cline width")
-    ax_b.legend(frameon=False, loc="upper left", fontsize=6.5, handlelength=2.2)
+    ax_b.legend(frameon=False, loc="upper left", fontsize=7, handlelength=2.2)
 
     print("Figure 12b.4c two-locus stepping stone, m=0.20, s=0.05")
     styles = (
@@ -215,7 +215,7 @@ def main():
     ax_c.set_ylim(-0.04, 1.18)
     ax_c.set_xlabel("Deme")
     ax_c.set_ylabel("Allele frequency")
-    ax_c.legend(frameon=False, loc="upper left", fontsize=6.5, ncol=2, handlelength=2.2)
+    ax_c.legend(frameon=False, loc="upper left", fontsize=7, ncol=2, handlelength=2.2)
 
     ax_a.text(-0.16, 1.05, "a", transform=ax_a.transAxes, fontsize=10, fontweight="bold", va="bottom")
     ax_b.text(-0.18, 1.05, "b", transform=ax_b.transAxes, fontsize=10, fontweight="bold", va="bottom")
