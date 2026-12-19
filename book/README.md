@@ -76,6 +76,8 @@ python -B fig25_4_satellite_turnover_routes.py ../figures/ch25
 python -B ch26_sex_chromosome_figures.py ../figures/ch26
 python -B ch27_dmi_figures.py ../figures/ch27
 python -B ch28_epigenetic_inheritance_figures.py ../figures/ch28
+python -B fig28_3_inter_vs_transgenerational.py ../figures/ch28
+python -B fig28_4_sequence_vs_epiallele.py ../figures/ch28
 python -B ch29_pangenome_figures.py ../figures/ch29
 python -B fig29_3_arabidopsis_pangenome_occupancy.py ../figures/ch29
 python -B fig29_4_hgt_call_criteria.py ../figures/ch29
