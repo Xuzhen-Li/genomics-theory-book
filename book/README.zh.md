@@ -97,6 +97,10 @@ python -B fig51_1_prebiotic_synthesis_routes.py ../figures/ch51
 python -B fig51_2_protocell_rna_copying.py ../figures/ch51
 python -B fig51_3_luca_reconstructions.py ../figures/ch51
 python -B fig51_4_minimal_synthetic_cells.py ../figures/ch51
+python -B fig52_1_snowflake_yeast_multicellularity.py ../figures/ch52
+python -B fig52_2_cne_and_evolutionary_ratchets.py ../figures/ch52
+python -B fig52_3_cheater_suppression_transitions.py ../figures/ch52
+python -B fig52_4_cancer_multicellular_breakdown.py ../figures/ch52
 python -B fig60_1_variation_graph_sv.py ../figures/ch60
 python -B fig60_2_complete_chromosome.py ../figures/ch60
 python -B fig60_3_sv_counts_technologies.py ../figures/ch60
