@@ -22,6 +22,11 @@ Natural selection acts directly on an individual’s fitness and indirectly via 
 
 Expanded rules add kind selection (greenbeards, nonadditive games) and kith selection (mutualism, manipulation) [28], while a synthetic classification identifies four cooperation conditions (direct benefits, repeated reciprocity, kin interactions or genetic correlation with identifiable traits) altered by coercion, punishment and policing [32]. Lifetime monogamy equalises sibling (rₛ) and offspring (rₒ) relatedness at 0.5 in brₛ > rₒc for sterile castes [29]. Under weak selection on any network, coalescence-time solutions find cooperation flourishes most with strong pairwise ties [23].
 
+![Figure 46.1](../figures/ch46/fig46_1_hamiltons_rule_levels.png)
+
+**Figure 46.1. Hamilton’s rule and the kin-selection versus multilevel-selection debate.** Panel (a) illustrates the direct cost (c), recipient benefit (b) and genetic relatedness (r) in Hamilton’s rule (rb − c > 0) alongside the distinction between its special and general regression formulations. Panel (b) contrasts the inclusive-fitness and direct-fitness perspectives with contextual analysis and multilevel selection in group-structured populations. Schematic drawn for this book with illustrative values, not an empirical dataset; made with [`scripts/fig46_1_hamiltons_rule_levels.py`](../scripts/fig46_1_hamiltons_rule_levels.py).
+Data source: [4, 24, 27, 33, 36, 37]; [NEEDS SOURCE: public dataset for this panel].
+
 ### 46.2.2 Kin selection and multilevel selection
 
 Kin selection and multilevel selection (MLS, including group selection [34]) are major social-evolution frameworks [33], argued to offer complementary perspectives focusing respectively on optimal end-result phenotypes and ongoing selection [33]. Quantitative-genetic Price-equation derivations indicated group selection is no more general than inclusive fitness [41], while direct-fitness kin selection and MLS contextual analysis share one underlying equation, differing in optimisation versus non-equilibrium change [36].
@@ -42,11 +47,21 @@ In eusocial societies, some individuals reduce lifetime reproduction to raise ot
 
 In vertebrates, cooperative breeding links to low promiscuity across 267 bird species [56] and socially monogamous mammals (5% of species) [55], while a meta-analysis showed kin discrimination increasing with helping benefits [58]. Yet unrelated helpers suggest direct benefits may maintain some vertebrate societies [59], and avian analyses poorly separate social from non-social population viscosity [57].
 
+![Figure 46.2](../figures/ch46/fig46_2_monogamy_social_chromosome.png)
+
+**Figure 46.2. Comparative tests of monogamy and relatedness and the *Solenopsis invicta* social chromosome.** Panel (a) summarises comparative evidence linking mating systems and relatedness to social evolution across eusocial Hymenoptera (single-male mating ancestral across all eight lineages of 267 bee, wasp and ant species, with >2 effective mates arising only after workers lost totipotency, obligate sterile castes evolving only via lifetime monogamy, and recurring regulatory, methylation and relaxed-selection signatures across ten bee genomes) and cooperative vertebrates (low promiscuity across 267 bird species, socially monogamous mammals representing 5% of species, and kin discrimination scaling with helping benefits, balanced by direct benefits to unrelated helpers and population-viscosity confounds in birds). Panel (b) depicts the heteromorphic SB/Sb social chromosomes of *Solenopsis invicta* to proportional scale, highlighting the approximately 13 Mb non-recombining region (55% of the chromosome), at least one ~9 Mb inversion, 616 genes, Sb/Sb inviability, and accumulation of deleterious mutations on Sb. Schematic drawn for this book with illustrative values, not an empirical dataset; made with [`scripts/fig46_2_monogamy_social_chromosome.py`](../scripts/fig46_2_monogamy_social_chromosome.py).
+Data source: [29, 50, 51, 53, 54, 55, 56, 57, 58, 59]; [NEEDS SOURCE: public dataset for this panel].
+
 ### 46.3.2 Imprinting in mammals and flowering plants
 
 Parent-of-origin effects occur when an allele’s effect depends on parental inheritance; genomic imprinting influences complex traits [61] and mammalian physiology [64]. In mammalian clusters, *Igf2* and *Igf2r* prenatal growth effects fit kinship theory and *Gnas* knockouts provisionally fit thermogenesis predictions, though other genes remain unexplained [63]. A 33-mouse and 45-human atlas showed enriched maternal–paternal pairs, accelerated divergence and elevated expression consistent with conflict [60]; mouse brains showed over 1,300 biased loci [62].
 
 In flowering plants, imprinting occurs primarily in triploid endosperm alongside DNA demethylation [65] near transposable-element sequences [66, 71] and Polycomb repression [65]. Reciprocal crosses reported >200 loci in *Arabidopsis thaliana* [66] (>60 in Col-0 × Bur-0 [67]), 100 [68] and ≥179 protein-coding genes plus 38 long noncoding RNAs [69] in maize, and 262 endosperm versus three embryo candidates in rice [70]. Whether parental conflict explains genomic imprinting [44], and how imprinting evolves in plants [98], remain open questions.
+
+![Figure 46.3](../figures/ch46/fig46_3_parent_of_origin_imprinting.png)
+
+**Figure 46.3. Parent-of-origin expression in mammalian tissues and flowering-plant endosperm.** Panel (a) shows tissue-specific maternally and paternally expressed genes across 33 mouse and 45 human developmental stages and adult human tissues from GTEx (1,582 samples from 178 individuals), highlighting canonical *Igf2*/*Igf2r* loci and partial parental bias. Panel (b) depicts triploid endosperm (two maternal and one paternal genome) in *Arabidopsis thaliana*, maize (B73 × Mo17) and rice (Nipponbare × 93-11), contrasting maternally expressed and paternally expressed genes regulated by DNA demethylation and Polycomb-group repression. Schematic drawn for this book with illustrative values, not an empirical dataset; made with [`scripts/fig46_3_parent_of_origin_imprinting.py`](../scripts/fig46_3_parent_of_origin_imprinting.py).
+Data source: [60, 65, 66, 68, 69, 70, 120]; [NEEDS SOURCE: public dataset for endosperm panel].
 
 ### 46.3.3 Cooperation in microbes through public goods
 
@@ -128,6 +143,11 @@ In 2003, site-specific selfish genes were proposed to manipulate or eradicate na
 
 Resistance remains a central barrier [140]: guide-RNA multiplexing reduced resistance experimentally yet needs additional strategies [149], while split and synthetic target-site drives safeguarded *Drosophila melanogaster* experiments and showed maternal Cas9 and guide-RNA deposition forms embryonic resistance alleles [147]. Toxin–antidote designs, including Cleave and Rescue (*ClvR*) [144] and simulated TARE and TADE drives, may limit resistance and allow regional confinement via invasion thresholds [138]. Ecological reviews emphasise that density dependence, spatial heterogeneity, mating behaviour [142] and non-target spread risks [146] remain untested outside cages. How far gene drives can spread a trait through wild populations, and whether resistance alleles and ecological risk decide this, remain open questions.
 
+![Figure 46.4](../figures/ch46/fig46_4_crispr_homing_gene_drive.png)
+
+**Figure 46.4. Cycle of a CRISPR-Cas9 homing gene drive and resistance formation.** Panel (a) traces germline DNA cleavage by Cas9 and guide RNA, homology-directed repair copying the drive onto the receiver chromosome for super-Mendelian inheritance (91.4 to 99.6% observed in *Anopheles gambiae* constructs), and population suppression or modification. Panel (b) contrasts non-homologous end-joining resistance-allele formation with mitigation strategies including conserved-site targeting (*doublesex*), guide-RNA multiplexing, split drives and threshold-dependent toxin–antidote designs. Schematic drawn for this book with illustrative values, not an empirical dataset; made with [`scripts/fig46_4_crispr_homing_gene_drive.py`](../scripts/fig46_4_crispr_homing_gene_drive.py).
+Data source: [134, 136, 138, 140, 147, 148, 149]; [NEEDS SOURCE: public dataset for this panel].
+
 ### 46.8.2 Tests of the kinship theory of imprinting
 
 In 2000, kinship theory framed genomic imprinting as divergent selection on maternal versus paternal alleles acting on matrilineal and patrilineal kin while noting challenges [1]. Since 2015, multi-tissue studies have expanded imprinting maps without resolving its cause. A 33-mouse and 45-human atlas showed enriched coexpressed maternal–paternal pairs, accelerated divergence and elevated expression relative to non-imprinted orthologues, consistent with parental conflict [60]. In human pregnancy, chorionic-villus *IGF2*, *IGF2R* and *IGF2*/*IGF1R* expression correlated with crown–rump length and birthweight, whereas term-placenta *PHLDA2* correlated negatively (a promoter variant raising birthweight by 93/155 g maternally/grand-maternally), *GRB10* correlated negatively with head circumference, and paternal *DLK1* rs941576 G transmission reduced birthweight (−132 g) [153]. Conversely, GTEx analysis (1,582 samples, 178 adults) characterised 42 imprinted genes with widespread tissue specificity, maternal *IGF2* in brain and no systematic expression difference between imprinted and biallelic tissues [120].
@@ -161,17 +181,6 @@ This question remains open because CRISPR homing drives achieve high transmissio
 ### 46.10.3 Is inclusive fitness a general theory?
 
 This question remains open because biologists disagree over whether inclusive fitness is the foundational theory of social evolution or a limited framework [85]. Critics argue that linear-regression versions of Hamilton’s rule fail to separate correlation from causation and cannot predict or interpret evolution [167], advocating explicit population-structure models [50] or multilevel selection instead [34]. Defenders counter that empirical parametrisations and comparative analyses confirm Hamilton’s rule [4], that inclusive fitness provides unique falsifiable predictions and explains intragroup conflict [84], and that kin and multilevel selection offer complementary perspectives [33]. Existing resources include exact weak-selection network solutions showing cooperation flourishes with strong pairwise ties [23], organismality syntheses [39] and microbial-competition frameworks [72]. Comparing causal predictions from inclusive-fitness, multilevel and explicit network models on shared empirical systems with nonadditive fitness interactions could help resolve when each framework is most informative.
-
-## Figures
-
-**Figure 46.1. Hamilton’s rule and the kin-selection versus multilevel-selection debate.** Panel (a) illustrates the direct cost (c), recipient benefit (b) and genetic relatedness (r) in Hamilton’s rule (rb − c > 0) alongside the distinction between its special and general regression formulations. Panel (b) contrasts the inclusive-fitness and direct-fitness perspectives with contextual analysis and multilevel selection in group-structured populations.
-Data source: [4, 24, 27, 33, 36, 37]; [NEEDS SOURCE: public dataset for this panel].
-
-**Figure 46.2. Parent-of-origin expression in mammalian tissues and flowering-plant endosperm.** Panel (a) shows tissue-specific maternally and paternally expressed genes across 33 mouse and 45 human developmental stages and adult human tissues from GTEx (1,582 samples from 178 individuals), highlighting canonical *Igf2*/*Igf2r* loci and partial parental bias. Panel (b) depicts triploid endosperm (two maternal and one paternal genome) in *Arabidopsis thaliana*, maize (B73 × Mo17) and rice (Nipponbare × 93-11), contrasting maternally expressed and paternally expressed genes regulated by DNA demethylation and Polycomb-group repression.
-Data source: [60, 65, 66, 68, 69, 70, 120]; [NEEDS SOURCE: public dataset for endosperm panel].
-
-**Figure 46.3. Cycle of a CRISPR-Cas9 homing gene drive and resistance formation.** Panel (a) traces germline DNA cleavage by Cas9 and guide RNA, homology-directed repair copying the drive onto the receiver chromosome for super-Mendelian inheritance (91.4 to 99.6% observed in *Anopheles gambiae* constructs), and population suppression or modification. Panel (b) contrasts non-homologous end-joining resistance-allele formation with mitigation strategies including conserved-site targeting (*doublesex*), guide-RNA multiplexing, split drives and threshold-dependent toxin–antidote designs.
-Data source: [134, 136, 138, 140, 147, 148, 149]; [NEEDS SOURCE: public dataset for this panel].
 
 ## References
 
