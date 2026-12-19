@@ -1,0 +1,580 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="453.543307pt" height="243.779528pt" viewBox="0 0 453.543307 243.779528" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-19T12:27:09.579637</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 243.779528 
+L 453.543307 243.779528 
+L 453.543307 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 64.493858 50.357537 
+L 18.123591 66.688328 
+" clip-path="url(#p483d5692f3)" style="fill: none; stroke-dasharray: 2.775,1.2; stroke-dashoffset: 0; stroke: #bfbfbf; stroke-width: 0.75"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 68.847874 50.357537 
+L 213.183496 66.688328 
+" clip-path="url(#p483d5692f3)" style="fill: none; stroke-dasharray: 2.775,1.2; stroke-dashoffset: 0; stroke: #bfbfbf; stroke-width: 0.75"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 51.21411 121.40708 
+L 219.061417 121.40708 
+" clip-path="url(#p483d5692f3)" style="fill: none; stroke: #bfbfbf; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 51.21411 160.431307 
+L 219.061417 160.431307 
+" clip-path="url(#p483d5692f3)" style="fill: none; stroke: #bfbfbf; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 51.21411 199.455534 
+L 219.061417 199.455534 
+" clip-path="url(#p483d5692f3)" style="fill: none; stroke: #bfbfbf; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="patch_2">
+    <path d="M 38.587465 50.145449 
+L 102.373795 50.145449 
+Q 106.292409 50.145449 106.292409 46.327861 
+L 106.292409 43.782803 
+Q 106.292409 39.965216 102.373795 39.965216 
+L 38.587465 39.965216 
+Q 34.66885 39.965216 34.66885 43.782803 
+L 34.66885 46.327861 
+Q 34.66885 50.145449 38.587465 50.145449 
+z
+" clip-path="url(#p483d5692f3)" style="fill: #e7ecf2; stroke: #7d8b99; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 112.605732 50.145449 
+L 213.401197 50.145449 
+Q 217.319811 50.145449 217.319811 46.327861 
+L 217.319811 43.782803 
+Q 217.319811 39.965216 213.401197 39.965216 
+L 112.605732 39.965216 
+Q 108.687118 39.965216 108.687118 43.782803 
+L 108.687118 46.327861 
+Q 108.687118 50.145449 112.605732 50.145449 
+z
+" clip-path="url(#p483d5692f3)" style="fill: #e7ecf2; stroke: #7d8b99; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 14.204976 86.200441 
+L 217.10211 86.200441 
+Q 220.149921 86.200441 220.149921 83.231206 
+L 220.149921 69.233386 
+Q 220.149921 66.264151 217.10211 66.264151 
+L 14.204976 66.264151 
+Q 11.157165 66.264151 11.157165 69.233386 
+L 11.157165 83.231206 
+Q 11.157165 86.200441 14.204976 86.200441 
+z
+" clip-path="url(#p483d5692f3)" style="fill: #f2f2f2; stroke: #bfbfbf; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 14.204976 137.101606 
+L 48.601701 137.101606 
+Q 51.649512 137.101606 51.649512 134.132372 
+L 51.649512 108.681789 
+Q 51.649512 105.712554 48.601701 105.712554 
+L 14.204976 105.712554 
+Q 11.157165 105.712554 11.157165 108.681789 
+L 11.157165 134.132372 
+Q 11.157165 137.101606 14.204976 137.101606 
+z
+" clip-path="url(#p483d5692f3)" style="fill: #f2f2f2; stroke: #bfbfbf; stroke-width: 0.55; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 14.204976 176.125833 
+L 48.601701 176.125833 
+Q 51.649512 176.125833 51.649512 173.156598 
+L 51.649512 147.706016 
+Q 51.649512 144.736781 48.601701 144.736781 
+L 14.204976 144.736781 
+Q 11.157165 144.736781 11.157165 147.706016 
+L 11.157165 173.156598 
+Q 11.157165 176.125833 14.204976 176.125833 
+z
+" clip-path="url(#p483d5692f3)" style="fill: #f2f2f2; stroke: #bfbfbf; stroke-width: 0.55; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 14.204976 215.15006 
+L 48.601701 215.15006 
+Q 51.649512 215.15006 51.649512 212.180825 
+L 51.649512 186.730243 
+Q 51.649512 183.761008 48.601701 183.761008 
+L 14.204976 183.761008 
+Q 11.157165 183.761008 11.157165 186.730243 
+L 11.157165 212.180825 
+Q 11.157165 215.15006 14.204976 215.15006 
+z
+" clip-path="url(#p483d5692f3)" style="fill: #f2f2f2; stroke: #bfbfbf; stroke-width: 0.55; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 6.7px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="10.068661" y="46.789219" transform="rotate(-0 10.068661 46.789219)">Chr 2</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 59.48674 137.101606 
+L 132.634205 137.101606 
+Q 135.682016 137.101606 135.682016 134.132372 
+L 135.682016 108.681789 
+Q 135.682016 105.712554 132.634205 105.712554 
+L 59.48674 105.712554 
+Q 56.438929 105.712554 56.438929 108.681789 
+L 56.438929 134.132372 
+Q 56.438929 137.101606 59.48674 137.101606 
+z
+" clip-path="url(#p483d5692f3)" style="fill: #f6dede; stroke: #cc312c; stroke-width: 0.75; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 142.213039 137.101606 
+L 216.449008 137.101606 
+Q 219.496819 137.101606 219.496819 134.132372 
+L 219.496819 108.681789 
+Q 219.496819 105.712554 216.449008 105.712554 
+L 142.213039 105.712554 
+Q 139.165228 105.712554 139.165228 108.681789 
+L 139.165228 134.132372 
+Q 139.165228 137.101606 142.213039 137.101606 
+z
+" clip-path="url(#p483d5692f3)" style="fill: #edf8f4; stroke: #119b76; stroke-width: 0.75; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 59.48674 176.125833 
+L 132.634205 176.125833 
+Q 135.682016 176.125833 135.682016 173.156598 
+L 135.682016 147.706016 
+Q 135.682016 144.736781 132.634205 144.736781 
+L 59.48674 144.736781 
+Q 56.438929 144.736781 56.438929 147.706016 
+L 56.438929 173.156598 
+Q 56.438929 176.125833 59.48674 176.125833 
+z
+" clip-path="url(#p483d5692f3)" style="fill: #edf8f4; stroke: #119b76; stroke-width: 0.75; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 142.213039 176.125833 
+L 216.449008 176.125833 
+Q 219.496819 176.125833 219.496819 173.156598 
+L 219.496819 147.706016 
+Q 219.496819 144.736781 216.449008 144.736781 
+L 142.213039 144.736781 
+Q 139.165228 144.736781 139.165228 147.706016 
+L 139.165228 173.156598 
+Q 139.165228 176.125833 142.213039 176.125833 
+z
+" clip-path="url(#p483d5692f3)" style="fill: #fdf3e7; stroke: #f77e12; stroke-width: 0.75; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 59.48674 215.15006 
+L 132.634205 215.15006 
+Q 135.682016 215.15006 135.682016 212.180825 
+L 135.682016 186.730243 
+Q 135.682016 183.761008 132.634205 183.761008 
+L 59.48674 183.761008 
+Q 56.438929 183.761008 56.438929 186.730243 
+L 56.438929 212.180825 
+Q 56.438929 215.15006 59.48674 215.15006 
+z
+" clip-path="url(#p483d5692f3)" style="fill: #edf8f4; stroke: #119b76; stroke-width: 0.75; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 142.213039 215.15006 
+L 216.449008 215.15006 
+Q 219.496819 215.15006 219.496819 212.180825 
+L 219.496819 186.730243 
+Q 219.496819 183.761008 216.449008 183.761008 
+L 142.213039 183.761008 
+Q 139.165228 183.761008 139.165228 186.730243 
+L 139.165228 212.180825 
+Q 139.165228 215.15006 142.213039 215.15006 
+z
+" clip-path="url(#p483d5692f3)" style="fill: #dee4f0; stroke: #1f72ae; stroke-width: 0.75; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 64.493858 50.145449 
+L 68.847874 50.145449 
+L 68.847874 39.965216 
+L 64.493858 39.965216 
+z
+" clip-path="url(#p483d5692f3)" style="fill: #cc312c; stroke: #b0201c; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #1a1a1a" transform="translate(41.143856 74.515616)">Mapped SDR: 143 kb (fine-mapped flower sex locus)</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #1a1a1a" transform="translate(57.684637 81.04589)">154.8 kb XY region in wild V. v. sylvestris</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 6.1px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #3f3f3f" transform="translate(64.874699 94.639732)">Male fertility / sterility</text>
+    <text style="font-weight: 700; font-size: 6.1px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #3f3f3f" transform="translate(59.795496 101.278843)">(candidate determinants)</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 6.1px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #3f3f3f" transform="translate(144.414719 94.635383)">Female fertility / sterility</text>
+    <text style="font-weight: 700; font-size: 6.1px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #3f3f3f" transform="translate(148.831977 101.274494)">(potential regulators)</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 7.5px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="31.403339" y="116.773264" transform="rotate(-0 31.403339 116.773264)">X</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #3f3f3f" transform="translate(21.400682 125.845235)">Female</text>
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #3f3f3f" transform="translate(19.401932 132.375509)">(wild XY)</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #b0201c" transform="translate(79.724066 116.429541)">Male-sterile:</text>
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #b0201c" transform="translate(63.215629 122.959815)">VviINP1 mut.; tapetum &amp;</text>
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #b0201c" transform="translate(66.541879 129.490088)">pollen gene del./trunc.</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #0b6e52" transform="translate(160.160555 119.694678)">Female-fertile:</text>
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #0b6e52" transform="translate(159.654774 126.224951)">functional pistil</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 7.5px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="31.403339" y="155.797491" transform="rotate(-0 31.403339 155.797491)">Y</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #3f3f3f" transform="translate(24.901307 164.869462)">Male</text>
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #3f3f3f" transform="translate(19.401932 171.399736)">(wild XY)</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #0b6e52" transform="translate(80.390629 158.718905)">Male-fertile:</text>
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #0b6e52" transform="translate(71.044222 165.249178)">intact pollen genes</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #a34f00" transform="translate(159.493992 155.453768)">Female-sterile:</text>
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #a34f00" transform="translate(152.595867 161.984041)">VviYABBY3; APRT3</text>
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #a34f00" transform="translate(152.256492 168.514315)">Y-allele upregulation</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 7.5px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="31.403339" y="194.821718" transform="rotate(-0 31.403339 194.821718)">Yh</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #3f3f3f" transform="translate(18.232401 203.893689)">Hermaph.</text>
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #3f3f3f" transform="translate(16.732401 210.423962)">(cultivated)</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #0b6e52" transform="translate(80.390629 197.743132)">Male-fertile:</text>
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #0b6e52" transform="translate(71.044222 204.273405)">intact pollen genes</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #145280" transform="translate(160.160555 194.477995)">Female-fertile:</text>
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #145280" transform="translate(148.536024 201.008268)">APRT3 downregulation</text>
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #145280" transform="translate(158.045555 207.538542)">(reversal on Yh)</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #3f3f3f" transform="translate(55.246668 227.859654)">Wild V. vinifera ssp. sylvestris: dioecious (XY)</text>
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #3f3f3f" transform="translate(47.233387 234.389928)">Cultivated V. vinifera: predominantly hermaphroditic</text>
+   </g>
+   <g id="patch_15">
+    <path d="M 84.134932 35.230712 
+Q 76.317347 36.760078 69.393862 38.748094 
+" style="fill: none; stroke: #b0201c; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 70.910221 39.086749 
+L 69.393862 38.748094 
+L 70.49955 37.656542 
+z
+" style="fill: #b0201c; stroke: #b0201c; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 6.2px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #b0201c" x="124.361575" y="33.510357" transform="rotate(-0 124.361575 33.510357)">Sex locus (&lt;1% of Chr 2)</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_16">
+    <path d="M 237.827225 235.08635 
+L 442.487735 235.08635 
+Q 446.373694 235.08635 446.373694 231.268762 
+L 446.373694 177.398362 
+Q 446.373694 173.580775 442.487735 173.580775 
+L 237.827225 173.580775 
+Q 233.941266 173.580775 233.941266 177.398362 
+L 233.941266 231.268762 
+Q 233.941266 235.08635 237.827225 235.08635 
+z
+" clip-path="url(#pe8d84de7f1)" style="fill: #f2f2f2; stroke: #bfbfbf; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 6.6px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="332.601449" y="35.946842" transform="rotate(-0 332.601449 35.946842)">Ancestral wild dioecious haplotypes</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="235.452472" y="54.134669" transform="rotate(-0 235.452472 54.134669)">Y (male)</text>
+   </g>
+   <g id="patch_17">
+    <path d="M 275.823269 59.053153 
+L 330.874356 59.053153 
+L 330.874356 45.903685 
+L 275.823269 45.903685 
+z
+" clip-path="url(#pe8d84de7f1)" style="fill: #dee4f0; stroke: #1f72ae; stroke-width: 0.85; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 330.874356 59.053153 
+L 385.925443 59.053153 
+L 385.925443 45.903685 
+L 330.874356 45.903685 
+z
+" clip-path="url(#pe8d84de7f1)" style="fill: #fdf3e7; stroke: #f77e12; stroke-width: 0.85; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="235.452472" y="84.46328" transform="rotate(-0 235.452472 84.46328)">X (female)</text>
+   </g>
+   <g id="patch_19">
+    <path d="M 275.823269 89.381764 
+L 330.874356 89.381764 
+L 330.874356 76.232296 
+L 275.823269 76.232296 
+z
+" clip-path="url(#pe8d84de7f1)" style="fill: #f6dede; stroke: #cc312c; stroke-width: 0.85; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 330.874356 89.381764 
+L 385.925443 89.381764 
+L 385.925443 76.232296 
+L 330.874356 76.232296 
+z
+" clip-path="url(#pe8d84de7f1)" style="fill: #edf8f4; stroke: #119b76; stroke-width: 0.85; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 6.3px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="330.874356" y="120.704481" transform="rotate(-0 330.874356 120.704481)">Two distinct chimeric hermaphrodite haplotypes</text>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #145280" x="244.087937" y="136.155983" transform="rotate(-0 244.087937 136.155983)">H1</text>
+   </g>
+   <g id="patch_21">
+    <path d="M 275.823269 140.919194 
+L 324.397757 140.919194 
+L 324.397757 127.769726 
+L 275.823269 127.769726 
+z
+" clip-path="url(#pe8d84de7f1)" style="fill: #dee4f0; stroke: #1f72ae; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 324.397757 140.919194 
+L 385.925443 140.919194 
+L 385.925443 127.769726 
+L 324.397757 127.769726 
+z
+" clip-path="url(#pe8d84de7f1)" style="fill: #edf8f4; stroke: #119b76; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_24">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #145280" x="244.087937" y="157.788979" transform="rotate(-0 244.087937 157.788979)">H2</text>
+   </g>
+   <g id="patch_23">
+    <path d="M 275.823269 162.552189 
+L 338.430387 162.552189 
+L 338.430387 149.402721 
+L 275.823269 149.402721 
+z
+" clip-path="url(#pe8d84de7f1)" style="fill: #dee4f0; stroke: #1f72ae; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 338.430387 162.552189 
+L 385.925443 162.552189 
+L 385.925443 149.402721 
+L 338.430387 149.402721 
+z
+" clip-path="url(#pe8d84de7f1)" style="fill: #edf8f4; stroke: #119b76; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 241.713184 215.574236 
+L 323.318324 215.574236 
+Q 326.340737 215.574236 326.340737 212.605002 
+L 326.340737 192.668712 
+Q 326.340737 189.699477 323.318324 189.699477 
+L 241.713184 189.699477 
+Q 238.690772 189.699477 238.690772 192.668712 
+L 238.690772 212.605002 
+Q 238.690772 215.574236 241.713184 215.574236 
+z
+" clip-path="url(#pe8d84de7f1)" style="fill: #edf8f4; stroke: #119b76; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 356.996636 215.574236 
+L 438.601776 215.574236 
+Q 441.624189 215.574236 441.624189 212.605002 
+L 441.624189 192.668712 
+Q 441.624189 189.699477 438.601776 189.699477 
+L 356.996636 189.699477 
+Q 353.974224 189.699477 353.974224 192.668712 
+L 353.974224 212.605002 
+Q 353.974224 215.574236 356.996636 215.574236 
+z
+" clip-path="url(#pe8d84de7f1)" style="fill: #dee4f0; stroke: #1f72ae; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_25">
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #145280" x="303.348813" y="54.031153" transform="rotate(-0 303.348813 54.031153)">Male-fertile</text>
+   </g>
+   <g id="text_26">
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #a34f00" x="358.399899" y="54.031153" transform="rotate(-0 358.399899 54.031153)">Female-sterile</text>
+   </g>
+   <g id="text_27">
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #b0201c" x="303.348813" y="84.359764" transform="rotate(-0 303.348813 84.359764)">Male-sterile</text>
+   </g>
+   <g id="text_28">
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #0b6e52" x="358.399899" y="84.359764" transform="rotate(-0 358.399899 84.359764)">Female-fertile</text>
+   </g>
+   <g id="patch_27">
+    <path d="M 330.874356 93.503917 
+Q 330.874356 102.106516 330.874356 109.38099 
+" style="fill: none; stroke: #595594; stroke-width: 1.25; stroke-linecap: round"/>
+    <path d="M 331.994356 107.28099 
+L 330.874356 109.38099 
+L 329.754356 107.28099 
+z
+" style="fill: #595594; stroke: #595594; stroke-width: 1.25; stroke-linecap: round"/>
+   </g>
+   <g id="text_29">
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #145280" x="300.110513" y="135.897194" transform="rotate(-0 300.110513 135.897194)">Y-derived</text>
+   </g>
+   <g id="text_30">
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #0b6e52" x="355.1616" y="135.897194" transform="rotate(-0 355.1616 135.897194)">X-derived</text>
+   </g>
+   <g id="text_31">
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #145280" x="307.126828" y="157.530189" transform="rotate(-0 307.126828 157.530189)">Y-derived</text>
+   </g>
+   <g id="text_32">
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #0b6e52" x="362.177915" y="157.530189" transform="rotate(-0 362.177915 157.530189)">X-derived</text>
+   </g>
+   <g id="line2d_6">
+    <path d="M 389.379628 127.769726 
+L 393.049701 127.769726 
+L 393.049701 162.552189 
+L 389.379628 162.552189 
+" clip-path="url(#pe8d84de7f1)" style="fill: none; stroke: #0b6e52; stroke-width: 0.95; stroke-linecap: square"/>
+   </g>
+   <g id="text_33">
+    <text style="font-weight: 700; font-size: 6.5px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="340.15748" y="182.893445" transform="rotate(-0 340.15748 182.893445)">Timing and genomic support</text>
+   </g>
+   <g id="text_34">
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #0b6e52" transform="translate(244.876067 197.650763)">Wild European gene pools</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #0b6e52" transform="translate(252.347942 204.189591)">Independent H1 &amp; H2</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #0b6e52" transform="translate(255.349348 210.719865)">origins beforehand</text>
+   </g>
+   <g id="patch_28">
+    <path d="M 329.206084 202.636857 
+Q 340.158951 202.636857 349.898994 202.636857 
+" style="fill: none; stroke: #1a1a1a; stroke-width: 1.15; stroke-linecap: round"/>
+    <path d="M 348.078994 201.656857 
+L 349.898994 202.636857 
+L 348.078994 203.616857 
+z
+" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 1.15; stroke-linecap: round"/>
+   </g>
+   <g id="text_35">
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="340.15748" y="196.342328" transform="rotate(-0 340.15748 196.342328)">Predates</text>
+   </g>
+   <g id="text_36">
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #145280" transform="translate(361.958581 197.659318)">Grapevine domestication</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #145280" transform="translate(368.40155 204.189591)">Cultivated V. vinifera</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #145280" transform="translate(373.966081 210.719865)">(hermaphroditic)</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #3f3f3f" x="340.15748" y="228.151279" transform="rotate(-0 340.15748 228.151279)">12 Vitis genomes &amp; 556 genotypes  |  20 phased SDR haplotypes</text>
+   </g>
+   <g id="line2d_7">
+    <path d="M 324.181871 59.901506 
+L 331.522016 75.383943 
+" clip-path="url(#pe8d84de7f1)" style="fill: none; stroke: #595594; stroke-width: 1.15; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 324.181871 75.383943 
+L 331.522016 59.901506 
+" clip-path="url(#pe8d84de7f1)" style="fill: none; stroke: #595594; stroke-width: 1.15; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 331.953789 59.901506 
+L 339.293934 75.383943 
+" clip-path="url(#pe8d84de7f1)" style="fill: none; stroke: #595594; stroke-width: 1.15; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 331.953789 75.383943 
+L 339.293934 59.901506 
+" clip-path="url(#pe8d84de7f1)" style="fill: none; stroke: #595594; stroke-width: 1.15; stroke-linecap: square"/>
+   </g>
+   <g id="text_38">
+    <g id="patch_29">
+     <path d="M 398.504325 81.797227 
+L 439.839637 81.797227 
+Q 441.039637 81.797227 441.039637 80.597227 
+L 441.039637 54.476133 
+Q 441.039637 53.276133 439.839637 53.276133 
+L 398.504325 53.276133 
+Q 397.304325 53.276133 397.304325 54.476133 
+L 397.304325 80.597227 
+Q 397.304325 81.797227 398.504325 81.797227 
+z
+" style="fill: #ffffff; stroke: #595594; stroke-width: 0.65; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #595594" transform="translate(412.5012 59.294005)">Rare</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #595594" transform="translate(398.504325 65.824278)">recombination</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #595594" transform="translate(400.341825 72.354551)">(independent</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #595594" transform="translate(408.6687 78.884825)">events)</text>
+   </g>
+   <g id="patch_30">
+    <path d="M 391.050351 67.53668 
+Q 366.929031 67.53668 343.752527 67.53668 
+" style="fill: none; stroke: #595594; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 345.432527 68.44668 
+L 343.752527 67.53668 
+L 345.432527 66.62668 
+z
+" style="fill: #595594; stroke: #595594; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 324.397757 142.615899 
+L 324.397757 126.07302 
+" clip-path="url(#pe8d84de7f1)" style="fill: none; stroke: #595594; stroke-width: 1.35; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_12">
+    <path d="M 338.430387 164.248894 
+L 338.430387 147.706016 
+" clip-path="url(#pe8d84de7f1)" style="fill: none; stroke: #595594; stroke-width: 1.35; stroke-linecap: square"/>
+   </g>
+   <g id="text_39">
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #0b6e52" transform="translate(409.799488 140.183418)">Male- &amp;</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #0b6e52" transform="translate(401.794645 146.713692)">female-fertile</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #0b6e52" transform="translate(397.467613 153.243965)">(hermaphrodite)</text>
+   </g>
+  </g>
+  <g id="text_40">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="5.44252" y="17.39787" transform="rotate(-0 5.44252 17.39787)">a</text>
+  </g>
+  <g id="text_41">
+   <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="117.014173" y="16.599871" transform="rotate(-0 117.014173 16.599871)">Chromosome 2 sex locus and SDR haplotypes</text>
+  </g>
+  <g id="text_42">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="229.492913" y="17.39787" transform="rotate(-0 229.492913 17.39787)">b</text>
+  </g>
+  <g id="text_43">
+   <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="341.064567" y="16.588465" transform="rotate(-0 341.064567 16.588465)">Chimeric hermaphrodite origins (H1, H2)</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p483d5692f3">
+   <rect x="6.80315" y="26.815748" width="217.700787" height="212.088189"/>
+  </clipPath>
+  <clipPath id="pe8d84de7f1">
+   <rect x="232.214173" y="26.815748" width="215.886614" height="212.088189"/>
+  </clipPath>
+ </defs>
+</svg>
