@@ -1,6 +1,6 @@
 # 第 6 章 分子钟
 
-**地位：部分验证。** 在同一基因、一组相关谱系之内，分子分化大致与时间成比例地积累，这使分子定年成为可能。严格、普适的分子钟被否定：速率在基因、谱系和生活史之间不同，表观速率还取决于测量所用的时间尺度。因此现代定年使用宽松分子钟和谨慎的校准；植物的结果显示，世代时间和生长方式以仍在研究中的方式影响每年的速率。
+**地位：部分验证。** 在同一基因、一组相关谱系之内，分子分化大致与时间成比例地积累，这使分子定年成为可能。严格、普适的分子钟被否定：速率在基因、谱系和生活史之间不同，替代计数往往比泊松分子钟更分散，表观速率还取决于测量所用的时间尺度。因此现代定年使用宽松分子钟和谨慎的校准；植物的结果显示，世代时间和生长方式以仍在研究中的方式影响每年的速率。
 
 本仓库相关条目：[molecular-clock](../../theories/molecular-clock/THEORY.md)、[ohta-1972-population-size-rate](../../theories/ohta-1972-population-size-rate/THEORY.md)、[kimura-ohta-1971-polymorphism-phase](../../theories/kimura-ohta-1971-polymorphism-phase/THEORY.md)、[nearly-neutral-theory](../../theories/nearly-neutral-theory/THEORY.md)。
 
@@ -8,89 +8,93 @@
 
 ### 6.1.1 理论的陈述
 
-20 世纪 60 年代初的蛋白质序列比较，例如不同物种细胞色素 c 的比较 [1]，提示两物种间氨基酸差异数随分化时间增加。Zuckerkandl 和 Pauling 把分子描述为进化历史的文献，可用于构建分子系统发育 [2]。太田和木村认为，不同谱系间氨基酸替代速率的均一性与中性或极轻微有害突变的随机固定相容 [3]。在严格中性下，替代速率等于单位时间的中性突变率，这给分子钟提供了理论基础（第 3 章）。正如 dos Reis 等所总结的，该假说陈述分子进化速率在时间上和物种间是恒定的，从而能够估计分化的地质年代 [38]。Kumar 和 Hedges 将分化时间估计方法归为四代，从 20 世纪 60 至 80 年代的严格分子钟到分支特异的速率变异 [39]。
+20 世纪 60 年代初的蛋白质序列比较，例如不同物种细胞色素 c 的比较 [1]，提示两物种间氨基酸差异数随分化时间增加。1962 年，Zuckerkandl 和 Pauling 比较了血红蛋白链，并用大致恒定的氨基酸变化速率估计了 α 珠蛋白与 β 珠蛋白重复的年代 [83]。1965 年，他们提出了蛋白质的分子钟假说，论证许多氨基酸替代大体不改变结构和功能，因而可以随时间积累 [84]，并把分子描述为进化历史的文献，可用于构建分子系统发育 [2]。纤维蛋白肽序列同样表明，哺乳动物之间的差异随分类距离增加 [123]；免疫学距离被用于给出人科进化的时间尺度 [122]。Fitch 和 Margoliash 用细胞色素 c 序列构建系统发育树，把序列差异当作分化的记录 [136]。
+
+Kimura 计算得出，哺乳动物的核苷酸替代速率如此之高，以至于其中许多突变必定是中性的，否则有利替代的替代负荷将无法承受 [32]。1969 年，他从群体遗传学重述了分子进化速率：在中性下，替代速率等于中性突变率，并且与群体大小无关 [134]。太田和木村认为，不同谱系间氨基酸替代速率的均一性与中性或极轻微有害突变的随机固定相容 [3]。在严格中性下，替代速率等于单位时间的中性突变率，这给分子钟提供了理论基础（第 3 章）。正如 dos Reis 等所总结的，该假说陈述分子进化速率在时间上和物种间是恒定的，从而能够估计分化的地质年代 [38]。Kumar 和 Hedges 将分化时间估计方法归为四代，从 20 世纪 60 至 80 年代的严格分子钟到分支特异的速率变异 [39]。
 
 ### 6.1.2 历史与关键论文
 
-Bromham 和 Penny 概述了速率恒定性如何由中性解释，并列出理论预测的速率变异来源 [4]。Kumar 回顾了四十年来分子钟作为时间尺度工具和进化速率、突变率零模型的应用 [5]。早期的理论工作将分子速率与中性和近中性进化联系起来：Kimura 考察了分子水平上的进化速率 [32]，King 和 Jukes 提出了非达尔文进化 [33]，Kimura 和 Ohta 将蛋白质多态性视为分子进化的一个阶段 [35]。Ohta 提出，具有不同选择强度的近中性突变在分布于较少变化环境中的较小群体中替代更快 [36]，并考察了轻微有害突变体的替代 [37]。Langley 和 Fitch 考察了分子进化速率的恒定性 [34]。
+Bromham 和 Penny 概述了速率恒定性如何由中性解释，并列出理论预测的速率变异来源 [4]。Kumar 回顾了四十年来分子钟作为时间尺度工具和进化速率、突变率零模型的应用 [5]。Ho 后来综述了分子钟如何从严格速率假设，转变为允许速率在谱系之间和时间尺度之间变化的一组模型 [129]。早期的理论工作将分子速率与中性和近中性进化联系起来：Kimura 考察了分子水平上的进化速率 [32]，King 和 Jukes 提出了非达尔文进化 [33]，Kimura 和 Ohta 将蛋白质多态性视为分子进化的一个阶段 [35]。Ohta 提出，具有不同选择强度的近中性突变在分布于较少变化环境中的较小群体中替代更快 [36]，并考察了轻微有害突变体的替代 [37]。Langley 和 Fitch 在四种蛋白质的系统发育树上考察了分子进化速率的恒定性，并否定了恒定速率的泊松模型 [34]。Gillespie 和 Langley 随后追问进化速率是否真的可变，把平均速率的改变与围绕恒定均值的额外方差区分开 [135]。
+
+严格的泊松分子钟预测：在等长谱系上，替代数的离散指数 R = Var / Mean 等于 1。R 大于 1 定义了过离散分子钟（图 6.3）。Gillespie 论证，分子钟表面上的恒定性可能是单个氨基酸进化很慢造成的假象，并认为蛋白质进化是阵发的：短暂的快速变化之后是长期的缓慢变化 [85]。他随后把分子钟当作滴答速率随机变化的泊松过程，并得出结论：变化环境中的自然选择可以产生同样的阵发格局 [86, 88]。在校正谱系效应之后，他估计哺乳动物三个目的 20 个位点上，替换替代的平均 R 为 7.75，沉默替代的平均 R 为 3.3 [87]。Takahata 建立了中性突变率本身发生波动的过离散分子钟模型 [91]，Cutler 综述了 R > 1 的平稳与非平稳解释 [92]。Ohta 在近中性理论下分别考察了同义替代和非同义替代的世代时间效应 [89, 90]。
 
 ## 6.2 预测
 
 ### 6.2.1 线性
 
-对给定基因，两谱系间替代数的期望随分化时间线性增加；在最严格的模型下方差服从泊松过程（图 6.2a）。
+对给定基因，两谱系间替代数的期望随分化时间线性增加；在最严格的模型下方差服从泊松过程（图 6.2a）。若替代过程是速率恒定的泊松过程，则 R = 1。严格分子钟可以以两种方式失败：平均速率在谱系之间不同，或者即使平均速率恒定，方差仍大于均值 [92, 135]。阵发式的爆发会抬高方差，而不要求长期均值发生持久改变 [85, 86]。
 
 ### 6.2.2 世代时间
 
-如果突变主要在生殖系 DNA 复制时产生，世代时间短的谱系每年进化应更快，同义位点尤其如此 [6]。另一种观点中，Gillooly 等通过单位质量代谢能量将核苷酸替代速率与体型和温度联系起来 [44]。
+如果突变主要在生殖系 DNA 复制时产生，世代时间短的谱系每年进化应更快，同义位点尤其如此 [6]。Ohta 预测，世代时间效应在同义替代上应强于非同义替代，因为轻微有害的氨基酸变化在常与长世代相伴的较小群体中更容易固定，从而部分抵消每年较低的突变输入 [89, 90]。另一种观点中，Gillooly 等通过单位质量代谢能量将核苷酸替代速率与体型和温度联系起来 [44]。Martin 和 Palumbi 发现，动物线粒体 DNA 速率与体型、代谢率和世代时间相关 [121]。
 
 ### 6.2.3 群体大小
 
-按近中性理论，轻微有害替代在小群体中固定更快，因此非同义速率应比同义速率更依赖 Ne [3]。在 70 组岛屿与大陆的比较中，岛屿谱系具有显著更高的非同义与同义替代比率，尽管总体速率没有显著差异 [46]。
+按近中性理论，轻微有害替代在小群体中固定更快，因此非同义速率应比同义速率更依赖 Ne [3]。在 70 组岛屿与大陆的比较中，岛屿谱系具有显著更高的非同义与同义替代比率，尽管总体速率没有显著差异 [46]。Bedford 等发现，蛋白质分子钟的过离散在哺乳动物中强于果蝇或酵母，在 X 连锁基因上强于常染色体基因；他们把这一格局与较小的有效群体大小联系起来 [93]。
 
 ### 6.2.4 校准
 
-如果分子钟成立，一个年代可靠的节点就能确定速率并给出其他所有节点的年代。Parham 等提出了论证化石校准的最佳实践 [42]，Warnock 等表明贝叶斯后验年代对校准先验敏感 [43]。
+如果分子钟成立，一个年代可靠的节点就能确定速率并给出其他所有节点的年代。Parham 等提出了论证化石校准的最佳实践 [42]，Warnock 等表明贝叶斯后验年代对校准先验敏感 [43]。化石给出的是一个类群的最小年代，而不是分歧的确切日期，因此校准必须写成界限或概率分布，而不能写成固定点 [128, 112]。dos Reis 和 Yang 表明，即使使用基因组规模的数据，后验年代仍然对校准先验和宽松分子钟模型敏感 [110]。在少数世代上测得的速率包含纯化选择日后会清除的突变，而物种之间测得的速率更接近长期替代速率。因此严格分子钟预测，同一个速率可以从系谱搬到深层系统发育。时间依赖的速率估计不支持这一预测：表观速率随校准年代增加而下降（图 6.4）[19, 49]。
 
 ## 6.3 支持证据
 
 ### 6.3.1 近似分子钟确实存在
 
-在许多基因和类群中分化随时间增加，这正是分子钟可作为定年工具和零模型的原因 [4, 5]。
+在许多基因和类群中分化随时间增加，这正是分子钟可作为定年工具和零模型的原因 [4, 5]。早期的血红蛋白、细胞色素 c 和纤维蛋白肽比较已经表明，在同一种蛋白质和同一个分类群之内，序列差异跟踪分化时间 [1, 83, 123]。
 
 ### 6.3.2 宽松分子钟有效
 
-允许速率沿树演化的模型使不假设等速率的定年成为可能：速率本身演化的贝叶斯模型 [7]，速率的惩罚似然平滑 [8]，在速率和校准不确定时同时估计树和年代的宽松系统发育 [9]，以及使用多个位点和软化石边界的贝叶斯定年 [10]。Ho 和 Duchêne 比较了这些方法及如何选择 [11]。在三个蛋白质数据集上，Lepage 等发现自相关的 CIR 和对数正态模型优于非相关模型 [41]。
+允许速率沿树演化的模型使不假设等速率的定年成为可能：速率本身演化的贝叶斯模型 [7]，速率的惩罚似然平滑 [8]，在速率和校准不确定时同时估计树和年代的宽松系统发育 [9]，以及使用多个位点和软化石边界的贝叶斯定年 [10]。Thorne、Kishino 和 Painter 建立了“速率的进化速率”模型，使相邻分支的速率相关 [7]；Kishino、Thorne 和 Bruno 检验了这一自相关方法 [106]，Thorne 和 Kishino 又把它扩展到多个位点 [107]。Drummond 等提出了非相关宽松分子钟，其中包括非相关对数正态模型（UCLN），并在三个大型数据集中没有发现显著的速率自相关 [9]。Drummond 和 Suchard 后来提出贝叶斯随机局部钟，把共享速率赋予成组分支，而不是让每一分支独立抽取速率 [109]。Rannala 和 Yang 在阵发分子钟下估计物种形成时间 [108]。Ho 和 Duchêne 比较了这些方法及如何选择 [11]。在三个蛋白质数据集上，Lepage 等发现自相关的 CIR 和对数正态模型优于非相关模型 [41]。Ho 综述了速率自相关检验如何影响相关钟与非相关钟之间的选择 [129]。
 
 ### 6.3.3 直接测得的突变率
 
-突变积累系直接给出每代速率。在拟南芥（*Arabidopsis thaliana*）中，五个单粒传 30 代的品系给出每位点每代 7 × 10⁻⁹ 个碱基替代，多数为 G:C 到 A:T 转换 [12]；另一项 25 代后的研究给出 6.95 × 10⁻⁹，突变在转座元件和着丝粒区更频繁 [13]。在拟南芥、水稻和蜜蜂中的亲本—子代测序表明，杂合子中的突变率约为纯合子的 3.5 倍 [52]。在 *A. thaliana* 中，基因体内的突变频率降低了一半，而在必需基因中降低了三分之二 [54]。
+突变积累系直接给出每代速率。在拟南芥（*Arabidopsis thaliana*）中，五个单粒传 30 代的品系给出每位点每代 7 × 10⁻⁹ 个碱基替代，多数为 G:C 到 A:T 转换 [12]；另一项 25 代后的研究给出 6.95 × 10⁻⁹，突变在转座元件和着丝粒区更频繁 [13]。在拟南芥、水稻和蜜蜂中的亲本—子代测序表明，杂合子中的突变率约为纯合子的 3.5 倍 [52]。在 *A. thaliana* 中，基因体内的突变频率降低了一半，而在必需基因中降低了三分之二 [54]。桃的亲本—子代测序在低杂合度杂交中给出每碱基对每代 7.77 × 10⁻⁹ 个点突变，与拟南芥相近；由于桃的世代更长，这意味着每年速率更低 [99]。
 
 ### 6.3.4 植物定年实例
 
-贝叶斯分子钟定年把葡萄科蛇葡萄（*Ampelopsis*）类群的冠群定在 41.2 Ma（95% HPD 23.4–61.0 Ma）[14]，全叶绿体基因组被用于解析葡萄属（*Vitis*）内的关系 [15]。Magallón 等利用覆盖 87% 被子植物科的五个标记和 137 个校准点，估计被子植物冠群年代为早白垩世 [82]。
+贝叶斯分子钟定年把葡萄科蛇葡萄（*Ampelopsis*）类群的冠群定在 41.2 Ma（95% HPD 23.4–61.0 Ma）[14]，全叶绿体基因组被用于解析葡萄属（*Vitis*）内的关系 [15]。Magallón 等利用覆盖 87% 被子植物科的五个标记和 137 个校准点，估计被子植物冠群年代为早白垩世 [82]。Smith、Beaulieu 和 Donoghue 把非相关宽松分子钟用于开花植物，得到的起源年代早于一些严格分子钟分析 [117]。Barba-Montoya 等表明，被子植物的时间尺度仍然对化石校准的表示方式敏感 [118]。
 
 ## 6.4 反面证据与难点
 
 ### 6.4.1 谱系效应
 
-Wu 和 Li 发现啮齿类的替代速率高于人类，同义位点的差异大于非同义位点，并认为世代时间较短是简单的解释 [6]。
+Wu 和 Li 发现啮齿类的替代速率高于人类，同义位点的差异大于非同义位点，并认为世代时间较短是简单的解释 [6]。Ohta 在 17 个哺乳动物基因中发现了同样的对照：世代时间效应在同义替代上比在非同义替代上更明显，并且灵长类谱系中被接受的氨基酸替代比例约为啮齿类谱系的两倍 [89]。在 49 个基因中，平均格局再次支持同义位点上更强的世代时间效应，而同义和非同义替代的离散指数仍都超过泊松期望 [90]。在无脊椎动物中，Thomas 等发现分子进化速率存在世代时间效应 [120]。在哺乳动物中，Nabholz、Glémin 和 Galtier 报道线粒体突变率相差约两个数量级，并发现体重、寿命和雌性性成熟年龄解释了其中一部分变异 [133]。
 
 ### 6.4.2 植物生活史
 
-在五个大的被子植物类群中，乔木和灌木的分子进化速率一致地低于相关的草本，草本的速率方差也更大 [16]。Gaut 等概述了位点、基因和植物谱系之间的速率变异，多年生植物比一年生植物进化慢 [17]。Lanfear 等介绍了测量速率及其与物种性状相关性的方法 [18]，并在 138 个开花植物科中表明植株高度解释了约五分之一的谱系间速率变异，提出了有丝分裂速率假说 [48]。
+在五个大的被子植物类群中，乔木和灌木的分子进化速率一致地低于相关的草本，草本的速率方差也更大 [16]。Gaut 等发现，棕榈在核基因 *Adh* 同义位点上的进化慢于禾草，与棕榈较慢的质体 *rbcL* 速率平行：棕榈为每同义位点每年 2.61 × 10⁻⁹ 个替代，禾草 *Adh* 约快 2.5 倍 [94]。Andreasen 和 Baldwin 发现 *Sidalcea* 的一年生与多年生谱系速率不等 [95]。Kay、Whittall 和 Hodges 汇编了被子植物中 28 个独立校准的核核糖体 ITS 速率，范围为每位点每年 0.38 × 10⁻⁹ 至 8.34 × 10⁻⁹ 个替代，并发现草本谱系的平均速率几乎是木本植物的两倍 [96]。Yue 等比较了拟南芥、蒺藜苜蓿、葡萄和毛果杨，发现两个一年生物种在多数核基因和叶绿体基因上速率更高，同义位点和非同义位点都是如此 [97]。De La Torre 等报道裸子植物的分子进化慢于开花植物 [119]。Gaut 等概述了位点、基因和植物谱系之间的速率变异，多年生植物比一年生植物进化慢 [17]。Lanfear 等介绍了测量速率及其与物种性状相关性的方法 [18]，并在 138 个开花植物科中表明植株高度解释了约五分之一的谱系间速率变异，提出了有丝分裂速率假说 [48]。
 
 ### 6.4.3 时间依赖性
 
-Ho 等发现短时间尺度估计的速率高于长期速率，因此跨时间尺度外推速率是无效的；这对群体、驯化和保护研究都有影响 [19]。综述总结了动物、细菌和病毒中的时间依赖速率 [49, 50]，一项针对 239 个后生动物线粒体速率估计值的荟萃分析表明，速率与年代之间的负相关关系在广泛的时间范围内持续存在 [51]。
+Ho 等发现短时间尺度估计的速率高于长期速率，因此跨时间尺度外推速率是无效的；这对群体、驯化和保护研究都有影响 [19]。在鸟类和灵长类线粒体数据中，他们发现从高的短期速率过渡到较低的长期速率，下降大体在约 100 万至 200 万年内完成，并把这一下降主要归因于纯化选择 [19]。后来的分析支持分子速率估计的时间依赖性 [101]，由古 DNA 序列估计的速率高于长期系统发育水平 [102]。综述总结了动物、细菌和病毒中的时间依赖速率 [49, 50]，一项针对 239 个后生动物线粒体速率估计值的荟萃分析表明，速率与年代之间的负相关关系在广泛的时间范围内持续存在 [51]。在病毒中，时间依赖偏倚妨碍对进化动态的估计 [103]；Aiewsakun 和 Katzourakis 在病毒类群中记录了同样的速率下降 [104]；Ghafari 等用进化速率不同的位点相继饱和，解释了斜率为 −0.65 的幂律速率衰减 [105]。Ho 和 Larson 总结了实际后果：在一个时间尺度上校准的分子钟，不能原样搬到另一个时间尺度 [100]。
 
 ### 6.4.4 校准冲突
 
-Scally 和 Durbin 讨论了直接估计得到的人类突变率低于预期，如何改变人类进化的时间尺度 [20]。系谱或突变积累速率与系统发育速率测量的是不同的东西。Warnock 等表明，事后交叉验证可能选出错误的校准点，并且当多个校准点组合时，有效时间先验会发生变化 [43]。
+Scally 和 Durbin 讨论了直接估计得到的人类突变率低于预期，如何改变人类进化的时间尺度 [20]。系谱或突变积累速率与系统发育速率测量的是不同的东西。Warnock 等表明，事后交叉验证可能选出错误的校准点，并且当多个校准点组合时，有效时间先验会发生变化 [43]。Ho 和 Phillips 表明，校准不确定性必须在分析中加以表示，而不能压缩成单一年代 [113]。Warnock、Yang 和 Donoghue 发现，校准分布的形状会改变后验年代 [114]。Inoue、Donoghue 和 Yang 表明，硬边界、软边界和截断分布会从同一批化石给出不同的后验时间 [112]。Barba-Montoya、dos Reis 和 Yang 比较了把化石校准转化为时间先验的策略 [115]。在灵长类中，dos Reis 等发现宽松分子钟的选择和校准策略都会移动分化年代 [116]。dos Reis、Thawornwattana 等表明，即使是基因组规模的数据，也会留下由校准和速率模型设定的定年不确定性下限 [111]。Langergraber 等发现，野生黑猩猩和大猩猩的世代时间长于分子定年中常用的数值，这会把大猿和人类的分化时间推得更早 [132]。
 
 ### 6.4.5 严格分子钟在实践中被否定
 
-Drummond 等把严格分子钟和无钟的无根树描述为两个生物学上不现实的极端，真实进化介于二者之间 [9]。更早之前，Langley 和 Fitch 就已经考察了分子进化速率的恒定性 [34]。
+Drummond 等把严格分子钟和无钟的无根树描述为两个生物学上不现实的极端，真实进化介于二者之间 [9]。更早之前，Langley 和 Fitch 就已经考察了分子进化速率的恒定性 [34]。在计入谱系效应之后，过离散仍然存在 [87]，并且过离散的程度在酵母、果蝇和哺乳动物之间不同 [93]。在这类数据上假定严格分子钟的定年分析，即使平均速率有用，也会低估不确定性。
 
 ## 6.5 地位与理由
 
 ### 6.5.1 地位标签及其理由
 
-**部分验证。** 分化随时间积累，校准可靠时宽松分子钟定年是可靠的工具 [9, 10, 11]。严格分子钟不成立：速率随谱系、生活史和时间尺度变化 [6, 16, 19]。在植物中，突变究竟跟随世代、细胞分裂还是绝对时间还不清楚；最近的树木数据指向不同方向（6.6 节），因此从别的物种借来的每年速率是一个应当说明的假设。
+**部分验证。** 分化随时间积累，校准可靠时宽松分子钟定年是可靠的工具 [9, 10, 11]。严格分子钟不成立：速率随谱系、生活史和时间尺度变化 [6, 16, 19]，替代计数相对于泊松分子钟也常常过离散 [34, 87, 93]。在植物中，突变究竟跟随世代、细胞分裂还是绝对时间还不清楚；最近的树木数据指向不同方向（6.6 节），因此从别的物种借来的每年速率是一个应当说明的假设。
 
 ### 6.5.2 什么结果会改变判断
 
-将判断从部分验证改为被否定，需要表明即使在校正突变饱和之后，同一基因、同一类群内的分子分化与时间也没有关系（6.7.4 节）。回到已验证的严格普适分子钟已被跨谱系、生活史和时间尺度记录到的速率变异所排除 [6, 16, 19, 60]。相反，如果第三代和第四代方法在大型系统发育树上得到检验，并表明对先验误设具有稳健性 [39]，如果化石校准经过事前论证并忠实执行 [42, 43]，并且如果定年模型纳入了性别特异的生活史和突变谱偏移 [45, 63]，那么对宽松分子钟定年的信心将会提高。
+将判断从部分验证改为被否定，需要表明即使在校正突变饱和之后，同一基因、同一类群内的分子分化与时间也没有关系（6.7.4 节）。回到已验证的严格普适分子钟已被跨谱系、生活史和时间尺度记录到的速率变异所排除 [6, 16, 19, 60]。相反，如果第三代和第四代方法在大型系统发育树上得到检验，并表明对先验误设具有稳健性 [39]，如果化石校准经过事前论证并忠实执行 [42, 43]，并且如果定年模型纳入了性别特异的生活史和突变谱偏移 [45, 63]，那么对宽松分子钟定年的信心将会提高。如果用于某个节点的速率是在与该节点相同的时间尺度上测得的，年代也会更可靠 [19, 49, 100]。
 
 ## 6.6 植物、作物与葡萄
 
 ### 6.6.1 长寿树木
 
-一棵 234 年的栎树只带有少数固定的体细胞单核苷酸变异，其出现顺序可沿嵌套的枝条追踪，说明茎尖分生组织干细胞受到很好的保护 [21]。在一棵两根主干独立演化 330 年的毛果杨（*Populus trichocarpa*）中，每年的体细胞突变率和表观突变率低于一年生植物 [22]。一棵比拟南芥大 100 倍的桉树（*Eucalyptus*），每代突变率只高十倍 [23]。腋芽分生组织（axillary meristem）在仅经历 7–9 次细胞分裂后即被早期分离留出 [77]，而 20 棵老龄北美云杉（*Picea sitchensis*）表明其单代内的体细胞突变率为每碱基对 2.7 × 10⁻⁸，但每年速率很低 [78]。
+一棵 234 年的栎树只带有少数固定的体细胞单核苷酸变异，其出现顺序可沿嵌套的枝条追踪，说明茎尖分生组织干细胞受到很好的保护 [21]。在一棵两根主干独立演化 330 年的毛果杨（*Populus trichocarpa*）中，每年的体细胞突变率和表观突变率低于一年生植物 [22]。一棵比拟南芥大 100 倍的桉树（*Eucalyptus*），每代突变率只高十倍 [23]。腋芽分生组织（axillary meristem）在仅经历 7–9 次细胞分裂后即被早期分离留出 [77]，而 20 棵老龄北美云杉（*Picea sitchensis*）表明其单代内的体细胞突变率为每碱基对 2.7 × 10⁻⁸，但每年速率很低 [78]。在桃中，与拟南芥相近的每代突变率意味着每年速率更低，因为世代时间更长 [99]。
 
 ### 6.6.2 时间还是生长？
 
-在两种娑罗双属（*Shorea*）树木中，每米生长的体细胞突变率在生长较慢的物种中是生长较快物种的 3.7 倍，因而每年的速率相同；作者认为体细胞突变随绝对时间积累 [24]。Johannes 整合树木研究，发现每年速率与世代时间成反比（μY ∝ G⁻¹），与哺乳动物的幂律相同 [25]。二者并不严格冲突，因为一个比较的是生长速度，一个比较的是世代时间，但它们意味着不同的每年分子钟（图 6.2b）。
+在两种娑罗双属（*Shorea*）树木中，每米生长的体细胞突变率在生长较慢的物种中是生长较快物种的 3.7 倍，因而每年的速率相同；作者认为体细胞突变随绝对时间积累 [24]。Johannes 整合树木研究，发现每年速率与世代时间成反比（μY ∝ G⁻¹），与哺乳动物的幂律相同 [25]。二者并不严格冲突，因为一个比较的是生长速度，一个比较的是世代时间，但它们意味着不同的每年分子钟（图 6.2b）。在拟南芥中，Watson 等发现生殖系 DNA 复制次数以及传递给子代的体细胞突变，几乎与营养生长寿命无关 [98]。这一结果支持该一年生植物的每代生殖系分子钟，但它本身并不能判定长寿树木跟随的是年份、世代还是细胞分裂。
 
 ### 6.6.3 同一植株内部
 
@@ -98,11 +102,11 @@ Wang 等测序了八个物种不同组织的 754 个基因组，发现多年生�
 
 ### 6.6.4 葡萄克隆
 
-克隆在几百年的繁殖中积累体细胞突变。在霞多丽中，1,620 个标记可区分 15 个克隆 [27]；在 15 个仙粉黛克隆中，体细胞突变在单个克隆和部分克隆中积累 [28]；在 23 个黑比诺克隆中，体细胞变异（67,277 个 SNP 和 4,037 个结构变异）以稀有变异为主并在编码区减少，约 12% 的基因组位于长纯合片段中 [29]。Zhou 等发现，葡萄中存在针对结构变异的强烈纯化选择，但结构变异在克隆谱系中以隐性杂合子的形式积累 [81]。这些变异度量的是克隆时间，而不是有性世代。
+克隆在几百年的繁殖中积累体细胞突变。在霞多丽中，1,620 个标记可区分 15 个克隆 [27]；在 15 个仙粉黛克隆中，体细胞突变在单个克隆和部分克隆中积累 [28]；在 23 个黑比诺克隆中，体细胞变异（67,277 个 SNP 和 4,037 个结构变异）以稀有变异为主并在编码区减少，约 12% 的基因组位于长纯合片段中 [29]。Carrier 等发现，转座元件是葡萄（*Vitis vinifera*）体细胞多态的主要原因 [131]。Zhou 等发现，葡萄中存在针对结构变异的强烈纯化选择，但结构变异在克隆谱系中以隐性杂合子的形式积累 [81]。这些变异度量的是克隆时间，而不是有性世代。Yue 等把葡萄列入多年生模式植物，其核基因和叶绿体速率低于一年生模式植物拟南芥和蒺藜苜蓿 [97]。
 
 ### 6.6.5 驯化定年
 
-葡萄驯化年代 [30, 31] 取决于所选的每代突变率和世代时间。用一年生植物的每代速率配短世代时间，得到的年代可能与用树木参数得到的相差很远，因此两者都必须报告并展示其影响。驯化历史也存在争议：204 个 *Vitis vinifera* 基因组支持西亚单一驯化并伴随欧洲野生渗入 [80]，而 3,525 份种质支持约 11,000 年前的双重驯化 [31]。
+葡萄驯化年代 [30, 31] 取决于所选的每代突变率和世代时间。用一年生植物的每代速率配短世代时间，得到的年代可能与用树木参数得到的相差很远，因此两者都必须报告并展示其影响。Myles 等根据大型基因分型面板描述了葡萄的遗传结构和驯化历史 [130]。驯化历史也存在争议：204 个 *Vitis vinifera* 基因组支持西亚单一驯化并伴随欧洲野生渗入 [80]，而 3,525 份种质支持约 11,000 年前的双重驯化 [31]。
 
 ## 6.7 用公开数据检验
 
@@ -112,11 +116,11 @@ Wang 等测序了八个物种不同组织的 754 个基因组，发现多年生�
 
 ### 6.7.2 工具
 
-工具包括 BEAST 类宽松分子钟 [9]、MCMCTree [10]、惩罚似然（r8s、treePL）[8]。
+工具包括 BEAST 类宽松分子钟 [9, 124]、BEAST 2 [125]、PAML 中的 MCMCTree [10, 126]、惩罚似然（r8s、treePL）[8, 127]。
 
 ### 6.7.3 分析
 
-分析分四步进行。(1) 拟合严格和宽松分子钟，用边际似然比较。(2) 检查速率与生活史（草本与木本）的关系 [16]。(3) 逐个加入和去掉校准点定年，找出冲突。(4) 对群体层面的定年，展示年代如何随合理的突变率和世代时间变化。脚本 [`scripts/ch06_molecular_clock_figures.py`](../scripts/ch06_molecular_clock_figures.py) 模拟严格和宽松分子钟（图 6.2）。
+分析分四步进行。(1) 拟合严格和宽松分子钟，用边际似然比较。(2) 检查速率与生活史（草本与木本）的关系 [16]。(3) 逐个加入和去掉校准点定年，找出冲突。(4) 对群体层面的定年，展示年代如何随合理的突变率和世代时间变化。脚本 [`scripts/ch06_molecular_clock_figures.py`](../scripts/ch06_molecular_clock_figures.py) 模拟严格和宽松分子钟（图 6.2）。脚本 [`scripts/fig06_3_overdispersed_clock.py`](../scripts/fig06_3_overdispersed_clock.py) 比较泊松分子钟与过离散分子钟（图 6.3）。脚本 [`scripts/fig06_4_time_dependent_rates.py`](../scripts/fig06_4_time_dependent_rates.py) 示意时间依赖速率，以及把速率用在错误时间尺度上造成的定年误差（图 6.4）。
 
 ### 6.7.4 什么结果会推翻这一理论
 
@@ -143,20 +147,21 @@ Wang 等测序了八个物种不同组织的 754 个基因组，发现多年生�
 - 报告年代而不给区间，也不说明速率和世代时间。
 - 把克隆之间的体细胞变异当作群体多态。
 - 仅通过事后交叉验证选择化石校准点，而未对内在的古生物学、地层学、地质年代学和系统发育证据进行事前评估 [43]。
+- 在相对速率检验之后就把泊松分子钟当作足够，而同一批数据即使平均速率相近也可以是过离散的 [92, 135]。
 
 ## 6.10 未解决的问题
 
 ### 6.10.1 植物突变是随细胞分裂、年份还是世代积累？不同分生组织类型的答案是否不同？
 
-经验性的树木研究指向了不同的标度关系。在 *Shorea laevis* 和 *S. leprosula* 中，每米生长的体细胞突变率在生长较慢的物种中是生长较快物种的 3.7 倍，从而给出恒定的每年速率 [24]，而一项树木综合研究发现每年速率与世代时间成反比（μY ∝ G⁻¹）[25]。栎树中较低的固定突变数 [21]、*Populus* 中较低的每年速率 [22]、*Eucalyptus* 体型比拟南芥大 100 倍而每代突变率只是它的十倍 [23]、经历 7–9 次细胞分裂后即分离留出的腋芽分生组织 [77]，以及多年生植物茎尖分生组织中比根更慢的积累 [26]，都指向发育保护；然而北美云杉表现出每碱基对 2.7 × 10⁻⁸ 的每代体细胞速率 [78]。要解决这一问题，需要在不同分生组织类型和物种间对年龄、生长、细胞分裂次数和突变积累进行配对测量 [需补引: study jointly measuring cell-division counts and somatic mutation rates across meristem types]。
+经验性的树木研究指向了不同的标度关系。在 *Shorea laevis* 和 *S. leprosula* 中，每米生长的体细胞突变率在生长较慢的物种中是生长较快物种的 3.7 倍，从而给出恒定的每年速率 [24]，而一项树木综合研究发现每年速率与世代时间成反比（μY ∝ G⁻¹）[25]。栎树中较低的固定突变数 [21]、*Populus* 中较低的每年速率 [22]、*Eucalyptus* 体型比拟南芥大 100 倍而每代突变率只是它的十倍 [23]、经历 7–9 次细胞分裂后即分离留出的腋芽分生组织 [77]，以及多年生植物茎尖分生组织中比根更慢的积累 [26]，都指向发育保护；然而北美云杉表现出每碱基对 2.7 × 10⁻⁸ 的每代体细胞速率 [78]。在拟南芥中，生殖系复制和传递的体细胞突变几乎与营养生长寿命无关 [98]。要解决这一问题，需要在不同分生组织类型和物种间对年龄、生长、细胞分裂次数和突变积累进行配对测量。此处引用的研究尚未在树木中给出这种联合测量。
 
 ### 6.10.2 克隆作物的体细胞突变应如何进入群体层面的分子钟？
 
-克隆繁殖的作物在营养繁殖过程中积累体细胞 SNP、结构变异和甲基化多态性，如霞多丽 [27]、仙粉黛 [28] 和黑比诺 [29] 中所记录的那样，并且克隆繁殖在杂合状态下庇护了有害隐性突变和结构变异 [30, 81]。由于这些变异追踪的是克隆时间而非有性世代，对它们套用有性世代分子钟可能会扭曲群体动态和驯化估计（见 6.6.5 节）。Schoen 和 Schultz 指出，体细胞突变的总速率、植物体内的选择效应分布与命运以及生殖系庇护机制仍然知之甚少 [79]。要解决如何将体细胞突变纳入群体层面分子钟的问题，需要把体细胞突变纳入理论模型，并实证估计生殖系在多大程度上免受体细胞突变影响 [79]。
+克隆繁殖的作物在营养繁殖过程中积累体细胞 SNP、结构变异和甲基化多态性，如霞多丽 [27]、仙粉黛 [28] 和黑比诺 [29] 中所记录的那样，并且克隆繁殖在杂合状态下庇护了有害隐性突变和结构变异 [30, 81]。转座元件是葡萄体细胞多态的主要原因 [131]。由于这些变异追踪的是克隆时间而非有性世代，对它们套用有性世代分子钟可能会扭曲群体动态和驯化估计（见 6.6.5 节）。Schoen 和 Schultz 指出，体细胞突变的总速率、植物体内的选择效应分布与命运以及生殖系庇护机制仍然知之甚少 [79]。要解决如何将体细胞突变纳入群体层面分子钟的问题，需要把体细胞突变纳入理论模型，并实证估计生殖系在多大程度上免受体细胞突变影响 [79]。
 
 ### 6.10.3 植物核基因组的时间依赖效应有多大？
 
-时间依赖的速率估计——短时间尺度上的表观速率高于深层校准——在动物、细菌和病毒中已有记录 [19, 49, 50]，且一项针对 239 个后生动物线粒体速率估计值的荟萃分析表明，与校准年代之间的负相关关系在广泛的时间范围内持续存在 [51]。在植物中，来自 *Arabidopsis thaliana* 突变积累系的直接核突变率（单粒传 30 代给出每位点每代 7 × 10⁻⁹ [12]；25 代后的研究给出 6.95 × 10⁻⁹ [13]） 以及定殖谱系 HPG1 的标本馆时间序列 [53] 提供了短期核基因组基准，但此处引用的来源均未量化植物在中间时间尺度上的核速率衰减曲线。要解决这一问题，需要跨越数百年至数百万年的一年生和多年生植物谱系的时间结构化核数据集 [需补引: multi-timescale meta-analysis of plant nuclear substitution rates]。
+时间依赖的速率估计——短时间尺度上的表观速率高于深层校准——在动物、细菌和病毒中已有记录 [19, 49, 50]，且一项针对 239 个后生动物线粒体速率估计值的荟萃分析表明，与校准年代之间的负相关关系在广泛的时间范围内持续存在 [51]。在植物中，来自 *Arabidopsis thaliana* 突变积累系的直接核突变率（单粒传 30 代给出每位点每代 7 × 10⁻⁹ [12]；25 代后的研究给出 6.95 × 10⁻⁹ [13]）以及定殖谱系 HPG1 的标本馆时间序列 [53] 提供了短期核基因组基准。Kay、Whittall 和 Hodges 发现，在生活史类别之内，被子植物 ITS 速率的大小和方差都倾向于随校准年代下降 [96]。此处引用的来源均未量化植物在中间时间尺度上的核速率衰减曲线。要解决这一问题，需要跨越数百年至数百万年的一年生和多年生植物谱系的时间结构化核数据集。
 
 ### 6.10.4 系谱法与系统发育法的替换速率为何不同，差异持续多久？
 
@@ -164,11 +169,11 @@ Wang 等测序了八个物种不同组织的 754 个基因组，发现多年生�
 
 ### 6.10.5 在长寿植物中，世代时间和年龄效应如何起作用？
 
-开花植物系统发育表明，乔木和灌木的速率低于草本 [16]，多年生植物低于一年生植物 [17]，且植株高度解释了 138 个科中约五分之一的速率变异 [48]。在树木中，栎树的体细胞突变会积累并传递 [76]，腋芽分生组织经历 7–9 次细胞分裂 [77]，北美云杉表现出高每代但低每年的体细胞速率 [78]，*Shorea* 表现出恒定的每年速率 [24]，而一项树木综合研究报道了 μY ∝ G⁻¹ [25]。与哺乳动物中 16 个物种的体细胞速率与寿命成反比不同 [68]，此处引用的研究尚未在长寿植物中区分年龄、世代时间和分生组织静止（meristem quiescence）的相对作用。要解决这一问题，需要在已知年龄、世代时间和分枝结构的树木中进行比较性的体细胞和生殖系速率估计 [需补引: comparative study separating age, generation time and meristem quiescence in trees]。
+开花植物系统发育表明，乔木和灌木的速率低于草本 [16]，多年生植物低于一年生植物 [17]，且植株高度解释了 138 个科中约五分之一的速率变异 [48]。在树木中，栎树的体细胞突变会积累并传递 [76]，腋芽分生组织经历 7–9 次细胞分裂 [77]，北美云杉表现出高每代但低每年的体细胞速率 [78]，*Shorea* 表现出恒定的每年速率 [24]，而一项树木综合研究报道了 μY ∝ G⁻¹ [25]。与哺乳动物中 16 个物种的体细胞速率与寿命成反比不同 [68]，此处引用的研究尚未在长寿植物中区分年龄、世代时间和分生组织静止（meristem quiescence）的相对作用。要解决这一问题，需要在已知年龄、世代时间和分枝结构的树木中进行比较性的体细胞和生殖系速率估计。
 
 ### 6.10.6 克隆繁殖的葡萄谱系中体细胞突变率是多少？
 
-葡萄克隆测序记录了大量的体细胞多样性：区分 15 个霞多丽克隆的 1,620 个标记 [27]，15 个仙粉黛克隆中的基因间和内含子体细胞突变 [28]，以及 23 个黑比诺克隆中的 67,277 个 SNP、4,037 个结构变异和丰富的甲基化多态性 [29]，同时克隆谱系中还积累了隐性结构变异 [81]。将克隆变异数换算为每年或每繁殖周期的速率需要有年代记录的克隆系谱，而此处引用的葡萄研究均未报道绝对的每年体细胞突变率 [27, 28, 29, 80, 81]。正如 Schoen 和 Schultz 就植物总体所指出的，体细胞突变率及其命运仍然知之甚少 [79]。要解决这一问题，需要对具有已知繁殖历史、有历史年代记录的葡萄克隆谱系进行测序 [需补引: direct per-year somatic mutation rate estimate in dated grapevine clonal pedigrees]。
+葡萄克隆测序记录了大量的体细胞多样性：区分 15 个霞多丽克隆的 1,620 个标记 [27]，15 个仙粉黛克隆中的基因间和内含子体细胞突变 [28]，以及 23 个黑比诺克隆中的 67,277 个 SNP、4,037 个结构变异和丰富的甲基化多态性 [29]，同时克隆谱系中还积累了隐性结构变异 [81]，克隆之间还有转座元件多态 [131]。将克隆变异数换算为每年或每繁殖周期的速率需要有年代记录的克隆系谱，而此处引用的葡萄研究均未报道绝对的每年体细胞突变率 [27, 28, 29, 80, 81]。正如 Schoen 和 Schultz 就植物总体所指出的，体细胞突变率及其命运仍然知之甚少 [79]。要解决这一问题，需要对具有已知繁殖历史、有历史年代记录的葡萄克隆谱系进行测序。
 
 ## 图
 
@@ -179,6 +184,14 @@ Wang 等测序了八个物种不同组织的 754 个基因组，发现多年生�
 ![图 6.2](../figures/ch06/fig06_2_clock_models.png)
 
 **图 6.2.** (a) 150 对模拟谱系的两两距离与分化时间：严格分子钟（仅泊松变异）与宽松分子钟（对数正态谱系速率，σ = 0.5）。(b) 三种模型下每年突变率与世代时间的关系：突变跟随世代（斜率 −1）、跟随年份（水平）或部分补偿；示意，参考速率为每位点每代 7 × 10⁻⁹。由 [`scripts/ch06_molecular_clock_figures.py`](../scripts/ch06_molecular_clock_figures.py) 生成。
+
+![图 6.3](../figures/ch06/fig06_3_overdispersed_clock.png)
+
+**图 6.3.** 等长谱系上的泊松分子钟与过离散分子钟。(a) 48 条模拟谱系上的替代计数。泊松分子钟从均值为 12 的泊松分布抽取每个计数。过离散分子钟先抽取均值为 1、形状为 2 的伽马速率乘数，再抽取泊松计数。虚线标出均值 12。(b) 同一对模拟的离散指数 R = Var / Mean。虚线标出泊松期望 R = 1。本次运行中，泊松分子钟的 R = 0.85，过离散分子钟的 R = 7.62。该图是模拟，不是对已发表计数的重绘。Gillespie [87] 以及 Bedford、Wapinski 和 Hartl [93] 报告了大于 1 的 R 值。由 [`scripts/fig06_3_overdispersed_clock.py`](../scripts/fig06_3_overdispersed_clock.py) 生成，种子 20261126。
+
+![图 6.4](../figures/ch06/fig06_4_time_dependent_rates.png)
+
+**图 6.4.** 时间依赖的分子速率。(a) 表观速率随校准年代下降的示意，rate(t) = 1 + 7 exp(−t / 1.2)，单位为任意单位。虚线标出长期速率。该曲线示意 Ho 等所述从高短期速率到较低长期速率的下降 [19, 49]；它不是对他们数据的拟合。(b) 把速率用在错误时间尺度上造成的定年误差。把长期速率用于近期分歧会高估年代，把短期速率用于深层分歧会低估年代。年代是示意值。由 [`scripts/fig06_4_time_dependent_rates.py`](../scripts/fig06_4_time_dependent_rates.py) 生成。
 
 ## 参考文献
 
@@ -262,3 +275,57 @@ Wang 等测序了八个物种不同组织的 754 个基因组，发现多年生�
 [80] Magris G, Jurman I, Fornasiero A, et al. (2021) The genomes of 204 Vitis vinifera accessions reveal the origin of European wine grapes. *Nature Communications* 12:7240. https://doi.org/10.1038/s41467-021-27487-y
 [81] Zhou Y, Minio A, Massonnet M, et al. (2019) The population genetics of structural variants in grapevine domestication. *Nature Plants* 5:965-979. https://doi.org/10.1038/s41477-019-0507-8
 [82] Magallón S, Gómez‐Acevedo S, Sánchez‐Reyes LL, et al. (2015) A metacalibrated time‐tree documents the early rise of flowering plant phylogenetic diversity. *New Phytologist* 207:437-453. https://doi.org/10.1111/nph.13264
+[83] Zuckerkandl E, Pauling L (1962) Molecular disease, evolution, and genic heterogeneity. In: Kasha M, Pullman B (eds) Horizons in Biochemistry. Academic Press, New York, pp 189-225.
+[84] Zuckerkandl E, Pauling L (1965) Evolutionary divergence and convergence in proteins. In: Bryson V, Vogel HJ (eds) Evolving Genes and Proteins. Academic Press, New York, pp 97-166. https://doi.org/10.1016/B978-1-4832-2734-4.50017-6
+[85] Gillespie JH (1984) The molecular clock may be an episodic clock. *Proceedings of the National Academy of Sciences* 81:8009-8013. https://doi.org/10.1073/pnas.81.24.8009
+[86] Gillespie JH (1986) Natural selection and the molecular clock. *Molecular Biology and Evolution* 3:138-155. https://doi.org/10.1093/oxfordjournals.molbev.a040382
+[87] Gillespie JH (1989) Lineage effects and the index of dispersion of molecular evolution. *Molecular Biology and Evolution* 6:636-647. https://doi.org/10.1093/oxfordjournals.molbev.a040576
+[88] Gillespie JH (1991) The Causes of Molecular Evolution. Oxford University Press, New York.
+[89] Ohta T (1993) An examination of the generation-time effect on molecular evolution. *Proceedings of the National Academy of Sciences* 90:10676-10680. https://doi.org/10.1073/pnas.90.22.10676
+[90] Ohta T (1995) Synonymous and nonsynonymous substitutions in mammalian genes and the nearly neutral theory. *Journal of Molecular Evolution* 40:56-63. https://doi.org/10.1007/BF00166595
+[91] Takahata N (1987) On the overdispersed molecular clock. *Genetics* 116:169-179. https://doi.org/10.1093/genetics/116.1.169
+[92] Cutler DJ (2000) Understanding the overdispersed molecular clock. *Genetics* 154:1403-1417. https://doi.org/10.1093/genetics/154.3.1403
+[93] Bedford T, Wapinski I, Hartl DL (2008) Overdispersion of the molecular clock varies between yeast, Drosophila and mammals. *Genetics* 179:977-984. https://doi.org/10.1534/genetics.108.089185
+[94] Gaut BS, Morton BR, McCaig BC, et al. (1996) Substitution rate comparisons between grasses and palms: synonymous rate differences at the nuclear gene Adh parallel rate differences at the plastid gene rbcL. *Proceedings of the National Academy of Sciences* 93:10274-10279. https://doi.org/10.1073/pnas.93.19.10274
+[95] Andreasen K, Baldwin BG (2001) Unequal evolutionary rates between annual and perennial lineages of checker mallows (Sidalcea, Malvaceae): evidence from 18S-26S rDNA internal and external transcribed spacers. *Molecular Biology and Evolution* 18:936-944. https://doi.org/10.1093/oxfordjournals.molbev.a003894
+[96] Kay KM, Whittall JB, Hodges SA (2006) A survey of nuclear ribosomal internal transcribed spacer substitution rates across angiosperms: an approximate molecular clock with life history effects. *BMC Evolutionary Biology* 6:36. https://doi.org/10.1186/1471-2148-6-36
+[97] Yue JX, Li J, Wang D, et al. (2010) Genome-wide investigation reveals high evolutionary rates in annual model plants. *BMC Plant Biology* 10:242. https://doi.org/10.1186/1471-2229-10-242
+[98] Watson JM, Platzer A, Kazda A, et al. (2016) Germline replications and somatic mutation accumulation are independent of vegetative life span in Arabidopsis. *Proceedings of the National Academy of Sciences* 113:12226-12231. https://doi.org/10.1073/pnas.1609686113
+[99] Xie Z, Wang L, Wang L, et al. (2016) Mutation rate analysis via parent-progeny sequencing of the perennial peach. I. A low rate in woody perennials and a higher mutagenicity in hybrids. *Proceedings of the Royal Society B: Biological Sciences* 283:20161016. https://doi.org/10.1098/rspb.2016.1016
+[100] Ho SYW, Larson G (2006) Molecular clocks: when times are a-changin'. *Trends in Genetics* 22:79-83. https://doi.org/10.1016/j.tig.2005.11.006
+[101] Ho SYW, Shapiro B, Phillips MJ, et al. (2007) Evidence for time dependency of molecular rate estimates. *Systematic Biology* 56:515-522. https://doi.org/10.1080/10635150701435401
+[102] Ho SYW, Kolokotronis SO, Allaby RG (2007) Elevated substitution rates estimated from ancient DNA sequences. *Biology Letters* 3:702-705. https://doi.org/10.1098/rsbl.2007.0377
+[103] Duchêne S, Holmes EC, Ho SYW (2014) Analyses of evolutionary dynamics in viruses are hindered by a time-dependent bias in rate estimates. *Proceedings of the Royal Society B: Biological Sciences* 281:20140732. https://doi.org/10.1098/rspb.2014.0732
+[104] Aiewsakun P, Katzourakis A (2016) Time-dependent rate phenomenon in viruses. *Journal of Virology* 90:7184-7195. https://doi.org/10.1128/JVI.00593-16
+[105] Ghafari M, Simmonds P, Pybus OG, et al. (2021) A mechanistic evolutionary model explains the time-dependent pattern of substitution rates in viruses. *Current Biology* 31:4689-4696.e5. https://doi.org/10.1016/j.cub.2021.08.020
+[106] Kishino H, Thorne JL, Bruno WJ (2001) Performance of a divergence time estimation method under a probabilistic model of rate evolution. *Molecular Biology and Evolution* 18:352-361. https://doi.org/10.1093/oxfordjournals.molbev.a003811
+[107] Thorne JL, Kishino H (2002) Divergence time and evolutionary rate estimation with multilocus data. *Systematic Biology* 51:689-702. https://doi.org/10.1080/10635150290102456
+[108] Rannala B, Yang Z (2007) Inferring speciation times under an episodic molecular clock. *Systematic Biology* 56:453-466. https://doi.org/10.1080/10635150701420643
+[109] Drummond AJ, Suchard MA (2010) Bayesian random local clocks, or one rate to rule them all. *BMC Biology* 8:114. https://doi.org/10.1186/1741-7007-8-114
+[110] dos Reis M, Yang Z (2013) The unbearable uncertainty of Bayesian divergence time estimation. *Journal of Systematics and Evolution* 51:30-43. https://doi.org/10.1111/j.1759-6831.2012.00236.x
+[111] dos Reis M, Thawornwattana Y, Angelis K, et al. (2015) Uncertainty in the timing of origin of animals and the limits of precision in molecular timescales. *Current Biology* 25:2939-2950. https://doi.org/10.1016/j.cub.2015.09.066
+[112] Inoue J, Donoghue PCJ, Yang Z (2010) The impact of the representation of fossil calibrations on Bayesian estimation of species divergence times. *Systematic Biology* 59:74-89. https://doi.org/10.1093/sysbio/syp078
+[113] Ho SYW, Phillips MJ (2009) Accounting for calibration uncertainty in phylogenetic estimation of evolutionary divergence times. *Systematic Biology* 58:367-380. https://doi.org/10.1093/sysbio/syp035
+[114] Warnock RCM, Yang Z, Donoghue PCJ (2012) Exploring uncertainty in the calibration of the molecular clock. *Biology Letters* 8:156-159. https://doi.org/10.1098/rsbl.2011.0710
+[115] Barba-Montoya J, dos Reis M, Yang Z (2017) Comparison of different strategies for using fossil calibrations to generate the time prior in Bayesian molecular clock dating. *Molecular Phylogenetics and Evolution* 114:386-400. https://doi.org/10.1016/j.ympev.2017.07.005
+[116] dos Reis M, Gunnell GF, Barba-Montoya J, et al. (2018) Using phylogenomic data to explore the effects of relaxed clocks and calibration strategies on divergence time estimation: primates as a test case. *Systematic Biology* 67:594-615. https://doi.org/10.1093/sysbio/syy001
+[117] Smith SA, Beaulieu JM, Donoghue MJ (2010) An uncorrelated relaxed-clock analysis suggests an earlier origin for flowering plants. *Proceedings of the National Academy of Sciences* 107:5897-5902. https://doi.org/10.1073/pnas.1001225107
+[118] Barba-Montoya J, dos Reis M, Schneider H, et al. (2018) Constraining uncertainty in the timescale of angiosperm evolution and the veracity of a Cretaceous Terrestrial Revolution. *New Phytologist* 218:819-834. https://doi.org/10.1111/nph.15011
+[119] De La Torre AR, Li Z, Van de Peer Y, et al. (2017) Contrasting rates of molecular evolution and patterns of selection among gymnosperms and flowering plants. *Molecular Biology and Evolution* 34:1363-1377. https://doi.org/10.1093/molbev/msx069
+[120] Thomas JA, Welch JJ, Lanfear R, et al. (2010) A generation time effect on the rate of molecular evolution in invertebrates. *Molecular Biology and Evolution* 27:1173-1180. https://doi.org/10.1093/molbev/msq009
+[121] Martin AP, Palumbi SR (1993) Body size, metabolic rate, generation time, and the molecular clock. *Proceedings of the National Academy of Sciences* 90:4087-4091. https://doi.org/10.1073/pnas.90.9.4087
+[122] Sarich VM, Wilson AC (1967) Immunological time scale for hominid evolution. *Science* 158:1200-1203. https://doi.org/10.1126/science.158.3805.1200
+[123] Doolittle RF, Blombäck B (1964) Amino-acid sequence investigations of fibrinopeptides from various mammals: evolutionary implications. *Nature* 202:147-152. https://doi.org/10.1038/202147a0
+[124] Drummond AJ, Rambaut A (2007) BEAST: Bayesian evolutionary analysis by sampling trees. *BMC Evolutionary Biology* 7:214. https://doi.org/10.1186/1471-2148-7-214
+[125] Bouckaert R, Heled J, Kühnert D, et al. (2014) BEAST 2: a software platform for Bayesian evolutionary analysis. *PLoS Computational Biology* 10:e1003537. https://doi.org/10.1371/journal.pcbi.1003537
+[126] Yang Z (2007) PAML 4: phylogenetic analysis by maximum likelihood. *Molecular Biology and Evolution* 24:1586-1591. https://doi.org/10.1093/molbev/msm088
+[127] Smith SA, O'Meara BC (2012) treePL: divergence time estimation using penalized likelihood for large phylogenies. *Bioinformatics* 28:2689-2690. https://doi.org/10.1093/bioinformatics/bts492
+[128] Donoghue PCJ, Benton MJ (2007) Rocks and clocks: calibrating the Tree of Life using fossils and molecules. *Trends in Ecology & Evolution* 22:424-431. https://doi.org/10.1016/j.tree.2007.05.005
+[129] Ho SYW (2014) The changing face of the molecular evolutionary clock. *Trends in Ecology & Evolution* 29:496-503. https://doi.org/10.1016/j.tree.2014.07.004
+[130] Myles S, Boyko AR, Owens CL, et al. (2011) Genetic structure and domestication history of the grape. *Proceedings of the National Academy of Sciences* 108:3530-3535. https://doi.org/10.1073/pnas.1009363108
+[131] Carrier G, Le Cunff L, Dereeper A, et al. (2012) Transposable elements are a major cause of somatic polymorphism in Vitis vinifera L. *PLoS ONE* 7:e32973. https://doi.org/10.1371/journal.pone.0032973
+[132] Langergraber KE, Prüfer K, Rowney C, et al. (2012) Generation times in wild chimpanzees and gorillas suggest earlier divergence times in great ape and human evolution. *Proceedings of the National Academy of Sciences* 109:15716-15721. https://doi.org/10.1073/pnas.1211740109
+[133] Nabholz B, Glémin S, Galtier N (2008) Strong variations of mitochondrial mutation rate across mammals—the longevity hypothesis. *Molecular Biology and Evolution* 25:120-130. https://doi.org/10.1093/molbev/msm248
+[134] Kimura M (1969) The rate of molecular evolution considered from the standpoint of population genetics. *Proceedings of the National Academy of Sciences* 63:1181-1188. https://doi.org/10.1073/pnas.63.4.1181
+[135] Gillespie JH, Langley CH (1979) Are evolutionary rates really variable? *Journal of Molecular Evolution* 13:27-34. https://doi.org/10.1007/BF01732751
+[136] Fitch WM, Margoliash E (1967) Construction of phylogenetic trees. *Science* 155:279-284. https://doi.org/10.1126/science.155.3760.279
