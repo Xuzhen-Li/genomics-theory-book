@@ -8,11 +8,11 @@
 
 ### 23.1.1 理论的陈述
 
-Nagylaki 表明，偏向基因转换在大群体中改变等位基因频率的方式与选择很相似：如果一对等位基因之间的转换有偏向，不受青睐的等位基因就会被推向低频，这可以使群体发生分化 [1]。大多数偏向转换事件很可能发生在减数分裂中，它们影响酵母、无脊椎动物和哺乳动物基因组的碱基组成 [2]。Galtier 等提出，偏向基因转换解释了哺乳动物基因组中 GC 含量的大尺度变化，即等容区 [3]。在群体遗传学表述中，群体尺度的偏向转换强度为 B = 4Ne·b，其中 Ne 是有效群体大小，b 是转换偏向，而平衡 GC 含量为 GC* = 1 / (1 + λe^(−B))，其中 λ 是 G 或 C 突变为 A 或 T 相对于反向突变的比率（图 23.2）。在系统发育多样的基因组中，尽管基因组 G + C 组成受到突变偏向的强烈驱动，但也通过直接选择和/或作为偏向基因转换的副产物而大幅改变 [61]。
+Nagylaki 表明，偏向基因转换在大群体中改变等位基因频率的方式与选择很相似：如果一对等位基因之间的转换有偏向，不受青睐的等位基因就会被推向低频，这可以使群体发生分化 [1]。大多数偏向转换事件很可能发生在减数分裂中，它们影响酵母、无脊椎动物和哺乳动物基因组的碱基组成；这一偏向是重组过程中形成的异源双链错配在修复时的偏好 [2]。Galtier 等提出，偏向基因转换解释了哺乳动物基因组中 GC 含量的大尺度变化，即等容区 [3]。在群体遗传学表述中，群体尺度的偏向转换强度为 B = 4Ne·b，其中 Ne 是有效群体大小，b 是转换偏向，而平衡 GC 含量为 GC* = 1 / (1 + λe^(−B))，其中 λ 是 G 或 C 突变为 A 或 T 相对于反向突变的比率（图 23.2）。当突变偏向和祖先状态判定错误被联合拟合时，同一系数 B = 4Ne b 也可由衍生等位基因频率谱估计 [11]。在系统发育多样的基因组中，尽管基因组 G + C 组成受到突变偏向的强烈驱动，但也通过直接选择和/或作为偏向基因转换的副产物而大幅改变 [61]。
 
 ### 23.1.2 历史与关键论文
 
-对偏向基因转换假说的决定性检验来自替换格局。在 14.3 Mb 的灵长类非编码 DNA 中，序列演化所趋向的 GC 含量与交换率强相关 [4]。在 1 Gb 的灵长类非编码 DNA 中，平衡 GC 含量与交换率相关，而且与雄性交换率的相关强于与雌性交换率的相关，这排除了等容区的选择论模型；这一效应最可能来自重组热点中的偏向基因转换 [5]。Duret 和 Galtier 总结了以下证据：AT/GC 杂合子产生的 GC 配子多于 AT 配子，使 GC 等位基因在高重组区域占优势；这既塑造了等容区，也促进了有害的 AT→GC 突变的固定 [6]。2014 年，一项结合灵长类外类群对非洲狩猎采集和农耕人类群体高覆盖度全基因组序列的分析，估计基因转换强度为 Nb ≈ 0.05 至 0.09 [60]。2015 年，一篇比较综述指出，重组格局的演化动态以及较大群体大小与较高 GC 含量之间的关联都符合 gBGC 假说 [57]。
+对偏向基因转换假说的决定性检验来自替换格局。在 14.3 Mb 的灵长类非编码 DNA 中，序列演化所趋向的 GC 含量与交换率强相关 [4]。在 1 Gb 的灵长类非编码 DNA 中，平衡 GC 含量与交换率相关，而且与雄性交换率的相关强于与雌性交换率的相关，这排除了等容区的选择论模型；这一效应最可能来自重组热点中的偏向基因转换 [5]。Duret 和 Galtier 总结了以下证据：AT/GC 杂合子产生的 GC 配子多于 AT 配子，使 GC 等位基因在高重组区域占优势；这既塑造了等容区，也促进了有害的 AT→GC 突变的固定 [6]。2014 年，一项结合灵长类外类群对非洲狩猎采集和农耕人类群体高覆盖度全基因组序列的分析，估计基因转换强度为 Nb ≈ 0.05 至 0.09 [60]。2015 年，一篇比较综述指出，重组格局的演化动态以及较大群体大小与较高 GC 含量之间的关联都符合 gBGC 假说 [57]。酵母全基因组四分子图谱在转换序列中发现了可检出的 GC 偏向，转换标记位点上的 GC 含量比预期高 1.4% [74]。Capra 等随后拟合了一个同时允许选择和 gBGC 的模型，预测的片段覆盖人类和黑猩猩基因组的约 0.3%，并解释了人类–黑猩猩核苷酸差异的 1.2% [69]。Kostka 等则追问，包括 HAR1 在内的最快人类演化，有多少可由 gBGC 而非选择变化来解释 [73]。
 
 ## 23.2 预测
 
@@ -22,7 +22,7 @@ Nagylaki 表明，偏向基因转换在大群体中改变等位基因频率的�
 
 ### 23.2.2 传递偏向
 
-在 AT/GC 杂合子的减数分裂中，转换片段处 GC 等位基因的传递应超过一半 [7, 8]。
+在 AT/GC 杂合子的减数分裂中，转换片段处 GC 等位基因的传递应超过一半 [7, 8]。这一偏向在交换与非交换之间不必相同：在酵母中它集中于交换 [18]，而在某些人类热点上它限于非交换 [70]（图 23.3）。
 
 ### 23.2.3 群体大小与交配方式
 
@@ -34,13 +34,13 @@ gBGC 的强度应随有效群体大小和异交而增强，随自交或无性生
 
 ### 23.2.5 干扰选择
 
-gBGC 应加快热点中的替换，包括损害蛋白质的 AT→GC 变化，并模仿正选择 [12, 13]。
+gBGC 应加快热点中的替换，包括损害蛋白质的 AT→GC 变化，并模仿正选择 [12, 13]。因此，快速演化区域中弱到强替换的过量本身并不是适应的确凿证据（图 23.4） [73]。
 
 ## 23.3 支持证据
 
 ### 23.3.1 人类中的直接传递
 
-在 98 次人类减数分裂中，非交换型基因转换在 68% 的 AT/GC 杂合位点上传递 GC 等位基因 [7]。对精子中两个热点的单个交换分子测序表明，交换过程中 GC 等位基因被优先传递，与重组的突变偏向方向相反 [8]。一项更大规模的人类研究识别出 3176 个 SNP 和 61 个插入缺失的基因转换，同样估计非交换事件存在 67.6% 的 GC 偏向，且母本转换率是父本的 2.17 倍 [40]。
+在 98 次人类减数分裂中，非交换型基因转换在 68% 的 AT/GC 杂合位点上传递 GC 等位基因 [7]。对精子中两个热点的单个交换分子测序表明，交换过程中 GC 等位基因被优先传递，与重组的突变偏向方向相反 [8]。一项更大规模的人类研究识别出 3176 个 SNP 和 61 个插入缺失的基因转换，同样估计非交换事件存在 67.6% 的 GC 偏向，且母本转换率是父本的 2.17 倍 [40]。在两个精子热点上，跨越中央杂合标记的非交换事件分别以 71% 和 68% 传递 G 或 C 等位基因，而同一标记上的交换仍接近 50% [70]（图 23.3）。
 
 ### 23.3.2 哺乳动物
 
@@ -48,11 +48,11 @@ gBGC 应加快热点中的替换，包括损害蛋白质的 AT→GC 变化，并
 
 ### 23.3.3 鸟类和其他脊椎动物
 
-在 48 个鸟类基因组中，群体大、世代短的谱系在编码和非编码位点上 GC 含量都更高，GC 含量也随重组率升高 [16]。在 44 种脊椎动物中，密码子第三位 GC 含量受核型支配，方式符合 gBGC，在爬行动物中也是如此 [17]。在一个白领姬鹟家系中，267 次非交换事件显示出 0.18 的传递偏向，偏向 G 和 C 而非 A 和 T [58]。在缺乏 PRDM9 的雀类中，重组定位于基因启动子，并在数百万年间保持保守 [59]。
+在 48 个鸟类基因组中，群体大、世代短的谱系在编码和非编码位点上 GC 含量都更高，GC 含量也随重组率升高 [16]。在 44 种脊椎动物中，密码子第三位 GC 含量受核型支配，方式符合 gBGC，在爬行动物中也是如此 [17]。在一个白领姬鹟家系中，267 次非交换事件显示出 0.18 的传递偏向，偏向 G 和 C 而非 A 和 T [58]。在缺乏 PRDM9 的雀类中，重组定位于基因启动子，并在数百万年间保持保守 [59]。在鸡基因组中，微染色体和宏染色体远端区域的替换率升高，替换格局也更偏向 GC，符合偏向基因转换 [75]。在斑胸草雀中，密码子第三位的平衡 GC 含量与重组率相关，亚端粒基因（包括短于 15 Mb 的微染色体上的基因）比亚着丝粒基因更富含 GC [76]。在姬鹟属谱系的 8423 个基因中，弱到强替换率随重组率升高，强到弱替换率随重组率下降，这一格局符合 gBGC，而不是单独的希尔–罗伯特森干扰 [71]。
 
 ### 23.3.4 酵母和一般真核生物
 
-在酵母中，GC 等位基因的过量传递特异于交换，指向错配修复 [18]。在 GC 含量与染色体大小显著相关的 17 种真核生物中，有 15 种符合 gBGC，分布于所研究的全部四个主要类群 [19]。相反，在酵母 *Saccharomyces cerevisiae* 中，构建 GC 含量为 63% 而非 31% 或 43% 的 *URA3* 基因变体，大幅提高了突变率以及有丝分裂和减数分裂重组率 [62]。
+在酵母四分子中，转换序列的 GC 含量相对于参与重组的标记位点升高了 1.4% [74]。在酵母中，GC 等位基因的过量传递特异于交换，指向错配修复 [18]。在 GC 含量与染色体大小显著相关的 17 种真核生物中，有 15 种符合 gBGC，分布于所研究的全部四个主要类群 [19]。相反，在酵母 *Saccharomyces cerevisiae* 中，构建 GC 含量为 63% 而非 31% 或 43% 的 *URA3* 基因变体，大幅提高了突变率以及有丝分裂和减数分裂重组率 [62]。
 
 ### 23.3.5 无性生物
 
@@ -60,7 +60,7 @@ gBGC 应加快热点中的替换，包括损害蛋白质的 AT→GC 变化，并
 
 ### 23.3.6 假的选择信号
 
-在人类谱系上加速演化的外显子含有成簇的弱到强替换，位于雄性重组率高的区域 [12]。gBGC 可以在全基因组扫描中产生假的正选择信号 [13]，在灵长类中促进有害氨基酸变化的固定 [20]，并在人类群体中促进致病等位基因的扩散 [21]。在鸟类中，只有把受 gBGC 影响的变化分开之后，生活史性状与 dN/dS 之间的预期关系才会显现 [22]。在六种禽类（鸡雁小纲）和六种狭鼻类灵长动物中，重组和 gBGC 共同降低 dN/dS，而 gBGC 导致对 AT→GC 突变适应性替换率的高估 [56]。
+在人类谱系上加速演化的外显子含有成簇的弱到强替换，位于雄性重组率高的区域 [12]。gBGC 可以在全基因组扫描中产生假的正选择信号 [13]，在灵长类中促进有害氨基酸变化的固定 [20]，并在人类群体中促进致病等位基因的扩散 [21]。在 202 个人类加速区中，154 个最好由不含 gBGC 的加速来解释，38 个仅由 gBGC 解释，10 个由两者共同解释；HAR1 和 HAR3 属于 gBGC 一类 [73]（图 23.4）。预测的 gBGC 片段也富集疾病相关多态位点，在两份致病变异目录中分别富集 2.4 倍和 1.9 倍 [69]。在大山雀和斑胸草雀中，当只统计不改变 GC 的变化时，密码子零重简并位点上适应性替换的估计比例分别从 48% 降到 22%、从 64% 降到 53% [72]。在鸟类中，只有把受 gBGC 影响的变化分开之后，生活史性状与 dN/dS 之间的预期关系才会显现 [22]。在六种禽类（鸡雁小纲）和六种狭鼻类灵长动物中，重组和 gBGC 共同降低 dN/dS，而 gBGC 导致对 AT→GC 突变适应性替换率的高估 [56]。
 
 ## 23.4 反面证据与难点
 
@@ -82,7 +82,7 @@ gBGC 应加快热点中的替换，包括损害蛋白质的 AT→GC 变化，并
 
 ### 23.4.5 适合度效应
 
-gBGC 可以产生与群体大小无关的固定负荷，并使隐性有害突变长期维持在中等频率 [28]。这使它成为一种很容易被误认为选择的非适应性力量。
+gBGC 可以产生与群体大小无关的固定负荷，并使隐性有害突变长期维持在中等频率 [28]。这使它成为一种很容易被误认为选择的非适应性力量。在五个人类群体中，受 gBGC 青睐的衍生等位基因比无偏向位点上的衍生等位基因更常为纯合，高出 42.2% 至 62.8%，从而提高了隐性遗传病的预测负荷 [60]。忽略 gBGC 也会抬高适应性替换的估计，而先对中性变异拟合群体历史模型并不能消除这一偏差 [72]。
 
 ## 23.5 地位与理由
 
@@ -102,7 +102,7 @@ gBGC 可以产生与群体大小无关的固定负荷，并使隐性有害突变
 
 ### 23.6.2 交配系统
 
-在植物中，自交降低有效群体大小和有效重组率，使杂合位点变得稀少，所以偏向 GC 的转换应较少发生作用 [9]。在稻属（*Oryza*）中，平衡 GC 含量与重组正相关，而自交的亚洲栽培稻（*O. sativa*）和非洲栽培稻（*O. glaberrima*）的平衡 GC 含量低于异交程度较高的物种 [27]。
+在植物中，自交降低有效群体大小和有效重组率，使杂合位点变得稀少，所以偏向 GC 的转换应较少发生作用 [9]。在稻属（*Oryza*）中，密码子第三位和非编码位点的平衡 GC 含量都与重组正相关，而自交的亚洲栽培稻（*O. sativa*）和非洲栽培稻（*O. glaberrima*）的平衡 GC 含量低于异交程度较高的物种 [27]。非编码相关之所以重要，是因为禾本科大多数偏好密码子以 G 或 C 结尾，所以只看编码区的格局可能是对密码子使用的选择，而不是 gBGC [27]。
 
 ### 23.6.3 葡萄与多年生作物
 
@@ -124,7 +124,7 @@ gBGC 只通过减数分裂起作用。克隆繁殖的品种在一代代扦插之
 
 ### 23.7.3 分析
 
-(1) 统计弱到强和强到弱的多态位点并比较其频率谱；弱到强变化的频率整体偏高表明存在 gBGC [11]。(2) 将非编码区的平衡 GC 含量与局部重组率作相关分析 [4, 27]。(3) 比较自交与异交的近缘种，或有性与无性的近缘种 [10, 27]。脚本 [`scripts/ch23_gbgc_figures.py`](../scripts/ch23_gbgc_figures.py) 计算突变偏向和 gBGC 共同作用下的平衡 GC 含量（图 23.2）。
+(1) 统计弱到强和强到弱的多态位点并比较其频率谱；弱到强变化的频率整体偏高表明存在 gBGC [11]。(2) 将非编码区的平衡 GC 含量与局部重组率作相关分析 [4, 27]。(3) 比较自交与异交的近缘种，或有性与无性的近缘种 [10, 27]。(4) 在解读 dN/dS 或适应性替换比例之前，先把改变 GC 的替换与不改变 GC 的替换分开 [71, 72]。脚本 [`scripts/ch23_gbgc_figures.py`](../scripts/ch23_gbgc_figures.py) 计算突变偏向和 gBGC 共同作用下的平衡 GC 含量（图 23.2）。已发表的传递比例和人类加速区分类分别由 [`scripts/fig23_3_gc_transmission.py`](../scripts/fig23_3_gc_transmission.py) 和 [`scripts/fig23_4_har_gbgc_classes.py`](../scripts/fig23_4_har_gbgc_classes.py) 绘制（图 23.3 和图 23.4）。
 
 ### 23.7.4 什么结果会推翻理论
 
@@ -193,6 +193,14 @@ gBGC 只通过减数分裂起作用。克隆繁殖的品种在一代代扦插之
 
 **图 23.2.** (a) 平衡 GC 含量与群体尺度的偏向转换强度 B = 4Ne·b 的关系；G 或 C 突变为 A 或 T 的频率分别是反向突变的一倍、两倍或四倍。GC* = 1 / (1 + λe^(−B))，其中 λ 是突变偏向。(b) 模型说明了什么。用 [`scripts/ch23_gbgc_figures.py`](../scripts/ch23_gbgc_figures.py) 生成；计算是确定性的。
 
+![图 23.3](../figures/ch23/fig23_3_gc_transmission.png)
+
+**图 23.3.** 转换杂合位点上已发表的 GC 传递比例。(a) 转换产物中携带 G 或 C 等位基因的比例。虚线标出 50% 的孟德尔传递。人类非交换型转换分别以 68% [7] 和 67.6% [40] 传递 GC 等位基因。在精子热点 F 和 K 上，非交换分别以 71% 和 68% 传递 G 或 C 等位基因，而同一标记上的交换分别以 51% 和 48% 传递 [70]。(b) 这一比较说明了什么。用 [`scripts/fig23_3_gc_transmission.py`](../scripts/fig23_3_gc_transmission.py) 生成。
+
+![图 23.4](../figures/ch23/fig23_4_har_gbgc_classes.png)
+
+**图 23.4.** 人类加速区，以及从转换偏向到假选择信号的路径。(a) 202 个人类加速区的分类：154 个为不含 gBGC 的加速，38 个仅有 gBGC，10 个两者兼有 [73]。(b) 示意图：偏向 G 或 C 的修复提高弱到强替换，并可使有害的 GC 等位基因固定，因此快速且偏向 GC 的区域可以看起来像正选择 [12, 20, 73]。用 [`scripts/fig23_4_har_gbgc_classes.py`](../scripts/fig23_4_har_gbgc_classes.py) 生成。
+
 ## 参考文献
 
 1. Nagylaki T (1983) Evolution of a large population under gene conversion. *Proceedings of the National Academy of Sciences* 80:5941-5945. https://doi.org/10.1073/pnas.80.19.5941
@@ -260,3 +268,11 @@ gBGC 只通过减数分裂起作用。克隆繁殖的品种在一代代扦插之
 [65] Rodgers-Melnick E, Bradbury PJ, Elshire RJ, et al. (2015) Recombination in diverse maize is stable, predictable, and associated with genetic load. *Proceedings of the National Academy of Sciences* 112:3823-3828. https://doi.org/10.1073/pnas.1413864112
 [66] Wu CS, Chaw SM (2015) Evolutionary Stasis in Cycad Plastomes and the First Case of Plastome GC-Biased Gene Conversion. *Genome Biology and Evolution* 7:2000-2009. https://doi.org/10.1093/gbe/evv125
 [68] Romiguier J, Roux C (2017) Analytical Biases Associated with GC-Content in Molecular Evolution. *Frontiers in Genetics* 8:16. https://doi.org/10.3389/fgene.2017.00016
+[69] Capra JA, Hubisz MJ, Kostka D, et al. (2013) A Model-Based Analysis of GC-Biased Gene Conversion in the Human and Chimpanzee Genomes. *PLoS Genetics* 9:e1003684. https://doi.org/10.1371/journal.pgen.1003684
+[70] Odenthal-Hesse L, Berg IL, Veselis A, et al. (2014) Transmission Distortion Affecting Human Noncrossover but Not Crossover Recombination: A Hidden Source of Meiotic Drive. *PLoS Genetics* 10:e1004106. https://doi.org/10.1371/journal.pgen.1004106
+[71] Bolívar P, Mugal CF, Nater A, et al. (2016) Recombination Rate Variation Modulates Gene Sequence Evolution Mainly via GC-Biased Gene Conversion, Not Hill–Robertson Interference, in an Avian System. *Molecular Biology and Evolution* 33:216-227. https://doi.org/10.1093/molbev/msv214
+[72] Corcoran P, Gossmann TI, Barton HJ, et al. (2017) Determinants of the Efficacy of Natural Selection on Coding and Noncoding Variability in Two Passerine Species. *Genome Biology and Evolution* 9:2987-3007. https://doi.org/10.1093/gbe/evx213
+[73] Kostka D, Hubisz MJ, Siepel A, et al. (2012) The Role of GC-Biased Gene Conversion in Shaping the Fastest Evolving Regions of the Human Genome. *Molecular Biology and Evolution* 29:1047-1057. https://doi.org/10.1093/molbev/msr279
+[74] Mancera E, Bourgon R, Brozzi A, et al. (2008) High-resolution mapping of meiotic crossovers and non-crossovers in yeast. *Nature* 454:479-485. https://doi.org/10.1038/nature07135
+[75] Webster MT, Axelsson E, Ellegren H (2006) Strong Regional Biases in Nucleotide Substitution in the Chicken Genome. *Molecular Biology and Evolution* 23:1203-1216. https://doi.org/10.1093/molbev/msk008
+[76] Nabholz B, Künstner A, Wang R, et al. (2011) Dynamic Evolution of Base Composition: Causes and Consequences in Avian Phylogenomics. *Molecular Biology and Evolution* 28:2197-2210. https://doi.org/10.1093/molbev/msr047
