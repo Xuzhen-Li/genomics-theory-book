@@ -8,11 +8,13 @@
 
 ### 4.1.1 理论的陈述
 
-太田朋子在 1972 年提出，分子进化中有大量近中性突变的替代，其选择系数随时间和空间变化 [1]；1973 年又提出轻微有害替代在小群体中应固定得更快 [2]。关键量是 Ne·s 的乘积。当 |Ne·s| 约为 1 或更小时，突变表现为有效中性；同一个突变在大群体中被清除，在小群体中却可能漂变到固定。在这一框架下，许多基因组特征被提出源自三种弱力量——突变、遗传漂变以及处于效能极限的选择——它们在每一代中的效应很小，但在长时间尺度上十分显著，并且对群体大小高度敏感 [6]。近中性的范围取决于 Ne（而 Ne 受连锁受选择位点的影响），也取决于热休克蛋白 90 等分子伴侣 [4]。
+太田朋子在 1972 年提出，分子进化中有大量近中性突变的替代，其选择系数随时间和空间变化 [1]；1973 年又提出轻微有害替代在小群体中应固定得更快 [2]。关键量是 Ne·s 的乘积。当 |Ne·s| 约为 1 或更小时，突变表现为有效中性；同一个突变在大群体中被清除，在小群体中却可能漂变到固定。Kimura 的扩散公式把这一陈述写成定量形式。在二倍体群体的基因选择下，初始频率为 p 的突变体固定概率为 u(p) = (1 − e^(−4 Ne s p)) / (1 − e^(−4 Ne s))；新突变的 p = 1/(2Ne)，当 s 趋于 0 时固定概率趋于 1/(2Ne) [70]。因此，相对于中性突变的替代速率是 2 Ne u。当 |4 Ne s| 远小于 1 时，相对速率接近 1；当 4 Ne s 为很大的负数时，速率远低于 1；当 4 Ne s 为很大的正数且 s 很小时，速率接近 4 Ne s（图 4.3）[70]。各篇论文使用的界限并不相同：有的在 |Ne s| < 1 时称突变为有效中性，有的用 |2 Ne s| < 1 或 |4 Ne s| < 1，因此数值界限必须连同所用的标度一起写出。在这一框架下，许多基因组特征被提出源自三种弱力量——突变、遗传漂变以及处于效能极限的选择——它们在每一代中的效应很小，但在长时间尺度上十分显著，并且对群体大小高度敏感 [6]。近中性的范围取决于 Ne（而 Ne 受连锁受选择位点的影响），也取决于热休克蛋白 90 等分子伴侣 [4]。
 
 ### 4.1.2 历史与关键论文
 
-太田在 1992 年综述了这一理论 [3]，后来又把它推广到基因调控，论证近中性的范围取决于 Ne，漂变对调控进化也可能重要 [4]。太田和 Gillespie 把它放在中性理论的发展史中 [5]，Akashi 等在 2012 年综述了它的结构与证据 [6]。1979 年，Kimura 提出了一个模型，其中针对突变体的选择系数服从伽马分布，并将选择系数介于 0 和 1/(2Ne) 之间的等位基因定义为有效中性突变速率；在此模型下，平均杂合度随 Ne 升高的速度远慢于恒定中性比例下的情况 [32]。1999 年，Gillespie 模拟了八种模型，并按群体大小增大时替代速率的变化将其划分为 Ohta（下降）、Kimura（接近突变速率）和 Darwin（无界上升）三个区域 [33]。
+太田在 1992 年综述了这一理论 [3]，后来又把它推广到基因调控，论证近中性的范围取决于 Ne，漂变对调控进化也可能重要 [4]。太田和 Gillespie 把它放在中性理论的发展史中 [5]，Akashi 等在 2012 年综述了它的结构与证据 [6]。1979 年，Kimura 提出了一个模型，其中针对突变体的选择系数服从伽马分布，并把选择系数介于 0 和 1/(2Ne) 之间的等位基因所对应的突变速率定义为有效中性突变速率；在此模型下，平均杂合度随 Ne 升高的速度远慢于恒定中性比例下的情况 [32]。1999 年，Gillespie 模拟了八种模型，并按群体大小增大时替代速率的变化将其划分为 Ohta（下降）、Kimura（接近突变速率）和 Darwin（无界上升）三个区域 [33]。
+
+定量模型分成两族。在移位模型中，每个新突变相对于当前等位基因都是有害的，每次固定之后平均适合度被重新设定。在固定模型（又称 house-of-cards 模型）中，突变效应的分布是固定的，因此已经爬向更高适合度的群体产生的突变大多有害，但仍会产生一些有利突变 [5, 71]。太田和 Tachida 模拟了选择系数还在局部群体之间波动的近中性突变；较大的群体选择更有效，而当群体被再分时，杂合度随群体大小上升得更陡 [71]。Tachida 随后表明，当 4Nσ 约为 1 时（σ 为突变效应的标准差），有利突变和近中性突变都会固定，并且替代速率随 4Nσ 升高而下降 [72]。太田把同一框架推广到带有局部灭绝和再定居的再分群体：灭绝和低迁移使选择不如相同总大小的随机交配群体有效 [73]。Araki 和 Tachida 后来发现，当群体缩小的阶段足够长时，周期性瓶颈会抬高替代速率的方差，因为只有一部分群体的适合度下降，恢复之后才出现有利替代 [74]。Charlesworth 和 Eyre-Walker 论证，若存在一类轻微有害突变，就应存在一类轻微有利的回复突变；群体扩张随后可引起替代速率的短暂上升，岛屿与大陆的比较与这一预测一致 [75]。
 
 Lynch 和 Conery 把这一逻辑从单个突变推广到基因组结构：重复基因、内含子和可移动元件可能是在生物体变大、长期 Ne 下降时被动扩散的 [7]。这一漂变壁垒论证在第 18 章讨论 [8]。
 
@@ -20,23 +22,23 @@ Lynch 和 Conery 把这一逻辑从单个突变推广到基因组结构：重复
 
 ### 4.2.1 速率依赖 Ne
 
-Ne 小的物种应固定更多轻微有害的非同义变化，因此小 Ne 谱系的 dN/dS 应更高。不过，2014 年的一篇综述指出，有些机制倾向于使 Ne 与速率呈正相关，另一些机制则使其呈负相关，它们可以同时起作用，而且这种关系取决于所考察的是中性、适应性还是有害演化 [35]；此外，模拟表明，连锁受选择位点可以在群体大小增大时提高有害替代速率 [33]。
+Ne 小的物种应固定更多轻微有害的非同义变化，因此小 Ne 谱系的 dN/dS 应更高。若同义替代是中性的，dN/dS 就是新非同义突变的 DFE 上 2 Ne u(s) 的平均值。在均值 |s| 固定的有害伽马 DFE 下，该平均值随 Ne 升高而下降；质量更靠近中性的 DFE（较小的伽马形状参数）下降得更慢（图 4.4）。不过，2014 年的一篇综述指出，有些机制倾向于使 Ne 与速率呈正相关，另一些机制则使其呈负相关，它们可以同时起作用，而且这种关系取决于所考察的是中性、适应性还是有害演化 [35]；此外，模拟表明，连锁受选择位点可以在群体大小增大时提高有害替代速率 [33]。若存在轻微有利的回复突变，Ne 的突然升高可以在短时间内抬高替代速率，因此单次速率比较不一定随 Ne 单调变化 [75]。
 
 ### 4.2.2 多态依赖 Ne
 
-πN/πS 应随 Ne（或 πS）升高而下降。在 Kimura 1979 年的伽马分布模型中，平均杂合度随 Ne 升高的速度也远慢于恒定中性比例下的情况 [32]。
+πN/πS 应随 Ne（或 πS）升高而下降。在 Kimura 1979 年的伽马分布模型中，平均杂合度随 Ne 升高的速度也远慢于恒定中性比例下的情况 [32]。πN/πS 之所以有用，是因为它跟踪有效中性的非同义突变所占的份额，而若 DFE 本身保持相近，这一份额随 Ne 增大而缩小 [12, 85]。Chen、Glémin 和 Lascoux 发现，在动物和植物中 log(πN/πS) 随 log(πS) 线性下降，这是同一预测的多态形式 [12]。
 
 ### 4.2.3 交配系统有影响
 
-自交降低 Ne，因此自交种对轻微有害突变的选择应弱于异交近缘种 [9]。在平衡状态下，模型预测种间分歧（Dn/Ds）中的差异强于多态（πN/πS）中的差异，不过自交会将隐性等位基因暴露于选择之下 [9]。
+自交降低 Ne，因此自交种对轻微有害突变的选择应弱于异交近缘种 [9]。在平衡状态下，模型预测种间分歧（Dn/Ds）中的差异强于多态（πN/πS）中的差异，不过自交会将隐性等位基因暴露于选择之下 [9]。在 Ne 很大的异交种 Capsella grandiflora 中，Slotte 等估计约 40% 的氨基酸替代由正选择固定，近中性氨基酸突变的份额较低，与自交近缘种 Arabidopsis thaliana 形成对照 [82]。
 
 ### 4.2.4 瓶颈改变负荷
 
-经历瓶颈的群体，包括驯化作物，可能携带更多分离或固定的轻微有害变异（第 10 章）。在犬类中，驯化瓶颈和针对品种性状的强人工选择增加了有害变异 [66]。
+经历瓶颈的群体，包括驯化作物，可能携带更多分离或固定的轻微有害变异（第 10 章）。在犬类中，驯化瓶颈和针对品种性状的强人工选择增加了有害变异 [66]。瓶颈也会改变近中性模型中的替代速率：Araki 和 Tachida 发现，当 Ne 缩小的阶段长于约 0.1/u 代时（u 为突变速率），进化速率的方差可以升高 [74]。
 
 ### 4.2.5 适应性比例随之变化
 
-估计的适应性替代比例 α 应随 Ne 升高，部分原因是非适应性替代变少。在 13 对真核生物物种中，相对适应性替代速率 ωa 与 Ne 呈正相关，而近中性非适应性替代则下降 [36]。
+估计的适应性替代比例 α 应随 Ne 升高，部分原因是非适应性替代变少。在 13 对真核生物物种中，相对适应性替代速率 ωa 与 Ne 呈正相关，而近中性非适应性替代则下降 [36]。Galtier 对 44 对动物物种的调查发现，α 随同义多样性升高，主要是因为非适应性替代速率下降，而适应性速率本身并不随多样性升高（图 4.1）[11]。在一年生向日葵中，Strasburg 等发现适应性分歧速率随 Ne 升高 [81]。Gossmann 等分析了九对植物物种，除向日葵的一组比较外，很少看到氨基酸适应性替代的证据，并认为植物有效群体较小可能促成这一结果 [80]。
 
 ## 4.3 支持证据
 
@@ -50,11 +52,11 @@ Popadin 等以体重作为低 Ne 的代理，发现大型哺乳动物线粒体�
 
 ### 4.3.3 植物与动物合并分析
 
-在 34 种动物和 28 种植物中，log(πN/πS) 随 log(πS) 线性下降，符合预测。植物的斜率较弱，这被归因于长寿命植物突变速率较高 [12]。
+在 34 种动物和 28 种植物中，log(πN/πS) 随 log(πS) 线性下降，符合预测。植物的斜率较弱，这被归因于长寿命植物突变速率较高 [12]。同一研究拟合了伽马 DFE，发现动物的形状参数中位数高于植物（0.13 对 0.082），因此植物氨基酸突变中有更大份额落在拟合分布靠近近中性的一端 [12]。后来一篇植物 DFE 综述报告，多年生植物的 π0/π4 中位数高于一年生植物，而有害 DFE 的形状相近，多年生植物的形状范围更宽 [85]。
 
 ### 4.3.4 自交种
 
-自交的 Arabidopsis thaliana 和 Capsella rubella 对同义密码子的选择弱于其异交近缘种 [13]。在 Eichhornia paniculata 中，向自交的转变使有效中性位点（Nes < 1）的比例增大，同时更强地清除隐性有害突变 [14]。C. rubella 基因组显示了不到 20 万年前转为自交带来的基因组后果 [15]。
+自交的 Arabidopsis thaliana 和 Capsella rubella 对同义密码子的选择弱于其异交近缘种 [13]。在 Eichhornia paniculata 中，向自交的转变使有效中性位点（Nes < 1）的比例增大，同时更强地清除隐性有害突变 [14]。C. rubella 基因组显示了不到 20 万年前转为自交带来的基因组后果 [15]。Foxe 等发现，C. rubella 的同义多样性相对其异交祖先 C. grandiflora 大幅降低，并且多数 C. rubella 单倍型是 grandiflora 变异的子集，符合自交种近期奠基的情形 [83]。在 13 种 Silene 中，Muyle 等发现雌雄异株物种的多样性更高，针对有害突变和有利突变的选择也比雌雄同株或雌花两性花同株的近缘种更有效 [88]。
 
 ### 4.3.5 果蝇与拟南芥
 
@@ -64,21 +66,21 @@ Wright 和 Andolfatto 把 Arabidopsis 较弱的约束和较少的经典正选择
 
 ### 4.4.1 DFE 并非单一形状
 
-Galtier 发现伽马分布的 DFE 在动物间拟合不好，因为形状参数在类群之间差异很大；加入一类致死突变后问题得以解决，推断的漂变强度在物种之间至少相差 500 倍 [17]。Huber 等发现物种间 DFE 的差异最符合 Fisher 几何模型，人类强有害突变的比例高于 Drosophila [18]。更早之前，Boyko 等利用 35 名人类的 47,576 个编码区 SNP，推断出一个尖峰分布，预测有 27–29% 的突变是中性或近中性的（|s| < 0.01%），30–42% 是中度有害的（0.01% < |s| < 1%）[39]。
+Galtier 发现伽马分布的 DFE 在动物间拟合不好，因为形状参数在类群之间差异很大；加入一类致死突变后问题得以解决，推断的漂变强度在物种之间至少相差 500 倍 [17]。Huber 等发现物种间 DFE 的差异最符合 Fisher 几何模型，人类强有害突变的比例高于 Drosophila [18]。更早之前，Boyko 等利用 35 名人类的 47,576 个编码区 SNP，推断出一个尖峰分布，预测有 27–29% 的突变是中性或近中性的（|s| < 0.01%），30–42% 是中度有害的（0.01% < |s| < 1%）[39]。Eyre-Walker、Woolfit 和 Phelps 对人类氨基酸突变拟合了形状为 0.23 的伽马分布，并估计若 Ne = 10,000，则有 19% 为有效中性（Ne s < 1）[76]。Keightley 和 Eyre-Walker 联合推断群体历史和伽马 DFE，估计人类群体的形状接近 0.2，Drosophila 接近 0.35，并且 Drosophila 中近中性突变更少 [77]。由于落在近中性带内的突变份额取决于这一形状（图 4.2 和图 4.4），若不加检验，就不能把同一个伽马形状从一个类群搬到另一个类群。
 
 ### 4.4.2 负荷与近期群体历史
 
-Lohmueller 等报道欧洲人群中有害变异的比例高于非洲人群 [19]，但 Simons 等论证有害负荷对近期群体历史不敏感 [20]，Do 等也没有发现欧洲人群清除有害突变的效率更低 [21]。近期瓶颈先改变频率谱，再改变每个基因组的负荷。2015 年的一篇综述强调，估计人类突变负荷依赖于显性度和选择系数分布，而这些参数在当时仍缺乏充分刻画 [67]。
+Lohmueller 等报道欧洲人群中有害变异的比例高于非洲人群 [19]，但 Simons 等论证有害负荷对近期群体历史不敏感 [20]，Do 等也没有发现欧洲人群清除有害突变的效率更低 [21]。近期瓶颈先改变频率谱，再改变每个基因组的负荷。2015 年的一篇综述强调，估计人类突变负荷依赖于显性度和选择系数分布，而这些参数在当时仍缺乏充分刻画 [67]。Williamson 等表明，选择和群体增长会在频率谱上留下相似的痕迹，因此必须先用中性类别估计群体历史，再推断其他类别上的选择 [79]。
 
 ### 4.4.3 其他力量可以模仿它
 
-Akashi 等指出，适应性演化、连锁选择、DFE 变化和弱选择都能解释同样的模式，而且模型对参数敏感 [6]。Ellegren 和 Galtier 综述了物种之间和基因组内部多样性差异的原因 [22]。在 Drosophila melanogaster 中，背景选择解释了 100-kb 尺度上高达 70% 的常染色体多样性变异 [51]，Hill–Robertson 干涉使适应性演化降低了约 27% [49]。在 40 种专性有性生殖真核生物中，选择在普查群体更大的物种中清除了更多连锁中性多样性 [52]。群体历史与纯化选择的联合推断被提出作为演化上恰当的零模型 [48]，而 2022 年的一篇综述强调群体大小变化在 Lewontin 悖论中可能具有重要作用 [54]。
+Akashi 等指出，适应性演化、连锁选择、DFE 变化和弱选择都能解释同样的模式，而且模型对参数敏感 [6]。Ellegren 和 Galtier 综述了物种之间和基因组内部多样性差异的原因 [22]。在 Drosophila melanogaster 中，背景选择解释了 100-kb 尺度上高达 70% 的常染色体多样性变异 [51]，Hill–Robertson 干涉使适应性演化降低了约 27% [49]。在 40 种专性有性生殖真核生物中，选择在普查群体更大的物种中清除了更多连锁中性多样性 [52]。群体历史与纯化选择的联合推断被提出作为演化上恰当的零模型 [48]，而 2022 年的一篇综述强调群体大小变化在 Lewontin 悖论中可能具有重要作用 [54]。Chen、Glémin 和 Lascoux 发现，有效中性突变份额跟踪局部 Ne 这一近中性预测在小 Ne 物种中吻合得较好，而在大 Ne 物种中，加入连锁正选择后拟合得到改善 [87]。
 
 ## 4.5 地位与理由
 
 ### 4.5.1 地位标签及其理由
 
-**部分验证。** “选择效率随 Ne 增大”这一定性预测反复得到确认 [10, 11, 12, 13]。定量理论则没有：有多少突变是近中性的，取决于假设的 DFE [17, 18]；近期瓶颈对负荷的预测效应在人类数据中没有发现 [20, 21]。图 4.2 说明 DFE 形状为什么重要：在均值固定的伽马 DFE 下，落在近中性带中的突变比例随形状参数成倍变化。
+**部分验证。** “选择效率随 Ne 增大”这一定性预测反复得到确认 [10, 11, 12, 13]。定量理论则没有：有多少突变是近中性的，取决于假设的 DFE [17, 18]；近期瓶颈对负荷的预测效应在人类数据中没有发现 [20, 21]。图 4.2 说明 DFE 形状为什么重要：在均值固定的伽马 DFE 下，落在近中性带中的突变比例随形状参数成倍变化。图 4.4 对替代速率显示了同样的依赖：在平均 |s| = 10^−4 时，形状为 0.4 的 DFE 平均速率比形状为 0.2 时下降得更快。
 
 ### 4.5.2 什么结果会改变判断
 
@@ -88,7 +90,7 @@ Akashi 等指出，适应性演化、连锁选择、DFE 变化和弱选择都能
 
 ### 4.6.1 交配系统
 
-交配系统比较是植物中相当于哺乳类体重比较的天然实验 [9, 13, 14]。玉米自交暴露隐性变异，使其得以被清除 [23]。
+交配系统比较是植物中相当于哺乳类体重比较的天然实验 [9, 13, 14]。玉米自交暴露隐性变异，使其得以被清除 [23]。Capsella 提供了特别接近的对照，因为自交种 C. rubella 是近期从异交种 C. grandiflora 产生的 [15, 83]。Chen、Bataillon、Glémin 和 Lascoux 综述了植物 DFE，并得出结论：在生活史性状中，交配系统和寿命对 πN/πS 及相关汇总统计量的影响最清楚 [85]。
 
 ### 4.6.2 驯化
 
@@ -96,7 +98,7 @@ Lu 等提出驯化的瓶颈和选择导致水稻中有害突变积累，即“�
 
 ### 4.6.3 克隆作物
 
-在木薯中，驯化瓶颈和克隆繁殖使有害等位基因数增加了 26%，有限的重组使它们无法被清除；育种通过让最严重的隐性突变处于杂合状态来掩蔽它们 [27]。
+在木薯中，驯化瓶颈和克隆繁殖使有害等位基因数增加了 26%，有限的重组使它们无法被清除；育种通过让最严重的隐性突变处于杂合状态来掩蔽它们 [27]。Balloux、Lehmann 和 de Meeûs 表明，克隆繁殖使杂合度、基因型多样性和溯祖时间朝不同方向变化，因此从有性二倍体取得的单一 Ne 并不能描述部分克隆的群体 [91]。
 
 ### 4.6.4 葡萄
 
@@ -106,15 +108,15 @@ Lu 等提出驯化的瓶颈和选择导致水稻中有害突变积累，即“�
 
 ### 4.7.1 数据
 
-交配系统或 Ne 不同的近缘物种对的公开重测序数据（例如自交与异交的 Capsella [需补引: public resequencing panel for selfing and outcrossing Capsella]，或野生与栽培葡萄 [30, 31]）。
+交配系统或 Ne 不同的近缘物种对已有公开重测序数据。Koenig 等分析了 50 份 Capsella rubella 和 13 份 C. grandiflora 的全基因组重测序，原始读段存放在 ENA 登录号 PRJEB6689 [84]。野生与栽培葡萄的数据来自 Liang 等和 Dong 等 [30, 31]。
 
 ### 4.7.2 工具
 
-检验使用 0 倍和 4 倍简并位点分类；按群体计算 πN 和 πS（见[附录 B](appendix-b-methods-distances-gene-flow-frequency-spectrum.zh.md)，B.3.1 节）；DFE 推断（polyDFE、fastDFE、DFE-alpha）；SIFT 或 GERP 等有害性预测只作为辅助检查。
+检验使用 0 倍和 4 倍简并位点分类；按群体计算 πN 和 πS（见[附录 B](appendix-b-methods-distances-gene-flow-frequency-spectrum.zh.md)，B.3.1 节）；DFE 推断（polyDFE、fastDFE、DFE-alpha）；SIFT 或 GERP 等有害性预测只作为辅助检查。DFE-alpha 根据多态频率联合估计有害 DFE 和一次简单的群体大小变化 [77]。后来的 DoFE 实现先拟合该 DFE 再估计 α，因为轻微有害多态否则会使 α 向下偏倚 [78]。polyDFE 从多态推断有害加有利的 DFE 和 α，忽略有利多态会使这两项估计都产生偏倚 [43]；polyDFEv2.0 增加了似然比检验，用来判断两个频率谱是否共享同一个 DFE [90]。fastDFE 从位点频率谱拟合一个或多个 DFE，并可纳入基因组协变量 [89]。Galtier 使用的 Grapes 联合拟合多态和分歧 [11]。
 
 ### 4.7.3 分析
 
-(1) 计算每个群体的 πN/πS 和 πS。(2) 像 [12] 那样，在物种或群体之间把 log(πN/πS) 对 log(πS) 作图。(3) 分别在有无致死突变类的情况下拟合 DFE [17]。(4) 比较 |Nes| < 1 的位点比例。(5) 在群体历史与纯化选择共同塑造中性变异的情形下，采用群体历史–纯化选择联合推断 [48]。(6) 对克隆作物，比较野生与栽培样本中预测有害变异的衍生等位基因频率谱，并分别报告纯合和杂合计数。脚本 [`scripts/ch04_nearly_neutral_figures.py`](../scripts/ch04_nearly_neutral_figures.py) 计算木村固定概率和伽马 DFE 下的近中性比例（图 4.2）。
+(1) 计算每个群体的 πN/πS 和 πS。(2) 像 [12] 那样，在物种或群体之间把 log(πN/πS) 对 log(πS) 作图。(3) 分别在有无致死突变类的情况下拟合 DFE [17]。(4) 比较 |Nes| < 1 的位点比例，并写明界限是 |Ne s|、|2 Ne s| 还是 |4 Ne s|。(5) 在群体历史与纯化选择共同塑造中性变异的情形下，采用群体历史–纯化选择联合推断 [48]。(6) 对克隆作物，比较野生与栽培样本中预测有害变异的衍生等位基因频率谱，并分别报告纯合和杂合计数。脚本 [`scripts/ch04_nearly_neutral_figures.py`](../scripts/ch04_nearly_neutral_figures.py) 计算木村固定概率和伽马 DFE 下的近中性比例（图 4.2）。脚本 [`scripts/fig04_3_kimura_substitution_vs_ne.py`](../scripts/fig04_3_kimura_substitution_vs_ne.py) 绘制固定选择系数下的替代速率（图 4.3）。脚本 [`scripts/fig04_4_dfe_weighted_rate_vs_ne.py`](../scripts/fig04_4_dfe_weighted_rate_vs_ne.py) 把这些速率在伽马 DFE 上取平均（图 4.4）。
 
 ### 4.7.4 什么结果会推翻理论
 
@@ -128,7 +130,7 @@ Lu 等提出驯化的瓶颈和选择导致水稻中有害突变积累，即“�
 
 在 60,706 个 ExAC 外显子组中，Lek 等发现 3,230 个基因几乎缺乏预测的蛋白截短变异，其中 72% 尚无已确立的疾病表型 [44]。在 gnomAD（125,748 个外显子组和 15,708 个基因组）中，Karczewski 等鉴定出 443,769 个高置信度预测功能缺失变异，并按对失活的耐受度对编码基因进行了排序 [45]。Chen 等利用 76,156 个 gnomAD 基因组构建了全基因组约束图谱，表明编码 DNA 的平均约束强于非编码 DNA，而受约束的非编码区域富集调控元件和复杂性状变异 [46]。Dukler 等将 ExtRaINSIGHT 应用于 71,702 个 gnomAD v3 基因组，估计约 0.4–0.7% 的人类基因组处于极端纯化选择（“超强选择”（ultraselection））之下，意味着每代约有 0.26–0.51 个强有害突变；超强选择在古老 miRNA、神经元蛋白编码基因和剪接位点中很丰富，但在超保守元件中仅处于中等水平 [47]。
 
-Tataru 等在不依赖种间分歧数据的情况下，从非折叠位点频率谱推断出有害加有利的 DFE 和 α，表明忽略有利多态会显著偏倚这两项估计 [43]。然而，在 Booker 的模拟中，高频、轻度有利突变以及有害 DFE 都能被准确恢复，但当有利突变受强选择且稀有时，任一时刻处于分离状态的突变都很少，正选择的强度会被低估 [42]。
+Tataru 等在不依赖种间分歧数据的情况下，从非折叠位点频率谱推断出有害加有利的 DFE 和 α，表明忽略有利多态会显著偏倚这两项估计 [43]。然而，在 Booker 的模拟中，高频、轻度有利突变以及有害 DFE 都能被准确恢复，但当有利突变受强选择且稀有时，任一时刻处于分离状态的突变都很少，正选择的强度会被低估 [42]。在 24 个植物基因组中，Chen、Bataillon、Glémin 和 Lascoux 发现，按 SIFT 分数变化对频率谱加以条件划分，有助于把有利氨基酸突变与有害氨基酸突变分开 [86]。Sendrowski 和 Bataillon 发布了 fastDFE，用于从位点频率谱联合推断多个 DFE，并可纳入可能使不同基因组区域的 DFE 发生移动的协变量 [89]。
 
 ### 4.8.2 长期实验中的有利突变与收益递减
 
@@ -145,20 +147,23 @@ Tataru 等在不依赖种间分歧数据的情况下，从非折叠位点频率�
 - 只用衍生等位基因计数比较群体负荷，而不区分纯合与杂合状态。
 - 在利用位点频率谱推断 DFE 和 α 时忽略有利突变对多态数据的贡献，这会显著偏倚两项估计 [43]。
 - 在未考虑背景选择或纯化选择的情况下，利用功能元件附近的中性位点推断群体历史，这可能扭曲估计的群体增长速率 [48, 51]。
+- 混用 |Ne s| < 1、|2 Ne s| < 1 和 |4 Ne s| < 1 这些界限，或混用 Kimura 公式的单倍体与二倍体标度，却不说明采用的是哪一种约定 [32, 70]。
+- 在密码子使用本身受到弱选择时，仍把同义位点当作中性参照，拟南芥与 Capsella 的自交–异交比较就是这种情况 [13]。
+- 用折叠频率谱去拟合包含有利突变的 DFE；非折叠需要外群，极化误差随后必须加以建模 [43, 89]。
 
 ## 4.10 未解决的问题
 
 ### 4.10.1 植物 DFE 是什么形状？一年生与多年生物种之间是否不同？
 
-关于选择效率的比较研究更多集中在动物而非植物，而且 DFE 差异与 Ne 一同影响 πN/πS [12]。在 28 种植物中，寿命和交配系统都在同义多样性中起主要作用；将 πS 按突变速率重新标度后，植物中较弱的 log(πN/πS)–log(πS) 斜率消失，但 DFE 差异仍然对 πN/πS 变异有贡献 [12]。在一年生植物 Eichhornia paniculata 中，向自交的转变伴随推断 DFE 的变化 [14]，而在克隆繁殖作物木薯和葡萄中，隐性有害变异被报道在杂合状态下受到掩蔽 [27, 28, 68]。要解决这一问题，需要来自配对的一年生与多年生植物的匹配全基因组多态与突变速率数据，并用灵活的 DFE 模型进行分析 [需补引: direct DFE comparison between paired annual and perennial plants]。
+关于选择效率的比较研究更多集中在动物而非植物，而且 DFE 差异与 Ne 一同影响 πN/πS [12]。在 28 种植物中，寿命和交配系统都在同义多样性中起主要作用；将 πS 按突变速率重新标度后，植物中较弱的 log(πN/πS)–log(πS) 斜率消失，但 DFE 差异仍然对 πN/πS 变异有贡献 [12]。在一年生植物 Eichhornia paniculata 中，向自交的转变伴随推断 DFE 的变化 [14]，而在克隆繁殖作物木薯和葡萄中，隐性有害变异被报道在杂合状态下受到掩蔽 [27, 28, 68]。Chen、Bataillon、Glémin 和 Lascoux 比较了取自既有植物多态研究的一年生与多年生植物：多年生植物的 π0/π4 中位数更高，有害 DFE 的形状相近，多年生植物的形状分散程度更大 [85]。这一比较并不是用同一抽样设计分析的一年生与多年生近缘种配对。要解决这一问题，需要来自配对的一年生与多年生植物的匹配全基因组多态与突变速率数据，并用灵活的 DFE 模型进行分析 [85]。
 
 ### 4.10.2 对驯化以来只有很少有性世代的克隆繁殖作物，Ne 意味着什么？
 
-在木薯中，驯化瓶颈和克隆繁殖共同使有害等位基因数增加了 26%，而有限的重组阻止了清除，育种将严重的隐性突变掩蔽在杂合状态中 [27]。在葡萄中，研究报道了驯化前长达 22,000 年的持续群体衰退 [28]、克隆繁殖掩蔽隐性有害 SNP [28] 并使结构变异以隐性杂合子形式积累 [68]，以及来自欧洲野生葡萄的约 2,000 年持续基因流 [29]。此处引用的文献均未定义一个能够同时涵盖所有这些情形的单一有效群体大小。要解决这一问题，需要结合克隆繁殖、罕见有性世代、显性度和渗入的明确理论模型与模拟，并利用野生和栽培克隆作物的定相单倍型数据进行检验 [需补引: theoretical Ne formulation for mixed clonal-sexual crops]。
+在木薯中，驯化瓶颈和克隆繁殖共同使有害等位基因数增加了 26%，而有限的重组阻止了清除，育种将严重的隐性突变掩蔽在杂合状态中 [27]。在葡萄中，研究报道了驯化前长达 22,000 年的持续群体衰退 [28]、克隆繁殖掩蔽隐性有害 SNP [28] 并使结构变异以隐性杂合子形式积累 [68]，以及来自欧洲野生葡萄的约 2,000 年持续基因流 [29]。Balloux、Lehmann 和 de Meeûs 推导了克隆和部分克隆二倍体的溯祖有效大小，并表明随着克隆率升高，等位基因多样性和基因型多样性的响应不同 [91]。该理论针对岛屿模型中的中性标记；它本身并不能给出在罕见有性生殖、显性度和渗入并存的作物中，进入 |Ne s| 的那个 Ne。要解决这一问题，需要结合克隆繁殖、罕见有性世代、显性度和渗入的明确理论模型与模拟，并利用野生和栽培克隆作物的定相单倍型数据进行检验 [91]。
 
 ### 4.10.3 Ne 对 dN/dS 的影响有多少来自连锁选择而不是漂变？
 
-较小的群体大小会降低选择相对于漂变的有效性 [34]，背景选择会降低连锁位点上选择的效率 [51]，而适应性演化、连锁选择、DFE 变化和弱选择往往能解释同样的模式 [6]。在 Drosophila melanogaster 中，背景选择解释了染色体臂上 100-kb 尺度高达 70% 的多样性变异 [51]，Hill–Robertson 干涉使适应性氨基酸替代降低了约 27% [49]。在 40 种专性有性生殖真核生物中，选择在普查群体更大的物种中清除了更多连锁中性多样性 [52]，而时间序列进化–重测序数据显示出可观的短期全基因组选择 [53]。相反，2022 年的一篇综述认为，如果没有其他因素的贡献，直接选择和搭车效应不太可能足以解释 Lewontin 悖论，并强调群体大小变化可能具有重要作用 [54]。要解决这一问题，需要跨物种的比较重组图谱、多态、种间分歧以及群体历史–选择联合推断 [48, 50, 52]。
+较小的群体大小会降低选择相对于漂变的有效性 [34]，背景选择会降低连锁位点上选择的效率 [51]，而适应性演化、连锁选择、DFE 变化和弱选择往往能解释同样的模式 [6]。在 Drosophila melanogaster 中，背景选择解释了染色体臂上 100-kb 尺度高达 70% 的多样性变异 [51]，Hill–Robertson 干涉使适应性氨基酸替代降低了约 27% [49]。在 40 种专性有性生殖真核生物中，选择在普查群体更大的物种中清除了更多连锁中性多样性 [52]，而时间序列进化–重测序数据显示出可观的短期全基因组选择 [53]。相反，2022 年的一篇综述认为，如果没有其他因素的贡献，直接选择和搭车效应不太可能足以解释 Lewontin 悖论，并强调群体大小变化可能具有重要作用 [54]。Chen、Glémin 和 Lascoux 发现，加入连锁正选择后，大 Ne 物种中近中性预测的拟合得到改善 [87]。要解决这一问题，需要跨物种的比较重组图谱、多态、种间分歧以及群体历史–选择联合推断 [48, 50, 52]。
 
 ### 4.10.4 在强有害与中性之间，适合度效应分布的形状如何？
 
@@ -181,6 +186,14 @@ Tataru 等在不依赖种间分歧数据的情况下，从非折叠位点频率�
 ![图 4.2](../figures/ch04/fig04_2_fixation_and_dfe.png)
 
 **图 4.2.** (a) 新突变的相对固定概率 S/(1−e^−S)，S = 4Ns；阴影为 |S| < 1。(b) gamma DFE（形状 0.2 和 0.4，平均 |s| = 0.01）下 |4Ns| < 1 的新突变比例随 Ne 的变化。计算值；由 [`scripts/ch04_nearly_neutral_figures.py`](../scripts/ch04_nearly_neutral_figures.py) 生成。
+
+![图 4.3](../figures/ch04/fig04_3_kimura_substitution_vs_ne.png)
+
+**图 4.3.** 固定选择系数下的 Kimura 替代速率。(a) 相对于中性突变的替代速率 2 Ne u 随 Ne 的变化，s 取 −10^−4、−10^−5、0、+10^−5 和 +10^−4，使用二倍体基因选择公式 u = (1 − e^(−2s)) / (1 − e^(−4 Ne s))。(b) 把同样的速率对 4 Ne s 作图后落在 Kimura 曲线上；空心标记表示共享 4 Ne s = −4 或 +4 的两组 (s, Ne)。阴影为 |4 Ne s| < 1。计算值；由 [`scripts/fig04_3_kimura_substitution_vs_ne.py`](../scripts/fig04_3_kimura_substitution_vs_ne.py) 生成。固定概率公式依据 [70]。
+
+![图 4.4](../figures/ch04/fig04_4_dfe_weighted_rate_vs_ne.png)
+
+**图 4.4.** 近中性边界与按 DFE 平均的替代速率。(a) 形状为 0.2 和 0.4、平均 |s| = 10^−4 的有害 |s| 伽马密度，横轴为 log10 |s|。虚线和点线分别标出 Ne = 10,000 和 Ne = 10^6 时的 |s| = 1/(4 Ne)。(b) 把 Kimura 公式在每个 DFE 上平均后，相对于中性的平均替代速率。两个平均值都随 Ne 升高而下降，形状较大时下降更陡。计算示意，不是经验 DFE；由 [`scripts/fig04_4_dfe_weighted_rate_vs_ne.py`](../scripts/fig04_4_dfe_weighted_rate_vs_ne.py) 生成。
 
 ## 参考文献
 
@@ -253,3 +266,25 @@ Tataru 等在不依赖种间分歧数据的情况下，从非折叠位点频率�
 67. Henn BM, Botigué LR, Bustamante CD, et al. (2015) Estimating the mutation load in human genomes. *Nature Reviews Genetics* 16:333-343. https://doi.org/10.1038/nrg3931
 68. Zhou Y, Minio A, Massonnet M, et al. (2019) The population genetics of structural variants in grapevine domestication. *Nature Plants* 5:965-979. https://doi.org/10.1038/s41477-019-0507-8
 69. Liu Q, Zhou Y, Morrell PL, et al. (2017) Deleterious variants in Asian rice and the potential cost of domestication. *Molecular Biology and Evolution* msw296. https://doi.org/10.1093/molbev/msw296
+70. Kimura M (1962) On the probability of fixation of mutant genes in a population. *Genetics* 47:713-719. https://doi.org/10.1093/genetics/47.6.713
+71. Ohta T, Tachida H (1990) Theoretical study of near neutrality. I. Heterozygosity and rate of mutant substitution. *Genetics* 126:219-229. https://doi.org/10.1093/genetics/126.1.219
+72. Tachida H (1991) A study on a nearly neutral mutation model in finite populations. *Genetics* 128:183-192. https://doi.org/10.1093/genetics/128.1.183
+73. Ohta T (1992) Theoretical study of near neutrality. II. Effect of subdivided population structure with local extinction and recolonization. *Genetics* 130:917-923. https://doi.org/10.1093/genetics/130.4.917
+74. Araki H, Tachida H (1997) Bottleneck effect on evolutionary rate in the nearly neutral mutation model. *Genetics* 147:907-914. https://doi.org/10.1093/genetics/147.2.907
+75. Charlesworth J, Eyre-Walker A (2007) The other side of the nearly neutral theory, evidence of slightly advantageous back-mutations. *Proceedings of the National Academy of Sciences* 104:16992-16997. https://doi.org/10.1073/pnas.0705456104
+76. Eyre-Walker A, Woolfit M, Phelps T (2006) The distribution of fitness effects of new deleterious amino acid mutations in humans. *Genetics* 173:891-900. https://doi.org/10.1534/genetics.106.057570
+77. Keightley PD, Eyre-Walker A (2007) Joint inference of the distribution of fitness effects of deleterious mutations and population demography based on nucleotide polymorphism frequencies. *Genetics* 177:2251-2261. https://doi.org/10.1534/genetics.107.080663
+78. Eyre-Walker A, Keightley PD (2009) Estimating the rate of adaptive molecular evolution in the presence of slightly deleterious mutations and population size change. *Molecular Biology and Evolution* 26:2097-2108. https://doi.org/10.1093/molbev/msp119
+79. Williamson SH, Hernandez R, Fledel-Alon A, et al. (2005) Simultaneous inference of selection and population growth from patterns of variation in the human genome. *Proceedings of the National Academy of Sciences* 102:7882-7887. https://doi.org/10.1073/pnas.0502300102
+80. Gossmann TI, Song BH, Windsor AJ, et al. (2010) Genome wide analyses reveal little evidence for adaptive evolution in many plant species. *Molecular Biology and Evolution* 27:1822-1832. https://doi.org/10.1093/molbev/msq079
+81. Strasburg JL, Kane NC, Raduski AR, et al. (2011) Effective population size is positively correlated with levels of adaptive divergence among annual sunflowers. *Molecular Biology and Evolution* 28:1569-1580. https://doi.org/10.1093/molbev/msq270
+82. Slotte T, Foxe JP, Hazzouri KM, et al. (2010) Genome-wide evidence for efficient positive and purifying selection in Capsella grandiflora, a plant species with a large effective population size. *Molecular Biology and Evolution* 27:1813-1821. https://doi.org/10.1093/molbev/msq062
+83. Foxe JP, Slotte T, Stahl EA, et al. (2009) Recent speciation associated with the evolution of selfing in Capsella. *Proceedings of the National Academy of Sciences* 106:5241-5245. https://doi.org/10.1073/pnas.0807679106
+84. Koenig D, Hagmann J, Li R, et al. (2019) Long-term balancing selection drives evolution of immunity genes in Capsella. *eLife* 8:e43606. https://doi.org/10.7554/eLife.43606
+85. Chen J, Bataillon T, Glémin S, et al. (2022) What does the distribution of fitness effects of new mutations reflect? Insights from plants. *New Phytologist* 233:1613-1619. https://doi.org/10.1111/nph.17826
+86. Chen J, Bataillon T, Glémin S, et al. (2022) Hunting for beneficial mutations: conditioning on SIFT scores when estimating the distribution of fitness effect of new mutations. *Genome Biology and Evolution* 14:evab151. https://doi.org/10.1093/gbe/evab151
+87. Chen J, Glémin S, Lascoux M (2020) From drift to draft: how much do beneficial mutations actually contribute to predictions of Ohta’s slightly deleterious model of molecular evolution? *Genetics* 214:1005-1018. https://doi.org/10.1534/genetics.119.302869
+88. Muyle A, Martin H, Zemp N, et al. (2021) Dioecy is associated with high genetic diversity and adaptation rates in the plant genus Silene. *Molecular Biology and Evolution* 38:805-818. https://doi.org/10.1093/molbev/msaa229
+89. Sendrowski J, Bataillon T (2024) fastDFE: fast and flexible inference of the distribution of fitness effects. *Molecular Biology and Evolution* 41:msae070. https://doi.org/10.1093/molbev/msae070
+90. Tataru P, Bataillon T (2019) polyDFEv2.0: testing for invariance of the distribution of fitness effects within and across species. *Bioinformatics* 35:2868-2869. https://doi.org/10.1093/bioinformatics/bty1060
+91. Balloux F, Lehmann L, de Meeûs T (2003) The population genetics of clonal and partially clonal diploids. *Genetics* 164:1635-1644. https://doi.org/10.1093/genetics/164.4.1635
