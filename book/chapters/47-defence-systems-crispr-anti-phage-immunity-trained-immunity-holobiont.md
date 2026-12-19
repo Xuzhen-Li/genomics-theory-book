@@ -24,17 +24,32 @@ The CRISPR–Cas model predicts three stages: integration of invading DNA spacer
 
 Comparative analyses predict rapid evolutionary turnover of spacer repertoires even between closely related strains, reflecting changing phages and plasmids [9]. Because CRISPR interference targets DNA directly in *Staphylococcus epidermidis*, it can counteract multiple horizontal gene transfer routes, including conjugation and plasmid transformation [19] (Chapter 29). Effective immunity relies on self–nonself discrimination [26] to avoid autoimmunity [28], and CRISPR–Cas may modulate group behaviour, virulence and DNA repair [27].
 
+![Figure 47.1](../figures/ch47/fig47_1_crispr_spacer_memory.png)
+
+**Figure 47.1. The three stages of CRISPR–Cas adaptive immunity and heritable spacer memory.** Panel (a) illustrates spacer acquisition (adaptation), in which the Cas1–Cas2 integrase complex incorporates a foreign DNA fragment (protospacer) flanked by a protospacer adjacent motif into the leader-proximal end of the CRISPR array. Panel (b) shows expression and processing into short CRISPR RNAs, followed by RNA-guided cleavage of matching viral DNA (interference) and vertical inheritance of the expanded array. Schematic drawn for this book with illustrative values, not an empirical dataset; made with [`scripts/fig47_1_crispr_spacer_memory.py`](../scripts/fig47_1_crispr_spacer_memory.py).
+Data source: [2, 21, 26, 49, 50].
+
 ### 47.2.2 Defence islands cluster diverse systems
 
 Most bacteria and archaea devote a substantial fraction of their genes to antiparasite defence [7], with toxin–antitoxin and restriction–modification systems, though not CRISPR–Cas, clustering nonrandomly in defence islands alongside mobile genetic elements [16]. Two explanations are proposed: functional cooperation among co-localised systems, or nonadaptive accumulation in genomic sinks driven by horizontal mobility and addictive properties such as toxin–antitoxins [16].
 
 Because carrying many defences burdens fitness, the pan-immune system model proposes that single strains hold a subset and horizontally acquire others from the pangenome of related strains [5] (Chapter 29). Antiviral repertoires vary drastically across phyla, species and strains, correlating with genome size, viral threat and lifestyle [33]. Moreover, because prophages, conjugative elements and phage satellites encode defences, these loci can act in intragenomic conflict among mobile elements [31] and inter-viral competition [34].
 
+![Figure 47.2](../figures/ch47/fig47_2_defence_islands.png)
+
+**Figure 47.2. Clustering of diverse anti-phage defence systems in prokaryotic defence islands.** Panel (a) depicts a bacterial genomic defence island containing co-localised restriction–modification, toxin–antitoxin, abortive infection and cyclic-oligonucleotide signalling systems alongside mobile genetic element genes. Panel (b) summarises the guilt-by-association discovery pipeline—computational prediction of genes adjacent to known defence loci followed by heterologous reconstitution and phage-infection assays in *Escherichia coli*. Schematic drawn for this book with illustrative values, not an empirical dataset; made with [`scripts/fig47_2_defence_islands.py`](../scripts/fig47_2_defence_islands.py).
+Data source: [8, 16, 32, 38, 63, 64].
+
 ### 47.2.3 The holobiont as a unit of selection
 
 Proponents treat animals and plants as holobionts (hosts plus microbes) with collective hologenomes [4], proposed as a unit of natural selection [6, 20]. The theory rests on four generalisations: ubiquitous symbioses, intergenerational transmission, fitness effects, and host or microbial genetic variation [20], with rapid microbial shifts potentially buying time for host evolution [6, 20]. In plants, the holobiont view treats fitness as a joint outcome of host and microbiota [44], shaped by host selection and microbe–microbe interactions [43].
 
 A competing view treats host and microbiome as an ecological community, arguing microbiome-wide partner fidelity is unlikely given horizontal transmission and fitness conflicts [41]. In the ‘ecosystem on a leash’ model, symbionts evolve to compete while hosts evolve control [39]. Host-specific microbiota or phylosymbiosis, where community relatedness parallels host phylogeny [42], does not alone imply coevolution for host benefit [1].
+
+![Figure 47.3](../figures/ch47/fig47_3_holobiont_vs_community.png)
+
+**Figure 47.3. Competing evolutionary readings of the host–microbiome association.** Panel (a) depicts the holobiont and hologenome model, in which vertical transmission and high partner fidelity align host and microbial fitness so that the combined entity responds to selection. Panel (b) depicts the ecological-community (‘ecosystem on a leash’) model, in which horizontal acquisition, microbe–microbe competition and host control shape community composition without selection at the holobiont level. Schematic drawn for this book with illustrative values, not an empirical dataset; made with [`scripts/fig47_3_holobiont_vs_community.py`](../scripts/fig47_3_holobiont_vs_community.py).
+Data source: [1, 6, 39, 41, 77]; [NEEDS SOURCE: public dataset for this panel].
 
 ## 47.3 Evidence for
 
@@ -134,6 +149,11 @@ Trained immunity describes long-term epigenetic and metabolic reprogramming of i
 
 Because circulating myeloid cells are short-lived [154], later studies examined bone-marrow progenitors (central trained immunity [150]). In mice, β-glucan expanded myeloid progenitors via IL-1β, GM-CSF and glucose and cholesterol metabolism [154], while BCG educated haematopoietic stem cells to produce macrophages protecting against *Mycobacterium tuberculosis* [155]. In healthy humans, BCG reprogrammed bone-marrow progenitors via HNF1a and HNF1b, conveying an activated signature to peripheral CD14⁺ monocytes three months later [151]. Mechanistically, glycolysis, glutaminolysis and fumarate inhibition of KDM5 histone demethylases drive β-glucan training in monocytes [160], mevalonate mediates myeloid training via IGF1-R and mTOR [157], and long noncoding RNAs such as UMLILO guide H3K4me3 priming at chemokine promoters [152]. Epigenetic memory states are also reported in natural killer cells [158], mouse skin epithelial stem cells via AIM2 [159], plants [100] and invertebrates [23]. Yet excessive training can contribute to chronic inflammation or allograft rejection [150, 153]. Consensus standards have been proposed to separate trained immunity from tolerance, priming and differentiation [98]. Whether innate immune memory is a distinct, heritable cell state and how long it lasts remain open questions.
 
+![Figure 47.4](../figures/ch47/fig47_4_trained_immunity.png)
+
+**Figure 47.4. Trained immunity: peripheral and central reprogramming and intracellular mechanisms.** Panel (a) illustrates trained immunity induced by primary triggers such as Bacille Calmette-Guérin (BCG) or β-glucan across circulating innate cells (monocytes, macrophages and natural killer cells, e.g. BCG protection against attenuated yellow fever virus associated with IL-1β upregulation in humans) and bone-marrow progenitors (central trained immunity: β-glucan-driven myeloid progenitor expansion and BCG education of haematopoietic stem cells against *Mycobacterium tuberculosis* in mice, and HNF1a/HNF1b reprogramming yielding activated CD14⁺ monocytes at three months in humans), contrasted with longer-lived, antigen-specific T- and B-cell memory and noting risks of chronic inflammation or allograft rejection under excessive training. Panel (b) summarises intracellular metabolic and epigenetic pathways in monocytes and myeloid cells—glycolysis, glutaminolysis and fumarate inhibition of KDM5 histone demethylases, mevalonate signalling via IGF1-R and mTOR, and UMLILO long noncoding RNA guidance of H3K4me3 priming at chemokine promoters—alongside consensus criteria separating trained immunity from tolerance, priming and differentiation. Schematic drawn for this book with illustrative values, not an empirical dataset; made with [`scripts/fig47_4_trained_immunity.py`](../scripts/fig47_4_trained_immunity.py).
+Data source: [3, 97, 98, 150, 151, 152, 153, 154, 155, 156, 157, 160].
+
 ### 47.8.3 Microbiome stability
 
 How dense microbial communities persist despite perturbation is a central ecological problem (Chapter 55). Earlier, a 2012 framework defined stability through resistance and resilience [172], and a 2013 study of 37 humans found on average 60% of gut strains remained stable for up to 5 years [170]. In 2015, community-ecology models challenged the view that stability stems from cooperation, converging on stable coexistence of high diversity when competitive interactions dominate [94]. Evolutionary theory later proposed that hosts keep competitive symbionts ‘on a leash’ [39].
@@ -161,17 +181,6 @@ Whether a host and its microbes act as a unit of selection (the hologenome) or o
 ### 47.10.3 How does host genetics shape the microbiome?
 
 Disentangling host genetics from environment and diet remains open across animals and plants. In humans, 154 twins and mothers (2009) showed comparable co-variation in monozygotic and dizygotic twins alongside a shared functional gene core [175], whereas UK twin cohorts (416 and 1,126 pairs) identified heritable taxa including *Christensenellaceae* and an *LCT*–*Bifidobacterium* association [76, 138]. Metagenomic, family and body-site studies reported associations with immunity and metabolic loci [139, 140, 141], and the 18,340-individual MiBioGen analysis found 31 genome-wide significant loci, only *LCT* study-wide significant [73]. Conversely, in 1,046 individuals sharing an environment, gut composition showed no significant association with genetic ancestry, while household, diet, drug and anthropometric factors explained over 20% of variability [72]. Across mammals, phylogeny correlates with recently diverged gut lineages and diet with ancient lineages [74, 78] (see also [75]), while maize and rice exhibit genotype-linked rhizosphere variation above soil and field effects [99, 102, 103]. Multi-ancestry and field studies with longitudinal strain-level and environmental data could help clarify host-genetic and environmental interactions.
-
-## Figures
-
-**Figure 47.1. The three stages of CRISPR–Cas adaptive immunity and heritable spacer memory.** Panel (a) illustrates spacer acquisition (adaptation), in which the Cas1–Cas2 integrase complex incorporates a foreign DNA fragment (protospacer) flanked by a protospacer adjacent motif into the leader-proximal end of the CRISPR array. Panel (b) shows expression and processing into short CRISPR RNAs, followed by RNA-guided cleavage of matching viral DNA (interference) and vertical inheritance of the expanded array.
-Data source: [2, 21, 26, 49, 50].
-
-**Figure 47.2. Clustering of diverse anti-phage defence systems in prokaryotic defence islands.** Panel (a) depicts a bacterial genomic defence island containing co-localised restriction–modification, toxin–antitoxin, abortive infection and cyclic-oligonucleotide signalling systems alongside mobile genetic element genes. Panel (b) summarises the guilt-by-association discovery pipeline—computational prediction of genes adjacent to known defence loci followed by heterologous reconstitution and phage-infection assays in *Escherichia coli*.
-Data source: [8, 16, 32, 38, 63, 64].
-
-**Figure 47.3. Competing evolutionary readings of the host–microbiome association.** Panel (a) depicts the holobiont and hologenome model, in which vertical transmission and high partner fidelity align host and microbial fitness so that the combined entity responds to selection. Panel (b) depicts the ecological-community (‘ecosystem on a leash’) model, in which horizontal acquisition, microbe–microbe competition and host control shape community composition without selection at the holobiont level.
-Data source: [1, 6, 39, 41, 77]; [NEEDS SOURCE: public dataset for this panel].
 
 ## References
 
