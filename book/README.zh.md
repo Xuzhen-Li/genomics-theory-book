@@ -40,6 +40,8 @@ python -B fig12_4_recombination_barrier.py ../figures/ch12
 python -B ch12b_clines_figures.py ../figures/ch12b
 python -B ch13_fisher_geometric_figures.py ../figures/ch13
 python -B ch14_population_structure_figures.py ../figures/ch14
+python -B fig14_3_fst_heterozygosity_jost_d.py ../figures/ch14
+python -B fig14_4_pca_ibd_sinusoids.py ../figures/ch14
 python -B ch15_c_value_figures.py ../figures/ch15
 python -B fig15_3_plant_genome_size_spectrum.py ../figures/ch15
 python -B fig15_4_equilibrium_and_nucleotype.py ../figures/ch15
