@@ -33,6 +33,10 @@ python -B fig06_3_overdispersed_clock.py ../figures/ch06
 python -B fig06_4_time_dependent_rates.py ../figures/ch06
 python -B ch07_recombination_ld_figures.py ../figures/ch07
 python -B ch08_linked_selection_figures.py ../figures/ch08
+python -B fig08_3_sweep_bgs_footprints.py ../figures/ch08
+python -B fig08_4_lewontin_paradox.py ../figures/ch08
+python -B fig08_5_bgs_vs_recurrent_hitchhiking.py ../figures/ch08
+python -B fig08_6_lewontin_ceiling.py ../figures/ch08
 python -B ch09_sweeps_figures.py ../figures/ch09
 python -B ch10_genetic_load_figures.py ../figures/ch10
 python -B ch11_muller_ratchet_figures.py ../figures/ch11
