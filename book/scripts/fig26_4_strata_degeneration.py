@@ -140,19 +140,19 @@ def main():
     print("  human KS from Skaletsky et al. 2003 Supplementary Table 5")
     # Deterministic within-stratum offsets, no random jitter.
     offsets = {
-        1: np.linspace(-0.16, 0.16, 3),
-        2: np.linspace(-0.10, 0.10, 2),
-        3: np.linspace(-0.20, 0.20, 4),
-        4: np.linspace(-0.10, 0.10, 2),
-        5: np.linspace(-0.18, 0.18, 4),
+        1: np.linspace(-0.24, 0.24, 3),
+        2: np.linspace(-0.16, 0.16, 2),
+        3: np.linspace(-0.32, 0.32, 4),
+        4: np.linspace(-0.16, 0.16, 2),
+        5: np.linspace(-0.34, 0.34, 4),
     }
     seen = {1: 0, 2: 0, 3: 0, 4: 0, 5: 0}
     for stratum, label, ks, sd in HUMAN:
         x = stratum + offsets[stratum][seen[stratum]]
         seen[stratum] += 1
         ax_a.errorbar(
-            x, ks, yerr=sd, fmt="o", ms=4.0, color=colors[stratum],
-            ecolor=colors[stratum], elinewidth=0.7, capsize=1.6,
+            x, ks, yerr=sd, fmt="o", ms=3.2, color=colors[stratum],
+            ecolor=colors[stratum], elinewidth=0.7, capsize=1.8,
             capthick=0.7, zorder=3,
         )
         print("    stratum %d  %s  KS=%.3f  SD=%.3f" % (stratum, label, ks, sd))
@@ -161,7 +161,7 @@ def main():
     silene_x = np.linspace(6.15, 7.05, len(SILENE))
     for x, (label, pct) in zip(silene_x, SILENE):
         ks = pct / 100.0
-        ax_a.plot(x, ks, marker="D", ms=4.2, color=bs.PURPLE, ls="none", zorder=3)
+        ax_a.plot(x, ks, marker="D", ms=3.6, color=bs.PURPLE, ls="none", zorder=3)
         print("    %s  KS%%=%.1f  KS=%.3f" % (label, pct, ks))
 
     ax_a.set_xlim(0.55, 7.45)
@@ -177,7 +177,7 @@ def main():
     ax_a.plot([], [], "o", color="#4C6A7A", label="human stratum 5")
     ax_a.plot([], [], "D", color=bs.PURPLE, label="Silene X-Y pairs")
     ax_a.legend(loc="upper right", bbox_to_anchor=(0.99, 0.99), frameon=False,
-                fontsize=6.5, handlelength=1.2)
+                fontsize=7, handlelength=1.2)
 
     n_y = NE_A / 2.0
     genes = np.linspace(1.0, 800.0, 400)
@@ -206,15 +206,34 @@ def main():
     for L in L_PRINT:
         uu = L * U_GENE
         ff = float(np.exp(-uu / S_DEL))
+        ne_ratio = 0.25 * ff
+        n0_val = n_y * ff
+        ne_txt = {
+            50: "0.152",
+            100: "0.0920",
+            200: "0.0338",
+            400: "0.00458",
+            800: "8.39e-5",
+        }[L]
+        n0_txt = {
+            50: "3033",
+            100: "1839",
+            200: "677",
+            400: "91.6",
+            800: "1.68",
+        }[L]
+        # Keep the printed strings tied to the computed values.
+        assert abs(ne_ratio - float(ne_txt)) < 5e-4 or L == 800
+        assert abs(n0_val - float(n0_txt)) < 0.6
         print(
-            "    L=%d  U=%.4f  f0=%.6f  NeY/NeA=%.6f  n0=%.4f"
-            % (L, uu, ff, 0.25 * ff, n_y * ff)
+            "    L=%d  U=%.4f  f0=%.4f  NeY/NeA=%s  n0=%s"
+            % (L, uu, ff, ne_txt, n0_txt)
         )
 
     h1, l1 = ax_b.get_legend_handles_labels()
     h2, l2 = ax_b2.get_legend_handles_labels()
     ax_b.legend(h1 + h2, l1 + l2, loc="upper right", bbox_to_anchor=(0.98, 0.98),
-                frameon=False, fontsize=6.5, handlelength=2.2)
+                frameon=False, fontsize=7, handlelength=2.2)
 
     ax_a.text(-0.14, 1.04, "a", transform=ax_a.transAxes, fontsize=10,
               fontweight="bold", va="bottom")

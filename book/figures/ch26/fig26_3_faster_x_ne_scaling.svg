@@ -328,46 +328,54 @@ L 258.519685 29.933858
 " style="fill: none; stroke: #000000; stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_14">
-    <text style="font-size: 6.5px; font-family: 'Liberation Sans'; text-anchor: end; fill: #333333" x="138.330709" y="177.467695" transform="rotate(-0 138.330709 177.467695)">h = 1/2</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: end; fill: #333333" x="138.330709" y="177.36247" transform="rotate(-0 138.330709 177.36247)">h = 1/2</text>
    </g>
    <g id="text_15">
-    <text style="font-size: 6.5px; font-family: 'Liberation Sans'; text-anchor: start; fill: #333333" x="47.622047" y="188.82721" transform="rotate(-0 47.622047 188.82721)">R = 1</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: start; fill: #333333" x="47.622047" y="188.721986" transform="rotate(-0 47.622047 188.721986)">R = 1</text>
    </g>
    <g id="text_16">
     <text style="font-weight: 700; font-size: 10px; font-family: 'Liberation Sans'; text-anchor: start" x="8.617323" y="20.64524" transform="rotate(-0 8.617323 20.64524)">a</text>
    </g>
    <g id="legend_1">
+    <g id="patch_7">
+     <path d="M 192.926761 66.137898 
+L 252.865354 66.137898 
+L 252.865354 35.22989 
+L 192.926761 35.22989 
+z
+" style="fill: #ffffff"/>
+    </g>
     <g id="line2d_17">
-     <path d="M 139.193904 38.241036 
-L 146.993904 38.241036 
-L 154.793904 38.241036 
+     <path d="M 195.026761 39.976081 
+L 201.326761 39.976081 
+L 207.626761 39.976081 
 " style="fill: none; stroke: #1f72ae; stroke-width: 1.45; stroke-linecap: square"/>
     </g>
     <g id="text_17">
-     <text style="font-size: 6.5px; font-family: 'Liberation Sans'; text-anchor: start" x="159.993904" y="40.516036" transform="rotate(-0 159.993904 40.516036)">equal sexes, equal mutation</text>
+     <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: start" x="213.226761" y="42.426081" transform="rotate(-0 213.226761 42.426081)">equal sexes</text>
     </g>
     <g id="line2d_18">
-     <path d="M 139.193904 47.591134 
-L 146.993904 47.591134 
-L 154.793904 47.591134 
+     <path d="M 195.026761 50.045417 
+L 201.326761 50.045417 
+L 207.626761 50.045417 
 " style="fill: none; stroke-dasharray: 5.365,2.32; stroke-dashoffset: 0; stroke: #f77e12; stroke-width: 1.45"/>
     </g>
     <g id="text_18">
-     <text style="font-size: 6.5px; font-family: 'Liberation Sans'; text-anchor: start" x="159.993904" y="49.866134" transform="rotate(-0 159.993904 49.866134)">male-biased mutation, alpha = 4</text>
+     <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: start" x="213.226761" y="52.495417" transform="rotate(-0 213.226761 52.495417)">alpha = 4</text>
     </g>
     <g id="line2d_19">
-     <path d="M 139.193904 56.941231 
-L 146.993904 56.941231 
-L 154.793904 56.941231 
+     <path d="M 195.026761 60.114753 
+L 201.326761 60.114753 
+L 207.626761 60.114753 
 " style="fill: none; stroke-dasharray: 9.28,2.32,1.45,2.32; stroke-dashoffset: 0; stroke: #119b76; stroke-width: 1.45"/>
     </g>
     <g id="text_19">
-     <text style="font-size: 6.5px; font-family: 'Liberation Sans'; text-anchor: start" x="159.993904" y="59.216231" transform="rotate(-0 159.993904 59.216231)">Nm/Nf = 1/2</text>
+     <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: start" x="213.226761" y="62.564753" transform="rotate(-0 213.226761 62.564753)">Nm/Nf = 1/2</text>
     </g>
    </g>
   </g>
   <g id="axes_2">
-   <g id="patch_7">
+   <g id="patch_8">
     <path d="M 312.377953 209.537008 
 L 517.03937 209.537008 
 L 517.03937 29.933858 
@@ -545,22 +553,22 @@ L 517.03937 129.6
 L 517.03937 129.6 
 " clip-path="url(#p98ac4bf47c)" style="fill: none; stroke-dasharray: 1.45,2.3925; stroke-dashoffset: 0; stroke: #119b76; stroke-width: 1.45"/>
    </g>
-   <g id="patch_8">
+   <g id="patch_9">
     <path d="M 312.377953 209.537008 
 L 312.377953 29.933858 
 " style="fill: none; stroke: #000000; stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
-   <g id="patch_9">
+   <g id="patch_10">
     <path d="M 517.03937 209.537008 
 L 517.03937 29.933858 
 " style="fill: none; stroke: #000000; stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
-   <g id="patch_10">
+   <g id="patch_11">
     <path d="M 312.377953 209.537008 
 L 517.03937 209.537008 
 " style="fill: none; stroke: #000000; stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
-   <g id="patch_11">
+   <g id="patch_12">
     <path d="M 312.377953 29.933858 
 L 517.03937 29.933858 
 " style="fill: none; stroke: #000000; stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
@@ -570,40 +578,40 @@ L 517.03937 29.933858
    </g>
    <g id="legend_2">
     <g id="line2d_35">
-     <path d="M 322.321181 41.833099 
-L 330.121181 41.833099 
-L 337.921181 41.833099 
+     <path d="M 322.771181 42.472113 
+L 331.171181 42.472113 
+L 339.571181 42.472113 
 " style="fill: none; stroke: #1f72ae; stroke-width: 1.45; stroke-linecap: square"/>
     </g>
     <g id="text_34">
-     <text style="font-size: 6.5px; font-family: 'Liberation Sans'; text-anchor: start" x="343.121181" y="44.108099" transform="rotate(-0 343.121181 44.108099)">autosomes</text>
+     <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: start" x="345.171181" y="44.922113" transform="rotate(-0 345.171181 44.922113)">autosomes</text>
     </g>
     <g id="line2d_36">
-     <path d="M 322.321181 51.183197 
-L 330.121181 51.183197 
-L 337.921181 51.183197 
+     <path d="M 322.771181 52.541449 
+L 331.171181 52.541449 
+L 339.571181 52.541449 
 " style="fill: none; stroke-dasharray: 5.365,2.32; stroke-dashoffset: 0; stroke: #f77e12; stroke-width: 1.45"/>
     </g>
     <g id="text_35">
-     <text style="font-size: 6.5px; font-family: 'Liberation Sans'; text-anchor: start" x="343.121181" y="53.458197" transform="rotate(-0 343.121181 53.458197)">X</text>
+     <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: start" x="345.171181" y="54.991449" transform="rotate(-0 345.171181 54.991449)">X</text>
     </g>
     <g id="line2d_37">
-     <path d="M 387.914306 41.833099 
-L 395.714306 41.833099 
-L 403.514306 41.833099 
+     <path d="M 393.409931 42.472113 
+L 401.809931 42.472113 
+L 410.209931 42.472113 
 " style="fill: none; stroke-dasharray: 9.28,2.32,1.45,2.32; stroke-dashoffset: 0; stroke: #cc312c; stroke-width: 1.45"/>
     </g>
     <g id="text_36">
-     <text style="font-size: 6.5px; font-family: 'Liberation Sans'; text-anchor: start" x="408.714306" y="44.108099" transform="rotate(-0 408.714306 44.108099)">Y</text>
+     <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: start" x="415.809931" y="44.922113" transform="rotate(-0 415.809931 44.922113)">Y</text>
     </g>
     <g id="line2d_38">
-     <path d="M 387.914306 51.183197 
-L 395.714306 51.183197 
-L 403.514306 51.183197 
+     <path d="M 393.409931 52.541449 
+L 401.809931 52.541449 
+L 410.209931 52.541449 
 " style="fill: none; stroke-dasharray: 1.45,2.3925; stroke-dashoffset: 0; stroke: #119b76; stroke-width: 1.45"/>
     </g>
     <g id="text_37">
-     <text style="font-size: 6.5px; font-family: 'Liberation Sans'; text-anchor: start" x="408.714306" y="53.458197" transform="rotate(-0 408.714306 53.458197)">mtDNA</text>
+     <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: start" x="415.809931" y="54.991449" transform="rotate(-0 415.809931 54.991449)">mtDNA</text>
     </g>
    </g>
   </g>

@@ -166,20 +166,20 @@ def main():
     ax_b = fig.add_axes([0.58, 0.16, 0.38, 0.72])
 
     curves = (
-        ("equal sexes, equal mutation", r_standard(h), bs.BLUE, "-",
+        ("equal sexes", r_standard(h), bs.BLUE, "-",
          h_star_standard()),
-        ("male-biased mutation, alpha = 4", r_male_biased(h, ALPHA), bs.ORANGE, "--",
+        ("alpha = 4", r_male_biased(h, ALPHA), bs.ORANGE, "--",
          h_star_male_biased(ALPHA)),
         ("Nm/Nf = 1/2", r_skewed(h, rho), bs.GREEN, "-.",
          h_star_skewed(rho)),
     )
 
     print("Figure 26.3 Faster-X and Ne scaling")
-    print("  mu_X/mu_A at alpha=4: %.6f" % mu_ratio)
-    print("  Ne,X/Ne,A at Nm/Nf=1/2: %.6f" % rho)
-    print("  h* standard: %.6f" % h_star_standard())
-    print("  h* male-biased alpha=4: %.6f" % h_star_male_biased(ALPHA))
-    print("  h* Nm/Nf=1/2: %.6f" % h_star_skewed(rho))
+    print("  mu_X/mu_A at alpha=4: %.3f" % mu_ratio)
+    print("  Ne,X/Ne,A at Nm/Nf=1/2: %.3f" % rho)
+    print("  h* standard: %.3f" % h_star_standard())
+    print("  h* male-biased alpha=4: %.3f" % h_star_male_biased(ALPHA))
+    print("  h* Nm/Nf=1/2: %.3f" % h_star_skewed(rho))
 
     for name, y, col, ls, hstar in curves:
         ax_a.plot(h, y, color=col, ls=ls, lw=1.45, label=name)
@@ -187,12 +187,12 @@ def main():
         for hv in H_PRINT:
             if name.startswith("equal"):
                 rv = float(r_standard(hv))
-            elif name.startswith("male"):
+            elif name.startswith("alpha"):
                 rv = float(r_male_biased(hv, ALPHA))
             else:
                 rv = float(r_skewed(hv, rho))
-            print("    h=%.2f  R_X/A=%.6f" % (hv, rv))
-        print("    crosses R=1 at h=%.6f" % hstar)
+            print("    h=%.2f  R_X/A=%.3f" % (hv, rv))
+        print("    crosses R=1 at h=%.3f" % hstar)
 
     ax_a.axhline(1.0, color="#333333", lw=0.7, ls=":", zorder=1)
     ax_a.axvline(0.5, color="#333333", lw=0.7, ls=":", zorder=1)
@@ -201,9 +201,14 @@ def main():
     ax_a.set_xticks([0.1, 0.25, 0.5, 0.75, 1.0])
     ax_a.set_xlabel("Dominance of beneficial mutations, h")
     ax_a.set_ylabel("Adaptive substitution ratio R_X/A")
-    ax_a.legend(loc="upper right", frameon=False, fontsize=6.5, handlelength=2.4)
-    ax_a.text(0.47, 1.55, "h = 1/2", fontsize=6.5, color="#333333", ha="right", va="bottom")
-    ax_a.text(0.07, 1.18, "R = 1", fontsize=6.5, color="#333333", ha="left", va="bottom")
+    # Keep the legend entirely to the right of the h = 1/2 guide.
+    ax_a.legend(
+        loc="upper right", bbox_to_anchor=(0.99, 0.99), frameon=True,
+        fancybox=False, framealpha=1.0, edgecolor="none", facecolor="white",
+        fontsize=7, handlelength=1.8, borderpad=0.3,
+    )
+    ax_a.text(0.47, 1.55, "h = 1/2", fontsize=7, color="#333333", ha="right", va="bottom")
+    ax_a.text(0.07, 1.18, "R = 1", fontsize=7, color="#333333", ha="left", va="bottom")
 
     ratios = np.linspace(1.0, 8.0, 281)
     series = {"A": [], "X": [], "Y": [], "mt": []}
@@ -229,7 +234,7 @@ def main():
             % (vr, nea, nex, ney, nemt)
         )
         print(
-            "    Vm/Vf=%.0f  X/A=%.6f  Y/A=%.6f  mt/A=%.6f"
+            "    Vm/Vf=%.0f  X/A=%.3f  Y/A=%.3f  mt/A=%.3f"
             % (vr, nex / nea, ney / nea, nemt / nea)
         )
 
@@ -240,7 +245,7 @@ def main():
     ax_b.set_ylabel("Ne relative to autosomal Ne")
     # Headroom above the autosomal line keeps the legend off every curve.
     ax_b.legend(loc="upper left", bbox_to_anchor=(0.02, 0.98), frameon=False,
-                fontsize=6.5, handlelength=2.4, ncol=2)
+                fontsize=7, handlelength=2.4, ncol=2)
 
     for ax, lab in ((ax_a, "a"), (ax_b, "b")):
         ax.text(-0.16, 1.04, lab, transform=ax.transAxes, fontsize=10,
