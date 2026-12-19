@@ -1,6 +1,6 @@
 # 第 11 章 Muller 棘轮与有性生殖的优势
 
-**地位：Muller 棘轮在不重组基因组中已验证；有性生殖的优势部分验证。** 在小的无性群体中，携带有害突变最少的那一类基因组会因漂变丢失且无法重建；这种棘轮已在 RNA 病毒、细菌和新生 Y 染色体中得到实验证明，在内共生菌、线粒体以及无性动植物中也表现为有害变化积累更快。有性生殖之所以得以维持，是因为重组帮助了选择（对抗有害突变、促进有利突变或对抗寄生者），这一点有实验支持；但在自然界中哪种机制强到足以支付有性生殖的两倍代价尚无定论，而且若干无性谱系并没有显示多余的负荷。
+**地位：Muller 棘轮在不重组基因组中已验证；有性生殖的优势部分验证。** 在小的无性群体中，携带有害突变最少的那一类基因组会因漂变丢失且无法重建；这种棘轮已在 RNA 病毒、细菌和新生 Y 染色体的实验中得到验证，在内共生菌、线粒体以及无性动植物中也表现为有害变化积累更快。有性生殖之所以得以维持，是因为重组帮助了选择（对抗有害突变、促进有利突变或对抗寄生者），这一点有实验支持；但在自然界中哪种机制强到足以支付有性生殖的两倍代价尚无定论，而且若干无性谱系并没有显示多余的负荷。
 
 本仓库相关条目：[muller-ratchet](../../theories/muller-ratchet/THEORY.md)、[organelle-plastid-muller-ratchet](../../theories/organelle-plastid-muller-ratchet/THEORY.md)、[two-fold-cost-of-sex](../../theories/two-fold-cost-of-sex/THEORY.md)、[hill-robertson-interference](../../theories/hill-robertson-interference/THEORY.md)、[clonal-interference](../../theories/clonal-interference/THEORY.md)、[mutation-accumulation](../../theories/mutation-accumulation/THEORY.md)、[meselson-effect](../../theories/meselson-effect/THEORY.md)、[y-chromosome-degeneration](../../theories/y-chromosome-degeneration/THEORY.md)、[diplontic-selection](../../theories/diplontic-selection/THEORY.md)、[breakage-fusion-bridge](../../theories/breakage-fusion-bridge/THEORY.md)、[chimera-tunica-corpus-meristem-layers](../../theories/chimera-tunica-corpus-meristem-layers/THEORY.md)。
 
@@ -8,17 +8,17 @@
 
 ### 11.1.1 理论的陈述
 
-Muller 在 1964 年提出，没有重组的群体会不可逆地积累有害突变：一旦每个基因组都至少带有一个突变，无突变类只能靠回复突变恢复 [1]。Haigh 定量分析了棘轮；关键量是负荷最少类的大小 n0 = N exp(−U/s)，其中 N 为群体大小，U 为基因组有害突变率，s 为选择系数 [3]。Felsenstein 表明，关于重组是否有利的长期争论取决于群体大小：有限群体模型发现了优势，无限群体模型则没有，因为优势来自打破由漂变产生的随机连锁不平衡，即 Hill–Robertson 效应 [2]。然而，解释有性生殖的持续存在面临沉重的群体统计学代价：在雌雄异体且性比相等的异交群体中，Maynard Smith 推论，无性雌性避免了在雄性后代上的投入，若其他条件相同，这会产生预期的两倍“雄性代价”。在一项实验中，天然混合群体里无性螺类频率的上升与两倍代价的预测值高度吻合 [50]。如果存在这种量级的代价，有性生殖的益处就必须足够大，它才能演化出来并得以维持 [45]。
+Muller 在 1964 年提出，没有重组的群体会不可逆地积累有害突变：一旦每个基因组都至少带有一个突变，无突变类只能靠回复突变恢复 [1]。Haigh 定量分析了棘轮；关键量是负荷最少类的大小 n0 = N exp(−U/s)，其中 N 为群体大小，U 为基因组有害突变率，s 为选择系数 [3]。Felsenstein 表明，关于重组是否有利的长期争论取决于群体大小：有限群体模型发现了优势，无限群体模型则没有，因为优势来自打破由漂变产生的随机连锁不平衡，即 Hill–Robertson 效应 [2]。Hill 和 Robertson 早在 1966 年就表明，在有限群体中，当一个连锁位点也处于选择之下时，另一位点上的选择效率会下降 [65]。Barton 随后计算，连锁的有害突变会使一个弱有利等位基因的固定概率大约降至原来的 exp(−2U/R)，其中 R 是以摩尔根计的图谱长度（图 11.4） [66]。然而，解释有性生殖的持续存在面临沉重的群体统计学代价：在雌雄异体且性比相等的异交群体中，Maynard Smith 推论，无性雌性避免了在雄性后代上的投入，若其他条件相同，这会产生预期的两倍“雄性代价” [72, 73]。在一项实验中，天然混合群体里无性螺类频率的上升与两倍代价的预测值高度吻合 [50]。如果存在这种量级的代价，有性生殖的益处就必须足够大，它才能演化出来并得以维持 [45, 67]。
 
 ### 11.1.2 历史与关键论文
 
-此后出现了关于有性生殖优势的其他理论以及对连锁选择的细化。Kondrashov 在 1988 年提出，如果每个基因组每代的有害突变率超过 1，有性群体中对这些突变更高效的选择就可能维持有性生殖 [6]。Lynch 等在 1993 年描述了突变熔毁：适合度下降使群体变小，进而使棘轮加速 [5]。Peck 在 1994 年表明，在很大的无性群体中，频繁的有害突变使新的有利突变更容易丢失，因此有性群体能够适应得更快，即“垃圾中的红宝石”效应 [7]。West、Lively 和 Read 在 1999 年认为，突变机制和环境机制可能共同起作用 [9]。Gordo 和 Charlesworth 在 2000 年推导了 n0 较大时棘轮速度的近似，并表明 n0 远大于 100 时棘轮仍能以显著的速度转动 [4]。2007 年，Desai 和 Fisher 分析了无性群体中同时出现的有利突变，发现克隆干扰使稳态适合度变异和适应速率仅随群体大小和突变率呈对数增长 [41]。Otto 在 2009 年总结了包含漂变、空间结构和波动选择的模型如何阐明有性生殖受青睐的条件 [10]。按照红皇后假说，协同进化的寄生者不断青睐宿主等位基因的新组合 [8]。2011 年，Neher 和 Shraiman 对存在罕见重组的大型兼性异交群体进行了建模，表明遗传牵连会降低选择效率 [43]。2012 年，Weissman 和 Barton 对单倍体有性群体中干扰对适应性替代的限制进行了建模 [44]，而 Lehtonen、Jennions 和 Kokko 综述了有性生殖的代价如何产生以及如何随情境变化 [45]。2013 年，Neher 综述了快速多位点适应，在这种情形下遗传牵连压过漂变，多重合并溯祖过程取代了 Kingman 溯祖过程 [42]。
+此后出现了关于有性生殖优势的其他理论以及对连锁选择的细化。Kondrashov 在 1982 年和 1984 年提出，协同上位——即每增加一个有害突变，适合度下降得比上一个更多——使有性群体比无性群体更有效地清除突变，并且当基因组有害突变率很高时，这一优势可以抵消两倍代价 [69, 70]。他 1988 年发表于 Nature 的论文重述了确定性突变假说：如果每个基因组每代的有害突变率超过 1，有性群体中对这些突变更高效的选择就可能维持有性生殖 [6]。Charlesworth 在 1990 年表明，仅有突变–选择平衡并不会自动有利于有性生殖，除非存在上位或其他相互作用 [88]。Lynch 等在 1993 年描述了突变熔毁：适合度下降使群体变小，进而使棘轮加速 [5]。Stephan、Chao 和 Smale 推导了转动速率的扩散近似，并区分了等待时间随 n0 线性增长的区间与更接近指数增长的区间 [68]。Peck 在 1994 年表明，在很大的无性群体中，频繁的有害突变使新的有利突变更容易丢失，因此有性群体能够适应得更快，即“垃圾中的红宝石”效应 [7]。Otto 和 Barton 分析了重组如何解除由连锁选择位点造成的自然选择限制 [87]。West、Lively 和 Read 在 1999 年认为，突变机制和环境机制可能共同起作用 [9]。Gordo 和 Charlesworth 在 2000 年推导了 n0 较大时棘轮速度的近似，并表明 n0 远大于 100 时棘轮仍能以显著的速度转动 [4, 76]；来自强有害突变的背景选择还会进一步加快轻度有害突变的积累 [77]。Otto 和 Lenormand 在 2002 年综述了这些突变理论和生态理论如何竞相解释有性生殖的悖论 [67]。2007 年，Desai 和 Fisher 分析了无性群体中同时出现的有利突变，发现克隆干扰使稳态适合度变异和适应速率仅随群体大小和突变率呈对数增长 [41]。Otto 在 2009 年总结了包含漂变、空间结构和波动选择的模型如何阐明有性生殖受青睐的条件 [10]。Van Valen 的红皇后假说把协同进化的敌害看作不断恶化的环境 [75]；Hamilton 把寄生压力建模为频率依赖选择，这种选择即使面对两倍代价也可以有利于有性生殖 [95]，后来的综述则把有性生殖视为抵抗寄生者的适应 [100]。Bell 的纠缠河岸假说则强调拥挤生态位中遗传相似同胞之间的竞争 [74]。Lively 对有性与孤雌生殖螺类的野外比较与寄生压力相符，而与多变的物理环境不符 [92]。Morran 等后来用实验表明，宿主–寄生者协同进化会选择双亲本有性生殖 [8]。2011 年，Neher 和 Shraiman 对存在罕见重组的大型兼性异交群体进行了建模，表明遗传牵连会降低选择效率 [43]。2012 年，Weissman 和 Barton 对单倍体有性群体中干扰对适应性替代的限制进行了建模 [44]，而 Lehtonen、Jennions 和 Kokko 综述了有性生殖的代价如何产生以及如何随情境变化 [45]。2013 年，Neher 综述了快速多位点适应，在这种情形下遗传牵连压过漂变，多重合并溯祖过程取代了 Kingman 溯祖过程 [42]。Kondrashov 把两性生殖优势的假说分为突变类和生态类，这一划分至今仍组织着这场争论 [71]。
 
 ## 11.2 预测
 
 ### 11.2.1 转动
 
-在无性群体中，每个基因组的最少突变数阶梯式上升，n0 小时最快，因此小群体、高 U 和弱 s 会使棘轮加速（图 11.2） [3, 4]。
+在无性群体中，每个基因组的最少突变数阶梯式上升，n0 小时最快，因此小群体、高 U 和弱 s 会使棘轮加速（图 11.2 和图 11.3） [3, 4, 68]。当 n0 远小于 1 时，负荷最少类很少存在，转动频繁；当 n0 很大时棘轮减慢，但 Gordo 和 Charlesworth 发现，即使 n0 明显高于 100，棘轮仍能以具有生物学意义的速度转动 [4, 76]。如果平均适合度下降到使群体本身缩小，棘轮与群体动态会相互加强，形成突变熔毁 [5]。
 
 ### 11.2.2 分子特征
 
@@ -30,7 +30,7 @@ Muller 在 1964 年提出，没有重组的群体会不可逆地积累有害突�
 
 ### 11.2.4 有性生殖的优势随群体增大
 
-许多选择位点之间的 Hill–Robertson 干扰给有性生殖和重组带来的优势随群体大小增加，这与棘轮本身不同 [15]。在罕见重组的模型中，遗传牵连会削弱选择 [43]，而单倍体有性模型中的干扰可能使适应性替代受重组限制 [44]；在户外大型围隔实验中，无性个体频率的上升与两倍雄性代价高度吻合 [50]。
+许多选择位点之间的 Hill–Robertson 干扰给有性生殖和重组带来的优势随群体大小增加，这与棘轮本身不同 [15, 65]。Barton 的近似预测，当连锁有害突变增多或图谱长度缩短时，弱有利等位基因的固定概率下降（图 11.4） [66]。在罕见重组的模型中，遗传牵连会削弱选择 [43]，而单倍体有性模型中的干扰可能使适应性替代受重组限制 [44]；在户外大型围隔实验中，无性个体频率的上升与两倍雄性代价高度吻合 [50]。Kondrashov 的确定性模型还预测，当 U 大于 1 且上位为协同时会有进一步的优势，因为有性生殖能重新产生突变较少的基因组，而近乎截断的选择可以保留它们 [6, 69, 70]。
 
 ## 11.3 支持证据
 
@@ -44,7 +44,7 @@ Chao 在 20 个 RNA 噬菌体 φ6 谱系中发现，棘轮导致适合度显著�
 
 ### 11.3.3 性染色体
 
-米兰达果蝇（Drosophila miranda）的新 Y 染色体在约 175 万年内丢失了约一半基因，功能丧失突变的积累速度大部分可由棘轮解释 [19]。一项对人类、其他灵长类、果蝇属物种和植物的基因组学、转录组学及比较研究的综述报道，Y 染色体由常染色体演化而来，并经历了大规模的基因退化 [46]。
+Charlesworth 在 1978 年提出，不重组 Y 染色体上的 Muller 棘轮会不断提高平均 Y 染色体所携带的突变位点数，并有利于剂量补偿的演化 [94]。Charlesworth 和 Charlesworth 随后综述了重组抑制、遗传搭车和棘轮如何共同推动 Y 染色体退化 [90]。米兰达果蝇（Drosophila miranda）的新 Y 染色体在约 175 万年内丢失了约一半基因，功能丧失突变的积累速度大部分可由棘轮解释 [19]。人类 Y 染色体的雄性特异区是由离散序列类别组成的镶嵌结构，其中包括巨大的回文序列，而不是一条均匀退化的残迹 [99]。在八种哺乳动物中，幸存的祖先 Y 基因富含广泛表达、剂量敏感的调控因子，因此基因丢失并不是随机的 [93]。人类 Y 染色体的完整序列解析了此前缺失的扩增子区和异染色质区，并获得了现存基因集（包括新增的扩增子基因拷贝）[91]。一项对人类、其他灵长类、果蝇属物种和植物的基因组学、转录组学及比较研究的综述报道，Y 染色体由常染色体演化而来，并经历了大规模的基因退化 [46]。
 
 ### 11.3.4 内共生菌和细胞器
 
@@ -52,7 +52,7 @@ Chao 在 20 个 RNA 噬菌体 φ6 谱系中发现，棘轮导致适合度显著�
 
 ### 11.3.5 无性动物和植物
 
-六个无性 Timema 竹节虫谱系积累编码突变的速度是有性近缘种的 3.6 到 13.4 倍 [21]。在月见草属（Oenothera）中，十次向功能性无性遗传系统的转变都伴随更多的有害突变 [22]。在八对同域分布的有性和无融合生殖 Boechera 中，无融合生殖个体携带更多衍生突变，在保守位点上保留祖先等位基因的比例更低（图 11.1） [23]。五个独立起源的专性无性竹节虫谱系的从头组装转录组同样表明，与有性姊妹种相比，它们的有害突变积累更高、多态性更低，且 GC 偏向性基因转换停滞 [55]；一个物种水平选择模型表明，多样化速率下降的老化无性谱系可以维持有性生殖 [54]。
+六个无性 Timema 竹节虫谱系积累编码突变的速度是有性近缘种的 3.6 到 13.4 倍 [21]。在月见草属（Oenothera）中，十次向功能性无性遗传系统的转变都伴随更多的有害突变 [22]。在八对同域分布的有性和无融合生殖 Boechera 中，无融合生殖个体携带更多衍生突变，在保守位点上保留祖先等位基因的比例更低（图 11.1） [23]。五个独立起源的专性无性竹节虫谱系的从头组装转录组同样表明，与有性姊妹种相比，它们的有害突变积累更高、多态性更低，且 GC 偏向性基因转换停滞 [55]；一个物种水平选择模型表明，多样化速率下降的老化无性谱系可以维持有性生殖 [54]。五个独立演化的孤雌生殖 Timema 物种及其有性近缘种的参考基因组显示杂合度极度下降、群体常常遗传均一，以及正选择效率较低；转座元件负荷并未增加，作者将其归因于该属转座元件活性较低 [81]。
 
 ## 11.4 反面证据与难点
 
@@ -66,15 +66,15 @@ Allen 等发现选择限制了初级内共生菌中的棘轮，这应能解释�
 
 ### 11.4.3 上位
 
-曾经认为协同上位会让棘轮停下；用突变效应分布（而不是单一效应）做的模拟表明并非如此 [28]。
+Kondrashov 的确定性突变假说同时需要较高的基因组有害突变率和协同上位，这样有性群体在平衡时携带的突变才会少于无性群体 [6, 69, 70]。曾经认为协同上位会让棘轮停下；用突变效应分布（而不是单一效应）做的模拟表明并非如此 [28]。Charlesworth 的突变–选择分析同样发现，只有在受限的上位条件下重组才受青睐，单凭突变负荷并不够 [88]。
 
 ### 11.4.4 哪种机制支付了两倍代价？
 
-棘轮只在小群体或不重组的基因组中起作用 [15]，确定性突变理论需要每个基因组的有害突变率大于 1 [6]，红皇后只在少数系统中得到实验证明 [8]。证明任何单一机制在自然群体中足够强的证据都很有限 [9, 10]。
+棘轮只在小群体或不重组的基因组中起作用 [15]，确定性突变理论需要每个基因组的有害突变率大于 1 并且存在协同上位 [6, 69]，红皇后只在少数系统中获得实验支持 [8, 92]。纠缠河岸假说预测，当遗传相似的后代相互竞争时有性生殖具有优势；这种情形在饱和、空间结构化的群体中最强，而当扩散混合基因型时较弱 [74]。Hill–Robertson 干扰可以在大群体中有利于重组，但这一优势的大小取决于选择位点的数目、效应大小和图谱长度 [65, 66, 87]。表明任何单一机制在自然群体中足够强的证据都很有限 [9, 10, 67]（图 11.4）。
 
 ### 11.4.5 细胞谱系间的选择
 
-Klekowski 在 1988 年的专著中把**二倍体期选择**（分生组织内细胞谱系之间的竞争）归入发育选择。在生长中的植物体内，分生组织中携带有害体细胞突变的细胞谱系可能在竞争中把分生组织空间输给其他谱系，因此发育出的新梢所传递的突变可能少于原始体细胞突变率的预测 [34]。这一过程是克隆植物中 Muller 棘轮的一项限定性提醒，而不是它的替代，本节并未证明它会抵消棘轮。有几个条件限制了细胞谱系竞争能清除多少负荷。突变需要在细胞或扇区水平上有可见的适合度效应，而许多隐性有害突变在二倍体分生组织中被掩盖，从而逃避竞争。茎尖也是分层的分生组织，曼陀罗中即是如此 [36]（见 1.6 节），葡萄新梢可以携带周缘嵌合体，其中体细胞突变持续存在于单一细胞层（L1 或 L2）中而未被清除 [37]。芽变同样可能是持续存在而非被清除的体细胞重排，Tempranillo Blanco 的重排就是在体细胞生长过程中稳定下来的 [33]。苗圃对插条的选择作用于整个新梢，而不是通过 Klekowski 所说的内部细胞谱系过滤机制。在葡萄克隆中，Callipo 等报告单核苷酸多态性（SNP）和结构变异在编码序列中明显偏少 [40]。这一模式可以用来检验二倍体期选择，但不能证明它，因为纯化选择，以及与 DNA 甲基化相关的突变率差异，都是另外的解释 [38, 40]。
+Klekowski 在 1988 年的专著中把**二倍体期选择**（分生组织内细胞谱系之间的竞争）归入发育选择。在生长中的植物体内，分生组织中携带有害体细胞突变的细胞谱系可能在竞争中把分生组织空间输给其他谱系，因此发育出的新梢所传递的突变可能少于原始体细胞突变率的预测 [34]。这一过程是克隆植物中 Muller 棘轮的一项限定性提醒，而不是它的替代，本节并未表明它会抵消棘轮。有几个条件限制了细胞谱系竞争能清除多少负荷。突变需要在细胞或扇区水平上有可见的适合度效应，而许多隐性有害突变在二倍体分生组织中被掩盖，从而逃避竞争。茎尖也是分层的分生组织，曼陀罗中即是如此 [36]（见 1.6 节），葡萄新梢可以携带周缘嵌合体，其中体细胞突变持续存在于单一细胞层（L1 或 L2）中而未被清除 [37]。芽变同样可能是持续存在而非被清除的体细胞重排，Tempranillo Blanco 的重排就是在体细胞生长过程中稳定下来的 [33]。苗圃对插条的选择作用于整个新梢，而不是通过 Klekowski 所说的内部细胞谱系过滤机制。在葡萄克隆中，Callipo 等报告单核苷酸多态性（SNP）和结构变异在编码序列中明显偏少 [40]。这一模式可以用来检验二倍体期选择，但不能表明它，因为纯化选择，以及与 DNA 甲基化相关的突变率差异，都是另外的解释 [38, 40]。
 
 ## 11.5 地位与理由
 
@@ -94,7 +94,7 @@ Boechera 显示了无融合生殖个体中预测的积累 [23]，而 Ranunculus 
 
 ### 11.6.2 克隆作物
 
-木薯经过驯化和克隆繁殖后携带许多已固定的有害氨基酸变化，有限的重组使清除失效 [29]。栽培葡萄杂合状态的有害突变多于野生葡萄，部分原因是克隆繁殖保护了隐性突变 [30]。在一个黑比诺系谱中，克隆掩盖的有害变异和结构变异随后被自交清除 [31]。在一株测序深度超过 50× 的克隆繁殖 *Cannabis sativa* 品种 Honey Banana 单株中，顶部携带近 60 万个独有变异，四个大麻素–萜类途径基因的核苷酸多样性（π）超过平均水平的两倍；作者提出，植株内多样性可能促成克隆衰退 [64]。
+木薯经过驯化和克隆繁殖后携带许多已固定的有害氨基酸变化，有限的重组使清除失效 [29]。栽培葡萄杂合状态的有害突变多于野生葡萄，部分原因是克隆繁殖保护了隐性突变 [30]。黎凡特栽培葡萄的预测有害负荷高于欧亚栽培葡萄，符合该群体受到更强选择或起源更近 [97]。在葡萄、菠萝、水稻、大豆和番茄中，预测有害突变的衍生杂合度高于其他基因变异；该比较中的葡萄和菠萝是克隆繁殖作物 [98]。酿酒葡萄中的渐渗区域携带更高的有害负荷，多数有害 SNP 和结构变异以杂合状态被隐藏，作者部分将其归因于克隆繁殖 [96]。在一个黑比诺系谱中，克隆掩盖的有害变异和结构变异随后被自交清除 [31]。四倍体马铃薯是减数分裂有限的克隆繁殖同源四倍体，在两个定相品种组装中，近四分之一的位点带有预测的功能失调或有害等位基因；作者指出这一比例很可能被高估 [84]。一个二倍体马铃薯面板含有 367,499 个推断的有害变异，其中约一半位于非编码区，纳入这些变异使产量的基因组预测准确度提高了 24.7% [85]。一个包含 60 个单倍型的定相马铃薯泛基因组鉴定出 19,625 个推定有害结构变异，并发现有害 SNP 在耦合相中富集于这些结构变异附近 [86]。在一株测序深度超过 50× 的克隆繁殖 *Cannabis sativa* 品种 Honey Banana 单株中，顶部携带近 60 万个独有变异，四个大麻素–萜类途径基因的核苷酸多样性（π）超过平均水平的两倍；作者提出，植株内多样性可能促成克隆衰退 [64]。
 
 ### 11.6.3 体细胞突变
 
@@ -102,7 +102,7 @@ Boechera 显示了无融合生殖个体中预测的积累 [23]，而 Ranunculus 
 
 ### 11.6.4 断裂的染色体末端
 
-McClintock 在玉米（*Zea mays*）中表明，断裂的染色体末端在某些组织中可以保持不稳定，并产生进一步的重排 [35]。在**断裂–融合–桥循环**中，断裂末端发生融合，在后期形成染色体桥，并再次断裂，反复产生重排和丢失，直到末端愈合 [35]。这一过程不同于转座元件插入，也不同于平稳的 SNP 分子钟，这类循环预期会留下倒位重复、染色体桥或波动的拷贝数等结构特征，而不仅仅是点突变。结构变异与 SNP 在葡萄克隆中被发现 [40]，也在一个包含品种和野生祖先的更广样本中被发现 [39]。Tempranillo Blanco 就是通过一次灾难性的、类染色体碎裂的不平衡重排产生的，该重排使 313 个基因缺失了一个拷贝 [33]。Tempranillo Blanco 的这一重排并未被证明是断裂–融合–桥循环：Carbonell-Bejerano 等描述的是类染色体碎裂模式 [33]，半合子缺失可以由单次断裂引起而无需循环，类染色体碎裂事件是一类相关现象，并不是桥循环的自动证据。对克隆谱系而言，主要的警示在于，只统计 SNP 会掩盖大型体细胞重排（包括可能存在的断裂–融合–桥循环），并低估突变变化 [33, 40]。
+McClintock 在玉米（*Zea mays*）中表明，断裂的染色体末端在某些组织中可以保持不稳定，并产生进一步的重排 [35]。在**断裂–融合–桥循环**中，断裂末端发生融合，在后期形成染色体桥，并再次断裂，反复产生重排和丢失，直到末端愈合 [35]。这一过程不同于转座元件插入，也不同于平稳的 SNP 分子钟，这类循环预期会留下倒位重复、染色体桥或波动的拷贝数等结构特征，而不仅仅是点突变。结构变异与 SNP 在葡萄克隆中被发现 [40]，也在一个包含品种和野生祖先的更广样本中被发现 [39]。Tempranillo Blanco 就是通过一次灾难性的、类染色体碎裂的不平衡重排产生的，该重排使 313 个基因缺失了一个拷贝 [33]。Tempranillo Blanco 的这一重排并未被表明是断裂–融合–桥循环：Carbonell-Bejerano 等描述的是类染色体碎裂模式 [33]，半合子缺失可以由单次断裂引起而无需循环，类染色体碎裂事件是一类相关现象，并不是桥循环的自动证据。对克隆谱系而言，主要的警示在于，只统计 SNP 会掩盖大型体细胞重排（包括可能存在的断裂–融合–桥循环），并低估突变变化 [33, 40]。
 
 ## 11.7 用公开数据检验
 
@@ -134,7 +134,7 @@ McClintock 在玉米（*Zea mays*）中表明，断裂的染色体末端在某�
 
 ### 11.8.2 蛭形轮虫等长期无性生物与水平转移
 
-2008 年有报道称，蛭形轮虫在端粒区域携带许多看似源自细菌、真菌和植物的基因及可动元件，其中包括完整且可转录的含内含子基因，以及一个在 *Escherichia coli* 中可产生有活性酶的类细菌基因 [47]。2015 年对四种同属蛭形轮虫（两种永久水生、两种定期干燥脱水；其中一种经全基因组确认）的一项调查发现，近一半的外源基因早于超过 6000 万年前的科级分化，而另有数百个为物种特有，表明水平基因转移（HGT）一直在持续发生，估计速率为每百万年获得 12.8 个而丢失 2.0 个 [59]。外源基因主要编码酶，在干燥脱水物种中更为频繁，但水生物种仍获得了数百个外源基因，并差异性地丢失了曾与干燥脱水保护相关的祖先外源基因 [59]。其他类群中是否存在广泛的 HGT 存在争议：2015 年一项缓步动物分析报道，约六分之一的基因来自 HGT，补充、扩增并替代了包括胁迫耐受基因在内的内源基因家族 [60]；而 2016 年一项独立的 *Hypsibius dujardini* 基因组研究发现 HGT 比例很低，并得出结论认为先前的说法是未去除污染物造成的假象 [61]；两篇论文都未将缓步动物描述为无性生物，且这一分歧仍未解决 [60, 61]。在无性节肢动物中，五个独立起源的专性无性竹节虫谱系表现出比有性姊妹种更高的有害突变积累 [55]；而无性甲螨 *Oppiella nova* 中并非由杂交或多倍化引起的单倍型分化（Meselson 效应）支持长期无性生殖，并提示其摆脱了死胡同式的命运 [56]。
+Mark Welch 和 Meselson 在 2000 年报道，蛭形轮虫基因组表现出长期无性生殖且无遗传交换时所预期的等位基因序列分化 [78]。Judson 和 Normark 综述了“古老无性丑闻”，认为若干经典的所谓古老无性案例仍需要能够检测隐蔽有性生殖的基因组检验 [80]。2008 年有报道称，蛭形轮虫在端粒区域携带许多看似源自细菌、真菌和植物的基因及可动元件，其中包括完整且可转录的含内含子基因，以及一个在 *Escherichia coli* 中可产生有活性酶的类细菌基因 [47]。*Adineta vaga* 的基因组被报道与常规减数分裂不相容，等位区域发生重排，基因转换丰富，约 8% 的基因可能来自非后生动物 [79]。对耐干燥和不耐干燥蛭形轮虫的比较基因组发现，专性水生的 Rotaria 物种同源区分化意外地低；在 A. vaga 中被解读为长期无减数分裂演化证据的若干基因组特征，在近缘的 A. ricciae 中基本缺失 [89]。2015 年对四种同属蛭形轮虫（两种永久水生、两种定期干燥脱水；其中一种经全基因组确认）的一项调查发现，近一半的外源基因早于超过 6000 万年前的科级分化，而另有数百个为物种特有，表明水平基因转移（HGT）一直在持续发生，估计速率为每百万年获得 12.8 个而丢失 2.0 个 [59]。外源基因主要编码酶，在干燥脱水物种中更为频繁，但水生物种仍获得了数百个外源基因，并差异性地丢失了曾与干燥脱水保护相关的祖先外源基因 [59]。后来的基因组工作使严格无性的解读变得复杂：11 个野生捕获的 *A. vaga* 基因组显示出接近哈迪–温伯格预期的基因型比例、连锁不平衡衰减、不一致的单倍型系统树以及杂交迹象，作者将其解释为个体间遗传交换和重组的证据 [82]。一个染色体水平组装发现六对同源染色体和大片段杂合性丢失，这是同源染色体之间在有丝分裂双链断裂修复或某种改变的减数分裂中发生重组的特征 [83]。其他类群中是否存在广泛的 HGT 存在争议：2015 年一项缓步动物分析报道，约六分之一的基因来自 HGT，补充、扩增并替代了包括胁迫耐受基因在内的内源基因家族 [60]；而 2016 年一项独立的 *Hypsibius dujardini* 基因组研究发现 HGT 比例很低，并得出结论认为先前的说法是未去除污染物造成的假象 [61]；两篇论文都未将缓步动物描述为无性生物，且这一分歧仍未解决 [60, 61]。在无性节肢动物中，五个独立起源的专性无性竹节虫谱系表现出比有性姊妹种更高的有害突变积累 [55]；而无性甲螨 *Oppiella nova* 中并非由杂交或多倍化引起的单倍型分化（Meselson 效应）支持长期无性生殖，并提示其摆脱了死胡同式的命运 [56]。
 
 ## 11.9 常见错误
 
@@ -181,6 +181,14 @@ McClintock 在玉米（*Zea mays*）中表明，断裂的染色体末端在某�
 
 **图 11.2.** (a) 群体大小为 100、1,000 和 10,000 的单倍体无性群体中 Muller 棘轮转动的模拟，基因组有害突变率 U = 0.1，选择系数 s = 0.02，适合度相乘，从突变–选择平衡开始。一次转动是指任何个体所携带的最少突变数上升一次；n0 = N exp(−U/s) 是负荷最少类的期望大小。(b) 推动和阻止棘轮的因素。由 [`scripts/ch11_muller_ratchet_figures.py`](../scripts/ch11_muller_ratchet_figures.py) 生成，随机种子 20261126。
 
+![图 11.3](../figures/ch11/fig11_3_haigh_click_rate_phase.png)
+
+**图 11.3.** (a) Haigh 的负荷最少类 n0 = N exp(−U/s) 随群体大小 N 和标度负荷 U/s 的变化。等高线标出 n0 = 1、10 和 100。(b) 基因组有害突变率 U = 0.1、选择系数 s = 0.02 的单倍体无性群体中模拟的转动速率，因此 n0 随 N 变化。快速、中间和缓慢三个区间以 n0 接近 1 和 100 处为界。由 [`scripts/fig11_3_haigh_click_rate_phase.py`](../scripts/fig11_3_haigh_click_rate_phase.py) 生成，随机种子 20261126。
+
+![图 11.4](../figures/ch11/fig11_4_hill_robertson_cost_of_sex.png)
+
+**图 11.4.** (a) Barton 关于连锁有害突变降低弱有利等位基因固定概率的近似 exp(−2U/R)，对三种基因组有害突变率 U 随图谱长度 R 的变化。(b) 有性生殖的两倍代价，对照突变益处（协同上位和 Hill–Robertson 干扰）与生态益处（红皇后和纠缠河岸）。(a) 绘制已发表的近似；(b) 是定性预测的示意图，不是经验数据集。由 [`scripts/fig11_4_hill_robertson_cost_of_sex.py`](../scripts/fig11_4_hill_robertson_cost_of_sex.py) 生成。
+
 ## 参考文献
 
 1. Muller HJ (1964) The relation of recombination to mutational advance. *Mutation Research* 1:2-9. https://doi.org/10.1016/0027-5107(64)90047-8
@@ -191,7 +199,7 @@ McClintock 在玉米（*Zea mays*）中表明，断裂的染色体末端在某�
 6. Kondrashov AS (1988) Deleterious mutations and the evolution of sexual reproduction. *Nature* 336:435-440. https://doi.org/10.1038/336435a0
 7. Peck JR (1994) A ruby in the rubbish: beneficial mutations, deleterious mutations and the evolution of sex. *Genetics* 137:597-606. https://doi.org/10.1093/genetics/137.2.597
 8. Morran LT, Schmidt OG, Gelarden IA, et al. (2011) Running with the Red Queen: Host-Parasite Coevolution Selects for Biparental Sex. *Science* 333:216-218. https://doi.org/10.1126/science.1206360
-9. West, Lively, Read (1999) A pluralist approach to sex and recombination. *Journal of Evolutionary Biology* 12:1003-1012. https://doi.org/10.1046/j.1420-9101.1999.00119.x
+9. West SA, Lively CM, Read AF (1999) A pluralist approach to sex and recombination. *Journal of Evolutionary Biology* 12:1003-1012. https://doi.org/10.1046/j.1420-9101.1999.00119.x
 10. Otto S (2009) The Evolutionary Enigma of Sex. *The American Naturalist* 174:S1-S14. https://doi.org/10.1086/599084
 11. Moran NA (1996) Accelerated evolution and Muller's rachet in endosymbiotic bacteria. *Proceedings of the National Academy of Sciences* 93:2873-2878. https://doi.org/10.1073/pnas.93.7.2873
 12. Lynch M (1996) Mutation accumulation in transfer RNAs: molecular evidence for Muller's ratchet in mitochondrial genomes. *Molecular Biology and Evolution* 13:209-220. https://doi.org/10.1093/oxfordjournals.molbev.a025557
@@ -208,7 +216,7 @@ McClintock 在玉米（*Zea mays*）中表明，断裂的染色体末端在某�
 23. Lovell JT, Williamson RJ, Wright SI, et al. (2017) Mutation Accumulation in an Asexual Relative of Arabidopsis. *PLOS Genetics* 13:e1006550. https://doi.org/10.1371/journal.pgen.1006550
 24. Neiman M, Taylor DR (2009) The causes of mutation accumulation in mitochondrial genomes. *Proceedings of the Royal Society B: Biological Sciences* 276:1201-1209. https://doi.org/10.1098/rspb.2008.1758
 25. Pellino M, Hojsgaard D, Schmutzer T, et al. (2013) Asexual genome evolution in the apomictic Ranunculus auricomus complex: examining the effects of hybridization and mutation accumulation. *Molecular Ecology* 22:5908-5921. https://doi.org/10.1111/mec.12533
-26. Hojsgaard D, Hörandl E (2015) A little bit of sex matters for genome evolution in asexual plants. *Frontiers in Plant Science* 6. https://doi.org/10.3389/fpls.2015.00082
+26. Hojsgaard D, Hörandl E (2015) A little bit of sex matters for genome evolution in asexual plants. *Frontiers in Plant Science* 6:82. https://doi.org/10.3389/fpls.2015.00082
 27. Kočí J, Röslein J, Pačes J, et al. (2020) No evidence for accumulation of deleterious mutations and fitness degradation in clonal fish hybrids: Abandoning sex without regrets. *Molecular Ecology* 29:3038-3055. https://doi.org/10.1111/mec.15539
 28. Butcher D (1995) Muller's ratchet, epistasis and mutation effects. *Genetics* 141:431-437. https://doi.org/10.1093/genetics/141.1.431
 29. Ramu P, Esuma W, Kawuki R, et al. (2017) Cassava haplotype map highlights fixation of deleterious mutations during clonal propagation. *Nature Genetics* 49:959-963. https://doi.org/10.1038/ng.3845
@@ -223,27 +231,63 @@ McClintock 在玉米（*Zea mays*）中表明，断裂的染色体末端在某�
 38. Vondras AM, Minio A, Blanco-Ulate B, et al. (2019) The genomic diversification of grapevine clones. *BMC Genomics* 20:972. https://doi.org/10.1186/s12864-019-6211-2
 39. Zhou Y, Minio A, Massonnet M, et al. (2019) The population genetics of structural variants in grapevine domestication. *Nature Plants* 5:965-979. https://doi.org/10.1038/s41477-019-0507-8
 40. Callipo P, Robinson H, Schmidt M, et al. (2026) A dual genome-methylome map of clonal evolution in grapevine. *Genome Biology* 27:221. https://doi.org/10.1186/s13059-026-04184-x
-[41] Desai MM, Fisher DS (2007) Beneficial Mutation–Selection Balance and the Effect of Linkage on Positive Selection. *Genetics* 176:1759-1798. https://doi.org/10.1534/genetics.106.067678
-[42] Neher RA (2013) Genetic Draft, Selective Interference, and Population Genetics of Rapid Adaptation. *Annual Review of Ecology, Evolution, and Systematics* 44:195-215. https://doi.org/10.1146/annurev-ecolsys-110512-135920
-[43] Neher RA, Shraiman BI (2011) Genetic Draft and Quasi-Neutrality in Large Facultatively Sexual Populations. *Genetics* 188:975-996. https://doi.org/10.1534/genetics.111.128876
-[44] Weissman DB, Barton NH (2012) Limits to the Rate of Adaptive Substitution in Sexual Populations. *PLoS Genetics* 8:e1002740. https://doi.org/10.1371/journal.pgen.1002740
-[45] Lehtonen J, Jennions MD, Kokko H (2012) The many costs of sex. *Trends in Ecology & Evolution* 27:172-178. https://doi.org/10.1016/j.tree.2011.09.016
-[46] Bachtrog D (2013) Y-chromosome evolution: emerging insights into processes of Y-chromosome degeneration. *Nature Reviews Genetics* 14:113-124. https://doi.org/10.1038/nrg3366
-[47] Gladyshev EA, Meselson M, Arkhipova IR (2008) Massive Horizontal Gene Transfer in Bdelloid Rotifers. *Science* 320:1210-1213. https://doi.org/10.1126/science.1156407
-[48] Jain K (2019) Interference Effects of Deleterious and Beneficial Mutations in Large Asexual Populations. *Genetics* 211:1357-1369. https://doi.org/10.1534/genetics.119.301960
-[49] Good BH, McDonald MJ, Barrick JE, et al. (2017) The dynamics of molecular evolution over 60,000 generations. *Nature* 551:45-50. https://doi.org/10.1038/nature24287
-[50] Gibson AK, Delph LF, Lively CM (2017) The two-fold cost of sex: Experimental evidence from a natural system. *Evolution Letters* 1:6-15. https://doi.org/10.1002/evl3.1
-[51] Sharp NP, Otto SP (2016) Evolution of sex: Using experimental genomics to select among competing theories. *BioEssays* 38:751-757. https://doi.org/10.1002/bies.201600074
-[52] Parée T, Teotónio H (2025) Experimental tests on the evolution of sex and recombination and their adaptive significance. *Journal of Evolutionary Biology* 38:798-810. https://doi.org/10.1093/jeb/voaf028
-[53] Peabody V GL, Li H, Kao KC (2017) Sexual recombination and increased mutation rate expedite evolution of Escherichia coli in varied fitness landscapes. *Nature Communications* 8. https://doi.org/10.1038/s41467-017-02323-4
-[54] Ho EKH, Agrawal AF (2017) Aging asexual lineages and the evolutionary maintenance of sex. *Evolution* 71:1865-1875. https://doi.org/10.1111/evo.13260
-[55] Bast J, Parker DJ, Dumas Z, et al. (2018) Consequences of Asexuality in Natural Populations: Insights from Stick Insects. *Molecular Biology and Evolution* 35:1668-1677. https://doi.org/10.1093/molbev/msy058
-[56] Brandt A, Tran Van P, Bluhm C, et al. (2021) Haplotype divergence supports long-term asexuality in the oribatid mite Oppiella nova. *Proceedings of the National Academy of Sciences* 118. https://doi.org/10.1073/pnas.2101485118
-[57] Melnikov SV, Manakongtreecheep K, Rivera KD, et al. (2018) Muller’s Ratchet and Ribosome Degeneration in the Obligate Intracellular Parasites Microsporidia. *International Journal of Molecular Sciences* 19:4125. https://doi.org/10.3390/ijms19124125
-[58] Bennett GM, Moran NA (2015) Heritable symbiosis: The advantages and perils of an evolutionary rabbit hole. *Proceedings of the National Academy of Sciences* 112:10169-10176. https://doi.org/10.1073/pnas.1421388112
-[59] Eyres I, Boschetti C, Crisp A, et al. (2015) Horizontal gene transfer in bdelloid rotifers is ancient, ongoing and more frequent in species from desiccating habitats. *BMC Biology* 13. https://doi.org/10.1186/s12915-015-0202-9
-[60] Boothby TC, Tenlen JR, Smith FW, et al. (2015) Evidence for extensive horizontal gene transfer from the draft genome of a tardigrade. *Proceedings of the National Academy of Sciences* 112:15976-15981. https://doi.org/10.1073/pnas.1510461112
-[61] Koutsovoulos G, Kumar S, Laetsch DR, et al. (2016) No evidence for extensive horizontal gene transfer in the genome of the tardigrade Hypsibius dujardini. *Proceedings of the National Academy of Sciences* 113:5053-5058. https://doi.org/10.1073/pnas.1600338113
-[62] Orr AJ, Padovan A, Kainer D, et al. (2020) A phylogenomic approach reveals a low somatic mutation rate in a long-lived plant. *Proceedings of the Royal Society B: Biological Sciences* 287:20192364. https://doi.org/10.1098/rspb.2019.2364
-[63] Hofmeister BT, Denkena J, Colomé-Tatché M, et al. (2020) A genome assembly and the somatic genetic and epigenetic mutation rate in a wild long-lived perennial Populus trichocarpa. *Genome Biology* 21. https://doi.org/10.1186/s13059-020-02162-5
-[64] Adamek K, Jones AMP, Torkamaneh D (2022) Accumulation of somatic mutations leads to genetic mosaicism in cannabis. *The Plant Genome* 15:e20169. https://doi.org/10.1002/tpg2.20169
+41. Desai MM, Fisher DS (2007) Beneficial Mutation–Selection Balance and the Effect of Linkage on Positive Selection. *Genetics* 176:1759-1798. https://doi.org/10.1534/genetics.106.067678
+42. Neher RA (2013) Genetic Draft, Selective Interference, and Population Genetics of Rapid Adaptation. *Annual Review of Ecology, Evolution, and Systematics* 44:195-215. https://doi.org/10.1146/annurev-ecolsys-110512-135920
+43. Neher RA, Shraiman BI (2011) Genetic Draft and Quasi-Neutrality in Large Facultatively Sexual Populations. *Genetics* 188:975-996. https://doi.org/10.1534/genetics.111.128876
+44. Weissman DB, Barton NH (2012) Limits to the Rate of Adaptive Substitution in Sexual Populations. *PLoS Genetics* 8:e1002740. https://doi.org/10.1371/journal.pgen.1002740
+45. Lehtonen J, Jennions MD, Kokko H (2012) The many costs of sex. *Trends in Ecology & Evolution* 27:172-178. https://doi.org/10.1016/j.tree.2011.09.016
+46. Bachtrog D (2013) Y-chromosome evolution: emerging insights into processes of Y-chromosome degeneration. *Nature Reviews Genetics* 14:113-124. https://doi.org/10.1038/nrg3366
+47. Gladyshev EA, Meselson M, Arkhipova IR (2008) Massive Horizontal Gene Transfer in Bdelloid Rotifers. *Science* 320:1210-1213. https://doi.org/10.1126/science.1156407
+48. Jain K (2019) Interference Effects of Deleterious and Beneficial Mutations in Large Asexual Populations. *Genetics* 211:1357-1369. https://doi.org/10.1534/genetics.119.301960
+49. Good BH, McDonald MJ, Barrick JE, et al. (2017) The dynamics of molecular evolution over 60,000 generations. *Nature* 551:45-50. https://doi.org/10.1038/nature24287
+50. Gibson AK, Delph LF, Lively CM (2017) The two-fold cost of sex: Experimental evidence from a natural system. *Evolution Letters* 1:6-15. https://doi.org/10.1002/evl3.1
+51. Sharp NP, Otto SP (2016) Evolution of sex: Using experimental genomics to select among competing theories. *BioEssays* 38:751-757. https://doi.org/10.1002/bies.201600074
+52. Parée T, Teotónio H (2025) Experimental tests on the evolution of sex and recombination and their adaptive significance. *Journal of Evolutionary Biology* 38:798-810. https://doi.org/10.1093/jeb/voaf028
+53. Peabody V GL, Li H, Kao KC (2017) Sexual recombination and increased mutation rate expedite evolution of Escherichia coli in varied fitness landscapes. *Nature Communications* 8:2112. https://doi.org/10.1038/s41467-017-02323-4
+54. Ho EKH, Agrawal AF (2017) Aging asexual lineages and the evolutionary maintenance of sex. *Evolution* 71:1865-1875. https://doi.org/10.1111/evo.13260
+55. Bast J, Parker DJ, Dumas Z, et al. (2018) Consequences of Asexuality in Natural Populations: Insights from Stick Insects. *Molecular Biology and Evolution* 35:1668-1677. https://doi.org/10.1093/molbev/msy058
+56. Brandt A, Tran Van P, Bluhm C, et al. (2021) Haplotype divergence supports long-term asexuality in the oribatid mite Oppiella nova. *Proceedings of the National Academy of Sciences* 118:e2101485118. https://doi.org/10.1073/pnas.2101485118
+57. Melnikov SV, Manakongtreecheep K, Rivera KD, et al. (2018) Muller’s Ratchet and Ribosome Degeneration in the Obligate Intracellular Parasites Microsporidia. *International Journal of Molecular Sciences* 19:4125. https://doi.org/10.3390/ijms19124125
+58. Bennett GM, Moran NA (2015) Heritable symbiosis: The advantages and perils of an evolutionary rabbit hole. *Proceedings of the National Academy of Sciences* 112:10169-10176. https://doi.org/10.1073/pnas.1421388112
+59. Eyres I, Boschetti C, Crisp A, et al. (2015) Horizontal gene transfer in bdelloid rotifers is ancient, ongoing and more frequent in species from desiccating habitats. *BMC Biology* 13:90. https://doi.org/10.1186/s12915-015-0202-9
+60. Boothby TC, Tenlen JR, Smith FW, et al. (2015) Evidence for extensive horizontal gene transfer from the draft genome of a tardigrade. *Proceedings of the National Academy of Sciences* 112:15976-15981. https://doi.org/10.1073/pnas.1510461112
+61. Koutsovoulos G, Kumar S, Laetsch DR, et al. (2016) No evidence for extensive horizontal gene transfer in the genome of the tardigrade Hypsibius dujardini. *Proceedings of the National Academy of Sciences* 113:5053-5058. https://doi.org/10.1073/pnas.1600338113
+62. Orr AJ, Padovan A, Kainer D, et al. (2020) A phylogenomic approach reveals a low somatic mutation rate in a long-lived plant. *Proceedings of the Royal Society B: Biological Sciences* 287:20192364. https://doi.org/10.1098/rspb.2019.2364
+63. Hofmeister BT, Denkena J, Colomé-Tatché M, et al. (2020) A genome assembly and the somatic genetic and epigenetic mutation rate in a wild long-lived perennial Populus trichocarpa. *Genome Biology* 21:259. https://doi.org/10.1186/s13059-020-02162-5
+64. Adamek K, Jones AMP, Torkamaneh D (2022) Accumulation of somatic mutations leads to genetic mosaicism in cannabis. *The Plant Genome* 15:e20169. https://doi.org/10.1002/tpg2.20169
+65. Hill WG, Robertson A (1966) The effect of linkage on limits to artificial selection. *Genetical Research* 8:269-294. https://doi.org/10.1017/S0016672300010156
+66. Barton NH (1995) Linkage and the limits to natural selection. *Genetics* 140:821-841. https://doi.org/10.1093/genetics/140.2.821
+67. Otto SP, Lenormand T (2002) Resolving the paradox of sex and recombination. *Nature Reviews Genetics* 3:252-261. https://doi.org/10.1038/nrg761
+68. Stephan W, Chao L, Smale JG (1993) The advance of Muller’s ratchet in a haploid asexual population: approximate solutions based on diffusion theory. *Genetical Research* 61:225-231. https://doi.org/10.1017/S0016672300031384
+69. Kondrashov AS (1982) Selection against harmful mutations in large sexual and asexual populations. *Genetical Research* 40:325-332. https://doi.org/10.1017/S0016672300019194
+70. Kondrashov AS (1984) Deleterious mutations as an evolutionary factor. 1. The advantage of recombination. *Genetical Research* 44:199-217. https://doi.org/10.1017/S0016672300026392
+71. Kondrashov AS (1993) Classification of hypotheses on the advantage of amphimixis. *Journal of Heredity* 84:372-387. https://doi.org/10.1093/oxfordjournals.jhered.a111358
+72. Maynard Smith J (1971) What use is sex? *Journal of Theoretical Biology* 30:319-335. https://doi.org/10.1016/0022-5193(71)90058-0
+73. Maynard Smith J (1978) *The Evolution of Sex*. Cambridge University Press. ISBN 052121887X.
+74. Bell G (1982) *The Masterpiece of Nature: The Evolution and Genetics of Sexuality*. University of California Press. ISBN 0520045831.
+75. Van Valen L (1973) A new evolutionary law. *Evolutionary Theory* 1:1-30.
+76. Gordo I, Charlesworth B (2000) On the speed of Muller’s ratchet. *Genetics* 156:2137-2140. https://doi.org/10.1093/genetics/156.4.2137
+77. Gordo I, Charlesworth B (2001) The speed of Muller’s ratchet with background selection, and the degeneration of Y chromosomes. *Genetical Research* 78:149-161. https://doi.org/10.1017/S0016672301005213
+78. Mark Welch DB, Meselson M (2000) Evidence for the evolution of bdelloid rotifers without sexual reproduction or genetic exchange. *Science* 288:1211-1215. https://doi.org/10.1126/science.288.5469.1211
+79. Flot JF, Hespeels B, Li X, et al. (2013) Genomic evidence for ameiotic evolution in the bdelloid rotifer Adineta vaga. *Nature* 500:453-457. https://doi.org/10.1038/nature12326
+80. Judson OP, Normark BB (1996) Ancient asexual scandals. *Trends in Ecology & Evolution* 11:41-46. https://doi.org/10.1016/0169-5347(96)81040-8
+81. Jaron KS, Parker DJ, Anselmetti Y, et al. (2022) Convergent consequences of parthenogenesis on stick insect genomes. *Science Advances* 8:eabg3842. https://doi.org/10.1126/sciadv.abg3842
+82. Vakhrusheva OA, Mnatsakanova EA, Galimov YR, et al. (2020) Genomic signatures of recombination in a natural population of the bdelloid rotifer Adineta vaga. *Nature Communications* 11:6421. https://doi.org/10.1038/s41467-020-19614-y
+83. Simion P, Narayan J, Houtain A, et al. (2021) Chromosome-level genome assembly reveals homologous chromosomes and recombination in asexual rotifer Adineta vaga. *Science Advances* 7:eabg4216. https://doi.org/10.1126/sciadv.abg4216
+84. Hoopes G, Meng X, Hamilton JP, et al. (2022) Phased, chromosome-scale genome assemblies of tetraploid potato reveal a complex genome, transcriptome, and predicted proteome landscape underpinning genetic diversity. *Molecular Plant* 15:520-536. https://doi.org/10.1016/j.molp.2022.01.003
+85. Wu Y, Li D, Hu Y, et al. (2023) Phylogenomic discovery of deleterious mutations facilitates hybrid potato breeding. *Cell* 186:2313-2328. https://doi.org/10.1016/j.cell.2023.04.008
+86. Cheng L, Wang N, Bao Z, et al. (2025) Leveraging a phased pangenome for haplotype design of hybrid potato. *Nature* 640:408-417. https://doi.org/10.1038/s41586-024-08476-9
+87. Otto SP, Barton NH (1997) The evolution of recombination: removing the limits to natural selection. *Genetics* 147:879-906. https://doi.org/10.1093/genetics/147.2.879
+88. Charlesworth B (1990) Mutation-selection balance and the evolutionary advantage of sex and recombination. *Genetical Research* 55:199-221. https://doi.org/10.1017/S0016672300025532
+89. Nowell RW, Almeida P, Wilson CG, et al. (2018) Comparative genomics of bdelloid rotifers: Insights from desiccating and nondesiccating species. *PLOS Biology* 16:e2004830. https://doi.org/10.1371/journal.pbio.2004830
+90. Charlesworth B, Charlesworth D (2000) The degeneration of Y chromosomes. *Philosophical Transactions of the Royal Society B: Biological Sciences* 355:1563-1572. https://doi.org/10.1098/rstb.2000.0717
+91. Rhie A, Nurk S, Cechova M, et al. (2023) The complete sequence of a human Y chromosome. *Nature* 621:344-354. https://doi.org/10.1038/s41586-023-06457-y
+92. Lively CM (1987) Evidence from a New Zealand snail for the maintenance of sex by parasitism. *Nature* 328:519-521. https://doi.org/10.1038/328519a0
+93. Bellott DW, Hughes JF, Skaletsky H, et al. (2014) Mammalian Y chromosomes retain widely expressed dosage-sensitive regulators. *Nature* 508:494-499. https://doi.org/10.1038/nature13206
+94. Charlesworth B (1978) Model for evolution of Y chromosomes and dosage compensation. *Proceedings of the National Academy of Sciences* 75:5618-5622. https://doi.org/10.1073/pnas.75.11.5618
+95. Hamilton WD (1980) Sex versus non-sex versus parasite. *Oikos* 35:282-290. https://doi.org/10.2307/3544435
+96. Xiao H, Liu Z, Wang N, et al. (2023) Adaptive and maladaptive introgression in grapevine domestication. *Proceedings of the National Academy of Sciences* 120:e2222041120. https://doi.org/10.1073/pnas.2222041120
+97. Sivan A, Rahimi O, Lavi B, et al. (2021) Genomic evidence supports an independent history of Levantine and Eurasian grapevines. *Plants, People, Planet* 3:414-427. https://doi.org/10.1002/ppp3.10197
+98. Zhu M, Cheng Y, Wu S, et al. (2022) Deleterious mutations are characterized by higher genomic heterozygosity than other genic variants in plant genomes. *Genomics* 114:110290. https://doi.org/10.1016/j.ygeno.2022.110290
+99. Skaletsky H, Kuroda-Kawaguchi T, Minx PJ, et al. (2003) The male-specific region of the human Y chromosome is a mosaic of discrete sequence classes. *Nature* 423:825-837. https://doi.org/10.1038/nature01722
+100. Hamilton WD, Axelrod R, Tanese R (1990) Sexual reproduction as an adaptation to resist parasites (a review). *Proceedings of the National Academy of Sciences* 87:3566-3573. https://doi.org/10.1073/pnas.87.9.3566
