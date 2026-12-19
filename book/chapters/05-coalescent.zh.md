@@ -8,35 +8,47 @@
 
 ### 5.1.1 理论的陈述
 
-溯祖把群体遗传学倒过来看。它不追踪等位基因频率向前的变化，而是追踪 n 个基因拷贝样本的祖先，直到它们汇合到一个共同祖先。在 2N 个基因拷贝的群体中，每对谱系（lineage）每代合并（溯祖）的概率约为 1/(2N)，因此有 k 条谱系时，到下一次合并的等待时间近似服从速率为 k(k−1)/2 的指数分布（时间单位为 2N 代）。然后把突变放到树的枝上。
+溯祖把群体遗传学倒过来看。它不追踪等位基因频率向前的变化，而是追踪 n 个基因拷贝样本的祖先，直到它们汇合到一个共同祖先。大小为 N 的二倍体群体有 2N 个基因拷贝。每对谱系（lineage）每代合并（溯祖）的概率约为 1/(2N)，因此两两溯祖速率为 1/(2N)。有 k 条谱系时共有 k(k−1)/2 对，时间以 2N 代为单位时，到下一次合并的等待时间服从速率为 k(k−1)/2 的指数分布。然后把突变放到树的枝上。只要后代数相对于群体大小的方差较小，同一谱系就是 Wright–Fisher 模型以及若干相关可交换模型在大群体下的极限 [3, 4]。
 
 多态数据反映了一段独特、不可重复的演化历史，而溯祖为分析遗传多态性提供了一个统一的统计框架 [8]。在扩散时间尺度上，谱系（genealogy）过程和血统线过程简化并统一了经典的选择中性模型，包括多等位基因单基因座 Wright–Fisher 模型、无限位点模型和无限等位基因模型 [28]。放到所得谱系上的突变可以划分为外枝突变和内枝突变，二者的统计性质对选择中性的依赖方式不同，为检验某一基因座上的突变是否中性提供了基础 [30]。
 
 ### 5.1.2 历史与关键论文
 
-更早的抽样理论提出了问题。Ewens 推导了选择中性位点等位基因计数的抽样分布，并用它检验中性 [1]。Watterson 得到了在有反复突变、无重组的群体中样本分离位点数的分布 [2]。Kingman 在 1982 年把溯祖定义为一个随机过程 [3]，后来回顾了这些想法在 1974–1982 年间如何形成 [4]。1983 年，Hudson 研究了带交换的无限位点模型，推导了有重组时分离位点数的方差 [5]；Tajima 建立了在突变与漂变下抽样 DNA 序列之间预期关系的理论，包括序列间核苷酸差异数 [6]。1984 年，Tavaré 综述了谱系过程和血统线过程，阐明了谱系马尔可夫链和扩散时间尺度近似在经典中性模型中的核心作用 [28]。Tajima 随后比较了分离位点数和两两差异这两种变异估计，构建了中性突变假说的检验 [7]。1993 年，Fu 和 Li 将突变划分为谱系的外枝和内枝两类，并根据它们与 θ 估计值之间的关系推导了中性统计检验 [30]。1994 年，Griffiths 和 Tavaré 建立了群体大小确定性变化下的溯祖抽样理论，给出了无限等位基因、无限位点和有限位点模型的递推式与蒙特卡洛近似，并以一个北美印第安部落的线粒体控制区数据为例加以说明 [29]。Rosenberg 和 Nordborg 把溯祖概括为分析多态数据的统一统计框架 [8]。
+更早的抽样理论提出了问题。Ewens 推导了选择中性位点等位基因计数的抽样分布，并用它检验中性 [1]。Watterson 得到了在有反复突变、无重组的群体中样本分离位点数的分布 [2]。Kingman 在 1982 年把溯祖定义为一个随机过程 [3]，后来回顾了这些想法在 1974–1982 年间如何形成 [4]。1983 年，Hudson 研究了带交换的无限位点模型，推导了有重组时分离位点数的方差 [5]；Tajima 建立了在突变与漂变下抽样 DNA 序列之间预期关系的理论，包括序列间核苷酸差异数 [6]。1984 年，Tavaré 综述了谱系过程和血统线过程，阐明了谱系马尔可夫链和扩散时间尺度近似在经典中性模型中的核心作用 [28]。Tajima 随后比较了分离位点数和两两差异这两种变异估计，构建了中性突变假说的检验 [7]。1993 年，Fu 和 Li 将突变划分为谱系的外枝和内枝两类，并根据它们与 θ 估计值之间的关系推导了中性统计检验 [30]。1994 年，Griffiths 和 Tavaré 建立了群体大小确定性变化下的溯祖抽样理论，给出了无限等位基因、无限位点和有限位点模型的递推式与蒙特卡洛近似，并以一个北美印第安部落的线粒体控制区数据为例加以说明 [29]。Rosenberg 和 Nordborg 把溯祖概括为分析多态数据的统一统计框架 [8]。Nordborg 和 Tavaré 综述了连锁不平衡如何记录同一段谱系历史 [77]。
 
 ## 5.2 预测
 
-### 5.2.1 树的形状
+### 5.2.1 Kingman n-溯祖
 
-n = 10 时，到最近共同祖先的期望时间为 2(1 − 1/n) = 1.8 个 2N 代单位，其中一半以上花在等待最后两条谱系合并上（图 5.2a）。
+Kingman n-溯祖是样本划分上的连续时间马尔可夫链 [3]。还剩 k 条谱系时，每一对独立合并，因此当时间以 2N 代为单位时，到下一次合并的等待时间 T_k 服从速率为 k(k−1)/2 的指数分布。期望为 E[T_k] = 2/(k(k−1))。这些等待时间相互独立。样本 n = 10 时，E[T_10] = 2/90 ≈ 0.022，E[T_3] = 2/6 ≈ 0.333，E[T_2] = 1，九段等待时间之和为 1.8（图 5.4a）。仅最后一段等待就占到最近共同祖先期望时间的 1/1.8 ≈ 0.556。
 
-### 5.2.2 变异量
+### 5.2.2 树高与总枝长
 
-在无限位点模型下，分离位点数的期望为 θ 乘以 i = 1 到 n − 1 的 1/i 之和，两两差异的期望为 θ [2, 6]。Tajima 的理论表明，平均核苷酸差异数和核子多样性的估计值具有较大的随机方差，因此增大样本量并不能显著降低该方差 [6]。
+到最近共同祖先的时间是从 n 条谱系一直合并到 1 条谱系的等待时间之和，因此 E[T_MRCA] = 2(1 − 1/n)。这一期望先迅速上升，随后趋近于 2：n = 2 时为 1.0，n = 10 时为 1.8，n = 40 时为 1.95（图 5.4b）。因此继续增加序列，对树的期望深度贡献很小。总枝长则不同。还剩 k 条谱系时，突变在 k 条枝上积累，期望总长度为 E[T_total] = 2 Σ_{i=1}^{n−1} 1/i。n = 10 时为 2 × 2.828968… ≈ 5.66，并且继续按 2 log n 增长（图 5.4b）。多出来的长度大部分在短的外枝上。
 
-### 5.2.3 位点频率谱
+### 5.2.3 Watterson 的 θ_W 与 Tajima 的 π
 
-含 i 个衍生拷贝的位点数期望与 1/i 成正比（图 5.2b）。群体扩张增加单例；下降或结构增加中频变异；Tajima’s D 概括了这种差异 [7]。在选择中性下，无论样本量大小，外枝突变数的期望均等于 θ = 4Ne·μ，而且这一数目在选择作用下很可能偏离期望，而内枝突变受影响较小 [30]。
+在无限位点模型下，一个突变至多发生一次，突变率只通过 θ 进入。对二倍体群体，常用标度为 θ = 4 N_e μ。分离位点数的期望为 E[S] = θ a_n，其中 a_n = Σ_{i=1}^{n−1} 1/i，因为总枝长的每个单位以速率 θ/2 贡献突变，且 E[T_total] = 2 a_n [2]。Watterson 估计量为 θ_W = S / a_n。Tajima 的 π 是两两核苷酸差异的平均数，其期望为 θ [6]。在标准中性模型下，两个估计量期望相同，方差不同。Tajima 的理论表明，平均核苷酸差异数和核子多样性的估计值具有较大的随机方差，因此增大样本量并不能显著降低该方差 [6]。
 
-### 5.2.4 重组
+### 5.2.4 位点频率谱
 
-沿染色体，谱系在重组断点处改变，因此一个基因组带有许多相关的局部树 [5]。这是序贯马尔可夫近似的基础 [9]。通过禁止没有重叠祖先材料的谱系之间发生合并，该近似沿序列产生了一个马尔可夫过程，其性质与完整的带重组的溯祖非常相似 [9]。
+设 ξ_i 为衍生等位基因出现在 n 个抽样拷贝中的 i 个拷贝上的位点数。在标准中性溯祖下，E[ξ_i] = θ/i，i = 1, …, n−1（图 5.2b）。稀有等位基因占主导：n = 20 且 θ = 1 时，单例的期望计数为 1，频率为 10 的期望计数为 0.1。群体扩张增加单例；下降或结构增加中频变异；Tajima’s D 概括了 θ_W 与 π 的差异 [7]。在选择中性下，无论样本量大小，外枝突变数的期望均等于 θ = 4 N_e μ，而且这一数目在选择作用下很可能偏离期望，而内枝突变受影响较小 [30]。
 
-### 5.2.5 群体历史留下痕迹
+### 5.2.5 变化的群体大小与 IICR
 
-时间 t 处的溯祖速率与当时群体大小成反比，因此一个基因组中溯祖时间的分布带有过去群体大小的信息 [10]。
+若群体大小确定性变化，溯祖仍是同一过程，只是时钟速度与 N_e(t) 成反比 [29]。瓶颈在群体较小时提高溯祖速率；扩张则降低它，因此近期溯祖变少，较早的溯祖集中在较小的祖先群体中（图 5.5a）。时间 t 处的两两溯祖速率与当时群体大小成反比，因此一个基因组中溯祖时间的分布带有过去群体大小的信息 [10]。逆瞬时溯祖速率（IICR）是该两两速率的倒数。在随机交配群体中，IICR 等于相对大小轨迹。因此瓶颈、扩张和恒定大小会产生不同的 IICR 曲线（图 5.5b）。同一条曲线并不只对应大小变化：结构也可以重现它，所以 IICR 图是样本的汇总，不是普查历史 [19, 20]。
+
+### 5.2.6 重组、ARG 与 SMC
+
+沿染色体，谱系在重组断点处改变，因此一个基因组带有许多相关的局部树 [5]。Griffiths 和 Marjoram 建立了带重组样本的祖先推断 [73]，Wiuf 和 Hein 把重组描述为沿序列切开祖先材料的点过程 [74]。由溯祖事件和重组事件构成的图就是祖先重组图（ARG）。完整 ARG 对长序列不便使用。序贯马尔可夫溯祖（SMC）只保留局部树，并让它沿序列按马尔可夫过程改变 [9]。通过禁止没有重叠祖先材料的谱系之间发生合并，该近似产生的过程与完整的带重组溯祖非常相似 [9]。Marjoram 和 Wall 实现了该算法，并加入称为 SMC′ 的修改：在加入新的重组谱系之后，再删除旧谱系 [75]。这一改动恢复了原 SMC 排除的一类重组，即重组产生的两条谱系在与任何其他谱系合并之前先彼此合并。该修改使近似与完整溯祖的吻合略有改善 [75]。Chen、Marjoram 和 Wall 随后建立了快速、灵活的 DNA 序列数据模拟器 [76]。
+
+### 5.2.7 结构溯祖与不完全谱系分选
+
+在地理结构群体中，两条谱系只有处于同一 deme 时才能合并，迁移则把谱系在 deme 之间移动 [85, 86]。Wakeley 推导了 Wright 岛模型中分离位点的分布 [87]，Wilkinson-Herbots 比较了若干结构模型下的谱系与分化 [88]。当 deme 较大且迁移并不稀少时，会出现时间尺度分离：谱系很快散布到各 deme，随后这些已散布谱系的合并接近一个有效大小被重新标度的 Kingman 溯祖 [86]。在物种之间，同一逻辑成为多物种溯祖。当祖先多态性跨越物种形成间隔而保留下来时，基因树可以与物种树不一致，这就是不完全谱系分选 [89, 90]。祖先群体越大、物种形成间隔越短，不一致的概率越高 [91]。把不一致的位点串联起来，可以使标准系统发育估计量变得不一致 [97]。
+
+### 5.2.8 多重合并溯祖
+
+Kingman 溯祖假定没有任何一个个体能成为下一代中不可忽略的一部分。当后代数高度偏斜时，三条或更多谱系可以同时合并。Pitman 构造了具有多重碰撞的 Λ-溯祖 [31]，Sagitov 得到了一般的异步多重合并溯祖 [98]，Schweinsberg 处理了同时多重碰撞，即 Ξ-溯祖 [99]。Möhle 和 Sagitov 对单倍体可交换模型的溯祖生成元进行了分类 [32]。Durrett 和 Schweinsberg 推导了反复有利突变所留下谱系的溯祖 [100]。与 Kingman 溯祖相比，这些过程的外枝占总枝长的比例更大（内枝更短），树也更不平衡，因此其位点频率谱并不与 1/i 成正比 [105]。
 
 ## 5.3 支持证据
 
@@ -50,15 +62,15 @@ Hudson 的 ms 程序在无限位点 Wright–Fisher 中性模型下生成样本�
 
 ### 5.3.3 从全基因组推断
 
-PSMC 用单个二倍体基因组推断了约一万到一百万年前的人类群体大小 [10]。MSMC 利用多个基因组之间的第一次溯祖，延伸到更近的时间并估计群体分离，发现非洲以外祖先与约鲁巴祖先的分离早在 5 万年前之前就已开始 [13]。SMC++ 可分析数百个未定相基因组 [14]。一篇 2021 年的综述指出，下一代测序将可用于重建群体历史的数据从 2000 年代的数千至数十万个 SNP 扩展到了 2020 年代的数千个完整基因组 [69]。
+PSMC 用单个二倍体基因组推断了约一万到一百万年前的人类群体大小 [10]。MSMC 利用多个基因组之间的第一次溯祖，延伸到更近的时间并估计群体分离，发现非洲以外祖先与约鲁巴祖先的分离早在 5 万年前之前就已开始 [13]。MSMC2 是该多重序贯马尔可夫分析的后续实现 [82]。SMC++ 可分析数百个未定相基因组 [14]。其他汇总统计量使用位点频率谱或同源相同片段：dadi 用多个群体的联合频率谱拟合群体历史模型 [80]，fastsimcoal2 用频率谱拟合复合似然 [81]，同源相同片段的长度分布记录精细尺度的近期大小历史 [83]。大样本也支持直接从基因组变异推断大小历史和位点特异突变率 [84]。一篇 2021 年的综述指出，下一代测序将可用于重建群体历史的数据从 2000 年代的数千至数十万个 SNP 扩展到了 2020 年代的数千个完整基因组 [69]。病毒谱系有自己的溯祖汇总：skyline 图从重建的树估计过去群体大小 [78]，贝叶斯 skyline 方法为这段历史加上先验 [79]，谱系动力学模型则追问当传播偏斜时“有效感染数”意味着什么 [114]。
 
 ### 5.3.4 大规模谱系
 
-现在可以为全基因组推断树序列：tsinfer 能处理的序列数比早期精确方法多四个数量级 [15]，Relate 可为超过 10,000 条序列估计谱系、枝长和突变年龄 [16]。这些方法都以溯祖为基础，并能恢复模拟的历史，这是有力的内部检验。
+现在可以为全基因组推断树序列：tsinfer 能处理的序列数比早期精确方法多四个数量级 [15]，Relate 可为超过 10,000 条序列估计谱系、枝长和突变年龄 [16]。这些方法都以溯祖为基础，并能恢复模拟的历史，这是有力的内部检验。更早的似然方法从群体遗传数据和基因序列估计重组率 [106, 107]，Li 和 Stephens 则从 SNP 数据建模连锁不平衡并识别重组热点 [108]。ARGweaver 通过抽样局部树推断全基因组祖先重组图 [109]，RENT+ 从带重组的单倍型重建局部树 [110]，ARGinfer 在带重组的溯祖下而不是在 SMC 下抽样 ARG [120]。一种 2024 年的表示法存储 ARG，使同一谱系可以在不重复共享枝的情况下被查询 [111]。
 
 ### 5.3.5 非模式物种中的应用
 
-Beichman 等概述了非模式生物中基于溯祖的群体历史推断 [17]，Mather 等给出了 SMC 方法的实用指南 [18]。
+Beichman 等概述了非模式生物中基于溯祖的群体历史推断 [17]，Mather 等给出了 SMC 方法的实用指南 [18]。多物种溯祖现在是物种树的标准模型。Rannala 和 Yang 用多个位点的 DNA 序列估计物种分歧时间和祖先群体大小 [92]。Edwards 综述了基于溯祖的分子系统学理论是否正在形成 [93]。随后出现了实用估计方法：物种树的最大伪似然方法 [94]，面向基因组规模基因树的 ASTRAL [95]，以及面向部分分辨基因树的 ASTRAL-III [96]。
 
 ## 5.4 反面证据与难点
 
@@ -68,7 +80,7 @@ Mazet 等表明，仅群体结构就能产生群体大小变化的信号；在�
 
 ### 5.4.2 后代数偏斜
 
-当少数个体贡献了下一代的大部分时，谱系由另一种带多重合并的极限过程描述。Eldon 和 Wakeley 找到五种可能的极限过程，只有一种对应常规模型，其余对多样性的预测差别很大 [21]。在数学上，Pitman 构造了具有多重碰撞的 Λ-溯祖 [31]，Möhle 和 Sagitov 对单倍体可交换群体模型的溯祖生成元进行了分类，允许同时发生多重合并 [32]。
+当少数个体贡献了下一代的大部分时，谱系由另一种带多重合并的极限过程描述。Eldon 和 Wakeley 找到五种可能的极限过程，只有一种对应常规模型，其余对多样性的预测差别很大 [21]。在数学上，Pitman 构造了具有多重碰撞的 Λ-溯祖 [31]，Möhle 和 Sagitov 对单倍体可交换群体模型的溯祖生成元进行了分类，允许同时发生多重合并 [32]。无限位点下多重碰撞溯祖的似然可以用递推计算 [101]，Λ-溯祖的位点频率谱有自己的期望、方差和协方差 [105]。高繁殖力的海洋鱼类和贝类是偏斜繁殖（sweepstakes reproduction）的经典候选对象 [102]，一篇 2020 年的综述讨论了从病毒到鳕类的高繁殖力演化基因组学 [103]。在大西洋鳕鱼 Ckma 基因上，多重合并模型解释了单例位点的高频率并表明存在繁殖偏斜，同一位点也显示平衡选择的信号 [104]。在 45 个全基因组频率谱中，多数物种用多重合并模型比用 Kingman 溯祖拟合更好，包括拟南芥（*Arabidopsis thaliana*）和玉米（*Zea mays*），尽管等位基因方向误判、结构和扩张也可以产生 U 形频率谱 [117]。在结核分枝杆菌（*Mycobacterium tuberculosis*）中，11 个局部暴发数据集里有 10 个用多重合并模型比用 Kingman 溯祖拟合更好 [115]。
 
 ### 5.4.3 连锁选择
 
@@ -76,7 +88,7 @@ Mazet 等表明，仅群体结构就能产生群体大小变化的信号；在�
 
 ### 5.4.4 近似
 
-完整的带重组的溯祖很难用于似然推断；SMC 用更简单的模型代替它，其准确性需要检验 [9]。定相切换错误会严重扭曲从已定相基因组推断的历史 [14]。
+完整的带重组的溯祖很难用于似然推断；SMC 用更简单的模型代替它，其准确性需要检验 [9, 75]。定相切换错误会严重扭曲从已定相基因组推断的历史 [14]。
 
 ### 5.4.5 解读
 
@@ -100,7 +112,7 @@ SMC 曲线容易被过度解读；时间轴和大小轴取决于突变率和世�
 
 ### 5.6.2 驯化历史
 
-在玉米中，驯化瓶颈降低了纯化选择的效率，而年轻等位基因显示更强的纯化选择，因为现今群体非常大；近期的群体变化可能产生与仅基于长期 Ne 的预期相矛盾的效应 [24]。对 31 份玉米农家种和 4 个野生大刍草个体（*Zea mays* ssp. *parviglumis*）的高深度重测序进一步揭示，漫长的驯化瓶颈和连续奠基者效应导致了有效群体大小的下降，同时高原地区来自 *Zea mays* ssp. *mexicana* 的基因渗入可能降低了有害等位基因的流行率 [71]。
+在玉米中，驯化瓶颈降低了纯化选择的效率，而年轻等位基因显示更强的纯化选择，因为现今群体非常大；近期的群体变化可能产生与仅基于长期 Ne 的预期相矛盾的效应 [24]。对 31 份玉米农家种和 4 个野生大刍草个体（*Zea mays* ssp. *parviglumis*）的高深度重测序进一步揭示，漫长的驯化瓶颈和连续奠基者效应导致了有效群体大小的下降，同时高原地区来自 *Zea mays* ssp. *mexicana* 的基因渗入可能降低了有害等位基因的流行率 [71]。在上述 45 物种比较中，玉米全基因组频率谱用多重合并模型比用 Kingman 溯祖拟合更好，因此 Kingman 驯化历史并不是对该频率谱的唯一解读 [117]。种子库是植物偏离标准溯祖的另一相关情形：在两个野生番茄物种中，种子库参数由生态和遗传数据推断 [112]。向自交的转变可以与群体历史一起，从全基因组序列联合定年 [113]。
 
 ### 5.6.3 葡萄
 
@@ -118,11 +130,11 @@ Zhou 等推断葡萄在驯化前经历了长期的群体下降，并提出这反
 
 ### 5.7.2 工具
 
-模拟用 msprime 和 ms [11, 12]；群体大小历史用 PSMC、MSMC 和 SMC++ [10, 13, 14]；谱系用 tsinfer 和 Relate [15, 16]。
+模拟用 msprime 和 ms [11, 12]；群体大小历史用 PSMC、MSMC、MSMC2 和 SMC++ [10, 13, 14, 82]；频率谱用 dadi 和 fastsimcoal2 [80, 81]；谱系用 tsinfer 和 Relate [15, 16]。
 
 ### 5.7.3 分析
 
-分析分四步进行：(1) 在远离基因的推测中性区域计算位点频率谱、Watterson θ、π（见[附录 B](appendix-b-methods-distances-gene-flow-frequency-spectrum.zh.md)，B.3.1 节）和 Tajima’s D。(2) 对来自不同亚群的若干个体运行 SMC 方法。(3) 模拟推断出的历史以及一个大小恒定的结构模型，检查二者能否都重现观察到的 SFS 和 IICR [20]。(4) 报告所用突变率和世代时间。在检验适应性假说之前，建议先定义一个刻画非适应性过程的、具有生物学相关性的基线模型 [63]。脚本 [`scripts/ch05_coalescent_figures.py`](../scripts/ch05_coalescent_figures.py) 模拟溯祖树和频率谱（图 5.2）。
+分析分四步进行：(1) 在远离基因的推测中性区域计算位点频率谱、Watterson θ、π（见[附录 B](appendix-b-methods-distances-gene-flow-frequency-spectrum.zh.md)，B.3.1 节）和 Tajima’s D。(2) 对来自不同亚群的若干个体运行 SMC 方法。(3) 模拟推断出的历史以及一个大小恒定的结构模型，检查二者能否都重现观察到的 SFS 和 IICR [20]。(4) 报告所用突变率和世代时间。在检验适应性假说之前，建议先定义一个刻画非适应性过程的、具有生物学相关性的基线模型 [63]。脚本 [`scripts/ch05_coalescent_figures.py`](../scripts/ch05_coalescent_figures.py) 模拟溯祖树和频率谱（图 5.2）。脚本 [`scripts/fig05_4_kingman_waiting_times.py`](../scripts/fig05_4_kingman_waiting_times.py) 绘制 Kingman 等待时间以及 T_MRCA 和总枝长的期望（图 5.4）。脚本 [`scripts/fig05_5_iicr_demography_structure.py`](../scripts/fig05_5_iicr_demography_structure.py) 绘制相对大小历史，以及随机交配和大小恒定的两 deme 模型下的两两 IICR（图 5.5）。
 
 ### 5.7.4 什么结果会推翻这一框架
 
@@ -157,7 +169,9 @@ Schiffels 等对剑桥附近从铁器时代晚期到盎格鲁-撒克逊中期的
 - 把 PSMC 曲线读作普查群体大小，或在样本来自结构物种时把它读作单一群体的大小。
 - 用基因区或低重组区推断群体历史而不考虑连锁选择。
 - 不同研究使用不同的突变率或世代时间，然后直接比较年代。
-- 把负的 Tajima’s D 当作扩张的证明；选择和抽样也会产生它。
+- 把负的 Tajima’s D 当作扩张的充分证据；选择和抽样也会产生它。
+- 在样本来自大小恒定的结构群体时，把 IICR 曲线读作普查历史 [19, 20]。
+- 对高繁殖力物种使用 Kingman 零模型，而不检查多重合并的替代模型 [21, 117]。
 - 在拟合群体历史模型时忽略背景选择或连锁选择性清除，这会使参数估计和群体历史模型选择产生偏差 [64, 65]。
 - 在未考虑非平衡群体历史的情况下推断繁殖偏斜，这会严重偏倚所推断的溯祖模型 [57]。
 
@@ -165,11 +179,11 @@ Schiffels 等对剑桥附近从铁器时代晚期到盎格鲁-撒克逊中期的
 
 ### 5.10.1 作物群体历史中表观的瓶颈有多少反映的是结构和选择而非群体大小？
 
-仅群体结构就能产生在随机交配模型下类似瓶颈的 IICR 轨迹 [19, 20]，而连锁选择性清除、背景选择和偏向性基因转换会严重偏倚群体历史参数估计和模型选择 [22, 64, 65]。在驯化玉米中，驯化瓶颈导致纯化选择效率下降 [24]，而来自野生大刍草（*Zea mays* ssp. *mexicana*）的基因渗入可能降低了有害等位基因的流行率 [71]。新框架——包括非平稳结构溯祖和分段平稳 n 岛 IICR 拟合——现在允许显式建模连通性和 deme 大小的变化 [67, 68]。解决这一问题需要对作物及其野生近缘种的重测序数据集联合拟合结构溯祖模型和连锁选择基线 [63, 67] [需补引: empirical studies applying non-stationary structured coalescent or joint structure-selection inference directly to crop domestication bottlenecks]。
+仅群体结构就能产生在随机交配模型下类似瓶颈的 IICR 轨迹 [19, 20]，而连锁选择性清除、背景选择和偏向性基因转换会严重偏倚群体历史参数估计和模型选择 [22, 64, 65]。在驯化玉米中，驯化瓶颈导致纯化选择效率下降 [24]，而来自野生大刍草（*Zea mays* ssp. *mexicana*）的基因渗入可能降低了有害等位基因的流行率 [71]。新框架——包括非平稳结构溯祖和分段平稳 n 岛 IICR 拟合——现在允许显式建模连通性和 deme 大小的变化 [67, 68]。从全基因组序列联合推断自交转变和群体历史已经可行 [113]，但该分析本身并不能把驯化瓶颈与结构和连锁选择分开。解决这一问题需要对作物及其野生近缘种的重测序数据集联合拟合结构溯祖模型和连锁选择基线 [63, 67]。
 
 ### 5.10.2 对高繁殖力、繁殖偏斜的物种（包括许多树木和海洋生物），哪种溯祖模型合适？
 
-当少数个体产生下一代的很大一部分时，谱系收敛于多重合并溯祖（如 Λ-溯祖和 Ξ-溯祖）而非 Kingman 溯祖 [21, 31, 32, 59]。一项 2023 年的研究指出，高繁殖力生物是否通过偏斜繁殖（sweepstakes）进行繁殖，以及如果确实如此，中性和选择性偏斜繁殖各自的相对作用如何，仍有待确定 [58]。对单个物种的研究报道了不同的结果：太平洋牡蛎数据提示存在罕见事件，其中约 8% 的群体被单个个体的后代所取代 [21]；日本沙丁鱼数据表明繁殖方差很大且近期扩张迹象很少 [57]；大西洋鳕鱼基因组数据用 Durrett–Schweinsberg 选择性偏斜繁殖溯祖比用 Kingman 或 Xi-Beta 模型解释得更好 [58]。解决这一问题需要在多样的海洋生物和林木之间开展全基因组比较，明确检验中性和选择性多重合并模型 [58, 59] [需补引: empirical multiple-merger coalescent tests in forest trees]。
+当少数个体产生下一代的很大一部分时，谱系收敛于多重合并溯祖（如 Λ-溯祖和 Ξ-溯祖）而非 Kingman 溯祖 [21, 31, 32, 59]。一项 2023 年的研究指出，高繁殖力生物是否通过偏斜繁殖（sweepstakes）进行繁殖，以及如果确实如此，中性和选择性偏斜繁殖各自的相对作用如何，仍有待确定 [58]。对单个物种的研究报道了不同的结果：太平洋牡蛎数据提示存在罕见事件，其中约 8% 的群体被单个个体的后代所取代 [21]；日本沙丁鱼数据表明繁殖方差很大且近期扩张迹象很少 [57]；大西洋鳕鱼基因组数据用 Durrett–Schweinsberg 选择性偏斜繁殖溯祖比用 Kingman 或 Xi-Beta 模型解释得更好 [58]。一项 45 物种比较纳入了拟南芥和玉米，二者的频率谱用多重合并模型都比用 Kingman 溯祖拟合更好 [117]。该比较没有纳入林木。解决这一问题需要在多样的海洋生物和林木之间开展全基因组比较，明确检验中性和选择性多重合并模型 [58, 59, 103]。
 
 ### 5.10.3 克隆作物的体细胞世代应如何加入谱系？
 
@@ -177,11 +191,11 @@ Schiffels 等对剑桥附近从铁器时代晚期到盎格鲁-撒克逊中期的
 
 ### 5.10.4 多重合并谱系在常规推断中应如何处理？
 
-群体扩张和多重合并都会产生过量的单例，未能考虑群体历史会严重偏倚所推断的多重合并模型 [55, 57]。尽管时间变换 Λ-溯祖已被构造为具有任意时间变换的 Cannings 模型的极限 [56]，但一篇 2014 年的综述指出，大多数统计检验是在 Kingman 溯祖下开发的 [59]。已有若干方法被提出：当分离位点足够多时，使用归一化位点频率谱的近似似然、最小距离统计量和 ABC 可以区分指数或代数增长与多重合并溯祖 [55]，而时间非齐次 psi-溯祖下的近似似然框架可以从全基因组数据联合估计溯祖和增长参数 [57]。解决这一问题需要可扩展的推断工具，能够在全基因组范围内联合估计多重合并参数、群体历史和选择 [57, 58] [需补引: general-purpose ARG or tree-sequence inference tools supporting multiple-merger coalescents]。
+群体扩张和多重合并都会产生过量的单例，未能考虑群体历史会严重偏倚所推断的多重合并模型 [55, 57]。尽管时间变换 Λ-溯祖已被构造为具有任意时间变换的 Cannings 模型的极限 [56]，但一篇 2014 年的综述指出，大多数统计检验是在 Kingman 溯祖下开发的 [59]。已有若干方法被提出：当分离位点足够多时，使用归一化位点频率谱的近似似然、最小距离统计量和 ABC 可以区分指数或代数增长与多重合并溯祖 [55]，而时间非齐次 psi-溯祖下的近似似然框架可以从全基因组数据联合估计溯祖和增长参数 [57]。多位点数据可以区分群体扩张与多重合并溯祖 [116]。MMC-ABC 在 Ψ-溯祖下联合推断群体历史和选择，并应用于甲型流感演化实验 [118]。SMβC 把 MSMC 计算扩展到 Beta-溯祖，可以 ARG 或序列数据为输入，目前用于较小的同时分析样本 [119]。解决这一问题需要可扩展的推断工具，能够在全基因组范围内联合估计多重合并参数、群体历史和选择 [57, 58, 119]。
 
 ### 5.10.5 如何为克隆和部分自交生物构建谱系？
 
-部分自交可以通过重新标度参数纳入中性祖先重组图，预测比随机交配下更广泛的连锁不平衡 [60]。相比之下，在具有兼性有性生殖的二倍体生物中，除简单情形外所知甚少；当有性生殖罕见时，基因转换成为降低个体内多样性的重要力量，并可能减弱或完全逆转罕见有性生殖的预期基因组特征 [61]。解析两样本溯祖时间和多样本溯祖算法现在可以容纳兼性有性生殖、基因转换、自交、群体细分以及有性生殖速率的异质性 [61]。解决这一问题需要能够联合纳入部分自交、兼性有性生殖、基因转换和体细胞突变的谱系重建方法 [60, 61, 62] [需补引: ARG inference methods explicitly incorporating facultative sex and gene conversion]。
+部分自交可以通过重新标度参数纳入中性祖先重组图，预测比随机交配下更广泛的连锁不平衡 [60]。相比之下，在具有兼性有性生殖的二倍体生物中，除简单情形外所知甚少；当有性生殖罕见时，基因转换成为降低个体内多样性的重要力量，并可能减弱或完全逆转罕见有性生殖的预期基因组特征 [61]。解析两样本溯祖时间和多样本溯祖算法现在可以容纳兼性有性生殖、基因转换、自交、群体细分以及有性生殖速率的异质性 [61]。解决这一问题需要能够联合纳入部分自交、兼性有性生殖、基因转换和体细胞突变的谱系重建方法 [60, 61, 62]。
 
 ## 图
 
@@ -196,6 +210,14 @@ Schiffels 等对剑桥附近从铁器时代晚期到盎格鲁-撒克逊中期的
 ![图 5.3](../figures/ch05/fig05_3_coalescent_assumptions_schematic.png)
 
 **图 5.3.** 标准溯祖的假设，以及每一项不成立时看到的现象。示意图；由 [`scripts/ch05_coalescent_figures.py`](../scripts/ch05_coalescent_figures.py) 生成。
+
+![图 5.4](../figures/ch05/fig05_4_kingman_waiting_times.png)
+
+**图 5.4.** 以 2N 代为单位的 Kingman 期望。(a) 样本 n = 10 时，还剩 k 条谱系的期望等待时间 E[T_k] = 2/(k(k−1))。这些等待时间之和为 E[T_MRCA] = 1.80，最后一段等待为 1.00。(b) E[T_MRCA] = 2(1 − 1/n) 与 E[T_total] = 2 Σ_{i=1}^{n−1} 1/i 随样本量的变化。虚线标出 2，即 E[T_MRCA] 的极限。点标出 n = 10，此时 E[T_MRCA] = 1.80，E[T_total] = 5.66。由 [`scripts/fig05_4_kingman_waiting_times.py`](../scripts/fig05_4_kingman_waiting_times.py) 生成。
+
+![图 5.5](../figures/ch05/fig05_5_iicr_demography_structure.png)
+
+**图 5.5.** 群体大小变化和结构下的两两逆瞬时溯祖速率（IICR）。时间以 2 N_0 代为单位向过去推进。(a) 恒定群体、t = 0.5 到 t = 1.0 之间相对大小为 0.2 的瓶颈，以及 N(t)/N_0 = exp(−t) 的扩张，三者的相对大小 N(t)/N_0。(b) 这三种随机交配历史的两两 IICR，以及大小恒定、标度迁移率 M = 4Nm = 1、两条抽样谱系起初位于同一 deme 的两个 deme。在随机交配情形中，IICR 等于相对大小。岛模型的 IICR 从 t = 0 时的 1.00 上升到 t = 1 时的 2.13 和 t = 4 时的 2.62，尽管 deme 大小不变。岛模型曲线由脚本计算，不是对图 5.1 的重绘。由 [`scripts/fig05_5_iicr_demography_structure.py`](../scripts/fig05_5_iicr_demography_structure.py) 生成。
 
 ## 参考文献
 
@@ -271,3 +293,51 @@ Schiffels 等对剑桥附近从铁器时代晚期到盎格鲁-撒克逊中期的
 70. Alonso-Blanco C, Andrade J, Becker C, et al. (2016) 1,135 Genomes Reveal the Global Pattern of Polymorphism in Arabidopsis thaliana. *Cell* 166:481-491. https://doi.org/10.1016/j.cell.2016.05.063
 71. Wang L, Beissinger TM, Lorant A, et al. (2017) The interplay of demography and selection during maize domestication and expansion. *Genome Biology* 18:215. https://doi.org/10.1186/s13059-017-1346-4
 72. Magris G, Jurman I, Fornasiero A, et al. (2021) The genomes of 204 Vitis vinifera accessions reveal the origin of European wine grapes. *Nature Communications* 12:7240. https://doi.org/10.1038/s41467-021-27487-y
+73. Griffiths RC, Marjoram P (1996) Ancestral Inference from Samples of DNA Sequences with Recombination. *Journal of Computational Biology* 3:479-502. https://doi.org/10.1089/cmb.1996.3.479
+74. Wiuf C, Hein J (1999) Recombination as a Point Process along Sequences. *Theoretical Population Biology* 55:248-259. https://doi.org/10.1006/tpbi.1998.1403
+75. Marjoram P, Wall JD (2006) Fast "coalescent" simulation. *BMC Genetics* 7:16. https://doi.org/10.1186/1471-2156-7-16
+76. Chen GK, Marjoram P, Wall JD (2009) Fast and flexible simulation of DNA sequence data. *Genome Research* 19:136-142. https://doi.org/10.1101/gr.083634.108
+77. Nordborg M, Tavaré S (2002) Linkage disequilibrium: what history has to tell us. *Trends in Genetics* 18:83-90. https://doi.org/10.1016/S0168-9525(02)02557-X
+78. Pybus OG, Rambaut A, Harvey PH (2000) An Integrated Framework for the Inference of Viral Population History From Reconstructed Genealogies. *Genetics* 155:1429-1437. https://doi.org/10.1093/genetics/155.3.1429
+79. Drummond AJ, Rambaut A, Shapiro B, et al. (2005) Bayesian Coalescent Inference of Past Population Dynamics from Molecular Sequences. *Molecular Biology and Evolution* 22:1185-1192. https://doi.org/10.1093/molbev/msi103
+80. Gutenkunst RN, Hernandez RD, Williamson SH, et al. (2009) Inferring the Joint Demographic History of Multiple Populations from Multidimensional SNP Frequency Data. *PLOS Genetics* 5:e1000695. https://doi.org/10.1371/journal.pgen.1000695
+81. Excoffier L, Dupanloup I, Huerta-Sánchez E, et al. (2013) Robust Demographic Inference from Genomic and SNP Data. *PLOS Genetics* 9:e1003905. https://doi.org/10.1371/journal.pgen.1003905
+82. Schiffels S, Wang K (2020) MSMC and MSMC2: The Multiple Sequentially Markovian Coalescent. *Methods in Molecular Biology* 2090:147-166. https://doi.org/10.1007/978-1-0716-0199-0_7
+83. Palamara PF, Lencz T, Darvasi A, et al. (2012) Length Distributions of Identity by Descent Reveal Fine-Scale Demographic History. *The American Journal of Human Genetics* 91:809-822. https://doi.org/10.1016/j.ajhg.2012.08.030
+84. Bhaskar A, Wang YXR, Song YS (2015) Efficient inference of population size histories and locus-specific mutation rates from large-sample genomic variation data. *Genome Research* 25:268-279. https://doi.org/10.1101/gr.178756.114
+85. Notohara M (1990) The coalescent and the genealogical process in geographically structured population. *Journal of Mathematical Biology* 29:59-75. https://doi.org/10.1007/BF00173909
+86. Nordborg M (1997) Structured Coalescent Processes on Different Time Scales. *Genetics* 146:1501-1514. https://doi.org/10.1093/genetics/146.4.1501
+87. Wakeley J (1998) Segregating Sites in Wright's Island Model. *Theoretical Population Biology* 53:166-174. https://doi.org/10.1006/tpbi.1997.1355
+88. Wilkinson-Herbots HM (1998) Genealogy and subpopulation differentiation under various models of population structure. *Journal of Mathematical Biology* 37:535-585. https://doi.org/10.1007/s002850050140
+89. Pamilo P, Nei M (1988) Relationships between gene trees and species trees. *Molecular Biology and Evolution* 5:568-583. https://doi.org/10.1093/oxfordjournals.molbev.a040517
+90. Maddison WP (1997) Gene Trees in Species Trees. *Systematic Biology* 46:523-536. https://doi.org/10.1093/sysbio/46.3.523
+91. Degnan JH, Rosenberg NA (2009) Gene tree discordance, phylogenetic inference and the multispecies coalescent. *Trends in Ecology & Evolution* 24:332-340. https://doi.org/10.1016/j.tree.2009.01.009
+92. Rannala B, Yang Z (2003) Bayes Estimation of Species Divergence Times and Ancestral Population Sizes Using DNA Sequences From Multiple Loci. *Genetics* 164:1645-1656. https://doi.org/10.1093/genetics/164.4.1645
+93. Edwards SV (2009) Is a new and general theory of molecular systematics emerging? *Evolution* 63:1-19. https://doi.org/10.1111/j.1558-5646.2008.00549.x
+94. Liu L, Yu L, Edwards SV (2010) A maximum pseudo-likelihood approach for estimating species trees under the coalescent model. *BMC Evolutionary Biology* 10:302. https://doi.org/10.1186/1471-2148-10-302
+95. Mirarab S, Reaz R, Bayzid MS, et al. (2014) ASTRAL: genome-scale coalescent-based species tree estimation. *Bioinformatics* 30:i541-i548. https://doi.org/10.1093/bioinformatics/btu462
+96. Zhang C, Rabiee M, Sayyari E, et al. (2018) ASTRAL-III: polynomial time species tree reconstruction from partially resolved gene trees. *BMC Bioinformatics* 19:153. https://doi.org/10.1186/s12859-018-2129-y
+97. Kubatko LS, Degnan JH (2007) Inconsistency of Phylogenetic Estimates from Concatenated Data under Coalescence. *Systematic Biology* 56:17-24. https://doi.org/10.1080/10635150601146041
+98. Sagitov S (1999) The general coalescent with asynchronous mergers of ancestral lines. *Journal of Applied Probability* 36:1116-1125. https://doi.org/10.1239/jap/1032374759
+99. Schweinsberg J (2000) Coalescents with Simultaneous Multiple Collisions. *Electronic Journal of Probability* 5:1-50. https://doi.org/10.1214/EJP.v5-68
+100. Durrett R, Schweinsberg J (2005) A coalescent model for the effect of advantageous mutations on the genealogy of a population. *Stochastic Processes and their Applications* 115:1628-1657. https://doi.org/10.1016/j.spa.2005.04.009
+101. Birkner M, Blath J (2008) Computing likelihoods for coalescents with multiple collisions in the infinitely many sites model. *Journal of Mathematical Biology* 57:435-465. https://doi.org/10.1007/s00285-008-0170-6
+102. Hedgecock D, Pudovkin AI (2011) Sweepstakes Reproductive Success in Highly Fecund Marine Fish and Shellfish: A Review and Commentary. *Bulletin of Marine Science* 87:971-1002. https://doi.org/10.5343/bms.2010.1051
+103. Eldon B (2020) Evolutionary Genomics of High Fecundity. *Annual Review of Genetics* 54:213-236. https://doi.org/10.1146/annurev-genet-021920-095932
+104. Árnason E, Halldórsdóttir K (2015) Nucleotide variation and balancing selection at the Ckma gene in Atlantic cod: analysis with multiple merger coalescent models. *PeerJ* 3:e786. https://doi.org/10.7717/peerj.786
+105. Birkner M, Blath J, Eldon B (2013) Statistical Properties of the Site-Frequency Spectrum Associated with Λ-Coalescents. *Genetics* 195:1037-1053. https://doi.org/10.1534/genetics.113.156612
+106. Fearnhead P, Donnelly P (2001) Estimating Recombination Rates From Population Genetic Data. *Genetics* 159:1299-1318. https://doi.org/10.1093/genetics/159.3.1299
+107. McVean G, Awadalla P, Fearnhead P (2002) A Coalescent-Based Method for Detecting and Estimating Recombination From Gene Sequences. *Genetics* 160:1231-1241. https://doi.org/10.1093/genetics/160.3.1231
+108. Li N, Stephens M (2003) Modeling Linkage Disequilibrium and Identifying Recombination Hotspots Using Single-Nucleotide Polymorphism Data. *Genetics* 165:2213-2233. https://doi.org/10.1093/genetics/165.4.2213
+109. Rasmussen MD, Hubisz MJ, Gronau I, et al. (2014) Genome-Wide Inference of Ancestral Recombination Graphs. *PLOS Genetics* 10:e1004342. https://doi.org/10.1371/journal.pgen.1004342
+110. Mirzaei S, Wu Y (2017) RENT+: an improved method for inferring local genealogical trees from haplotypes with recombination. *Bioinformatics* 33:1021-1030. https://doi.org/10.1093/bioinformatics/btw735
+111. Wong Y, Ignatieva A, Koskela J, et al. (2024) A general and efficient representation of ancestral recombination graphs. *Genetics* 228:iyae100. https://doi.org/10.1093/genetics/iyae100
+112. Tellier A, Laurent SJY, Lainer H, et al. (2011) Inference of seed bank parameters in two wild tomato species using ecological and genetic data. *Proceedings of the National Academy of Sciences* 108:17052-17057. https://doi.org/10.1073/pnas.1111266108
+113. Strütt S, Sellinger T, Glémin S, et al. (2023) Joint inference of evolutionary transitions to self-fertilization and demographic history using whole-genome sequences. *eLife* 12:e82384. https://doi.org/10.7554/eLife.82384
+114. Frost SDW, Volz EM (2010) Viral phylodynamics and the search for an ‘effective number of infections’. *Philosophical Transactions of the Royal Society B: Biological Sciences* 365:1879-1890. https://doi.org/10.1098/rstb.2010.0060
+115. Menardo F, Gagneux S, Freund F (2021) Multiple Merger Genealogies in Outbreaks of Mycobacterium tuberculosis. *Molecular Biology and Evolution* 38:290-306. https://doi.org/10.1093/molbev/msaa179
+116. Koskela J (2018) Multi-locus data distinguishes between population growth and multiple merger coalescents. *Statistical Applications in Genetics and Molecular Biology* 17:20170011. https://doi.org/10.1515/sagmb-2017-0011
+117. Freund F, Kerdoncuff E, Matuszewski S, et al. (2023) Interpreting the pervasive observation of U-shaped Site Frequency Spectra. *PLOS Genetics* 19:e1010677. https://doi.org/10.1371/journal.pgen.1010677
+118. Sackman AM, Harris RB, Jensen JD (2019) Inferring Demography and Selection in Organisms Characterized by Skewed Offspring Distributions. *Genetics* 211:1019-1028. https://doi.org/10.1534/genetics.118.301684
+119. Korfmann K, Sellinger TPP, Freund F, et al. (2024) Simultaneous Inference of Past Demography and Selection from the Ancestral Recombination Graph under the Beta Coalescent. *Peer Community Journal* 4:e33. https://doi.org/10.24072/pcjournal.397
+120. Mahmoudi A, Koskela J, Kelleher J, et al. (2022) Bayesian inference of ancestral recombination graphs. *PLOS Computational Biology* 18:e1009960. https://doi.org/10.1371/journal.pcbi.1009960

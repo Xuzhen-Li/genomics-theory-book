@@ -14,6 +14,14 @@
 
 Sewall Wright 在《孟德尔群体中的进化》（1931）中阐述了他对分成亚群的物种如何进化的看法 [1]。他在《群体的遗传结构》中提出的 F 统计量，提供了在多个层次上度量结构的方法 [3]。Kimura 和 Weiss 将踏脚石模型形式化，在该模型中群体只与相邻群体交换迁入者，并表明了群体间遗传相关如何随距离下降 [4]。结构的现代估计始于 Weir 和 Cockerham 的 F 统计量估计量 [6]。1987 年，Slatkin 将地理变异综述为突变、漂变和局部选择与基因流两者之间的平衡，并将对正在发生的移动的直接监测与基于空间基因频率分布的间接推断进行了对比 [35]。Slatkin 表明，岛屿模型所隐含的基因流 M̂ = (1/FST − 1)/4，在平衡和非平衡群体中都随地理距离规则地下降，在突变率较小时几乎与突变率无关 [7]。2008 年，Jost 表明，当基因多样性较高时，固定指数 GST 及其相关指标必然趋近于零，即使亚群之间不共享任何等位基因也是如此，而且它们与分化并非单调关系 [37]。2013 年，Bhatia 等表明，在基因分型芯片数据与测序数据之间，已发表的成对 HapMap 群体 FST 估计值发生变化（在某些情况下超过两倍），很大程度上是由不同的估计方法造成的 [36]。
 
+### 14.1.3 F 统计量、估计量以及 FST 并不度量什么
+
+Wright 的 F 统计量描述三个层次上基因的相关 [3, 91]。FIS 是个体内基因相对于其所在亚群的相关，FST 是亚群内基因相对于总体的相关，FIT 把两者合在一起：(1 − FIT) = (1 − FIS)(1 − FST)。Nei 把基因多样性分成亚群内平均多样性 HS 和总多样性 HT，并定义 GST = (HT − HS)/HT；在通常的杂合度定义下，对两个等位基因它等于 FST [85]。Cockerham 把同样的量写成组内相关，并且只能相对于样本中亲缘关系最远的基因来估计 [98]。Weir 和 Cockerham 随后给出 FST、FIT 和 FIS 的矩估计量，计入样本量、群体数和多个等位基因 [6]。Weir 和 Hill 后来允许群体特异的共祖先系数和群体间共祖先系数，但仍相对于群体对之间的平均共祖先系数 [96]。Weir 和 Goudet 把结构、亲缘关系和近交重新表述为相对于一组参照等位基因而定义的量，因为迁移取消了 1984 年估计量所假设的独立性 [97]。
+
+Hudson、Slatkin 和 Maddison 从多态位点的频率估计 FST，把每个位点当作一个单独的位点，并把这一估计与基因树上迁移事件的分支分类计数相比较 [86]。没有重组时，分支分类方法表现更好；重组率接近真核生物核基因时，FST 表现更好，但在迁移很低时（Nm = 0.1），在所检验的每一种重组率下 FST 都更好 [86]。现在常被称为 Hudson 估计量的，是跨位点的平均值之比；Bhatia 等表明，对比值求平均、分别对分子和分母求平均，以及过滤稀有变异，可以使成对 FST 变动超过两倍 [36]。Slatkin 把 FST 表述为平均溯祖时间之比：两个基因进入同一个亚群的时间取决于迁移矩阵，已经在同一亚群中的两个基因发生溯祖的时间取决于个体总数 [87]。这一解读给出有限岛屿模型以及一维和二维踏脚石模型中的 FST，也给出 FST 接近平衡的速率 [87]。
+
+FST 是相对度量，因此即使群体之间不共享等位基因，群体内多样性升高时它也会下降 [88, 89, 37]。Charlesworth 表明，FST 强烈受群体内多样性影响；当连锁选择在某些位点比在另一些位点更强地降低变异时，位点之间 FST 的差异可以完全来自这种多样性的差异 [88]。Hedrick 指出，GST 的最大值小于群体内平均纯合度，因此高变位点即使亚群之间不共享等位基因，GST 也可以很低；他把标准化 GST 定义为观测值除以该最大值 [89, 90]。对 k 个群体，最大值为 (k − 1)(1 − HS)/((k − 1) + HS) [90, 92]。Jost 的 D 使用有效等位基因数的乘性分割：D = [n/(n − 1)] (HT − HS)/(1 − HS) [37]。当两个群体不共享等位基因时，D 在每一个 HS 上都等于 1，而 GST 随 HS 升高趋向于零（图 14.3a） [37]。Jakobsson、Edge 和 Rosenberg 表明，最常见等位基因的频率 M 限制了 FST 所能取的值；当 M 在 0 与 1 之间均匀抽取时，平均最大 FST 约为 0.3585（图 14.3b） [94]。Alcala 和 Rosenberg 后来表明，GST′ 和 Jost 的 D 同样受等位基因频率约束，包括作为 M 的函数时最大值远低于 1 [95]。Whitlock 认为 G′ST 和 D 并不能取代 FST：两者都强烈依赖突变率，而且 D 针对所测量的位点，因此对群体动态的指示很差 [93]。Ryman 和 Leimar 回应说 GST 仍然有用；Verity 和 Nichols 认为 GST 可以有效度量分化，但有时需要把 D 或 G′ST 放在它旁边 [130, 131]。Meirmans 和 Hedrick 建议同时报告 FST 以及 F′ST 或 D 之一 [92]。
+
 ## 14.2 预测
 
 ### 14.2.1 距离隔离
@@ -32,6 +40,22 @@ Sewall Wright 在《孟德尔群体中的进化》（1931）中阐述了他对�
 
 如果第三阶段可行，由许多小而部分隔离的亚群组成的群体在崎岖景观上应比大的随机交配群体适应得更快，新适应应从局部亚群扩散到整个分布区 [5, 11]。在第三阶段的确定性数值模型中（大多包含 2–9 个位点），即使对于显性等位基因，迁移比选择低两个数量级，或对于隐性等位基因低一个数量级，有利组合通常仍会固定，在双向迁移下亦是如此 [48]。
 
+### 14.2.5 岛屿模型、踏脚石模型、距离隔离与环境隔离
+
+四种空间模型对成对分化作出不同预测。在岛屿模型中，每个亚群从同一个库中抽取迁入者，因此 FST 取决于迁入个体数，而不取决于地理距离 [1, 2]。在踏脚石模型中，亚群只与相邻亚群交换迁入者，遗传相关随步数下降 [4]。距离隔离是这一想法的连续形式：配偶来自附近，相似性随距离衰减 [2]。Wright 后来比较了连续群体中的自交、兄妹交配和亲代扩散不对称，并把邻域大小与密度以及亲代扩散的标准差联系起来 [132]。Barton 和 Wilson 把谱系与地理联系起来，并表明当邻域大小较大时，只有一小部分基因对亲缘很近，也只有这一部分能提供关于当前基因流的信息 [101]。环境隔离是另一个主张：基因流在不相似的生境之间减弱，因此在计入地理距离之后，分化追随生态距离 [22, 103, 104]。Shafer 和 Wolf 在对 106 项研究的荟萃分析中，估计环境隔离的平均效应为 0.34（95% CI 0.24–0.42），控制空间自相关后为 0.26（95% CI 0.13–0.37），并发现空间自相关降低了与环境变量的相关，但不降低与表型的相关 [103]。Orsini 等区分了扩散限制造成的隔离、适应造成的隔离和垄断化，并把这些过程与距离隔离和环境隔离的格局联系起来 [104]。Slatkin 1985 年的综述把基因流当作迁移、配子移动、灭绝与再定殖以及核外 DNA 的移动，并得出结论：基因流水平在物种间差异很大 [99]。Slatkin 和 Barton 比较了 FST、稀有等位基因和最大似然这三种 Nm 或邻域大小的间接估计量，发现在群体动态稳定时，FST 和稀有等位基因给出可比较的估计 [100]。Rousset 的个体水平回归在最小尺度上采样的连续群体中估计邻域大小；在一个 *Dipodomys spectabilis*（kangaroo rat）群体中，遗传估计与群体统计估计相差不到两倍 [102]。
+
+### 14.2.6 主成分：几何与解读陷阱
+
+对基因型矩阵做主成分分析，把个体放到捕获最大份额基因型协方差的轴上 [105, 107]。Patterson、Price 和 Reich 把这一方法放在统计基础上，并描述了一种相变：对固定的大型数据集，低于某一阈值的分化基本上无法检出，稍高于该阈值则很容易检出 [105]。McVean 表明，对 SNP 数据，样本在主成分上的投影可以由成对单倍体基因组之间的平均溯祖时间得到，从而把主成分分析与迁移、隔离、混合和 FST 联系起来 [107]。Engelhardt 和 Stephens 把混合模型和主成分分析放在同一个矩阵分解框架中：两者都用两个较低秩矩阵的乘积近似基因型矩阵，只是约束不同 [109]。在距离隔离下，领先的主成分是地理位置的正弦函数，这些成分的地图可以看起来像一次迁移浪潮，即使并没有发生迁移（图 14.4） [34]。François 等模拟了范围扩张和混合，发现在很宽的条件下，第一主成分地图上的梯度垂直于扩张轴，而不是沿着扩张轴 [108]。不均匀采样会改变个体在这些轴上的间距，连锁不平衡可以把一条轴拉向一个长单倍型区块，而不是拉向全基因组祖先成分 [34, 110]。van Waaij 等提出，把主成分分析读作由顶部成分张成的模型，并用观测基因型与预测基因型之间残差的协方差来检查 [110]。Price 等用主成分校正关联研究中的分层；这种校正与把某一成分读作历史迁移路线是不同的用法 [106]。
+
+### 14.2.7 STRUCTURE、ADMIXTURE 与可识别性的限度
+
+STRUCTURE 在每个聚类内部哈迪–温伯格平衡和连锁平衡的假设下，把个体分配到 K 个聚类；混合模型允许每个个体从多个聚类抽取祖先成分 [30]。Falush、Stephens 和 Pritchard 把模型扩展到连锁位点和相关的等位基因频率，从而允许更古老的混合以及沿染色体的局部祖先成分 [111]。ADMIXTURE 用更快的分块松弛算法拟合同一个似然 [31]。这些模型假设有 K 个内部同质、并且在样本中有代表的祖先群体。Lawson、van Dorp 和 Falush 表明，STRUCTURE 和 ADMIXTURE 的条形图可以由距离隔离、幽灵混合、不平衡采样和对 K 的不当选择产生，因此条形图本身并不是一段历史 [32]。Evanno、Regnaut 和 Goudet 发现，数据的估计对数概率常常不能恢复真实的 K，而一个临时的 ΔK 统计量在他们检验的情景中恢复了最上层的层次 [112]。Kalinowski 发现，当 STRUCTURE 被迫把来自许多群体的个体放进很少的聚类时，聚类常常与层次历史不一致，而且样本量可以主导聚类 [114]。Puechmaille 和 Wang 都发现，不平衡采样会扭曲分配和对 K 的估计；Wang 把许多失败追溯到默认的祖先先验，该先验假设来源群体贡献相等 [28, 116]。Hubisz 等在数据有限时，用样本分组信息检出比原始模型或主成分分析更弱的结构 [113]。Gilbert 等重新分析已发表的 STRUCTURE 运行，在 30% 的分析中无法重现所报告的聚类数 [115]。fineSTRUCTURE 使用单倍型片段而不是不连锁的标记，可以恢复更细的结构 [117]。fastSTRUCTURE 和 sNMF 以快得多的速度估计同类祖先系数 [118, 119]。Garcia-Erill 和 Albrechtsen 提出用残差相关检验混合拟合：如果模型错误，历史相似的个体会有相关的残差 [120]。因此，拟合得到的 Q 矩阵是在所述假设下的描述，而不是一组已被识别的祖先群体 [32, 120]。
+
+### 14.2.8 f 统计量、TreeMix 与 D 统计量
+
+当分化呈树状时，等位基因频率协方差沿着该树的分支。混合会增加树无法表示的路径。Reich 等引入了在没有准确祖先群体时估计祖先成分的方法，并用它们重建印度群体历史 [121]。Patterson 等在 ADMIXTOOLS 中发布了 f2、f3 和 f4 统计量：f3 和 f4 检验没有混合的树能否解释协方差，f4 比率在指定系统发育下估计混合比例 [124]。负的 f3，或偏离零的 f4，是反对简单树的证据，但数值为零本身并不能表明混合不存在 [124, 126]。Peter 把 f 统计量解释为系统发育上的枝长或路径，推导了溯祖解释，并表明亚结构会使这些检验复杂化 [126]。Lipson 综述了 f4 统计量和混合图可以支持什么、不能支持什么 [128]。MixMapper 先建立支架树，再由等位基因频率矩加入混合群体 [127]。TreeMix 把群体分裂和混合的图拟合到全基因组等位基因频率；在 55 个人类群体以及 82 个犬品种和野生犬科动物中，二分树并不能完全描述数据 [125]。D 统计量在有序集合 (P1, P2, P3, O) 上比较不一致的位点模式 ABBA 和 BABA [122, 123]。Durand 等表明，D 对祖先群体大小不敏感，但假设祖先群体随机交配，而且祖先亚分化可以产生看起来像近期混合的 D [123]。第 12 章把 D 和相关的 fd 统计量当作物种间渐渗的检验；这里同样的统计量问的是物种内的结构是树状的还是网状的 [123, 129]。Martin、Davey 和 Jiggins 发现，窗口化的 D 在多样性低的地方被抬高，而 fd 是扫描渐渗位点的更好统计量 [129]。树、条形图和主成分地图都可以拟合同一批基因组；f 统计量和 D 问的是，等位基因频率协方差是否需要一条混合边。
+
 ## 14.3 支持证据
 
 ### 14.3.1 距离隔离普遍存在
@@ -48,7 +72,7 @@ Sharbel 等在来自欧亚大陆的 142 个拟南芥材料中发现了高度显�
 
 ### 14.3.4 植物生活史
 
-在等位酶调查中，异交和木本物种群体内多样性更高、群体间分化更低 [9]。经系统发育校正后，核基因结构主要与交配系统有关，细胞器结构与种子扩散和分布范围有关 [10]。Loveless 和 Hamrick 曾认为，传粉和种子扩散的生态决定了植物的遗传结构 [18]。
+在等位酶调查中，异交和木本物种的群体内多样性更高、群体间分化更低 [9]。经系统发育校正后，核基因结构主要与交配系统有关，细胞器结构与种子扩散和分布范围有关 [10]。Loveless 和 Hamrick 曾认为，传粉和种子扩散的生态决定了植物的遗传结构 [18]。
 
 ### 14.3.5 模型中的转移平衡
 
@@ -58,11 +82,11 @@ Sharbel 等在来自欧亚大陆的 142 个拟南芥材料中发现了高度显�
 
 ### 14.4.1 FST 很少能给出 Nm
 
-岛屿模型公式 FST ≈ 1/(4Nm + 1) 依赖许多不现实的假设，所以 FST 能很好地度量结构，却很少能准确给出迁入个体数 [20]。此外，在基因多样性较高时，即使没有共享等位基因，GST 及相关固定指数也会趋近于零 [37]，而且根据单 SNP 估计方式、跨 SNP 合并方法和 SNP 筛选的不同，FST 估计值可能相差很大 [36]。
+岛屿模型公式 FST ≈ 1/(4Nm + 1) 依赖许多不现实的假设，所以 FST 能很好地度量结构，却很少能准确给出迁入个体数 [20]。此外，在基因多样性较高时，即使没有共享等位基因，GST 及相关固定指数也会趋近于零 [37, 88]，而且根据单 SNP 估计方式、跨 SNP 合并方法和 SNP 筛选的不同，FST 估计值可能相差很大 [36]。因此，低 FST 本身并不意味着群体可以自由共享祖先成分，低多样性位点上的高 FST 本身也不意味着迁移很少 [88, 91, 94]。在不报告 HS 或等位基因频率谱的情况下比较位点、标记类型或物种之间的 FST，是把一个相对统计量当成了绝对距离 [92, 93]。
 
 ### 14.4.2 距离不是唯一原因
 
-环境也能隔离群体，分化可能追随生态距离而不是地理距离；偏 Mantel 检验处理不好这一点，BEDASSLE 等基于模型的方法把两者分开 [21, 22]。模拟证实，偏 Mantel 检验在空间自相关下仍然存在很强的偏差 [45]，而对 70 项梯度研究的调查发现，74.3% 存在显著的环境隔离（37.1% 仅存在环境隔离，37.1% 同时存在环境与距离隔离），相比之下仅存在距离隔离的为 20.0% [47]。
+环境也能隔离群体，分化可能追随生态距离而不是地理距离；偏 Mantel 检验处理不好这一点，BEDASSLE 等基于模型的方法把两者分开 [21, 22]。模拟表明，偏 Mantel 检验在空间自相关下仍然存在很强的偏差 [45]，而对 70 项梯度研究的调查发现，74.3% 存在显著的环境隔离（37.1% 仅存在环境隔离，37.1% 同时存在环境与距离隔离），相比之下仅存在距离隔离的为 20.0% [47]。
 
 ### 14.4.3 平衡问题
 
@@ -71,6 +95,14 @@ Sharbel 等在来自欧亚大陆的 142 个拟南芥材料中发现了高度显�
 ### 14.4.4 转移平衡缺乏决定性证据
 
 Coyne、Barton 和 Turelli 得出结论，第一、第二阶段可以发生，但在峰之间移动常常不需要漂变；需要漂变才能固定的适应常被基因流屏障阻止扩散；由不同亚群的峰转移组装复杂适应很困难；而且自然界中很少有观察用 Wright 的三阶段过程比用其他过程解释得更好 [5]。这场争论此后继续，没有达成一致 [23, 24]。理论模型还提示，轻微的环境波动比漂变更容易使确定性的峰转移得以发生 [51]，而且大群体仅靠混合选择就能通过在单基因图距尺度上同时固定共同有利的突变而逃离局部适合度峰 [54]。
+
+### 14.4.5 主成分和聚类不是历史
+
+正弦形的主成分是距离隔离的预期几何，因此地图上的颜色梯度并不是迁移浪潮的证据 [34, 108]。两个离散群体在第一轴上分开，而距离隔离在前两个成分的平面上产生一段弧（图 14.4）。STRUCTURE 和 ADMIXTURE 假设离散的祖先群体；当这一假设不成立时，条形图仍然可以看起来整齐 [32, 109]。不均匀采样、被迫取较小的 K，以及假设来源贡献相等的默认祖先先验，都会改变推断出的聚类 [28, 114, 116]。残差检查可以表明，主成分分析或混合拟合留下了相关的误差，这意味着所选模型并不能描述这些基因型 [110, 120]。
+
+### 14.4.6 树是零模型，不是默认历史
+
+f 统计量和 D 统计量检验等位基因频率协方差是否符合一棵树 [123, 124, 126]。它们并不识别基因流的地理路径，祖先亚分化也可以模仿近期混合 [123]。窗口化的 D 不适于定位渐渗片段，因为它在多样性低的地方升高 [129]。TreeMix 图取决于纳入的群体以及允许的迁移边数 [125]。树零模型失败，是网状进化或树被误设的证据；它并不是一部完整的群体历史 [126, 128]。
 
 ## 14.5 地位与理由
 
@@ -96,7 +128,7 @@ Coyne、Barton 和 Turelli 得出结论，第一、第二阶段可以发生，�
 
 Myles 等在 1,000 多份葡萄样品中发现了对近东起源的支持，并发现栽培向欧洲推进时有来自当地野生葡萄的渐渗 [26]。Dong 等用 3,525 份材料推断，更新世的严酷气候通过生境破碎化使野生葡萄生态型分离，驯化大约同时发生在西亚和高加索 [27]。对品种而言，结构较少由距离决定，更多由人的迁移和优良品种之间密集的亲子关系网络决定 [26]；同一基因型的克隆被种在许多地区，打断了地理与基因型之间的联系。然而，204 个 *Vitis vinifera* 基因组支持单一的西亚驯化并伴随广泛的欧洲野生葡萄渐渗 [57]。在 28 粒考古葡萄种子中，有一粒测年为约公元 1100 年的种子在遗传上与‘Savagnin Blanc’匹配，作者将其作为 900 年不间断营养繁殖的证据 [58]。
 
-### 14.6.4 无性繁殖的多年生作物
+### 14.6.4 无性繁殖的多年生植物
 
 由于克隆由人传播，对同一品种取多个植株会夸大表观聚类；任何结构分析之前都应去掉克隆重复 [26, 28]。更一般地，克隆植物的群体遗传学研究面临重复采集相同遗传个体以及克隆多样性指数不一致带来的偏差，这促使研究者提出了经过模拟和海草（*Posidonia oceanica* 和 *Cymodocea nodosa*）微卫星检验的标准化框架 [59]。
 
@@ -108,11 +140,11 @@ Myles 等在 1,000 多份葡萄样品中发现了对近东起源的支持，并�
 
 ### 14.7.2 工具
 
-有用的工具包括 Weir 和 Cockerham 的 FST 估计量 [6]、Mantel 检验和 Rousset 回归 [8]、EEMS [14]、同时处理连续和离散结构的 conStruct [29]、区分环境与距离的 BEDASSLE [21]，以及需谨慎使用的 STRUCTURE 或 ADMIXTURE [30, 31, 32]。
+有用的工具包括 Weir 和 Cockerham 的 FST 估计量 [6]、Bhatia 等比较过的 Hudson 位点频率估计量 [36, 86]、Mantel 检验和 Rousset 回归 [8]、EEMS [14]、同时处理连续和离散结构的 conStruct [29]、区分环境与距离的 BEDASSLE [21]、在检查没有把距离隔离读成迁移之后使用的主成分 [34, 107]、需谨慎使用的 STRUCTURE 或 ADMIXTURE [30, 31, 32]，以及当问题是分化是否呈树状时使用的 f 统计量、TreeMix 或 D [123, 124, 125]。
 
 ### 14.7.3 分析
 
-(1) 计算采样地点之间的成对 FST/(1 − FST)，对距离或距离对数回归 [8]。(2) 在命名聚类之前，拟合同时含连续和离散结构的模型 [29]。(3) 检验环境与地理的作用 [21]。脚本 [`scripts/ch14_population_structure_figures.py`](../scripts/ch14_population_structure_figures.py) 计算踏脚石模型和岛屿模型的平衡 FST/(1 − FST)（图 14.2）。
+(1) 计算采样地点之间的成对 FST/(1 − FST)，对距离或距离对数回归 [8]。(2) 报告 HS、等位基因频率谱和估计量，没有这些背景就不要跨标记类型比较原始 FST [36, 92, 94]。(3) 在命名聚类之前，拟合同时含连续和离散结构的模型 [29]。(4) 检验环境与地理的作用 [21]。(5) 把主成分对地理坐标作图，而不只是彼此对画 [34]。(6) 如果拟合了聚类，检查残差相关，不要把条形图当成历史 [32, 120]。(7) 如果问题是混合，在画图之前用 f 统计量或 D 检验树零模型 [124, 126]。脚本 [`scripts/ch14_population_structure_figures.py`](../scripts/ch14_population_structure_figures.py) 计算踏脚石模型和岛屿模型的平衡 FST/(1 − FST)（图 14.2）。脚本 [`scripts/fig14_3_fst_heterozygosity_jost_d.py`](../scripts/fig14_3_fst_heterozygosity_jost_d.py) 绘制 GST 对 HS 以及对最常见等位基因频率的依赖（图 14.3）。脚本 [`scripts/fig14_4_pca_ibd_sinusoids.py`](../scripts/fig14_4_pca_ibd_sinusoids.py) 模拟距离隔离下的主成分（图 14.4）。
 
 ### 14.7.4 什么结果会推翻这一理论
 
@@ -131,10 +163,13 @@ Myles 等在 1,000 多份葡萄样品中发现了对近东起源的支持，并�
 ## 14.9 常见错误
 
 - 把 FST 换算成每代迁入个体数 [20]。
+- 在不报告 HS 或等位基因频率谱的情况下比较位点或物种之间的 FST [88, 94]。
+- 当问题是迁移或漂变时，把 Jost 的 D 或 G′ST 当作 FST 的替代 [93]。
 - 当数据反映的是距离隔离或漂变时，把 STRUCTURE 或 ADMIXTURE 的聚类当成真实群体 [29, 32]。
-- 忽略不均匀采样对聚类数的影响 [28]。
-- 存在距离隔离时，仍用非空间的岛屿模型作为层次结构检验（见[附录 B](appendix-b-methods-distances-gene-flow-frequency-spectrum.zh.md)，B.4.2 节）或离群位点检验（B.4.5 节）的零模型 [33]。
-- 把主成分上的梯度解读为过去迁移的证据；单靠连续的空间变异也会产生类似图案 [34]。
+- 忽略不均匀采样对聚类数的影响 [28, 116]。
+- 存在距离隔离时，仍用非空间的岛屿模型作为层次结构检验（见[附录 B](appendix-b-methods-distances-gene-flow-frequency-spectrum.zh.md)，B.4.2 节）或离群位点检验（B.4.5 节）的零模型 [33, 133]。
+- 把主成分上的梯度解读为过去迁移的证据；单靠连续的空间变异也会产生类似图案 [34, 108]。
+- 把一条 TreeMix 边或非零的 D 读成完整历史，或把为零的 D 读成混合未曾发生 [123, 125, 126]。
 
 ## 14.10 未解决的问题
 
@@ -175,6 +210,14 @@ Rousset 的回归斜率估计的是密度与亲代扩散距离二阶矩的乘积
 ![图 14.2](../figures/ch14/fig14_2_isolation_by_distance.png)
 
 **图 14.2.** (a) 由精确的同源相同递推得到的平衡 FST/(1 − FST) 与亚群间距离的关系，模型为环上 2,000 个各含 50 个二倍体的亚群：向相邻亚群迁移的踏脚石模型，m = 0.1，突变率为 10⁻⁶ 或 5 × 10⁻⁴；以及 m 相同的岛屿模型。点线的斜率为 Rousset 的 1/(4Dσ²) = 0.05。突变率较高时，曲线在距离接近 σ/√(2u)（约 10 步）处弯曲。(b) 如何解读斜率。用 [`scripts/ch14_population_structure_figures.py`](../scripts/ch14_population_structure_figures.py) 生成；计算是确定性的。
+
+![图 14.3](../figures/ch14/fig14_3_fst_heterozygosity_jost_d.png)
+
+**图 14.3.** 即使分化已经完全，FST 仍随群体内多样性升高而下降。(a) 两个大小相等、不共享等位基因的群体，每个群体有 m 个频率相等的等位基因，因此 HS = 1 − 1/m。Nei 的 GST 从 m = 1 时的 1，降到 HS = 0.500 时的 0.333 和 HS = 0.938 时的 0.032，而 Jost 的 D 保持为 1。虚线是 Hedrick 对两个群体给出的最大 GST，(1 − HS)/(1 + HS)；私有等位基因序列落在该最大值上 [37, 85, 90]。(b) 双等位基因 GST 对较常见等位基因频率 M 的关系。灰线是两个群体在该 M 下可达到的最大 GST。p = 0.50 的相同群体 GST = 0。频率为 0.90 和 0.10 的群体 GST = 0.640。频率为 0.95 和 0.55 的群体 M = 0.75，GST = 0.213。频率为 0.99 和 0.81 的群体 M = 0.90，GST = 0.090，低于 M = 0.90 时的最大值 0.111 [94]。用 [`scripts/fig14_3_fst_heterozygosity_jost_d.py`](../scripts/fig14_3_fst_heterozygosity_jost_d.py) 生成；计算是确定性的。
+
+![图 14.4](../figures/ch14/fig14_4_pca_ibd_sinusoids.png)
+
+**图 14.4.** 距离隔离下的主成分。(a) 在 240 个单倍体基因组和 800 个位点的示意性一维样本中，PC1 和 PC2 是位置的波形函数。PC1 解释方差的 0.0305，PC2 解释 0.0260。(b) 同样这些个体在 PC1 和 PC2 平面上形成一段弧，并按位置着色：左三分之一、中三分之一和右三分之一。(c) 当 70% 的样本取自左三分之一时，波形仍然存在，但点的间距改变。(d) 两个离散群体在 PC1 上分成两团云。模拟使用种子 20261126，并不是对已发表基因型矩阵的拟合。几何格局遵循 Novembre 和 Stephens（2008） [34]。用 [`scripts/fig14_4_pca_ibd_sinusoids.py`](../scripts/fig14_4_pca_ibd_sinusoids.py) 生成。
 
 ## 参考文献
 
@@ -252,3 +295,52 @@ Rousset 的回归斜率估计的是密度与亲代扩散距离二阶矩的乘积
 [82] Wohns AW, Wong Y, Jeffery B, et al. (2022) A unified genealogy of modern and ancient genomes. *Science* 375. https://doi.org/10.1126/science.abi8264
 [83] Allentoft ME, Sikora M, Refoyo-Martínez A, et al. (2024) Population genomics of post-glacial western Eurasia. *Nature* 625:301-311. https://doi.org/10.1038/s41586-023-06865-0
 [84] Irving-Pease EK, Refoyo-Martínez A, Barrie W, et al. (2024) The selection landscape and genetic legacy of ancient Eurasians. *Nature* 625:312-320. https://doi.org/10.1038/s41586-023-06705-1
+[85] Nei M (1973) Analysis of gene diversity in subdivided populations. *Proceedings of the National Academy of Sciences* 70:3321-3323. https://doi.org/10.1073/pnas.70.12.3321
+[86] Hudson RR, Slatkin M, Maddison WP (1992) Estimation of levels of gene flow from DNA sequence data. *Genetics* 132:583-589. https://doi.org/10.1093/genetics/132.2.583
+[87] Slatkin M (1991) Inbreeding coefficients and coalescence times. *Genetical Research* 58:167-175. https://doi.org/10.1017/S0016672300029827
+[88] Charlesworth B (1998) Measures of divergence between populations and the effect of forces that reduce variability. *Molecular Biology and Evolution* 15:538-543. https://doi.org/10.1093/oxfordjournals.molbev.a025953
+[89] Hedrick PW (1999) Perspective: highly variable loci and their interpretation in evolution and conservation. *Evolution* 53:313-318. https://doi.org/10.1111/j.1558-5646.1999.tb03767.x
+[90] Hedrick PW (2005) A standardized genetic differentiation measure. *Evolution* 59:1633-1638. https://doi.org/10.1111/j.0014-3820.2005.tb01814.x
+[91] Holsinger KE, Weir BS (2009) Genetics in geographically structured populations: defining, estimating and interpreting FST. *Nature Reviews Genetics* 10:639-650. https://doi.org/10.1038/nrg2611
+[92] Meirmans PG, Hedrick PW (2011) Assessing population structure: FST and related measures. *Molecular Ecology Resources* 11:5-18. https://doi.org/10.1111/j.1755-0998.2010.02927.x
+[93] Whitlock MC (2011) G′ST and D do not replace FST. *Molecular Ecology* 20:1083-1091. https://doi.org/10.1111/j.1365-294X.2010.04996.x
+[94] Jakobsson M, Edge MD, Rosenberg NA (2013) The relationship between FST and the frequency of the most frequent allele. *Genetics* 193:515-528. https://doi.org/10.1534/genetics.112.144758
+[95] Alcala N, Rosenberg NA (2019) GST′, Jost’s D, and FST are similarly constrained by allele frequencies: a mathematical, simulation, and empirical study. *Molecular Ecology* 28:1624-1636. https://doi.org/10.1111/mec.15000
+[96] Weir BS, Hill WG (2002) Estimating F-statistics. *Annual Review of Genetics* 36:721-750. https://doi.org/10.1146/annurev.genet.36.050802.093940
+[97] Weir BS, Goudet J (2017) A unified characterization of population structure and relatedness. *Genetics* 206:2085-2103. https://doi.org/10.1534/genetics.116.198424
+[98] Cockerham CC (1973) Analyses of gene frequencies. *Genetics* 74:679-700. https://doi.org/10.1093/genetics/74.4.679
+[99] Slatkin M (1985) Gene flow in natural populations. *Annual Review of Ecology and Systematics* 16:393-430. https://doi.org/10.1146/annurev.es.16.110185.002141
+[100] Slatkin M, Barton NH (1989) A comparison of three indirect methods for estimating average levels of gene flow. *Evolution* 43:1349-1368. https://doi.org/10.1111/j.1558-5646.1989.tb02587.x
+[101] Barton NH, Wilson I (1995) Genealogies and geography. *Philosophical Transactions of the Royal Society of London. Series B: Biological Sciences* 349:49-59. https://doi.org/10.1098/rstb.1995.0090
+[102] Rousset F (2000) Genetic differentiation between individuals. *Journal of Evolutionary Biology* 13:58-62. https://doi.org/10.1046/j.1420-9101.2000.00137.x
+[103] Shafer ABA, Wolf JBW (2013) Widespread evidence for incipient ecological speciation: a meta-analysis of isolation-by-ecology. *Ecology Letters* 16:940-950. https://doi.org/10.1111/ele.12120
+[104] Orsini L, Vanoverbeke J, Swillen I, et al. (2013) Drivers of population genetic differentiation in the wild: isolation by dispersal limitation, isolation by adaptation and isolation by colonization. *Molecular Ecology* 22:5983-5999. https://doi.org/10.1111/mec.12561
+[105] Patterson N, Price AL, Reich D (2006) Population structure and eigenanalysis. *PLoS Genetics* 2:e190. https://doi.org/10.1371/journal.pgen.0020190
+[106] Price AL, Patterson NJ, Plenge RM, et al. (2006) Principal components analysis corrects for stratification in genome-wide association studies. *Nature Genetics* 38:904-909. https://doi.org/10.1038/ng1847
+[107] McVean G (2009) A genealogical interpretation of principal components analysis. *PLoS Genetics* 5:e1000686. https://doi.org/10.1371/journal.pgen.1000686
+[108] François O, Currat M, Ray N, et al. (2010) Principal component analysis under population genetic models of range expansion and admixture. *Molecular Biology and Evolution* 27:1257-1268. https://doi.org/10.1093/molbev/msq010
+[109] Engelhardt BE, Stephens M (2010) Analysis of population structure: a unifying framework and novel methods based on sparse factor analysis. *PLoS Genetics* 6:e1001117. https://doi.org/10.1371/journal.pgen.1001117
+[110] van Waaij J, Li S, Garcia-Erill G, et al. (2023) Evaluation of population structure inferred by principal component analysis or the admixture model. *Genetics* 225:iyad157. https://doi.org/10.1093/genetics/iyad157
+[111] Falush D, Stephens M, Pritchard JK (2003) Inference of population structure using multilocus genotype data: linked loci and correlated allele frequencies. *Genetics* 164:1567-1587. https://doi.org/10.1093/genetics/164.4.1567
+[112] Evanno G, Regnaut S, Goudet J (2005) Detecting the number of clusters of individuals using the software STRUCTURE: a simulation study. *Molecular Ecology* 14:2611-2620. https://doi.org/10.1111/j.1365-294X.2005.02553.x
+[113] Hubisz MJ, Falush D, Stephens M, et al. (2009) Inferring weak population structure with the assistance of sample group information. *Molecular Ecology Resources* 9:1322-1332. https://doi.org/10.1111/j.1755-0998.2009.02591.x
+[114] Kalinowski ST (2011) The computer program STRUCTURE does not reliably identify the main genetic clusters within species: simulations and implications for human population structure. *Heredity* 106:625-632. https://doi.org/10.1038/hdy.2010.95
+[115] Gilbert KJ, Andrew RL, Bock DG, et al. (2012) Recommendations for utilizing and reporting population genetic analyses: the reproducibility of genetic clustering using the program STRUCTURE. *Molecular Ecology* 21:4925-4930. https://doi.org/10.1111/j.1365-294X.2012.05754.x
+[116] Wang J (2017) The computer program STRUCTURE for assigning individuals to populations: easy to use but easier to misuse. *Molecular Ecology Resources* 17:981-990. https://doi.org/10.1111/1755-0998.12650
+[117] Lawson DJ, Hellenthal G, Myers S, et al. (2012) Inference of population structure using dense haplotype data. *PLoS Genetics* 8:e1002453. https://doi.org/10.1371/journal.pgen.1002453
+[118] Raj A, Stephens M, Pritchard JK (2014) fastSTRUCTURE: variational inference of population structure in large SNP data sets. *Genetics* 197:573-589. https://doi.org/10.1534/genetics.114.164350
+[119] Frichot E, Mathieu F, Trouillon T, et al. (2014) Fast and efficient estimation of individual ancestry coefficients. *Genetics* 196:973-983. https://doi.org/10.1534/genetics.113.160572
+[120] Garcia-Erill G, Albrechtsen A (2020) Evaluation of model fit of inferred admixture proportions. *Molecular Ecology Resources* 20:936-949. https://doi.org/10.1111/1755-0998.13171
+[121] Reich D, Thangaraj K, Patterson N, et al. (2009) Reconstructing Indian population history. *Nature* 461:489-494. https://doi.org/10.1038/nature08365
+[122] Green RE, Krause J, Briggs AW, et al. (2010) A draft sequence of the Neandertal genome. *Science* 328:710-722. https://doi.org/10.1126/science.1188021
+[123] Durand EY, Patterson N, Reich D, et al. (2011) Testing for ancient admixture between closely related populations. *Molecular Biology and Evolution* 28:2239-2252. https://doi.org/10.1093/molbev/msr048
+[124] Patterson N, Moorjani P, Luo Y, et al. (2012) Ancient admixture in human history. *Genetics* 192:1065-1093. https://doi.org/10.1534/genetics.112.145037
+[125] Pickrell JK, Pritchard JK (2012) Inference of population splits and mixtures from genome-wide allele frequency data. *PLoS Genetics* 8:e1002967. https://doi.org/10.1371/journal.pgen.1002967
+[126] Peter BM (2016) Admixture, population structure, and F-statistics. *Genetics* 202:1485-1501. https://doi.org/10.1534/genetics.115.183913
+[127] Lipson M, Loh PR, Levin A, et al. (2013) Efficient moment-based inference of admixture parameters and sources of gene flow. *Molecular Biology and Evolution* 30:1788-1802. https://doi.org/10.1093/molbev/mst099
+[128] Lipson M (2020) Applying f4-statistics and admixture graphs: theory and examples. *Molecular Ecology Resources* 20:1658-1667. https://doi.org/10.1111/1755-0998.13230
+[129] Martin SH, Davey JW, Jiggins CD (2015) Evaluating the use of ABBA–BABA statistics to locate introgressed loci. *Molecular Biology and Evolution* 32:244-257. https://doi.org/10.1093/molbev/msu269
+[130] Ryman N, Leimar O (2009) GST is still a useful measure of genetic differentiation — a comment on Jost’s D. *Molecular Ecology* 18:2084-2087. https://doi.org/10.1111/j.1365-294X.2009.04187.x
+[131] Verity R, Nichols RA (2014) What is genetic differentiation, and how should we measure it—GST, D, neither or both? *Molecular Ecology* 23:4216-4225. https://doi.org/10.1111/mec.12856
+[132] Wright S (1946) Isolation by distance under diverse systems of mating. *Genetics* 31:39-59. https://doi.org/10.1093/genetics/31.1.39
+[133] Lotterhos KE, Whitlock MC (2014) Evaluation of demographic history and neutral parameterization on the performance of FST outlier tests. *Molecular Ecology* 23:2178-2192. https://doi.org/10.1111/mec.12725

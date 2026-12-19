@@ -24,14 +24,20 @@ cd book/scripts
 python -B ch01_mendel_figures.py ../figures/ch01
 python -B ch02_hwe_figures.py ../figures/ch02
 python -B ch03_neutral_figures.py ../figures/ch03
+python -B fig03_3_fixation_neutral_identities.py ../figures/ch03
+python -B fig03_4_dfe_spectrum_nearly_neutral.py ../figures/ch03
 python -B ch04_nearly_neutral_figures.py ../figures/ch04
 python -B fig04_3_kimura_substitution_vs_ne.py ../figures/ch04
 python -B fig04_4_dfe_weighted_rate_vs_ne.py ../figures/ch04
 python -B ch05_coalescent_figures.py ../figures/ch05
+python -B fig05_4_kingman_waiting_times.py ../figures/ch05
+python -B fig05_5_iicr_demography_structure.py ../figures/ch05
 python -B ch06_molecular_clock_figures.py ../figures/ch06
 python -B fig06_3_overdispersed_clock.py ../figures/ch06
 python -B fig06_4_time_dependent_rates.py ../figures/ch06
 python -B ch07_recombination_ld_figures.py ../figures/ch07
+python -B fig07_3_ld_equilibrium_bounds.py ../figures/ch07
+python -B fig07_4_admixture_ld_lorenz.py ../figures/ch07
 python -B ch08_linked_selection_figures.py ../figures/ch08
 python -B ch09_sweeps_figures.py ../figures/ch09
 python -B ch10_genetic_load_figures.py ../figures/ch10
@@ -44,6 +50,8 @@ python -B ch13_fisher_geometric_figures.py ../figures/ch13
 python -B fig13_3_kimura_fixation_cost_complexity.py ../figures/ch13
 python -B fig13_4_ftns_split_orr_steps.py ../figures/ch13
 python -B ch14_population_structure_figures.py ../figures/ch14
+python -B fig14_3_fst_heterozygosity_jost_d.py ../figures/ch14
+python -B fig14_4_pca_ibd_sinusoids.py ../figures/ch14
 python -B ch15_c_value_figures.py ../figures/ch15
 python -B fig15_3_plant_genome_size_spectrum.py ../figures/ch15
 python -B fig15_4_equilibrium_and_nucleotype.py ../figures/ch15
@@ -51,6 +59,8 @@ python -B ch16_junk_dna_figures.py ../figures/ch16
 python -B fig16_3_functional_fraction_estimates.py ../figures/ch16
 python -B fig16_4_plant_genome_repeat_content.py ../figures/ch16
 python -B ch17_selfish_dna_figures.py ../figures/ch17
+python -B fig17_3_copy_number_equilibrium.py ../figures/ch17
+python -B fig17_4_genome_size_te_bursts.py ../figures/ch17
 python -B ch18_drift_barrier_figures.py ../figures/ch18
 python -B fig18_3_drift_barrier_thresholds.py ../figures/ch18
 python -B fig18_4_error_rate_barriers.py ../figures/ch18
@@ -84,6 +94,8 @@ python -B ch29_pangenome_figures.py ../figures/ch29
 python -B fig29_3_arabidopsis_pangenome_occupancy.py ../figures/ch29
 python -B fig29_4_hgt_call_criteria.py ../figures/ch29
 python -B ch30_missing_heritability_figures.py ../figures/ch30
+python -B fig30_3_height_heritability_estimators.py ../figures/ch30
+python -B fig30_4_omnigenic_cis_trans.py ../figures/ch30
 python -B ch31_quantitative_figures.py ../figures/ch31
 python -B ch32_colonisation_figures.py ../figures/ch32
 python -B ch33_coevolution_figures.py ../figures/ch33
