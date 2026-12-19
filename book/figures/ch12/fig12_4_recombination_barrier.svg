@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="510.23622pt" height="260.787402pt" viewBox="0 0 510.23622 260.787402" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-19T19:10:48.817851</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 260.787402 
+L 510.23622 260.787402 
+L 510.23622 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 51.023622 219.061417 
+L 255.11811 219.061417 
+L 255.11811 31.294488 
+L 51.023622 31.294488 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m460e37e804" d="M 0 0 
+L 0 2.5 
+" style="stroke: #000000; stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#m460e37e804" x="56.799881" y="219.061417" style="stroke: #000000; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: middle" x="56.799881" y="230.157609" transform="rotate(-0 56.799881 230.157609)">low</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m460e37e804" x="153.070866" y="219.061417" style="stroke: #000000; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: middle" x="153.070866" y="230.157609" transform="rotate(-0 153.070866 230.157609)">intermediate</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#m460e37e804" x="249.341851" y="219.061417" style="stroke: #000000; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: middle" x="249.341851" y="230.157609" transform="rotate(-0 249.341851 230.157609)">high</text>
+     </g>
+    </g>
+    <g id="text_4">
+     <text style="font-size: 8px; font-family: 'Liberation Sans'; text-anchor: middle" x="153.070866" y="241.454972" transform="rotate(-0 153.070866 241.454972)">Local recombination rate</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_4">
+      <defs>
+       <path id="m1724faed1d" d="M 0 0 
+L -2.5 0 
+" style="stroke: #000000; stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#m1724faed1d" x="51.023622" y="174.355006" style="stroke: #000000; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: end" x="45.023622" y="176.903101" transform="rotate(-0 45.023622 176.903101)">0.25</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#m1724faed1d" x="51.023622" y="129.648594" style="stroke: #000000; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: end" x="45.023622" y="132.19669" transform="rotate(-0 45.023622 132.19669)">0.50</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m1724faed1d" x="51.023622" y="84.942182" style="stroke: #000000; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: end" x="45.023622" y="87.490278" transform="rotate(-0 45.023622 87.490278)">0.75</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#m1724faed1d" x="51.023622" y="40.235771" style="stroke: #000000; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: end" x="45.023622" y="42.783866" transform="rotate(-0 45.023622 42.783866)">1.00</text>
+     </g>
+    </g>
+    <g id="text_9">
+     <text style="font-size: 8px; font-family: 'Liberation Sans'; text-anchor: middle" x="25.717372" y="125.177953" transform="rotate(-90 25.717372 125.177953)">Retained minor-parent ancestry</text>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 51.023622 219.061417 
+L 51.023622 31.294488 
+" style="fill: none; stroke: #000000; stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 255.11811 219.061417 
+L 255.11811 31.294488 
+" style="fill: none; stroke: #000000; stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 51.023622 219.061417 
+L 255.11811 219.061417 
+" style="fill: none; stroke: #000000; stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 51.023622 31.294488 
+L 255.11811 31.294488 
+" style="fill: none; stroke: #000000; stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 56.799881 186.872801 
+L 61.637619 179.737332 
+L 66.475357 173.019426 
+L 71.313095 166.694647 
+L 76.150833 160.739991 
+L 80.988571 155.133797 
+L 85.826309 149.855674 
+L 90.664047 144.886424 
+L 95.501785 140.207971 
+L 100.339523 135.803299 
+L 105.177261 131.656385 
+L 110.982546 126.999154 
+L 116.787832 122.667024 
+L 122.593117 118.637302 
+L 128.398403 114.888878 
+L 134.203688 111.402115 
+L 140.008974 108.158748 
+L 145.814259 105.141787 
+L 152.587092 101.887127 
+L 159.359925 98.895955 
+L 166.132759 96.146938 
+L 172.905592 93.620472 
+L 180.645972 90.98255 
+L 188.386353 88.587249 
+L 196.126734 86.412254 
+L 204.834662 84.203563 
+L 213.54259 82.222057 
+L 223.218066 80.258495 
+L 232.893542 78.518022 
+L 243.536566 76.831006 
+L 249.341851 76.0009 
+L 249.341851 76.0009 
+" clip-path="url(#p3e7045e89e)" style="fill: none; stroke: #1f72ae; stroke-width: 1.6; stroke-linecap: square"/>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: start; fill: #333333" x="59.187402" y="43.901357" transform="rotate(-0 59.187402 43.901357)">schematic</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Liberation Sans'; text-anchor: start" x="10.204724" y="21.679319" transform="rotate(-0 10.204724 21.679319)">a</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_7">
+    <path d="M 305.447811 79.175055 
+L 480.315969 79.175055 
+Q 482.887559 79.175055 482.887559 76.483729 
+L 482.887559 41.496491 
+Q 482.887559 38.805165 480.315969 38.805165 
+L 305.447811 38.805165 
+Q 302.87622 38.805165 302.87622 41.496491 
+L 302.87622 76.483729 
+Q 302.87622 79.175055 305.447811 79.175055 
+z
+" clip-path="url(#p9ea49f267c)" style="fill: #dee4f0; stroke: #333333; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 305.447811 141.972661 
+L 480.315969 141.972661 
+Q 482.887559 141.972661 482.887559 139.281335 
+L 482.887559 104.294098 
+Q 482.887559 101.602772 480.315969 101.602772 
+L 305.447811 101.602772 
+Q 302.87622 101.602772 302.87622 104.294098 
+L 302.87622 139.281335 
+Q 302.87622 141.972661 305.447811 141.972661 
+z
+" clip-path="url(#p9ea49f267c)" style="fill: #f6dede; stroke: #333333; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 305.447811 204.770268 
+L 480.315969 204.770268 
+Q 482.887559 204.770268 482.887559 202.078942 
+L 482.887559 167.091704 
+Q 482.887559 164.400378 480.315969 164.400378 
+L 305.447811 164.400378 
+Q 302.87622 164.400378 302.87622 167.091704 
+L 302.87622 202.078942 
+Q 302.87622 204.770268 305.447811 204.770268 
+z
+" clip-path="url(#p9ea49f267c)" style="fill: #ddf2ec; stroke: #333333; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; fill: #111111" transform="translate(332.573609 227.145077)">Introgressed loci are underrepresented</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; fill: #111111" transform="translate(348.335093 235.356747)">in low-recombination regions</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Liberation Sans'; text-anchor: start" x="281.446299" y="14.272957" transform="rotate(-0 281.446299 14.272957)">b</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 392.88189 82.539213 
+Q 392.88189 90.388913 392.88189 97.344187 
+" clip-path="url(#p9ea49f267c)" style="fill: none; stroke: #333333; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 394.48189 94.144187 
+L 392.88189 97.344187 
+L 391.28189 94.144187 
+z
+" clip-path="url(#p9ea49f267c)" style="fill: #333333; stroke: #333333; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 392.88189 145.336819 
+Q 392.88189 153.18652 392.88189 160.141793 
+" clip-path="url(#p9ea49f267c)" style="fill: none; stroke: #333333; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 394.48189 156.941793 
+L 392.88189 160.141793 
+L 391.28189 156.941793 
+z
+" clip-path="url(#p9ea49f267c)" style="fill: #333333; stroke: #333333; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #111111" x="392.88189" y="60.800266" transform="rotate(-0 392.88189 60.800266)">Foreign alleles enter a hybrid genome</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; fill: #111111" transform="translate(334.325796 119.492038)">Low recombination keeps them linked</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; fill: #111111" transform="translate(360.975562 128.395505)">to deleterious alleles</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; fill: #111111" transform="translate(336.075796 182.289644)">High recombination uncouples them,</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; fill: #111111" transform="translate(348.921343 190.501314)">so more ancestry is retained</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p3e7045e89e">
+   <rect x="51.023622" y="31.294488" width="204.094488" height="187.766929"/>
+  </clipPath>
+  <clipPath id="p9ea49f267c">
+   <rect x="285.732283" y="20.862992" width="214.299213" height="224.277165"/>
+  </clipPath>
+ </defs>
+</svg>
