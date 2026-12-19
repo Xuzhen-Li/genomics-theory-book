@@ -1,6 +1,6 @@
 # 第 17 章 自私 DNA 与转座子
 
-**地位：转座子作为自私 DNA 的扩散已验证；转座子经常起适应作用部分验证。** 转座子几乎存在于所有真核生物中，在基因组内和基因组之间复制自身而扩散；插入到基因附近时大多有害。宿主会把它们沉默，选择也会清除许多插入。植物和动物的群体基因组学现在可以直接测量这些过程。有些插入成为有用的等位基因或调控元件，转座也可以对胁迫作出反应，但适应在多大程度上依赖转座子仍未解决。
+**地位：转座子作为自私 DNA 的扩散已验证；转座子经常起适应作用部分验证。** 转座子几乎存在于所有真核生物中，在基因组内和基因组之间复制自身而扩散；插入到基因附近时大多有害。宿主会把它们沉默，选择也会清除许多插入。植物和动物的群体基因组学现在可以直接测量这些过程。当转座被切除、有害插入和异位重组抵消时，拷贝数可以停在平衡点。LTR 反转录转座子的爆发可以增大基因组，而单独 LTR 的形成和非法重组会去掉 DNA。有些插入成为有用的等位基因或调控元件，转座也可以对胁迫作出反应，但后来出现的有用效应本身并不能表明大多数元件因为有利于宿主而被保留。
 
 本仓库相关条目：[selfish-dna](../../theories/selfish-dna/THEORY.md)、[genome-shock](../../theories/genome-shock/THEORY.md)、[c-value-junk-dna](../../theories/c-value-junk-dna/THEORY.md)、[lynch-conery-2003-genome-complexity](../../theories/lynch-conery-2003-genome-complexity/THEORY.md)、[mutation-selection-balance](../../theories/mutation-selection-balance/THEORY.md)、[mcclintock-te](../../theories/mcclintock-te/THEORY.md)。
 
@@ -8,13 +8,17 @@
 
 ### 17.1.1 理论的陈述
 
-1980 年《自然》上的两篇论文提出了自私 DNA 的观点。Doolittle 和 Sapienza 写道，基因组内的选择会产生没有表型表达的 DNA，其唯一的“功能”是在基因组中存续，转座子和中度重复序列可以这样看待 [3]。Orgel 和 Crick 把这类 DNA 看作基因组内偏好复制子的自然选择 [4]。随后 Hickey 用群体遗传模型表明，自私序列对宿主不一定是中性的：它们可以带来很大的害处却仍然扩散，因为有性生殖把它们带进新的基因组 [5]。Charlesworth 和 Charlesworth 在转座、切除、对拷贝数的选择和漂变的共同作用下为一个元件家族的拷贝数建模，发现要有稳定的平衡，转座必须受调控，或者适合度随拷贝数下降得越来越快 [6]。
+1980 年《自然》上的两篇论文提出了自私 DNA 的观点。Doolittle 和 Sapienza 写道，基因组内的选择会产生没有表型表达的 DNA，其唯一的“功能”是在基因组中存续，转座子和中度重复序列可以这样看待 [3]。他们把表型范式，即习惯用对生物体的好处来解释一段序列，看作解释能够在基因组内复制的 DNA 时一个很差的默认前提 [3]。Orgel 和 Crick 把这类 DNA 看作基因组内偏好复制子的自然选择，并把不提高生物体适合度却仍能扩散的序列当作基因组寄生物 [4]。两篇论文同期发表，核心主张相同：一段序列的存在，并不能表明这段序列对生物体有用 [3, 4]。
 
-经典理论研究强调了两种可能不断增强的、对抗转座子扩散的力量，而转座子是能够通过自我增殖使自身基因组丰度呈指数增长的可移动遗传寄生者：受调控的转座和纯化选择 [41]。2020 年的一篇综述还强调了小 RNA 的转录控制与插入对结构突变和宿主基因调控的贡献之间新浮现的联系 [41]。
+随后 Hickey 用群体遗传模型表明，自私序列对宿主不一定是中性的：它们可以带来很大的害处却仍然扩散，因为有性生殖把它们带进新的基因组 [5]。Charlesworth 和 Charlesworth 在转座、切除、对拷贝数的选择和漂变的共同作用下为一个元件家族的拷贝数建模，发现要有稳定的平衡，转座必须受调控，或者适合度随拷贝数下降得越来越快 [6]。Charlesworth 和 Langley 综述了果蝇转座子的群体遗传学，结论是家族靠转座增加拷贝数而维持，并被一种或多种反向力量限制 [79]。在本章后面使用的协同代价近似中，当 u > v + a 时，平均拷贝数停在 n* = (u − v − a) / b 附近，否则为零；其中 u 是转座率，v 是切除率，a 是每个拷贝的线性适合度代价，b 是随拷贝数上升的额外代价（图 17.3） [6, 79]。不同位点上元件之间的异位重组是产生这种上升代价的一种过程，因为不等交换会产生有害重排，其频率随拷贝数增加 [80, 81]。
+
+经典理论研究强调了两种可能不断增强的、对抗转座子扩散的力量，而转座子是能够通过自我增殖使自身基因组丰度呈指数增长的可移动遗传寄生者：受调控的转座和纯化选择 [41]。2020 年的一篇综述还强调了小 RNA 的转录控制与插入对结构突变和宿主基因调控的贡献之间新浮现的联系 [41]。后来一篇关于重复 DNA 的综述把同样的平衡当作真核基因组的一般问题：转座、缺失、选择和漂变共同决定基因组携带多少重复 DNA [82]。
 
 ### 17.1.2 历史与关键论文
 
-McClintock 描述了玉米中的可变位点：它们在她的材料中高频出现，影响许多性状，并以斑驳的方式改变性状的表达；她认为同一机制是所有生物中斑驳现象的基础 [1]。1984 年她描述了基因组可能怎样应对它没有准备的条件 [2]。如今转座子按转座机制、序列相似性和结构分为一个层级体系 [7]。它们是许多植物基因组中最大的组成部分，至少占玉米基因组的一半 [8]；转座子爆发可以在没有多倍化的情况下使基因组加倍 [9]。Werren 综述了广义的自私遗传元件，认为它们是遗传冲突的来源，也是新基因、新调控和新物种的来源 [10]。
+McClintock 描述了玉米中的可变位点：它们在她的材料中高频出现，影响许多性状，并以斑驳的方式改变性状的表达；她认为同一机制是所有生物中斑驳现象的基础 [1]。1984 年她描述了基因组可能怎样应对它没有准备的条件 [2]。如今转座子按转座机制、序列相似性和结构分为一个层级体系 [7]。它们是许多植物基因组中最大的组成部分，至少占玉米基因组的一半 [8]；转座子爆发可以在没有多倍化的情况下使基因组加倍 [9]。B73 玉米基因组为 23 亿碱基，其中将近 85% 由转座子组成，LTR 反转录转座子占 75% 以上 [97, 115]。Werren 综述了广义的自私遗传元件，认为它们是遗传冲突的来源，也是新基因、新调控和新物种的来源 [10]。
+
+模型之后出现了群体检验。Montgomery、Charlesworth 和 Langley 计数了黑腹果蝇自然群体染色体上三个 copia 样家族，发现仅靠针对插入突变的简单选择，一般不足以解释染色体分布；他们认为不同位点元件之间的重组可能有助于稳定拷贝数 [80]。随后 Langley、Montgomery、Hudson、Kaplan 和 Charlesworth 为不对称配对和不等交换建模，并把 *roo*/B104 元件的预测分布与交换率不同区域中的观察分布作了比较 [81]。Brookfield 后来把可移动元件当作基因组内的生态作用者，它们竞争插入位点和宿主控制 [83]。
 
 2020 年的一篇综述指出，通过多样的入侵策略，转座子占据了几乎所有真核生物基因组的相当大比例，而宿主的遗传和环境因素调节它们的活性、多样化和命运，在真核生物中造成巨大差异 [42]。2019 年的一篇综述认为，这种进化上的成功不能仅靠逃避宿主控制来实现，并提出一些元件已演化出减轻增殖代价并为征用铺平道路的偏利共生或互利共生策略 [43]。
 
@@ -38,7 +42,19 @@ McClintock 描述了玉米中的可变位点：它们在她的材料中高频出
 
 ### 17.2.5 偶尔被利用
 
-少数插入应被征用为调控元件，或产生效应大的等位基因 [16, 17]。
+少数插入应被征用为调控元件，或产生效应大的等位基因 [16, 17]。当前有用并不足以把一个插入称为适应。Gould 和 Vrba 区分了适应与扩展适应：适应是由选择为其当前角色塑造的特征，扩展适应是现在能提高适合度、但并不是由选择为该角色塑造的特征 [103]。因此，后来捐出调控序列的插入可以是扩展适应，即使最初的插入是自私的或中性的。
+
+### 17.2.6 拷贝数平衡
+
+如果转座超过切除加上插入的线性代价，拷贝数应上升，直到随拷贝数增加的代价阻止继续上升（图 17.3） [6, 79]。提高转座率 u 应提高平衡拷贝数；提高切除率 v，或提高依赖拷贝数的代价 b，应降低平衡拷贝数 [6, 79, 81]。在这里使用的数值例子中，u = 0.02、v = 0.002、a = 0.003、b = 0.0005 给出 n* = 30，与图 17.2 所画的平衡相同。
+
+### 17.2.7 爆发、单独 LTR 与基因组大小
+
+LTR 反转录转座子爆发应增大基因组，同一元件两个 LTR 之间的重组应留下单独 LTR 并去掉 DNA [89, 90, 108]。非法重组也应删除元件 DNA，包括在拟南芥这样紧凑的基因组中 [88]。因此基因组大小应反映获得与丢失的平衡，而不只是转座本身（图 17.4） [106, 110]。
+
+### 17.2.8 有代价的宿主沉默
+
+如果宿主沉默元件，沉默机器本身应发生演化，抑制性标记有时也应扩散到侧翼基因 [13, 14, 45]。在动物中，piRNA 通路和 KRAB 锌指蛋白应追踪活跃家族；在植物中，RNA 指导的 DNA 甲基化和 24 核苷酸 siRNA 应起同样作用 [44, 98, 101]。
 
 ## 17.3 支持证据
 
@@ -60,7 +76,23 @@ McClintock 描述了玉米中的可变位点：它们在她的材料中高频出
 
 ### 17.3.5 沉默及其代价
 
-多种相互重叠的表观遗传机制使元件沉默 [13]。在拟南芥中，基因附近被甲基化的元件降低基因表达，并显示纯化选择的迹象，所以沉默本身有适合度代价 [14]。琴叶拟南芥的元件拷贝数是拟南芥的两到三倍，其 RNA 指导的 DNA 甲基化不如拟南芥有效 [24]。在黑腹果蝇和拟果蝇中，抑制性的 H3K9me2 标记从超过 50% 的常染色质元件向外扩散至多 20 kb，产生针对插入的负选择 [47]，而关于表观遗传效应的全基因组证据涵盖哺乳动物、昆虫和植物 [45]。
+多种相互重叠的表观遗传机制使元件沉默 [13]。在拟南芥中，基因附近被甲基化的元件降低基因表达，并显示纯化选择的迹象，所以沉默本身有适合度代价 [14]。琴叶拟南芥的元件拷贝数是拟南芥的两到三倍，其 RNA 指导的 DNA 甲基化不如拟南芥有效 [24]。在黑腹果蝇和拟果蝇中，抑制性的 H3K9me2 标记从超过 50% 的常染色质元件向外扩散至多 20 kb，产生针对插入的负选择 [47]，而关于表观遗传效应的全基因组证据涵盖哺乳动物、昆虫和植物 [45]。降低重复序列甲基化的 *DDM1* 突变使拟南芥中的 CACTA 元件 *CAC1* 发生移动，把沉默丧失与转座联系在一起 [112]。
+
+### 17.3.6 异位交换造成的限制
+
+在果蝇检验中，三个 copia 样家族里有两个没有显示 X 连锁拷贝不足，因此简单的插入选择并不能普遍解释数据；作者提出异位重组可以稳定拷贝数，并会在交换受限区域留下更多元件 [80]。后来的不等交换模型预测交换受限的近端区域会有元件过量，而 *roo*/B104 的观察分布与这一预测在定性上一致，尽管远端区域并没有出现“若不等交换只是跟随普通交换”时所预期的积累 [81]。这些结果支持由依赖拷贝数的代价来限制，但切除、选择和异位交换的确切混合仍未解决 [79, 81]。
+
+### 17.3.7 动物和植物中的军备竞赛
+
+在果蝇中，离散的小 RNA 生成位点是转座子活性的主要调控者，Piwi–piRNA 通路在转座子军备竞赛中提供适应性防御 [99, 100]。piRNA 指导的基因组防御把乒乓切割与细胞核染色质沉默结合起来 [44]。在哺乳动物中，KRAB 锌指蛋白招募 KAP1，可以沉默外来 DNA；该家族通过片段重复而扩增，其中若干成员结合转座子 [101]。*ZNF91* 和 *ZNF93* 快速演化以抑制 SVA 和 L1，直到约 1250 万年前 L1PA3 逃脱了 *ZNF93* [74]。一项全基因组调查发现，大多数人类 KRAB 锌指蛋白结合转座子，这些靶标中许多已失去转座潜力，而一些保守的元件片段后来被用作调控平台 [102]。
+
+在植物中，RNA 指导的 DNA 甲基化是在转录水平抑制一部分转座子和基因的主要小 RNA 通路，并且需要 Pol IV 和 Pol V [98]。DNA 甲基化的建立、维持和修饰在植物与动物之间不同，植物甲基化通常在 CG、CHG 和 CHH 情境中维持 [113]。24 核苷酸 siRNA 指导许多植物元件的从头甲基化 [13, 98]。当甲基化从被甲基化的元件扩散到邻近基因时，宿主为沉默该元件付出适合度代价 [14, 45]。
+
+### 17.3.8 爆发、DNA 丢失与基因组大小
+
+Bennetzen 和 Kellogg 问植物是否持有通往基因组肥胖的单程票，因为反转录转座子扩增可以膨胀基因组，除非 DNA 也被去掉 [90]。在大麦中，*BARE-1* 平均贡献 13.7 × 10³ 个全长拷贝，占基因组的 2.9%，单独 LTR 比按完整元件预期的更丰富，与 LTR 之间的染色体内重组一致 [91]。在演化峡谷的野生大麦中，较干燥的坡面上 *BARE-1* 拷贝数上升，通过重组的相对丢失下降 [92]。在水稻中，过去 500 万年里，通过不等同源重组形成单独 LTR，抵消了三个 *gypsy* 样家族的扩增 [89]。在拟南芥中，非法重组去掉的 DNA 至少是不等同源重组的五倍 [88]。在八个植物基因组中，反转录转座以爆发方式发生，基因组大小差异主要由最近的爆发解释，此后元件通过重组和缺失被去掉 [104]。在棉属中，二倍体之间三倍的基因组大小差异主要来自 LTR 反转录转座子的谱系特异扩增，而 DNA 丢失可以逆转这种扩张 [105, 109]。
+
+Morex 大麦组装为 4.79 Gb，其中 3.70 Gb（80.8%）被注释为转座子，多数已经截短 [95]。较早的大麦 454 调查发现，将近 60% 的读段属于已知元件家族，另有 9% 属于新的重复序列 [111]。葡萄 PN40024 组装为 487 Mb，其中 41.4% 是重复或转座子序列 [96]。在脊椎动物中，蝾螈基因组大小约为 14 到 120 Gb；对六个无肺螈科物种的鸟枪法调查从 25.18% 到 47.52% 的读段中回收到可识别的转座子，Ty3/*gypsy* 是最丰富的超家族，作者把这些百分比当作低估 [93]。美西螈基因组为 32 Gb；重复序列占重叠群组装的 65.6%，LTR 反转录元件是最大的重复类别（图 17.4） [94]。果蝇中非 LTR 元件 *Helena* 的“落地即亡”拷贝迅速丢失 DNA，表明缺失可以去掉不受约束的序列 [107]。
 
 ## 17.4 反面证据与难点
 
@@ -78,13 +110,17 @@ McClintock 描述了玉米中的可变位点：它们在她的材料中高频出
 
 ### 17.4.4 注释
 
-测得的拷贝数取决于识别元件的方法；各种注释方法找回的家族数不同，需要用人工整理的元件库作基准评估 [30, 31]。在脊椎动物基因组分析中，恰当的注释仍然是一个瓶颈，流于表面的分析曾导致误导性的进化结论 [51]；在植物中，从短读长群体基因组数据中识别多态性插入同样很困难 [52]。
+测得的拷贝数取决于识别元件的方法；各种注释方法找回的家族数不同，需要用人工整理的元件库作基准评估 [30, 31]。在脊椎动物基因组分析中，恰当的注释仍然是一个瓶颈，流于表面的分析曾导致误导性的进化结论 [51]；在植物中，从短读长群体基因组数据中识别多态性插入同样很困难 [52]。已发表的转座子百分比也取决于组装完整性：蝾螈鸟枪法调查会低估总转座子含量，因此若不加方法说明，这些百分比不能与完成的植物注释放在同一尺度上 [93, 95]。
+
+### 17.4.5 征用不是默认解释
+
+Kidwell 和 Lisch 综述了转座子作为变异来源，并指出元件序列带来有用性状的、有充分记录的例子虽然数量仍少，但在增加 [84]。Lisch 后来询问转座子对植物进化有多重要，并要求用检验来区分对适应的贡献与仅仅产生变异 [85]。Tenaillon、Hollister 和 Gaut 把转座、缺失和群体过程当作同一问题的三块：一个插入之所以常见，可能因为它发生了转座，可能因为它没有被删除，也可能因为选择或漂变允许它存续 [86]。Bennetzen 和 Wang 指出元件的起源具有自私 DNA 的特征，同时也列出了被征用的基因和调控序列 [87]。因此，报告基因活性、表达关联或后来有用的等位基因，并不能表明大多数插入因为有利于宿主而被保留（图 17.4） [17, 85, 103]。
 
 ## 17.5 地位与理由
 
 ### 17.5.1 地位标签及其理由
 
-**自私扩散：已验证。经常起适应作用：部分验证。** 元件入侵、水平转移、插入在群体中稀少、在基因附近被清除以及宿主沉默，都已被直接观察到 [14, 15, 18, 20, 21]。它们的扩散不需要对宿主有利 [3, 5]。已知很多被征用的例子和一些效应大的适应性插入 [17, 27, 28]，但它们只占插入的一小部分，宿主是否因为这些好处而保留活跃的元件也没有定论 [10, 17]。
+**自私扩散：已验证。经常起适应作用：部分验证。** 元件入侵、水平转移、插入在群体中稀少、在基因附近被清除以及宿主沉默，都已被直接观察到 [14, 15, 18, 20, 21]。它们的扩散不需要对宿主有利 [3, 5]。拷贝数可以由切除、选择和异位重组加以限制 [6, 79, 81]。已知很多被征用的例子和一些效应大的适应性插入 [17, 27, 28]，但它们只占插入的一小部分，宿主是否因为这些好处而保留活跃的元件也没有定论 [10, 17, 85]。后来出现的有用效应记为扩展适应，除非有证据表明选择为该角色维持了该插入 [103]。
 
 ### 17.5.2 什么结果会改变判断
 
@@ -92,9 +128,9 @@ McClintock 描述了玉米中的可变位点：它们在她的材料中高频出
 
 ## 17.6 植物、作物与葡萄
 
-### 17.6.1 玉米和水稻
+### 17.6.1 玉米、水稻和大麦
 
-嵌套的反转录转座子构成玉米基因组的大部分 [8]，三个家族在 300 万年内使 *Oryza australiensis* 的基因组加倍 [9]。玉米基因组序列中超过 85% 归因于过去的转座，对玉米参考基因组的家族水平分析揭示了同时取决于元件特征和基因组背景的多样生存策略 [53]。在 3000 份水稻基因组中，来自 32 个反转录转座子家族的 50,000 多个插入多态大多频率很低 [32]。
+嵌套的反转录转座子构成玉米基因组的大部分 [8]，三个家族在 300 万年内使 *Oryza australiensis* 的基因组加倍 [9]。B73 草图为 2.3 Gb，将近 85% 是转座子，LTR 反转录转座子占该组装的 75% 以上 [97, 115]。玉米基因组序列中超过 85% 归因于过去的转座，对玉米参考基因组的家族水平分析揭示了同时取决于元件特征和基因组背景的多样生存策略 [53]。26 个多样玉米基因组的长读长组装放置了 2.102 到 2.162 Gb 的支架，并回收了富含转座子的基因组部分 [114]。在 3000 份水稻基因组中，来自 32 个反转录转座子家族的 50,000 多个插入多态大多频率很低 [32]。在大麦中，*BARE-1* 动态同时显示扩增和单独 LTR 丢失 [91, 92]，Morex 组装中转座子占 80.8% [95]。
 
 ### 17.6.2 番茄和柑橘
 
@@ -102,11 +138,11 @@ McClintock 描述了玉米中的可变位点：它们在她的材料中高频出
 
 ### 17.6.3 葡萄
 
-*VvmybA1* 中的一个反转录转座子插入与白色品种失去果皮颜色有关 [35]；它与相邻的 *VvMYBA2* 中的突变一起，构成白葡萄共同起源的基础 [36]。对 Chardonnay、Cabernet Sauvignon 与群体样本之间更广泛的结构变异比较表明，结构变异受到强烈的纯化选择，而在果色位点上，独立发生的大型复杂倒位标志着野生与栽培葡萄分化的离群区域 [57]。葡萄的 MITE 在驯化和育种期间扩增并活跃，常插入非翻译区，并在品种间高度多态 [37]。
+*VvmybA1* 中的一个反转录转座子插入与白色品种失去果皮颜色有关 [35]；它与相邻的 *VvMYBA2* 中的突变一起，构成白葡萄共同起源的基础 [36]。PN40024 草图组装为 487 Mb，接近该文引用的 475 Mb 基因组大小估计，组装中 41.4% 是重复或转座子序列，I 类元件多于 II 类元件和 helitron [96]。对 Chardonnay、Cabernet Sauvignon 与群体样本之间更广泛的结构变异比较表明，结构变异受到强烈的纯化选择，而在果色位点上，独立发生的大型复杂倒位标志着野生与栽培葡萄分化的离群区域 [57]。葡萄的 MITE 在驯化和育种期间扩增并活跃，常插入非翻译区，并在品种间高度多态 [37]。
 
 ### 17.6.4 克隆繁殖的多年生植物
 
-一个葡萄品种的各个克隆在反复的营养繁殖中积累体细胞突变。在三个黑皮诺克隆中，可移动元件造成的插入多态是克隆之间最常见的变化类型（图 17.1），四个高度可变的元件的插入多态在法国登记的所有皮诺克隆中都得到证实 [38]。将 15 个 Zinfandel 酿酒葡萄克隆与连续参考基因组进行比较进一步表明，重复基因间区中的 CpG、CHG 和 CHH 转换突变升高，并识别出该区域是克隆基因组多样化的主要驱动力 [58]。由于没有减数分裂把插入分配到新的基因组中，克隆谱系中的插入就留在该谱系中；选择作用于整个克隆。
+一个葡萄品种的各个克隆在反复的营养繁殖中积累体细胞突变。在三个黑皮诺克隆中，可移动元件造成的插入多态是克隆之间最常见的变化类型（图 17.1），四个高度可变的元件的插入多态在法国登记的所有皮诺克隆中都得到支持 [38]。将 15 个 Zinfandel 酿酒葡萄克隆与连续参考基因组进行比较进一步表明，重复基因间区中的 CpG、CHG 和 CHH 转换突变升高，并识别出该区域是克隆基因组多样化的主要驱动力 [58]。由于没有减数分裂把插入分配到新的基因组中，克隆谱系中的插入就留在该谱系中；选择作用于整个克隆。
 
 ## 17.7 用公开数据检验
 
@@ -120,7 +156,7 @@ EDTA 和 RepeatModeler2 为新基因组建立元件库 [30, 31]，McClintock 在
 
 ### 17.7.3 分析
 
-(1) 识别插入多态及其频率，把位点频率谱与 SNP 的比较 [20]。(2) 检验基因附近的插入是否少于预期 [21]。(3) 比较近缘的异交与自交或克隆谱系的拷贝数，并控制参考基因组偏倚 [25]。脚本 [`scripts/ch17_selfish_dna_figures.py`](../scripts/ch17_selfish_dna_figures.py) 模拟一个元件在有性和无性宿主中的扩散（图 17.2）。
+(1) 识别插入多态及其频率，把位点频率谱与 SNP 的比较 [20]。(2) 检验基因附近的插入是否少于预期 [21]。(3) 比较近缘的异交与自交或克隆谱系的拷贝数，并控制参考基因组偏倚 [25]。(4) 估计平均拷贝数是否与转座、切除和依赖拷贝数的代价之间的平衡一致（图 17.3） [6, 79]。(5) 把后来有用的插入，与自私或中性存续这一默认预期分开（图 17.4） [85, 103]。脚本 [`scripts/ch17_selfish_dna_figures.py`](../scripts/ch17_selfish_dna_figures.py) 模拟一个元件在有性和无性宿主中的扩散（图 17.2）。脚本 [`scripts/fig17_3_copy_number_equilibrium.py`](../scripts/fig17_3_copy_number_equilibrium.py) 画出拷贝数平衡（图 17.3）。脚本 [`scripts/fig17_4_genome_size_te_bursts.py`](../scripts/fig17_4_genome_size_te_bursts.py) 画出已发表的基因组大小、转座子或重复含量，以及征用判据（图 17.4）。
 
 ### 17.7.4 什么结果会推翻理论
 
@@ -138,13 +174,13 @@ EDTA 和 RepeatModeler2 为新基因组建立元件库 [30, 31]，McClintock 在
 
 有颌脊椎动物的适应性免疫依赖由 RAG1 和 RAG2 催化的 V(D)J 重组来组装多样的抗原受体 [70]。2005 年，Kapitonov 和 Jurka 表明，约 600 个氨基酸的 RAG1 催化核心与 *Transib* DNA 转座酶共享显著的相似性和 DDE 催化三联体，且重组信号序列源自 *Transib* 的末端反向重复，同时提出 RAG2 是在有颌脊椎动物中独立出现的 [66]。随后的研究在绿海胆、一种海星和一种牡蛎中描述了同时编码 RAG1 样和 RAG2 样蛋白的 *TransibSU* 转座子，并重建了一个假想的 *TransibVDJ* 转座子，提出它在约 5 亿年前脊椎动物进化之初产生了 V(D)J 重组酶 [69]。
 
-2016 年，研究者报道了文昌鱼中的一个 DNA 转座子家族 *ProtoRAG*，其两侧为 5 bp 的靶位点重复和类似重组信号序列的末端反向重复，中间夹着尾对尾排列、含内含子的 *RAG1* 样和 *RAG2* 样基因 [67]。*ProtoRAG* 近期在文昌鱼生殖系中具有活性，其蛋白以类似脊椎动物 RAG 的机制介导切除、宿主 DNA 重组、转座和低效率重连，引发了 *ProtoRAG* 代表 RAG 转座子分子“活化石”的提议 [67]。随后，文昌鱼 *ProtoRAG* 转座酶的冷冻电镜结构识别出了支撑其分子驯化为 RAG1–RAG2 重组酶的氨基酸残基和结构域，其中包括两个有颌脊椎动物特有的适应（RAG1 中的 848 位精氨酸和 RAG2 中的一个酸性区域），它们共同将转座抑制了 1000 倍以上 [68]。尽管 *ProtoRAG* 似乎很可能是 *RAG1* 和 *RAG2* 的进化近亲，但 RAG1 无需 RAG2 即可介导 V(D)J 重组这一证实也被解读为暗示这两个 RAG 基因具有独立的进化起源 [70]。
+2016 年，研究者报道了文昌鱼中的一个 DNA 转座子家族 *ProtoRAG*，其两侧为 5 bp 的靶位点重复和类似重组信号序列的末端反向重复，中间夹着尾对尾排列、含内含子的 *RAG1* 样和 *RAG2* 样基因 [67]。*ProtoRAG* 近期在文昌鱼生殖系中具有活性，其蛋白以类似脊椎动物 RAG 的机制介导切除、宿主 DNA 重组、转座和低效率重连，引发了 *ProtoRAG* 代表 RAG 转座子分子“活化石”的提议 [67]。随后，文昌鱼 *ProtoRAG* 转座酶的冷冻电镜结构识别出了支撑其分子驯化为 RAG1–RAG2 重组酶的氨基酸残基和结构域，其中包括两个有颌脊椎动物特有的适应（RAG1 中的 848 位精氨酸和 RAG2 中的一个酸性区域），它们共同将转座抑制了 1000 倍以上 [68]。尽管 *ProtoRAG* 似乎很可能是 *RAG1* 和 *RAG2* 的进化近亲，但 RAG1 无需 RAG2 即可介导 V(D)J 重组这一结果也被解读为暗示这两个 RAG 基因具有独立的进化起源 [70]。
 
 ### 17.8.3 长读长揭示短读长遗漏的多态插入
 
 在植物中，转座子多态性的研究落后于其他突变，因为在短读长群体基因组数据中难以准确识别多态性插入 [52]。在来自五个气候区的 32 个高质量长读长黑腹果蝇基因组中，整合群体变异使检测到的转座子插入增加了 58%，而短读长方法遗漏了 26% 至 57% 的长读长插入 [46]。这项黑腹果蝇研究还识别出数百个与基因表达变异相关的元件，以及很可能对该物种适应性进化有贡献的新变异 [46]。
 
-长读长和多平台组装也在其他生物中解析出大量结构变异，不过这些研究报道的是广义上的结构变异，而非专门针对转座子插入。在三个人类核心三口家系中，将长读长、短读长和链特异性测序与光学图谱相结合，每个基因组识别出 818,054 个插入缺失（<50 bp）、27,622 个结构变异（≥50 bp）和 156 个倒位，达到包括千人基因组计划在内的大多数标准高通量研究的三到七倍 [72]。长读长测序在 15 个人类基因组中解析出 99,604 个插入、缺失和倒位，包括编码和非编码调控位点 [71]；在 64 个多样的人类基因组中增加了得到证实的结构变异，并识别出可能影响基因表达的数量性状位点 [73]。在作物中，对 100 个番茄品系的长读长纳米孔测序捕获了 238,490 个结构变异，其中多个变异改变了果实性状 [56]；一个包含 33 份材料的水稻泛基因组揭示了 171,072 个结构变异和 25,549 个基因拷贝数变异，使仅靠 SNP 和单个参考基因组无法检测到的关联作图成为可能 [55]；葡萄比对则揭示了对结构变异的纯化选择以及克隆中隐性变异的积累 [57]。将群体尺度的长读长测序扩展到更多物种，可能有助于阐明短读长调查究竟遗漏了多少多态性插入和性状变异。
+长读长和多平台组装也在其他生物中解析出大量结构变异，不过这些研究报道的是广义上的结构变异，而非专门针对转座子插入。在三个人类核心三口家系中，将长读长、短读长和链特异性测序与光学图谱相结合，每个基因组识别出 818,054 个插入缺失（<50 bp）、27,622 个结构变异（≥50 bp）和 156 个倒位，达到包括千人基因组计划在内的大多数标准高通量研究的三到七倍 [72]。长读长测序在 15 个人类基因组中解析出 99,604 个插入、缺失和倒位，包括编码和非编码调控位点 [71]；在 64 个多样的人类基因组中增加了得到支持的结构变异，并识别出可能影响基因表达的数量性状位点 [73]。在作物中，对 100 个番茄品系的长读长纳米孔测序捕获了 238,490 个结构变异，其中多个变异改变了果实性状 [56]；一个包含 33 份材料的水稻泛基因组揭示了 171,072 个结构变异和 25,549 个基因拷贝数变异，使仅靠 SNP 和单个参考基因组无法检测到的关联作图成为可能 [55]；葡萄比对则揭示了对结构变异的纯化选择以及克隆中隐性变异的积累 [57]。将群体尺度的长读长测序扩展到更多物种，可能有助于阐明短读长调查究竟遗漏了多少多态性插入和性状变异。
 
 ## 17.9 常见错误
 
@@ -152,6 +188,8 @@ EDTA 和 RepeatModeler2 为新基因组建立元件库 [30, 31]，McClintock 在
 - 把“自私”理解为“无害”；自私 DNA 可以在降低适合度的同时扩散 [5]。
 - 只用一个参考基因组比较物种间的拷贝数，而不校正参考基因组偏倚 [25]。
 - 把一个插入检测工具给出的插入目录当作完整的 [30, 39]。
+- 把报告基因活性或后来的有用效应，当作插入因该角色而被选择维持的证据 [85, 103]。
+- 把更大的基因组读成不受限制的转座，而不测量单独 LTR 形成和其他 DNA 丢失 [88, 90, 108]。
 
 ## 17.10 未解决的问题
 
@@ -169,7 +207,7 @@ McClintock 提出基因组会应对它没有准备的条件 [2]，但在拟南�
 
 ### 17.10.4 葡萄克隆变异中有多少来自新插入，它们有多稳定？
 
-葡萄的 MITE 在驯化和育种期间扩增并活跃，并在品种间高度多态 [37]。在三个黑皮诺克隆中，可移动元件插入是克隆之间最常见的多态，四个可变元件在法国登记的所有皮诺克隆中都得到证实 [38]。对 15 个 Zinfandel 克隆的测序进一步表明，重复基因间区积累了升高的 CpG、CHG 和 CHH 转换突变，并驱动了克隆基因组的多样化 [58]。对已知年龄的克隆谱系进行长读长比较，可能有助于阐明插入速率、体细胞稳定性和表型效应。
+葡萄的 MITE 在驯化和育种期间扩增并活跃，并在品种间高度多态 [37]。在三个黑皮诺克隆中，可移动元件插入是克隆之间最常见的多态，四个可变元件在法国登记的所有皮诺克隆中都得到支持 [38]。对 15 个 Zinfandel 克隆的测序进一步表明，重复基因间区积累了升高的 CpG、CHG 和 CHH 转换突变，并驱动了克隆基因组的多样化 [58]。对已知年龄的克隆谱系进行长读长比较，可能有助于阐明插入速率、体细胞稳定性和表型效应。
 
 ### 17.10.5 宿主沉默系统如何与转座元件共同进化？
 
@@ -177,7 +215,7 @@ McClintock 提出基因组会应对它没有准备的条件 [2]，但在拟南�
 
 ### 17.10.6 不同物种的转座元件负荷为何差别如此之大？
 
-在元件生物学特性与宿主遗传和环境因素的相互作用下，真核生物间的元件含量差异巨大 [42]。已组装的脊椎动物基因组中转座子占 4–60%，其中辐鳍鱼类和两栖类通常表现出比鸟类和哺乳动物更高的多样性 [51]，而大多数哺乳动物基因组有三分之一到一半源自转座子，并以 LINE 和 SINE 反转录转座子为主 [77]。在过去 1 亿年里，鸟类和哺乳动物基因组符合一种手风琴模型，即在谱系特异的元件扩增与大片段缺失之间保持平衡；尽管 DNA 的获得和丢失更加动态，鸟类和蝙蝠的基因组仍比其不能飞行的近缘类群更紧凑 [76]。在 101 种种子植物中，重复序列更替在约 10 Gbp 以上发生转变，使最大的基因组中重复序列仅占约 55% [75]，而玉米元件家族则表现出不同的生存策略 [53]。跨物种一致地测量插入、缺失和家族水平更替，可能有助于阐明是什么决定了物种水平的转座子负荷。
+在元件生物学特性与宿主遗传和环境因素的相互作用下，真核生物间的元件含量差异巨大 [42]。已组装的脊椎动物基因组中转座子占 4–60%，其中辐鳍鱼类和两栖类通常表现出比鸟类和哺乳动物更高的多样性 [51]，而大多数哺乳动物基因组有三分之一到一半源自转座子，并以 LINE 和 SINE 反转录转座子为主 [77]。在过去 1 亿年里，鸟类和哺乳动物基因组符合一种手风琴模型，即在谱系特异的元件扩增与大片段缺失之间保持平衡；尽管 DNA 的获得和丢失更加动态，鸟类和蝙蝠的基因组仍比其不能飞行的近缘类群更紧凑 [76]。在 101 种种子植物中，重复序列更替在约 10 Gbp 以上发生转变，使最大的基因组中重复序列仅占约 55% [75]，而玉米元件家族则表现出不同的生存策略 [53]。已发表的汇总把葡萄定为 41.4% 的重复或转座子序列，玉米将近 85% 为转座子，大麦为 80.8% 转座子，美西螈重叠群组装为 65.6% 重复序列，但注释方法不同（图 17.4） [94, 95, 96, 97]。跨物种一致地测量插入、缺失和家族水平更替，可能有助于阐明是什么决定了物种水平的转座子负荷。
 
 ### 17.10.7 转座元件爆发是否伴随胁迫或多倍化？
 
@@ -192,6 +230,14 @@ McClintock 提出基因组会应对它没有准备的条件 [2]，但在拟南�
 ![图 17.2](../figures/ch17/fig17_2_element_invasion.png)
 
 **图 17.2.** (a) 一个元件家族进入 1000 个二倍体宿主中 5% 的个体（每个带两个拷贝）之后，每个宿主基因组的平均拷贝数；有性宿主和无性宿主各模拟五次。每个拷贝每代以 u = 0.02 的速率转座、以 v = 0.002 的速率被切除，宿主适合度为 exp(−an − bn²/2)，a = 0.003，b = 0.0005。点线为确定性平衡 n* = (u − v − a)/b = 30。(b) 模型说明了什么。用 [`scripts/ch17_selfish_dna_figures.py`](../scripts/ch17_selfish_dna_figures.py) 生成，随机种子 20261126。
+
+![图 17.3](../figures/ch17/fig17_3_copy_number_equilibrium.png)
+
+**图 17.3.** 转座、切除和随拷贝数上升的代价之下的拷贝数平衡。(a) 平衡拷贝数 n* = (u − v − a) / b 对转座率 u，b 分别为 0.00025、0.0005 和 0.001，切除率 v = 0.002，线性代价 a = 0.003。中间一条曲线是图 17.2 所用的数值；在 u = 0.02 时给出 n* = 30。(b) 同一平衡对切除率 v，u = 0.02，a = 0.003，b = 0.0005。在 v = 0.002 时 n* = 30；在 v = 0.017 时 n* = 0。该公式是 Charlesworth 和 Charlesworth（1983）以及 Charlesworth 和 Langley（1989）所讨论的协同代价近似 [6, 79]。用 [`scripts/fig17_3_copy_number_equilibrium.py`](../scripts/fig17_3_copy_number_equilibrium.py) 生成。
+
+![图 17.4](../figures/ch17/fig17_4_genome_size_te_bursts.png)
+
+**图 17.4.** 基因组大小、转座子含量与征用判据。(a) 已发表的基因组大小对注释的转座子或重复含量：葡萄 487 Mb 组装、41.4% 重复/转座子序列 [96]；玉米 B73 2.3 Gb、将近 85% 转座子，按 85% 作图 [97]；大麦 Morex 4.79 Gb 组装、80.8% 转座子 [95]；美西螈 32 Gb 基因组、重叠群组装中 65.6% 为重复序列 [94]。注释方法不同。(b) 在把一个插入称为被征用、而不是自私或中性之前使用的四条判据：当前有用还不够；实验活性不等于功能；少数被征用的拷贝仍只占插入的一小部分；失去移动能力后，存续可以是自私的或中性的 [17, 85, 103]。用 [`scripts/fig17_4_genome_size_te_bursts.py`](../scripts/fig17_4_genome_size_te_bursts.py) 生成。
 
 ## 参考文献
 
@@ -272,3 +318,40 @@ McClintock 提出基因组会应对它没有准备的条件 [2]，但在拟南�
 [76] Kapusta A, Suh A, Feschotte C (2017) Dynamics of genome size evolution in birds and mammals. *Proceedings of the National Academy of Sciences* 114:E1460–E1469. https://doi.org/10.1073/pnas.1616702114
 [77] Platt RN, Vandewege MW, Ray DA (2018) Mammalian transposable elements and their impacts on genome evolution. *Chromosome Research* 26:25-43. https://doi.org/10.1007/s10577-017-9570-z
 [78] Vicient CM, Casacuberta JM (2017) Impact of transposable elements on polyploid plant genomes. *Annals of Botany* 120:195-207. https://doi.org/10.1093/aob/mcx078
+[79] Charlesworth B, Langley CH (1989) The population genetics of Drosophila transposable elements. *Annual Review of Genetics* 23:251-287. https://doi.org/10.1146/annurev.ge.23.120189.001343
+[80] Montgomery EA, Charlesworth B, Langley CH (1987) A test for the role of natural selection in the stabilization of transposable element copy number in a population of Drosophila melanogaster. *Genetical Research* 49:31-41. https://doi.org/10.1017/S0016672300026707
+[81] Langley CH, Montgomery EA, Hudson RR, Kaplan NL, Charlesworth B (1988) On the role of unequal exchange in the containment of transposable element copy number. *Genetical Research* 52:223-235. https://doi.org/10.1017/S0016672300027695
+[82] Charlesworth B, Sniegowski P, Stephan W (1994) The evolutionary dynamics of repetitive DNA in eukaryotes. *Nature* 371:215-220. https://doi.org/10.1038/371215a0
+[83] Brookfield JFY (2005) The ecology of the genome — mobile DNA elements and their hosts. *Nature Reviews Genetics* 6:128-136. https://doi.org/10.1038/nrg1524
+[84] Kidwell MG, Lisch D (1997) Transposable elements as sources of variation in animals and plants. *Proceedings of the National Academy of Sciences* 94:7704-7711. https://doi.org/10.1073/pnas.94.15.7704
+[85] Lisch D (2013) How important are transposons for plant evolution? *Nature Reviews Genetics* 14:49-61. https://doi.org/10.1038/nrg3374
+[86] Tenaillon MI, Hollister JD, Gaut BS (2010) A triptych of the evolution of plant transposable elements. *Trends in Plant Science* 15:471-478. https://doi.org/10.1016/j.tplants.2010.05.003
+[87] Bennetzen JL, Wang H (2014) The contributions of transposable elements to the structure, function, and evolution of plant genomes. *Annual Review of Plant Biology* 65:505-530. https://doi.org/10.1146/annurev-arplant-050213-035811
+[88] Devos KM, Brown JKM, Bennetzen JL (2002) Genome size reduction through illegitimate recombination counteracts genome expansion in Arabidopsis. *Genome Research* 12:1075-1079. https://doi.org/10.1101/gr.132102
+[89] Vitte C, Panaud O (2003) Formation of solo-LTRs through unequal homologous recombination counterbalances amplifications of LTR retrotransposons in rice Oryza sativa L. *Molecular Biology and Evolution* 20:528-540. https://doi.org/10.1093/molbev/msg055
+[90] Bennetzen JL, Kellogg EA (1997) Do plants have a one-way ticket to genomic obesity? *The Plant Cell* 9:1509-1514. https://doi.org/10.1105/tpc.9.9.1509
+[91] Vicient CM, Suoniemi A, Anamthawat-Jónsson K, et al. (1999) Retrotransposon BARE-1 and its role in genome evolution in the genus Hordeum. *The Plant Cell* 11:1769-1784. https://doi.org/10.1105/tpc.11.9.1769
+[92] Kalendar R, Tanskanen J, Immonen S, Nevo E, Schulman AH (2000) Genome evolution of wild barley (Hordeum spontaneum) by BARE-1 retrotransposon dynamics in response to sharp microclimatic divergence. *Proceedings of the National Academy of Sciences* 97:6603-6607. https://doi.org/10.1073/pnas.110587497
+[93] Sun C, Shepard DB, Chong RA, et al. (2012) LTR retrotransposons contribute to genomic gigantism in plethodontid salamanders. *Genome Biology and Evolution* 4:168-183. https://doi.org/10.1093/gbe/evr139
+[94] Nowoshilow S, Schloissnig S, Fei JF, et al. (2018) The axolotl genome and the evolution of key tissue formation regulators. *Nature* 554:50-55. https://doi.org/10.1038/nature25458
+[95] Mascher M, Gundlach H, Himmelbach A, et al. (2017) A chromosome conformation capture ordered sequence of the barley genome. *Nature* 544:427-433. https://doi.org/10.1038/nature22043
+[96] Jaillon O, Aury JM, Noel B, et al. (2007) The grapevine genome sequence suggests ancestral hexaploidization in major angiosperm phyla. *Nature* 449:463-467. https://doi.org/10.1038/nature06148
+[97] Schnable PS, Ware D, Fulton RS, et al. (2009) The B73 maize genome: complexity, diversity, and dynamics. *Science* 326:1112-1115. https://doi.org/10.1126/science.1178534
+[98] Matzke MA, Mosher RA (2014) RNA-directed DNA methylation: an epigenetic pathway of increasing complexity. *Nature Reviews Genetics* 15:394-408. https://doi.org/10.1038/nrg3683
+[99] Brennecke J, Aravin AA, Stark A, et al. (2007) Discrete small RNA-generating loci as master regulators of transposon activity in Drosophila. *Cell* 128:1089-1103. https://doi.org/10.1016/j.cell.2007.01.043
+[100] Aravin AA, Hannon GJ, Brennecke J (2007) The Piwi-piRNA pathway provides an adaptive defense in the transposon arms race. *Science* 318:761-764. https://doi.org/10.1126/science.1146484
+[101] Wolf G, Greenberg D, Macfarlan TS (2015) Spotting the enemy within: Targeted silencing of foreign DNA in mammalian genomes by the Krüppel-associated box zinc finger protein family. *Mobile DNA* 6:17. https://doi.org/10.1186/s13100-015-0050-8
+[102] Imbeault M, Helleboid PY, Trono D (2017) KRAB zinc-finger proteins contribute to the evolution of gene regulatory networks. *Nature* 543:550-554. https://doi.org/10.1038/nature21683
+[103] Gould SJ, Vrba ES (1982) Exaptation—a missing term in the science of form. *Paleobiology* 8:4-15. https://doi.org/10.1017/S0094837300004310
+[104] El Baidouri M, Panaud O (2013) Comparative genomic paleontology across plant kingdom reveals the dynamics of TE-driven genome evolution. *Genome Biology and Evolution* 5:954-965. https://doi.org/10.1093/gbe/evt025
+[105] Hawkins JS, Kim HR, Nason JD, Wing RA, Wendel JF (2006) Differential lineage-specific amplification of transposable elements is responsible for genome size variation in Gossypium. *Genome Research* 16:1252-1261. https://doi.org/10.1101/gr.5282906
+[106] Petrov DA (2002) Mutational equilibrium model of genome size evolution. *Theoretical Population Biology* 61:531-544. https://doi.org/10.1006/tpbi.2002.1605
+[107] Petrov DA, Lozovskaya ER, Hartl DL (1996) High intrinsic rate of DNA loss in Drosophila. *Nature* 384:346-349. https://doi.org/10.1038/384346a0
+[108] Vitte C, Panaud O (2005) LTR retrotransposons and flowering plant genome size: emergence of the increase/decrease model. *Cytogenetic and Genome Research* 110:91-107. https://doi.org/10.1159/000084941
+[109] Hawkins JS, Proulx SR, Rapp RA, Wendel JF (2009) Rapid DNA loss as a counterbalance to genome expansion through retrotransposon proliferation in plants. *Proceedings of the National Academy of Sciences* 106:17811-17816. https://doi.org/10.1073/pnas.0904339106
+[110] Bennetzen JL, Ma J, Devos KM (2005) Mechanisms of recent genome size variation in flowering plants. *Annals of Botany* 95:127-132. https://doi.org/10.1093/aob/mci008
+[111] Wicker T, Taudien S, Houben A, et al. (2009) A whole-genome snapshot of 454 sequences exposes the composition of the barley genome and provides evidence for parallel evolution of genome size in wheat and barley. *The Plant Journal* 59:712-722. https://doi.org/10.1111/j.1365-313X.2009.03911.x
+[112] Miura A, Yonebayashi S, Watanabe K, et al. (2001) Mobilization of transposons by a mutation abolishing full DNA methylation in Arabidopsis. *Nature* 411:212-214. https://doi.org/10.1038/35075612
+[113] Law JA, Jacobsen SE (2010) Establishing, maintaining and modifying DNA methylation patterns in plants and animals. *Nature Reviews Genetics* 11:204-220. https://doi.org/10.1038/nrg2719
+[114] Hufford MB, Seetharam AS, Woodhouse MR, et al. (2021) De novo assembly, annotation, and comparative analysis of 26 diverse maize genomes. *Science* 373:655-662. https://doi.org/10.1126/science.abg5289
+[115] Baucom RS, Estill JC, Chaparro C, et al. (2009) Exceptional diversity, non-random distribution, and rapid evolution of retroelements in the B73 maize genome. *PLoS Genetics* 5:e1000732. https://doi.org/10.1371/journal.pgen.1000732
