@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="555.590551pt" height="317.480315pt" viewBox="0 0 555.590551 317.480315" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-19T19:22:26.262651</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 317.480315 
+L 555.590551 317.480315 
+L 555.590551 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 122.229921 253.984252 
+L 277.795276 253.984252 
+L 277.795276 38.097638 
+L 122.229921 38.097638 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m3212bd007b" d="M 0 0 
+L 0 2.5 
+" style="stroke: #000000; stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#m3212bd007b" x="122.229921" y="253.984252" style="stroke: #000000; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: middle" x="122.229921" y="265.080443" transform="rotate(-0 122.229921 265.080443)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m3212bd007b" x="147.732438" y="253.984252" style="stroke: #000000; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: middle" x="147.732438" y="265.080443" transform="rotate(-0 147.732438 265.080443)">20</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#m3212bd007b" x="173.234955" y="253.984252" style="stroke: #000000; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: middle" x="173.234955" y="265.080443" transform="rotate(-0 173.234955 265.080443)">40</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m3212bd007b" x="198.737473" y="253.984252" style="stroke: #000000; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: middle" x="198.737473" y="265.080443" transform="rotate(-0 198.737473 265.080443)">60</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#m3212bd007b" x="224.23999" y="253.984252" style="stroke: #000000; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: middle" x="224.23999" y="265.080443" transform="rotate(-0 224.23999 265.080443)">80</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m3212bd007b" x="249.742507" y="253.984252" style="stroke: #000000; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: middle" x="249.742507" y="265.080443" transform="rotate(-0 249.742507 265.080443)">100</text>
+     </g>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 8px; font-family: 'Liberation Sans'" transform="translate(134.198848 276.977416)">Share of genes in each class created</text>
+     <text style="font-size: 8px; font-family: 'Liberation Sans'" transform="translate(127.426348 285.684447)">since Ks = 5, about 350 million years (%)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_7">
+      <defs>
+       <path id="m30a76a9eca" d="M 0 0 
+L -2.5 0 
+" style="stroke: #000000; stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#m30a76a9eca" x="122.229921" y="71.132335" style="stroke: #000000; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: end" x="113.729921" y="73.680431" transform="rotate(-0 113.729921 73.680431)">Transcription factors</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m30a76a9eca" x="122.229921" y="146.040945" style="stroke: #000000; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: end" x="113.729921" y="148.589041" transform="rotate(-0 113.729921 148.589041)">Developmental genes</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#m30a76a9eca" x="122.229921" y="220.949555" style="stroke: #000000; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 7px; font-family: 'Liberation Sans'" transform="translate(75.204765 219.950654)">Kinases and</text>
+      <text style="font-size: 7px; font-family: 'Liberation Sans'" transform="translate(55.365234 227.569306)">signal transduction</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 122.229921 94.354004 
+L 236.991248 94.354004 
+L 236.991248 47.910666 
+L 122.229921 47.910666 
+z
+" clip-path="url(#p0775c56aa0)" style="fill: #1f72ae"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 122.229921 169.262614 
+L 239.5415 169.262614 
+L 239.5415 122.819276 
+L 122.229921 122.819276 
+z
+" clip-path="url(#p0775c56aa0)" style="fill: #119b76"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 122.229921 244.171224 
+L 248.467381 244.171224 
+L 248.467381 197.727886 
+L 122.229921 197.727886 
+z
+" clip-path="url(#p0775c56aa0)" style="fill: #f77e12"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 122.229921 253.984252 
+L 122.229921 38.097638 
+" style="fill: none; stroke: #000000; stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 122.229921 253.984252 
+L 277.795276 253.984252 
+" style="fill: none; stroke: #000000; stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: start" x="239.286475" y="72.943858" transform="rotate(-0 239.286475 72.943858)">~90%</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: start" x="241.836726" y="147.852468" transform="rotate(-0 241.836726 147.852468)">92%</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: start" x="250.762607" y="222.761078" transform="rotate(-0 250.762607 222.761078)">99%</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Liberation Sans'; text-anchor: start" x="10.222866" y="23.039949" transform="rotate(-0 10.222866 23.039949)">a</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans'; text-anchor: middle" x="422.248819" y="44.080597" transform="rotate(-0 422.248819 44.080597)">Freeling 2009 reciprocity</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 316.653279 151.501606 
+L 527.844359 151.501606 
+Q 532.14463 151.501606 532.14463 146.395257 
+L 532.14463 68.094444 
+Q 532.14463 62.988094 527.844359 62.988094 
+L 316.653279 62.988094 
+Q 312.353008 62.988094 312.353008 68.094444 
+L 312.353008 146.395257 
+Q 312.353008 151.501606 316.653279 151.501606 
+z
+" clip-path="url(#p5824409db5)" style="fill: #dee4f0; stroke: #1f72ae; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 316.653279 266.048504 
+L 527.844359 266.048504 
+Q 532.14463 266.048504 532.14463 260.942155 
+L 532.14463 182.641341 
+Q 532.14463 177.534992 527.844359 177.534992 
+L 316.653279 177.534992 
+Q 312.353008 177.534992 312.353008 182.641341 
+L 312.353008 260.942155 
+Q 312.353008 266.048504 316.653279 266.048504 
+z
+" clip-path="url(#p5824409db5)" style="fill: #f6dede; stroke: #cc312c; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Liberation Sans'; text-anchor: start" x="293.240693" y="24.436862" transform="rotate(-0 293.240693 24.436862)">b</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans'; text-anchor: middle" x="422.248819" y="96.923271" transform="rotate(-0 422.248819 96.923271)">After paleotetraploidy</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 7px; font-family: 'Liberation Sans'" transform="translate(364.4671 113.038148)">Connected, dose-sensitive genes are</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'" transform="translate(364.477491 121.446898)">more often kept: transcription factors,</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'" transform="translate(370.5046 129.855648)">kinases, proteasome and motors.</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans'; text-anchor: middle" x="422.248819" y="211.470169" transform="rotate(-0 422.248819 211.470169)">After tandem or transposed duplication</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 7px; font-family: 'Liberation Sans'" transform="translate(365.831006 227.585046)">The same connected genes are less</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'" transform="translate(375.752413 235.993796)">often kept: a single extra copy</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'" transform="translate(390.920538 244.402546)">unbalances dosage.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p0775c56aa0">
+   <rect x="122.229921" y="38.097638" width="155.565354" height="215.886614"/>
+  </clipPath>
+  <clipPath id="p5824409db5">
+   <rect x="302.79685" y="31.748031" width="238.903937" height="260.333858"/>
+  </clipPath>
+ </defs>
+</svg>
