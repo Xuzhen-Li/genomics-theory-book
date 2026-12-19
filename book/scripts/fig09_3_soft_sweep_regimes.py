@@ -160,9 +160,18 @@ a1.set_xticks([1e-3, 1e-2, 0.1, 1, 10, 100])
 a1.set_xticklabels(["0.001", "0.01", "0.1", "1", "10", "100"])
 a1.set_ylim(0, 1.28)
 a1.set_yticks([0, 0.25, 0.5, 0.75, 1])
-a1.set_xlabel("Population-scaled beneficial mutation rate, $\\Theta$ = 2Neu")
+a1.set_xlabel(r"Population-scaled beneficial mutation rate, $\Theta = 2N_e u$")
 a1.set_ylabel("Probability in the sample")
-a1.legend(frameon=False, loc="center left", bbox_to_anchor=(0.02, 0.42), fontsize=7)
+# Open space to the right of Θ = 1: P(soft) is near 1 and P(hard) is near 0.
+a1.legend(
+    frameon=True,
+    facecolor="white",
+    edgecolor="none",
+    framealpha=1.0,
+    loc="center",
+    bbox_to_anchor=(0.80, 0.48),
+    fontsize=7,
+)
 a1.text(0.0032, 1.18, "rare\n$\\Theta$ < 0.01", ha="center", va="top", fontsize=6.5, color="#000000")
 a1.text(0.10, 1.18, "transitional\n0.01 < $\\Theta$ < 1", ha="center", va="top", fontsize=6.5, color="#000000")
 a1.text(10, 1.18, "almost all soft\n$\\Theta$ > 1", ha="center", va="top", fontsize=6.5, color="#000000")
@@ -176,18 +185,26 @@ for p_est, col in zip(p_ests, cols):
         p_soft_standing(k_grid, p_est),
         color=col,
         lw=1.4,
-        label="p_est = 2hs = %.3f" % p_est,
+        label=r"$p_{\mathrm{est}} = 2hs = %.3f$" % p_est,
     )
 a2.set_xlim(1, 200)
-a2.set_ylim(0, 1.08)
+a2.set_ylim(0, 1.48)
 a2.set_yticks([0, 0.25, 0.5, 0.75, 1])
 a2.set_xlabel("Copies present when selection starts, k")
 a2.set_ylabel("P(soft | at least one copy establishes)")
-a2.legend(frameon=False, loc="lower right", fontsize=7)
+a2.legend(
+    frameon=True,
+    facecolor="white",
+    edgecolor="none",
+    framealpha=1.0,
+    loc="upper right",
+    bbox_to_anchor=(0.99, 0.99),
+    fontsize=7,
+)
 a2.text(
     0.02,
     0.96,
-    "Binomial establishment; illustrative p_est, not empirical",
+    r"Binomial establishment; illustrative $p_{\mathrm{est}}$, not empirical",
     transform=a2.transAxes,
     ha="left",
     va="top",
