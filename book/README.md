@@ -29,6 +29,8 @@ python -B fig03_4_dfe_spectrum_nearly_neutral.py ../figures/ch03
 python -B ch04_nearly_neutral_figures.py ../figures/ch04
 python -B fig04_3_kimura_substitution_vs_ne.py ../figures/ch04
 python -B fig04_4_dfe_weighted_rate_vs_ne.py ../figures/ch04
+python -B fig04_5_gamma_dfe_ne_scaling.py ../figures/ch04
+python -B fig04_6_demography_gbgc_alpha.py ../figures/ch04
 python -B ch05_coalescent_figures.py ../figures/ch05
 python -B fig05_4_kingman_waiting_times.py ../figures/ch05
 python -B fig05_5_iicr_demography_structure.py ../figures/ch05
