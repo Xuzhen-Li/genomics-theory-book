@@ -91,6 +91,10 @@
 | [7](07-recombination-ld.zh.md) | 7.2 | 本书绘制 | [fig07_2_ld_decay.png](../figures/ch07/fig07_2_ld_decay.png) |
 | [8](08-linked-selection.zh.md) | 8.1 | 转载（Corbett-Detig 2015, Fig. 1） | [corbettdetig2015_fig1.png](../figures/ch08/published/corbettdetig2015_fig1.png) |
 | [8](08-linked-selection.zh.md) | 8.2 | 本书绘制 | [fig08_2_background_selection.png](../figures/ch08/fig08_2_background_selection.png) |
+| [8](08-linked-selection.zh.md) | 8.3 | 本书绘制 | [fig08_3_sweep_bgs_footprints.png](../figures/ch08/fig08_3_sweep_bgs_footprints.png) |
+| [8](08-linked-selection.zh.md) | 8.4 | 本书绘制 | [fig08_4_lewontin_paradox.png](../figures/ch08/fig08_4_lewontin_paradox.png) |
+| [8](08-linked-selection.zh.md) | 8.5 | 本书绘制 | [fig08_5_bgs_vs_recurrent_hitchhiking.png](../figures/ch08/fig08_5_bgs_vs_recurrent_hitchhiking.png) |
+| [8](08-linked-selection.zh.md) | 8.6 | 本书绘制 | [fig08_6_lewontin_ceiling.png](../figures/ch08/fig08_6_lewontin_ceiling.png) |
 | [9](09-hard-soft-sweeps.zh.md) | 9.1 | 转载（Garud 2015, Fig. 4） | [garud2015_fig4.png](../figures/ch09/published/garud2015_fig4.png) |
 | [9](09-hard-soft-sweeps.zh.md) | 9.2 | 本书绘制 | [fig09_2_soft_sweep_probability.png](../figures/ch09/fig09_2_soft_sweep_probability.png) |
 | [10](10-genetic-load-domestication.zh.md) | 10.1 | 转载（Kim 2021, Fig. 4） | [kim2021_fig4.png](../figures/ch10/published/kim2021_fig4.png) |
