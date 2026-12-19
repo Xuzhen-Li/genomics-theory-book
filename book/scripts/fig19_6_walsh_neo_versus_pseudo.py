@@ -7,7 +7,7 @@ Walsh 1995, Genetics 139:421-428, DOI 10.1093/genetics/139.1.421, states
 that if advantageous mutations are additive with selection coefficient s
 and the ratio of advantageous to null mutations is rho, the probability
 that an advantageous allele is fixed first is
-    P = ([1 - exp(-s)] / [rho S] + 1)^(-1),
+    P = ([1 - exp(-S)] / [rho S] + 1)^(-1),
 where S = 4 Ne s. Null alleles are treated as neutral. The paper states
 that the probability of a pseudogene is high unless rho S >> 1.
 
@@ -29,6 +29,8 @@ os.environ["SOURCE_DATE_EPOCH"] = "1766102400"
 S_COEF = 0.01
 RHOS = (1e-4, 1e-3, 1e-2, 1e-1)
 RHO_COLORS = (bs.BLUE, bs.ORANGE, bs.GREEN, bs.RED)
+RHO_STYLES = ("-", "--", "-.", ":")
+RHO_MARKERS = ("o", "s", "^", "D")
 NE_PRINT = (1e3, 1e4, 1e5, 1e6)
 NE_GRID = np.logspace(2.0, 7.0, 401)
 
@@ -49,7 +51,8 @@ def strip_svg_date(path):
 def p_neo(ne, rho, s=S_COEF):
     ne = np.asarray(ne, dtype=float)
     scaled = 4.0 * ne * s
-    return 1.0 / ((1.0 - np.exp(-s)) / (rho * scaled) + 1.0)
+    # Walsh 1995: P = ([1 - exp(-S)] / [rho S] + 1)^(-1), S = 4 Ne s.
+    return 1.0 / ((1.0 - np.exp(-scaled)) / (rho * scaled) + 1.0)
 
 
 def main():
@@ -67,11 +70,15 @@ def main():
 
     print("Figure 19.6 Walsh 1995 neo-versus-pseudo probabilities")
     print("  s = %.2f" % S_COEF)
-    for rho, col in zip(RHOS, RHO_COLORS):
+    for rho, col, ls, mk in zip(RHOS, RHO_COLORS, RHO_STYLES, RHO_MARKERS):
         p = p_neo(NE_GRID, rho)
-        ax_a.plot(NE_GRID, p, color=col, lw=1.4, label=r"$\rho = %.0e$" % rho)
+        ax_a.plot(NE_GRID, p, color=col, lw=1.4, ls=ls, label=r"$\rho = %.0e$" % rho)
         rho_s = rho * 4.0 * NE_GRID * S_COEF
-        ax_b.plot(rho_s, p, color=col, lw=1.4, label=r"$\rho = %.0e$" % rho)
+        mark_idx = np.linspace(20, len(NE_GRID) - 21, 8, dtype=int)
+        ax_b.plot(
+            rho_s, p, color=col, lw=1.4, ls=ls, marker=mk, markevery=mark_idx,
+            ms=3.6, label=r"$\rho = %.0e$" % rho,
+        )
         for ne in NE_PRINT:
             pv = float(p_neo(ne, rho))
             print("  rho=%.0e Ne=%.0e P_neo=%.4f P_pseudo=%.4f rhoS=%.4f" % (
@@ -117,13 +124,13 @@ def main():
     ax_c.set_yticks([0, 0.25, 0.5, 0.75, 1.0])
     ax_c.set_xlabel(r"Effective population size, $N_e$")
     ax_c.set_ylabel("Probability new function fixes first")
-    ax_c.legend(frameon=False, loc="upper left", fontsize=6.5, ncol=2)
+    ax_c.legend(frameon=False, loc="upper left", fontsize=7, ncol=2)
     ax_c.spines["top"].set_visible(False)
     ax_c.spines["right"].set_visible(False)
     ax_c.text(-0.18, 1.06, "c", transform=ax_c.transAxes, fontsize=10, fontweight="bold", va="bottom")
 
-    for rho, col in zip(RHOS, RHO_COLORS):
-        ax_d.plot(NE_GRID, 1.0 - p_neo(NE_GRID, rho), color=col, lw=1.4, label=r"$\rho = %.0e$" % rho)
+    for rho, col, ls in zip(RHOS, RHO_COLORS, RHO_STYLES):
+        ax_d.plot(NE_GRID, 1.0 - p_neo(NE_GRID, rho), color=col, lw=1.4, ls=ls, label=r"$\rho = %.0e$" % rho)
     ax_d.set_xscale("log")
     ax_d.set_xlim(7e1, 1.4e7)
     ax_d.set_xticks([1e2, 1e3, 1e4, 1e5, 1e6, 1e7])

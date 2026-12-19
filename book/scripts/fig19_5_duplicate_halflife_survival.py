@@ -102,8 +102,11 @@ def main():
     ax_a.set_yticks([0, 5, 10, 15, 20])
     ax_a.spines["top"].set_visible(False)
     ax_a.spines["right"].set_visible(False)
-    for xi, v in zip(x, vals):
-        ax_a.text(xi, v + 0.45, "%.1f" % v, ha="center", va="bottom", fontsize=7)
+    for xi, v, name in zip(x, vals, names):
+        if name == "Fly":
+            ax_a.text(xi, v * 0.52, "%.1f" % v, ha="center", va="center", fontsize=7, color="#1A1A1A")
+        else:
+            ax_a.text(xi, v + 0.45, "%.1f" % v, ha="center", va="bottom", fontsize=7)
     ax_a.text(4.35, 4.35, "mean 4.0", ha="right", va="bottom", fontsize=7, color="#333333")
     ax_a.text(-0.18, 1.06, "a", transform=ax_a.transAxes, fontsize=10, fontweight="bold", va="bottom")
 
@@ -120,8 +123,11 @@ def main():
     ax_b.set_yticks([0, 0.01, 0.02, 0.03, 0.04])
     ax_b.spines["top"].set_visible(False)
     ax_b.spines["right"].set_visible(False)
-    for xi, v in zip(xb, bvals):
-        ax_b.text(xi, v + 0.0011, "%.3f" % v, ha="center", va="bottom", fontsize=6.5)
+    for xi, v, name in zip(xb, bvals, bnames):
+        if name == "Human":
+            ax_b.text(xi, 0.0128, "%.3f" % v, ha="center", va="bottom", fontsize=7)
+        else:
+            ax_b.text(xi, v + 0.0014, "%.3f" % v, ha="center", va="bottom", fontsize=7)
     ax_b.text(-0.20, 1.06, "b", transform=ax_b.transAxes, fontsize=10, fontweight="bold", va="bottom")
 
     t = np.linspace(0.0, 16.0, 321)
@@ -153,7 +159,7 @@ def main():
     ax_d.spines["top"].set_visible(False)
     ax_d.spines["right"].set_visible(False)
     for xi, v in zip(xd, svals):
-        ax_d.text(xi, v + 0.006, "%.3f" % v, ha="center", va="bottom", fontsize=6.5)
+        ax_d.text(xi, v + 0.006, "%.3f" % v, ha="center", va="bottom", fontsize=7)
     ax_d.text(-0.20, 1.06, "d", transform=ax_d.transAxes, fontsize=10, fontweight="bold", va="bottom")
 
     print("Figure 19.5 Lynch and Conery 2003 half-lives and birth rates")
