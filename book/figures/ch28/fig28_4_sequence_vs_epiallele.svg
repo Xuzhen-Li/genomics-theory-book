@@ -1,0 +1,327 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="555.590551pt" height="595.275591pt" viewBox="0 0 555.590551 595.275591" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-19T20:25:23.939622</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 595.275591 
+L 555.590551 595.275591 
+L 555.590551 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 23.334803 536.938583 
+L 179.455748 536.938583 
+Q 186.122835 536.938583 186.122835 529.795276 
+L 186.122835 428.00315 
+Q 186.122835 420.859843 179.455748 420.859843 
+L 23.334803 420.859843 
+Q 16.667717 420.859843 16.667717 428.00315 
+L 16.667717 529.795276 
+Q 16.667717 536.938583 23.334803 536.938583 
+z
+" clip-path="url(#p8899325756)" style="fill: #dee4f0; stroke: #333333; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 200.012598 536.938583 
+L 356.133543 536.938583 
+Q 362.80063 536.938583 362.80063 529.795276 
+L 362.80063 428.00315 
+Q 362.80063 420.859843 356.133543 420.859843 
+L 200.012598 420.859843 
+Q 193.345512 420.859843 193.345512 428.00315 
+L 193.345512 529.795276 
+Q 193.345512 536.938583 200.012598 536.938583 
+z
+" clip-path="url(#p8899325756)" style="fill: #f6dede; stroke: #333333; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 376.690394 536.938583 
+L 532.811339 536.938583 
+Q 539.478425 536.938583 539.478425 529.795276 
+L 539.478425 428.00315 
+Q 539.478425 420.859843 532.811339 420.859843 
+L 376.690394 420.859843 
+Q 370.023307 420.859843 370.023307 428.00315 
+L 370.023307 529.795276 
+Q 370.023307 536.938583 376.690394 536.938583 
+z
+" clip-path="url(#p8899325756)" style="fill: #f0f0f0; stroke: #333333; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Liberation Sans'; text-anchor: start" x="11.338583" y="19.752714" transform="rotate(-0 11.338583 19.752714)">a</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans'; text-anchor: start" x="30.047244" y="18.29666" transform="rotate(-0 30.047244 18.29666)">A path from methylation contrast to an epiallele call</text>
+   </g>
+   <g id="patch_5">
+    <path d="M 55.468346 79.370079 
+L 500.122205 79.370079 
+Q 504.566929 79.370079 504.566929 74.267717 
+L 504.566929 42.519685 
+Q 504.566929 37.417323 500.122205 37.417323 
+L 55.468346 37.417323 
+Q 51.023622 37.417323 51.023622 42.519685 
+L 51.023622 74.267717 
+Q 51.023622 79.370079 55.468346 79.370079 
+z
+" clip-path="url(#p8899325756)" style="fill: #dee4f0; stroke: #1f72ae; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 55.468346 135.496063 
+L 500.122205 135.496063 
+Q 504.566929 135.496063 504.566929 130.393701 
+L 504.566929 98.645669 
+Q 504.566929 93.543307 500.122205 93.543307 
+L 55.468346 93.543307 
+Q 51.023622 93.543307 51.023622 98.645669 
+L 51.023622 130.393701 
+Q 51.023622 135.496063 55.468346 135.496063 
+z
+" clip-path="url(#p8899325756)" style="fill: #f0f0f0; stroke: #333333; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 55.468346 191.622047 
+L 500.122205 191.622047 
+Q 504.566929 191.622047 504.566929 186.519685 
+L 504.566929 154.771654 
+Q 504.566929 149.669291 500.122205 149.669291 
+L 55.468346 149.669291 
+Q 51.023622 149.669291 51.023622 154.771654 
+L 51.023622 186.519685 
+Q 51.023622 191.622047 55.468346 191.622047 
+z
+" clip-path="url(#p8899325756)" style="fill: #f0f0f0; stroke: #333333; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 55.468346 247.748031 
+L 500.122205 247.748031 
+Q 504.566929 247.748031 504.566929 242.645669 
+L 504.566929 210.897638 
+Q 504.566929 205.795276 500.122205 205.795276 
+L 55.468346 205.795276 
+Q 51.023622 205.795276 51.023622 210.897638 
+L 51.023622 242.645669 
+Q 51.023622 247.748031 55.468346 247.748031 
+z
+" clip-path="url(#p8899325756)" style="fill: #f0f0f0; stroke: #333333; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #111111" x="277.795276" y="274.504437" transform="rotate(-0 277.795276 274.504437)">5  Split the outcome</text>
+   </g>
+   <g id="patch_9">
+    <path d="M 27.12189 374.173228 
+L 176.972598 374.173228 
+Q 181.417323 374.173228 181.417323 369.070866 
+L 181.417323 315.779528 
+Q 181.417323 310.677165 176.972598 310.677165 
+L 27.12189 310.677165 
+Q 22.677165 310.677165 22.677165 315.779528 
+L 22.677165 369.070866 
+Q 22.677165 374.173228 27.12189 374.173228 
+z
+" clip-path="url(#p8899325756)" style="fill: #f6dede; stroke: #f77e12; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 202.869921 374.173228 
+L 352.72063 374.173228 
+Q 357.165354 374.173228 357.165354 369.070866 
+L 357.165354 315.779528 
+Q 357.165354 310.677165 352.72063 310.677165 
+L 202.869921 310.677165 
+Q 198.425197 310.677165 198.425197 315.779528 
+L 198.425197 369.070866 
+Q 198.425197 374.173228 202.869921 374.173228 
+z
+" clip-path="url(#p8899325756)" style="fill: #dee4f0; stroke: #1f72ae; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 378.617953 374.173228 
+L 528.468661 374.173228 
+Q 532.913386 374.173228 532.913386 369.070866 
+L 532.913386 315.779528 
+Q 532.913386 310.677165 528.468661 310.677165 
+L 378.617953 310.677165 
+Q 374.173228 310.677165 374.173228 315.779528 
+L 374.173228 369.070866 
+Q 374.173228 374.173228 378.617953 374.173228 
+z
+" clip-path="url(#p8899325756)" style="fill: #f0f0f0; stroke: #333333; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Liberation Sans'; text-anchor: start" x="11.338583" y="402.996809" transform="rotate(-0 11.338583 402.996809)">b</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans'; text-anchor: start" x="30.047244" y="401.540754" transform="rotate(-0 30.047244 401.540754)">What the path is meant to separate</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans'; text-anchor: start" x="23.334803" y="435.613195" transform="rotate(-0 23.334803 435.613195)">epiRILs</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 7px; font-family: 'Liberation Sans'" transform="translate(23.334803 477.300382)">epiRILs hold sequence</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'" transform="translate(23.334803 485.840519)">nearly constant so</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'" transform="translate(23.334803 494.380656)">methylation differences</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'" transform="translate(23.334803 502.920792)">can be mapped.</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans'; text-anchor: start" x="200.012598" y="435.613195" transform="rotate(-0 200.012598 435.613195)">Linked sequence</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 7px; font-family: 'Liberation Sans'" transform="translate(200.012598 477.300382)">A linked transposon or SNP</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'" transform="translate(200.012598 485.840519)">can create a methylation</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'" transform="translate(200.012598 495.072452)">difference that is inherited</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'" transform="translate(200.012598 502.920792)">genetically.</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans'; text-anchor: start" x="376.690394" y="435.613195" transform="rotate(-0 376.690394 435.613195)">Unexposed generation</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 7px; font-family: 'Liberation Sans'" transform="translate(376.690394 477.300382)">An unexposed generation is</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'" transform="translate(376.690394 485.840519)">required before a parental</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'" transform="translate(376.690394 495.072452)">or seed effect is called</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'" transform="translate(376.690394 502.920792)">transgenerational.</text>
+   </g>
+   <g id="patch_12">
+    <path d="M 277.795276 79.370079 
+Q 277.795276 86.456693 277.795276 92.64888 
+" clip-path="url(#p8899325756)" style="fill: none; stroke: #333333; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 279.395276 89.44888 
+L 277.795276 92.64888 
+L 276.195276 89.44888 
+z
+" clip-path="url(#p8899325756)" style="fill: #333333; stroke: #333333; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 277.795276 135.496063 
+Q 277.795276 142.582677 277.795276 148.774864 
+" clip-path="url(#p8899325756)" style="fill: none; stroke: #333333; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 279.395276 145.574864 
+L 277.795276 148.774864 
+L 276.195276 145.574864 
+z
+" clip-path="url(#p8899325756)" style="fill: #333333; stroke: #333333; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 277.795276 191.622047 
+Q 277.795276 198.708661 277.795276 204.900848 
+" clip-path="url(#p8899325756)" style="fill: none; stroke: #333333; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 279.395276 201.700848 
+L 277.795276 204.900848 
+L 276.195276 201.700848 
+z
+" clip-path="url(#p8899325756)" style="fill: #333333; stroke: #333333; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 277.795276 247.748031 
+Q 277.795276 255.401575 277.795276 262.160691 
+" clip-path="url(#p8899325756)" style="fill: none; stroke: #333333; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 279.395276 258.960691 
+L 277.795276 262.160691 
+L 276.195276 258.960691 
+z
+" clip-path="url(#p8899325756)" style="fill: #333333; stroke: #333333; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 277.795276 282.330709 
+Q 277.795276 286.866142 277.795276 290.507148 
+" clip-path="url(#p8899325756)" style="fill: none; stroke: #333333; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 279.395276 287.307148 
+L 277.795276 290.507148 
+L 276.195276 287.307148 
+z
+" clip-path="url(#p8899325756)" style="fill: #333333; stroke: #333333; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 102.047244 291.401575 
+L 453.543307 291.401575 
+" clip-path="url(#p8899325756)" style="fill: none; stroke: #333333; stroke-width: 0.8"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 102.047244 291.401575 
+Q 102.047244 301.03937 102.047244 309.782738 
+" clip-path="url(#p8899325756)" style="fill: none; stroke: #333333; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 103.647244 306.582738 
+L 102.047244 309.782738 
+L 100.447244 306.582738 
+z
+" clip-path="url(#p8899325756)" style="fill: #333333; stroke: #333333; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 277.795276 291.401575 
+Q 277.795276 301.03937 277.795276 309.782738 
+" clip-path="url(#p8899325756)" style="fill: none; stroke: #333333; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 279.395276 306.582738 
+L 277.795276 309.782738 
+L 276.195276 306.582738 
+z
+" clip-path="url(#p8899325756)" style="fill: #333333; stroke: #333333; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 453.543307 291.401575 
+Q 453.543307 301.03937 453.543307 309.782738 
+" clip-path="url(#p8899325756)" style="fill: none; stroke: #333333; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 455.143307 306.582738 
+L 453.543307 309.782738 
+L 451.943307 306.582738 
+z
+" clip-path="url(#p8899325756)" style="fill: #333333; stroke: #333333; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; fill: #111111" transform="translate(206.466369 56.196562)">1  Parents with little DNA-sequence difference</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; fill: #111111" transform="translate(193.752619 64.211152)">and contrasting methylation, as in Arabidopsis epiRILs</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; fill: #111111" transform="translate(182.471682 112.322546)">2  Remove the inducing genotype: backcross a ddm1 or met1</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; fill: #111111" transform="translate(200.949494 120.337136)">parent to wild type and keep wild-type segregants</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; fill: #111111" transform="translate(204.065588 168.448531)">3  Resequence for SNPs, transposon insertions</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; fill: #111111" transform="translate(243.365119 177.154917)">and structural variants</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; fill: #111111" transform="translate(184.01551 224.574515)">4  Follow methylation and the phenotype through unexposed</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; fill: #111111" transform="translate(184.421291 232.589105)">generations; score male and female transmission separately</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; fill: #111111" transform="translate(60.808494 336.220763)">Methylation tracks a linked</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; fill: #111111" transform="translate(74.420213 344.235353)">sequence variant:</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; fill: #111111" transform="translate(70.718963 352.249943)">genetic confounding</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; fill: #111111" transform="translate(235.767932 336.220763)">Methylation and phenotype</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; fill: #111111" transform="translate(234.017932 344.235353)">segregate with no sequence</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; fill: #111111" transform="translate(227.399651 352.249943)">change: candidate pure epiallele</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; fill: #111111" transform="translate(408.79362 336.220763)">State rebuilt each generation</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; fill: #111111" transform="translate(427.867526 344.92715)">after fertilisation:</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; fill: #111111" transform="translate(405.883151 352.249943)">reconstruction, not persistence</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p8899325756">
+   <rect x="0" y="0" width="555.590551" height="595.275591"/>
+  </clipPath>
+ </defs>
+</svg>
