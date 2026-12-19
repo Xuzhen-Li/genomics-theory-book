@@ -105,6 +105,10 @@ python -B fig53_1_ani_recombination_discontinuities.py ../figures/ch53
 python -B fig53_2_pangenome_growth_and_u_curve.py ../figures/ch53
 python -B fig53_3_rhizobia_agrobacterium_pangenomes.py ../figures/ch53
 python -B fig53_4_expanded_tree_of_life_uncultured.py ../figures/ch53
+python -B fig54_1_viral_origin_hypotheses_chimeric.py ../figures/ch54
+python -B fig54_2_giant_virus_genomes_diversity.py ../figures/ch54
+python -B fig54_3_viral_megataxonomy_networks.py ../figures/ch54
+python -B fig54_4_plant_viroids_grapevine_mixed_infections.py ../figures/ch54
 python -B fig60_1_variation_graph_sv.py ../figures/ch60
 python -B fig60_2_complete_chromosome.py ../figures/ch60
 python -B fig60_3_sv_counts_technologies.py ../figures/ch60
