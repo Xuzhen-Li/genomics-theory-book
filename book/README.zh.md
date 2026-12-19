@@ -52,6 +52,8 @@ python -B fig18_3_drift_barrier_thresholds.py ../figures/ch18
 python -B fig18_4_error_rate_barriers.py ../figures/ch18
 python -B ch19_duplication_figures.py ../figures/ch19
 python -B ch20_gene_balance_figures.py ../figures/ch20
+python -B fig20_3_complex_assembly.py ../figures/ch20
+python -B fig20_4_ohnolog_cnv.py ../figures/ch20
 python -B ch21_polyploidy_figures.py ../figures/ch21
 python -B ch22_fractionation_figures.py ../figures/ch22
 python -B fig22_3_te_methylation_dosage.py ../figures/ch22
