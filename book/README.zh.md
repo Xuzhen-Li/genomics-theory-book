@@ -45,6 +45,8 @@ python -B fig08_5_bgs_vs_recurrent_hitchhiking.py ../figures/ch08
 python -B fig08_6_lewontin_ceiling.py ../figures/ch08
 python -B ch09_sweeps_figures.py ../figures/ch09
 python -B ch10_genetic_load_figures.py ../figures/ch10
+python -B fig10_3_haldane_muller_dominance.py ../figures/ch10
+python -B fig10_4_inbreeding_masked_load.py ../figures/ch10
 python -B ch11_muller_ratchet_figures.py ../figures/ch11
 python -B ch12_introgression_figures.py ../figures/ch12
 python -B fig12_3_abba_baba_fd.py ../figures/ch12
