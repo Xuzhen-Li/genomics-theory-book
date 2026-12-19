@@ -58,6 +58,8 @@ python -B ch23_gbgc_figures.py ../figures/ch23
 python -B fig23_3_gc_transmission.py ../figures/ch23
 python -B fig23_4_har_gbgc_classes.py ../figures/ch23
 python -B ch24_codon_usage_figures.py ../figures/ch24
+python -B fig24_3_bulmer_equilibrium.py ../figures/ch24
+python -B fig24_4_separating_forces.py ../figures/ch24
 python -B ch25_centromere_drive_figures.py ../figures/ch25
 python -B fig25_3_female_meiosis_drive.py ../figures/ch25
 python -B fig25_4_satellite_turnover_routes.py ../figures/ch25

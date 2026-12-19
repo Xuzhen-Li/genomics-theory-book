@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="498.897638pt" height="272.125984pt" viewBox="0 0 498.897638 272.125984" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-19T18:52:51.145014</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 272.125984 
+L 498.897638 272.125984 
+L 498.897638 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 35.92063 114.292913 
+L 153.660472 114.292913 
+Q 159.647244 114.292913 159.647244 111.027402 
+L 159.647244 30.47811 
+Q 159.647244 27.212598 153.660472 27.212598 
+L 35.92063 27.212598 
+Q 29.933858 27.212598 29.933858 30.47811 
+L 29.933858 111.027402 
+Q 29.933858 114.292913 35.92063 114.292913 
+z
+" clip-path="url(#p5d860ded47)" style="fill: #f0f0f0; stroke: #333333; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 190.578898 114.292913 
+L 308.31874 114.292913 
+Q 314.305512 114.292913 314.305512 111.027402 
+L 314.305512 30.47811 
+Q 314.305512 27.212598 308.31874 27.212598 
+L 190.578898 27.212598 
+Q 184.592126 27.212598 184.592126 30.47811 
+L 184.592126 111.027402 
+Q 184.592126 114.292913 190.578898 114.292913 
+z
+" clip-path="url(#p5d860ded47)" style="fill: #dee4f0; stroke: #333333; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 345.237165 114.292913 
+L 462.977008 114.292913 
+Q 468.96378 114.292913 468.96378 111.027402 
+L 468.96378 30.47811 
+Q 468.96378 27.212598 462.977008 27.212598 
+L 345.237165 27.212598 
+Q 339.250394 27.212598 339.250394 30.47811 
+L 339.250394 111.027402 
+Q 339.250394 114.292913 345.237165 114.292913 
+z
+" clip-path="url(#p5d860ded47)" style="fill: #f6dede; stroke: #333333; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 35.92063 250.355906 
+L 153.660472 250.355906 
+Q 159.647244 250.355906 159.647244 247.090394 
+L 159.647244 171.983622 
+Q 159.647244 168.71811 153.660472 168.71811 
+L 35.92063 168.71811 
+Q 29.933858 168.71811 29.933858 171.983622 
+L 29.933858 247.090394 
+Q 29.933858 250.355906 35.92063 250.355906 
+z
+" clip-path="url(#p5d860ded47)" style="fill: #ffffff; stroke: #333333; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 190.578898 250.355906 
+L 308.31874 250.355906 
+Q 314.305512 250.355906 314.305512 247.090394 
+L 314.305512 171.983622 
+Q 314.305512 168.71811 308.31874 168.71811 
+L 190.578898 168.71811 
+Q 184.592126 168.71811 184.592126 171.983622 
+L 184.592126 247.090394 
+Q 184.592126 250.355906 190.578898 250.355906 
+z
+" clip-path="url(#p5d860ded47)" style="fill: #ffffff; stroke: #333333; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 345.237165 250.355906 
+L 462.977008 250.355906 
+Q 468.96378 250.355906 468.96378 247.090394 
+L 468.96378 171.983622 
+Q 468.96378 168.71811 462.977008 168.71811 
+L 345.237165 168.71811 
+Q 339.250394 168.71811 339.250394 171.983622 
+L 339.250394 247.090394 
+Q 339.250394 250.355906 345.237165 250.355906 
+z
+" clip-path="url(#p5d860ded47)" style="fill: #ffffff; stroke: #333333; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Liberation Sans'; text-anchor: start" x="12.472441" y="16.804683" transform="rotate(-0 12.472441 16.804683)">a</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Liberation Sans'; text-anchor: start" x="12.472441" y="155.588935" transform="rotate(-0 12.472441 155.588935)">b</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans'; text-anchor: middle" x="94.790551" y="40.656345" transform="rotate(-0 94.790551 40.656345)">Mutation bias</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 7px; font-family: 'Liberation Sans'" transform="translate(67.167895 55.210447)">Sets codon mix in</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'" transform="translate(56.465551 63.058787)">weakly expressed genes</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'" transform="translate(54.000239 71.598923)">and differs among species</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans'; text-anchor: middle" x="249.448819" y="40.656345" transform="rotate(-0 249.448819 40.656345)">Translational selection</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 7px; font-family: 'Liberation Sans'" transform="translate(209.376006 54.51865)">Favours codons matching</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'" transform="translate(211.709522 63.058787)">abundant tRNAs, mainly</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'" transform="translate(208.981163 71.598923)">in highly expressed genes</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans'; text-anchor: middle" x="404.107087" y="40.656345" transform="rotate(-0 404.107087 40.656345)">GC-biased conversion</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 7px; font-family: 'Liberation Sans'" transform="translate(363.25443 54.51865)">Raises GC-ending codons</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'" transform="translate(364.808649 63.750583)">where recombination and</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'" transform="translate(377.846696 71.506501)">gBGC are strong</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans'; text-anchor: middle" x="94.790551" y="182.161857" transform="rotate(-0 94.790551 182.161857)">Read the floor</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 7px; font-family: 'Liberation Sans'" transform="translate(62.495942 196.024162)">Codon use in weakly</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'" transform="translate(57.829457 204.564298)">expressed genes tracks</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'" transform="translate(46.347817 213.104435)">mutation and base composition</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans'; text-anchor: middle" x="249.448819" y="182.161857" transform="rotate(-0 249.448819 182.161857)">Control local GC</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 7px; font-family: 'Liberation Sans'" transform="translate(207.81796 196.024162)">Preferred-codon frequency</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'" transform="translate(208.991006 204.564298)">rises with expression after</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'" transform="translate(216.381475 213.796232)">local GC is controlled</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans'; text-anchor: middle" x="404.107087" y="182.161857" transform="rotate(-0 404.107087 182.161857)">Split the changes</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 7px; font-family: 'Liberation Sans'" transform="translate(363.84068 196.024162)">GC-conservative changes</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'" transform="translate(359.172008 204.564298)">track selection; GC-changing</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'" transform="translate(364.423102 213.104435)">changes also track gBGC</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p5d860ded47">
+   <rect x="0" y="0" width="498.897638" height="272.125984"/>
+  </clipPath>
+ </defs>
+</svg>
