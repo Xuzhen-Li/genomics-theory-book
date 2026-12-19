@@ -1,0 +1,460 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="453.543307pt" height="243.779528pt" viewBox="0 0 453.543307 243.779528" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-19T20:10:49.317431</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 243.779528 
+L 453.543307 243.779528 
+L 453.543307 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 14.143294 186.939893 
+L 215.349619 186.939893 
+Q 219.999345 186.939893 219.999345 182.434847 
+L 219.999345 35.201764 
+Q 219.999345 30.696718 215.349619 30.696718 
+L 14.143294 30.696718 
+Q 9.493569 30.696718 9.493569 35.201764 
+L 9.493569 182.434847 
+Q 9.493569 186.939893 14.143294 186.939893 
+z
+" clip-path="url(#p67456bad71)" style="fill: #ffffff; stroke: #bfbfbf; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 14.143294 231.17125 
+L 215.349619 231.17125 
+Q 219.999345 231.17125 219.999345 226.666205 
+L 219.999345 192.673587 
+Q 219.999345 188.168542 215.349619 188.168542 
+L 14.143294 188.168542 
+Q 9.493569 188.168542 9.493569 192.673587 
+L 9.493569 226.666205 
+Q 9.493569 231.17125 14.143294 231.17125 
+z
+" clip-path="url(#p67456bad71)" style="fill: #f2f2f2; stroke: #bfbfbf; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 17.947616 119.159433 
+L 28.515175 119.159433 
+" clip-path="url(#p67456bad71)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.35; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 28.515175 153.97115 
+L 28.515175 84.347717 
+" clip-path="url(#p67456bad71)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.35; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 28.515175 84.347717 
+L 54.51137 84.347717 
+" clip-path="url(#p67456bad71)" style="fill: none; stroke: #1f72ae; stroke-width: 1.45; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 54.51137 108.920693 
+L 54.51137 64.89411 
+" clip-path="url(#p67456bad71)" style="fill: none; stroke: #1f72ae; stroke-width: 1.3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 54.51137 64.89411 
+L 62.965417 64.89411 
+" clip-path="url(#p67456bad71)" style="fill: none; stroke: #f77e12; stroke-width: 1.3; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 62.965417 64.89411 
+L 107.349165 40.321134 
+L 107.349165 87.009789 
+z
+" clip-path="url(#p67456bad71)" style="fill: #fdf3e7; stroke: #f77e12; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 64.444876 64.89411 
+L 105.869707 82.299969 
+" clip-path="url(#p67456bad71)" style="fill: none; stroke: #f77e12; stroke-opacity: 0.55; stroke-width: 0.45; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 64.444876 64.89411 
+L 105.869707 76.054337 
+" clip-path="url(#p67456bad71)" style="fill: none; stroke: #f77e12; stroke-opacity: 0.55; stroke-width: 0.45; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 64.444876 64.89411 
+L 105.869707 69.808706 
+" clip-path="url(#p67456bad71)" style="fill: none; stroke: #f77e12; stroke-opacity: 0.55; stroke-width: 0.45; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 64.444876 64.89411 
+L 105.869707 63.563074 
+" clip-path="url(#p67456bad71)" style="fill: none; stroke: #f77e12; stroke-opacity: 0.55; stroke-width: 0.45; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 64.444876 64.89411 
+L 105.869707 57.317443 
+" clip-path="url(#p67456bad71)" style="fill: none; stroke: #f77e12; stroke-opacity: 0.55; stroke-width: 0.45; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 64.444876 64.89411 
+L 105.869707 51.071811 
+" clip-path="url(#p67456bad71)" style="fill: none; stroke: #f77e12; stroke-opacity: 0.55; stroke-width: 0.45; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_12">
+    <path d="M 64.444876 64.89411 
+L 105.869707 44.82618 
+" clip-path="url(#p67456bad71)" style="fill: none; stroke: #f77e12; stroke-opacity: 0.55; stroke-width: 0.45; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_13">
+    <path d="M 54.51137 108.920693 
+L 62.965417 108.920693 
+" clip-path="url(#p67456bad71)" style="fill: none; stroke: #1f72ae; stroke-width: 1.25; stroke-linecap: square"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 62.965417 108.920693 
+L 107.349165 97.248529 
+L 107.349165 121.207181 
+z
+" clip-path="url(#p67456bad71)" style="fill: #dee4f0; stroke: #1f72ae; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_14">
+    <path d="M 28.515175 153.97115 
+L 54.51137 153.97115 
+" clip-path="url(#p67456bad71)" style="fill: none; stroke: #595594; stroke-width: 1.45; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_15">
+    <path d="M 54.51137 173.015206 
+L 54.51137 134.927093 
+" clip-path="url(#p67456bad71)" style="fill: none; stroke: #595594; stroke-width: 1.3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_16">
+    <path d="M 54.51137 134.927093 
+L 62.965417 134.927093 
+" clip-path="url(#p67456bad71)" style="fill: none; stroke: #595594; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 62.965417 134.927093 
+L 107.349165 128.374299 
+L 107.349165 141.479887 
+z
+" clip-path="url(#p67456bad71)" style="fill: #eeebf7; stroke: #595594; stroke-width: 1.05; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_17">
+    <path d="M 54.51137 153.97115 
+L 62.965417 153.97115 
+" clip-path="url(#p67456bad71)" style="fill: none; stroke: #595959; stroke-width: 1.1; stroke-linecap: square"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 62.965417 153.97115 
+L 107.349165 148.44223 
+L 107.349165 159.500069 
+z
+" clip-path="url(#p67456bad71)" style="fill: #f0f0f0; stroke: #595959; stroke-width: 0.95; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_18">
+    <path d="M 54.51137 173.015206 
+L 62.965417 173.015206 
+" clip-path="url(#p67456bad71)" style="fill: none; stroke: #119b76; stroke-width: 1.25; stroke-linecap: square"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 62.965417 173.015206 
+L 107.349165 166.462413 
+L 107.349165 179.568 
+z
+" clip-path="url(#p67456bad71)" style="fill: #edf8f4; stroke: #119b76; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_19">
+    <path d="M 85.157291 175.882054 
+L 107.349165 175.882054 
+" clip-path="url(#p67456bad71)" style="fill: none; stroke: #cc312c; stroke-width: 1.35; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 6.2px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #165785" x="40.350841" y="77.146892" transform="rotate(-0 40.350841 77.146892)">Bacteria</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 6.2px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #a34f00" x="113.055647" y="55.031213" transform="rotate(-0 113.055647 55.031213)">Candidate phyla radiation (CPR)</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #1a1a1a" transform="translate(113.055647 67.698014)">&gt;35 phyla lacking isolates;</text>
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #1a1a1a" transform="translate(113.055647 74.228287)">&gt;15% of Bacteria (8 complete,</text>
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #1a1a1a" transform="translate(113.055647 80.758561)">789 draft genomes) [60]</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 6.15px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #165785" x="113.055647" y="110.512246" transform="rotate(-0 113.055647 110.512246)">Other bacterial phyla</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 6.2px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #595594" x="40.350841" y="164.790508" transform="rotate(-0 40.350841 164.790508)">Archaea</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 6.15px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #595594" x="113.055647" y="136.518646" transform="rotate(-0 113.055647 136.518646)">DPANN archaea</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 6.1px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #595959" x="113.055647" y="155.549763" transform="rotate(-0 113.055647 155.549763)">Other Archaea</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 6.1px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #0b6e52" x="113.055647" y="174.589471" transform="rotate(-0 113.055647 174.589471)">Asgard archaea + Eukaryotes</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 6.1px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="114.746457" y="202.438844" transform="rotate(-0 114.746457 202.438844)">&gt;1,000 uncultivated &amp; little-known genomes expanded tree [56]</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #1a1a1a" transform="translate(20.700675 215.943711)">7,903 MAGs (&gt;=50% complete; &gt;1,500 metagenomes): &gt;30% diversity</text>
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #1a1a1a" transform="translate(38.865675 222.473984)">gain (+17 bacterial and +3 archaeal candidate phyla) [83]</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_9">
+    <path d="M 238.193688 98.067628 
+L 439.400013 98.067628 
+Q 444.049739 98.067628 444.049739 93.562583 
+L 444.049739 34.996989 
+Q 444.049739 30.491943 439.400013 30.491943 
+L 238.193688 30.491943 
+Q 233.543962 30.491943 233.543962 34.996989 
+L 233.543962 93.562583 
+Q 233.543962 98.067628 238.193688 98.067628 
+z
+" clip-path="url(#pdd187bb8f5)" style="fill: #f2f2f2; stroke: #bfbfbf; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 238.193688 164.619439 
+L 439.400013 164.619439 
+Q 444.049739 164.619439 444.049739 160.114394 
+L 444.049739 102.982224 
+Q 444.049739 98.477178 439.400013 98.477178 
+L 238.193688 98.477178 
+Q 233.543962 98.477178 233.543962 102.982224 
+L 233.543962 160.114394 
+Q 233.543962 164.619439 238.193688 164.619439 
+z
+" clip-path="url(#pdd187bb8f5)" style="fill: #f2f2f2; stroke: #bfbfbf; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 238.193688 231.17125 
+L 439.400013 231.17125 
+Q 444.049739 231.17125 444.049739 226.666205 
+L 444.049739 169.534035 
+Q 444.049739 165.028989 439.400013 165.028989 
+L 238.193688 165.028989 
+Q 233.543962 165.028989 233.543962 169.534035 
+L 233.543962 226.666205 
+Q 233.543962 231.17125 238.193688 231.17125 
+z
+" clip-path="url(#pdd187bb8f5)" style="fill: #f2f2f2; stroke: #bfbfbf; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_20">
+    <path d="M 242.632063 64.484561 
+L 253.410973 64.484561 
+" clip-path="url(#pdd187bb8f5)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.15; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_21">
+    <path d="M 253.410973 81.685644 
+L 253.410973 49.536 
+" clip-path="url(#pdd187bb8f5)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.15; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_22">
+    <path d="M 253.410973 49.536 
+L 266.092044 49.536 
+" clip-path="url(#pdd187bb8f5)" style="fill: none; stroke: #1f72ae; stroke-width: 1.15; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_23">
+    <path d="M 266.092044 57.726992 
+L 266.092044 42.778431 
+" clip-path="url(#pdd187bb8f5)" style="fill: none; stroke: #1f72ae; stroke-width: 1.1; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_24">
+    <path d="M 266.092044 42.778431 
+L 277.92771 42.778431 
+" clip-path="url(#pdd187bb8f5)" style="fill: none; stroke: #1f72ae; stroke-width: 1.1; stroke-linecap: square"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 244.745575 148.44223 
+L 276.870954 148.44223 
+Q 280.252573 148.44223 280.252573 145.165833 
+L 280.252573 118.135559 
+Q 280.252573 114.859162 276.870954 114.859162 
+L 244.745575 114.859162 
+Q 241.363956 114.859162 241.363956 118.135559 
+L 241.363956 145.165833 
+Q 241.363956 148.44223 244.745575 148.44223 
+z
+" clip-path="url(#pdd187bb8f5)" style="fill: #fdf3e7; stroke: #f77e12; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 302.021745 145.984932 
+L 334.147124 145.984932 
+Q 337.951446 145.984932 337.951446 142.298986 
+L 337.951446 121.002406 
+Q 337.951446 117.31646 334.147124 117.31646 
+L 302.021745 117.31646 
+Q 298.217424 117.31646 298.217424 121.002406 
+L 298.217424 142.298986 
+Q 298.217424 145.984932 302.021745 145.984932 
+z
+" clip-path="url(#pdd187bb8f5)" style="fill: #dee4f0; stroke: #1f72ae; stroke-width: 1.05; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_25">
+    <path d="M 242.632063 197.997732 
+L 253.833676 197.997732 
+" clip-path="url(#pdd187bb8f5)" style="fill: none; stroke: #119b76; stroke-width: 1.25; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_26">
+    <path d="M 253.833676 214.789266 
+L 253.833676 184.073046 
+" clip-path="url(#pdd187bb8f5)" style="fill: none; stroke: #119b76; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_27">
+    <path d="M 253.833676 214.789266 
+L 277.92771 214.789266 
+" clip-path="url(#pdd187bb8f5)" style="fill: none; stroke: #119b76; stroke-width: 1.15; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_28">
+    <path d="M 253.833676 184.073046 
+L 266.092044 184.073046 
+" clip-path="url(#pdd187bb8f5)" style="fill: none; stroke: #119b76; stroke-width: 1.25; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_29">
+    <path d="M 266.092044 193.492687 
+L 266.092044 176.701153 
+" clip-path="url(#pdd187bb8f5)" style="fill: none; stroke: #119b76; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_30">
+    <path d="M 266.092044 176.701153 
+L 277.92771 176.701153 
+" clip-path="url(#pdd187bb8f5)" style="fill: none; stroke: #119b76; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_31">
+    <path d="M 266.092044 57.726992 
+L 277.92771 57.726992 
+" clip-path="url(#pdd187bb8f5)" style="fill: none; stroke: #f77e12; stroke-width: 1.35; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_32">
+    <path d="M 253.410973 81.685644 
+L 277.92771 81.685644 
+" clip-path="url(#pdd187bb8f5)" style="fill: none; stroke-dasharray: 4.44,1.92; stroke-dashoffset: 0; stroke: #595594; stroke-width: 1.2"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 283.734501 131.650696 
+Q 289.343377 131.650696 293.498809 131.650696 
+" style="fill: none; stroke: #165785; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 290.698809 130.250696 
+L 293.498809 131.650696 
+L 290.698809 133.050696 
+" style="fill: none; stroke: #165785; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_33">
+    <path d="M 266.092044 193.492687 
+L 277.92771 193.492687 
+" clip-path="url(#pdd187bb8f5)" style="fill: none; stroke: #cc312c; stroke-width: 1.45; stroke-linecap: square"/>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 6.05px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #165785" x="280.886627" y="44.344105" transform="rotate(-0 280.886627 44.344105)">Terrabacteria</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 6.05px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #a34f00" x="280.886627" y="59.292666" transform="rotate(-0 280.886627 59.292666)">Patescibacteria</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 6.05px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #595594" x="280.886627" y="83.251318" transform="rotate(-0 280.886627 83.251318)">Basal DPANN?</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 6.25px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="343.446576" y="46.439156" transform="rotate(-0 343.446576 46.439156)">Taxon-sampling sensitivity [79]</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #1a1a1a" transform="translate(343.446576 59.723057)">Uneven sampling shifts</text>
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #1a1a1a" transform="translate(343.446576 66.25333)">topology: Patescibacteria</text>
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #1a1a1a" transform="translate(343.446576 72.783603)">within Terrabacteria; basal</text>
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #1a1a1a" transform="translate(343.446576 79.313877)">DPANN may be artefact</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 6.1px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #a34f00" transform="translate(248.347585 129.909754)">&gt;35 CPR</text>
+    <text style="font-weight: 700; font-size: 6.1px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #a34f00" transform="translate(252.842999 136.548865)">phyla</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 6.1px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #165785" transform="translate(304.696841 129.909754)">1 phylum</text>
+    <text style="font-weight: 700; font-size: 6.1px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #165785" transform="translate(307.412771 136.548865)">(GTDB)</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 6.25px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="343.446576" y="114.428846" transform="rotate(-0 343.446576 114.428846)">GTDB taxonomy revision [104]</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #1a1a1a" transform="translate(343.446576 127.503516)">Revised 58% of 94,759</text>
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #1a1a1a" transform="translate(343.446576 134.03379)">bacterial genomes into</text>
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #1a1a1a" transform="translate(343.446576 140.564063)">99 phyla; amalgamated</text>
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #1a1a1a" transform="translate(343.446576 147.094337)">CPR into one phylum</text>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="mfc8848db13" d="M 0 1.870829 
+C 0.49615 1.870829 0.972045 1.673706 1.322876 1.322876 
+C 1.673706 0.972045 1.870829 0.49615 1.870829 0 
+C 1.870829 -0.49615 1.673706 -0.972045 1.322876 -1.322876 
+C 0.972045 -1.673706 0.49615 -1.870829 0 -1.870829 
+C -0.49615 -1.870829 -0.972045 -1.673706 -1.322876 -1.322876 
+C -1.673706 -0.972045 -1.870829 -0.49615 -1.870829 0 
+C -1.870829 0.49615 -1.673706 0.972045 -1.322876 1.322876 
+C -0.972045 1.673706 -0.49615 1.870829 0 1.870829 
+z
+" style="stroke: #cc312c"/>
+    </defs>
+    <g clip-path="url(#pdd187bb8f5)">
+     <use xlink:href="#mfc8848db13" x="277.92771" y="193.492687" style="fill: #cc312c; stroke: #cc312c"/>
+    </g>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 6.05px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #0b6e52" x="280.886627" y="178.266827" transform="rotate(-0 280.886627 178.266827)">Hodarchaeales</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 6.15px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #b0201c" x="280.886627" y="195.084239" transform="rotate(-0 280.886627 195.084239)">Eukaryotes</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 6.05px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #595959" x="280.886627" y="216.35494" transform="rotate(-0 280.886627 216.35494)">Other Asgard</text>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 6.25px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="343.446576" y="180.771426" transform="rotate(-0 343.446576 180.771426)">Asgard sister clade [120]</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #1a1a1a" transform="translate(343.446576 193.441003)">Eukaryotes nest inside</text>
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #1a1a1a" transform="translate(343.446576 199.971276)">Asgard archaea as sister</text>
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #1a1a1a" transform="translate(343.446576 206.50155)">to Hodarchaeales within</text>
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #1a1a1a" transform="translate(343.446576 213.031823)">Heimdallarchaeia</text>
+   </g>
+  </g>
+  <g id="text_25">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="5.44252" y="13.984957" transform="rotate(-0 5.44252 13.984957)">a</text>
+  </g>
+  <g id="text_26">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="229.492913" y="13.984957" transform="rotate(-0 229.492913 13.984957)">b</text>
+  </g>
+  <g id="text_27">
+   <text style="font-weight: 700; font-size: 7.6px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="117.92126" y="20.494041" transform="rotate(-0 117.92126 20.494041)">Expanded tree of life with uncultivated taxa [56, 60, 83]</text>
+  </g>
+  <g id="text_28">
+   <text style="font-weight: 700; font-size: 7.6px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="341.971654" y="20.488623" transform="rotate(-0 341.971654 20.488623)">Competing deep placements and taxonomic revisions</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p67456bad71">
+   <rect x="9.070866" y="28.034646" width="211.351181" height="204.774803"/>
+  </clipPath>
+  <clipPath id="pdd187bb8f5">
+   <rect x="233.12126" y="28.034646" width="211.351181" height="204.774803"/>
+  </clipPath>
+ </defs>
+</svg>

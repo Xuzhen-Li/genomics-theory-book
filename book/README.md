@@ -101,6 +101,10 @@ python -B fig52_1_snowflake_yeast_multicellularity.py ../figures/ch52
 python -B fig52_2_cne_and_evolutionary_ratchets.py ../figures/ch52
 python -B fig52_3_cheater_suppression_transitions.py ../figures/ch52
 python -B fig52_4_cancer_multicellular_breakdown.py ../figures/ch52
+python -B fig53_1_ani_recombination_discontinuities.py ../figures/ch53
+python -B fig53_2_pangenome_growth_and_u_curve.py ../figures/ch53
+python -B fig53_3_rhizobia_agrobacterium_pangenomes.py ../figures/ch53
+python -B fig53_4_expanded_tree_of_life_uncultured.py ../figures/ch53
 python -B fig60_1_variation_graph_sv.py ../figures/ch60
 python -B fig60_2_complete_chromosome.py ../figures/ch60
 python -B fig60_3_sv_counts_technologies.py ../figures/ch60
