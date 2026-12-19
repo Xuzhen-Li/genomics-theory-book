@@ -8,17 +8,17 @@
 
 ### 18.1.1 理论的陈述
 
-Lynch 提出，选择把突变率压到由随机遗传漂变的强度决定的下限，而不是由生理极限决定 [5]。Sung 等根据对一种基因组极小的细菌和一种基因组很大的单细胞真核生物的精确估计得出结论：突变率与 Ne 和编码 DNA 的量（有害突变的靶标）都呈负相关（图 18.2） [6]。这一假说还解释了易错聚合酶的存在，并反对选择精细调节各个基因突变率的观点 [7]。把同样的推理用于基因组结构，就是突变危害假说。在这一框架下，一旦清除额外有害负荷带来的好处小到在随机遗传漂变面前显现不出来，选择就会停止压低突变率（图 18.2）。Lynch 和 Hagner 针对分子间相互作用（例如转录因子及其 DNA 结合位点）建立了相关的漂变壁垒理论，其中趋向降低亲和力的突变压力与增强相互作用的选择压力相互冲突；在维持临界分子识别水平的前提下，他们的理论提示，关键结合界面位点上的大多数演化只是随机遗传漂变的简单结果，而非适应性精细调节 [52]。
+Lynch 提出，选择把突变率压到由随机遗传漂变的强度决定的下限，而不是由生理极限决定 [5]。在形式化处理中，只有当全基因组有害突变率的降低量 ΔU 仍大于漂变强度时，抗突变等位基因才受到选择：无性群体中约为 1/Ne，自由重组的有性群体中约为 1/(2 Ne s)，其中 s 是有害突变的杂合效应（图 18.3a） [45]。Sung 等根据对一种基因组极小的细菌和一种基因组很大的单细胞真核生物的精确估计得出结论：突变率与 Ne 和编码 DNA 的量（有害突变的靶标）都呈负相关（图 18.2） [6]。这一假说还解释了易错聚合酶的存在，并反对选择精细调节各个基因突变率的观点 [7]。把同样的推理用于基因组结构，就是突变危害假说。在这一框架下，一旦清除额外有害负荷带来的好处小到在随机遗传漂变面前显现不出来，选择就会停止压低突变率（图 18.2）。额外 DNA 被当作微弱的突变负担：如果其代价简单地随长度增加，那么达到二倍体壁垒 1/(2 Ne) 的长度在较大群体中更短（图 18.3b）。Lynch 还把漂变壁垒用于转录和翻译；按每个核苷酸或每个密码子计，这些过程的错误率比复制错误率高出若干数量级，符合瞬时错误所受选择弱于基因组永久改变的预期（图 18.4） [5]。Lynch 和 Hagner 针对分子间相互作用（例如转录因子及其 DNA 结合位点）建立了相关的漂变壁垒理论，其中趋向降低亲和力的突变压力与增强相互作用的选择压力相互冲突；在维持临界分子识别水平的前提下，他们的理论提示，关键结合界面位点上的大多数演化只是随机遗传漂变的简单结果，而非适应性精细调节 [52]。
 
 ### 18.1.2 历史与关键论文
 
-Kimura 讨论了自然选择怎样调节突变率。他重新审视了突变率使突变负荷与替换负荷之和最小的观点，以及另一种观点：只有降低突变率的选择是有效的，因此现有突变率处于选择所能达到的物理或生理极限 [1]。Drake 发现，基因组大小相差约 6,500 倍的 DNA 微生物，每个基因组的突变率只相差约 2.5 倍，约为每次复制 0.0033，所以每个碱基对的突变率与基因组大小成反比 [2]；高等真核生物每个基因组每个有性世代有 0.1–100 个突变 [3]。Sniegowski 等认为，有效应的突变大多有害，通过有利突变选择更高突变率的作用在有性群体中不太可能重要，决定突变率的可能是保真的生理代价 [4]。转向基因组结构，Lynch 和 Conery 认为，从原核生物到多细胞真核生物，内含子、可移动元件和重复基因的增加，是在群体大小长期缩小之后被动发生的 [8]。真核基因的每一个新特征，例如内含子或调控元件，都会提高突变为缺陷等位基因的速率；这一劣势很弱，在 Ne 小的物种中可以被漂变压倒 [9, 10]。在动物和植物中，细胞器的 Ne 相近，危害的大小取决于突变率，所以突变率低的基因组应积累更多非编码 DNA [11]。Lynch 把这一论证推广到一般的复杂性 [12, 13]。更早些时候，1999 年，Stoltzfus 提出了构建性中性进化，援引了有偏变异、上位性相互作用和过剩能力 [43]。2011 年，Fernández 和 Lynch 在广泛的系统发育范围内表明了漂变强度与蛋白质亚基结构完整性之间的负相关关系，并假设小群体中存在对起稳定作用的蛋白质–蛋白质相互作用的次级选择 [46]。2012 年，Kong 等对 78 个冰岛亲子三联体（父亲平均年龄 29.7 岁）进行了测序，报道平均新生突变率为每代每个核苷酸 1.20 × 10⁻⁸，且父亲年龄每增加一岁，突变数增加约两个 [32]。
+Kimura 讨论了自然选择怎样调节突变率。他重新审视了突变率使突变负荷与替换负荷之和最小的观点，以及另一种观点：只有降低突变率的选择是有效的，因此现有突变率处于选择所能达到的物理或生理极限 [1]。Drake 发现，基因组大小相差约 6,500 倍的 DNA 微生物，每个基因组的突变率只相差约 2.5 倍，约为每次复制 0.0033，所以每个碱基对的突变率与基因组大小成反比 [2]；高等真核生物每个基因组每个有性世代有 0.1–100 个突变 [3]。Sniegowski 等认为，有效应的突变大多有害，通过有利突变选择更高突变率的作用在有性群体中不太可能重要，决定突变率的可能是保真的生理代价 [4]。转向基因组结构，Lynch 和 Conery 认为，从原核生物到多细胞真核生物，内含子、可移动元件和重复基因的增加，是在群体大小长期缩小之后被动发生的 [8]。真核基因的每一个新特征，例如内含子或调控元件，都会提高突变为缺陷等位基因的速率；这一劣势很弱，在 Ne 小的物种中可以被漂变压倒 [9, 10]。在动物和植物中，细胞器的 Ne 相近，危害的大小取决于突变率，所以突变率低的基因组应积累更多非编码 DNA [11]。Lynch 把这一论证推广到一般的复杂性 [12, 13]。2008 年，他阐述了突变率演化的细胞、发育和群体遗传学决定因素；2011 年，他推导了漂变对无性群体和有性群体所施加的下限 [44, 45]。Charlesworth 和 Barton 在评述 2003 年基因组复杂性论文时，接受 DNA 含量与 Ne 之间的宽泛相关，但指出沉默位点多样性只有在包括突变率相近等限制性假定下才能估计 Ne，并且轻微有害突变的扩散对 Ne s 几乎呈阈值式依赖 [47]。Daubin 和 Moran 论证，细菌基因组大小至少相差一个数量级，而非编码 DNA 始终接近 15%；多态性难以指示细菌的长期 Ne；并且 23 对细菌的全基因组 Ka/Ks 与基因组大小没有清楚的关系 [65]。Lynch 和 Conery 回应说，原核生物中重复基因保留有限、可移动元件稀少，仍符合选择有效的情形，而内共生体的基因丢失符合 Ne 下降 [66]。更早些时候，1999 年，Stoltzfus 提出了构建性中性进化，援引了有偏变异、上位性相互作用和过剩能力 [43]。2011 年，Fernández 和 Lynch 在广泛的系统发育范围内报道了漂变强度与蛋白质亚基结构完整性之间的负相关关系，并假设小群体中存在对起稳定作用的蛋白质–蛋白质相互作用的次级选择 [46]。2012 年，Kong 等对 78 个冰岛亲子三联体（父亲平均年龄 29.7 岁）进行了测序，报道平均新生突变率为每代每个核苷酸 1.20 × 10⁻⁸，且父亲年龄每增加一岁，突变数增加约两个 [32]。
 
 ## 18.2 预测
 
 ### 18.2.1 突变率与 Ne
 
-在物种之间，每代突变率应随 Ne 增大而下降；如果 Ne 是主要因素，双对数斜率接近 −1（图 18.2） [6, 7]。
+在物种之间，每代突变率应随 Ne 增大而下降；如果 Ne 是主要因素，双对数斜率接近 −1（图 18.2） [6, 7]。自由重组会削弱保真度修饰基因与其所造成突变之间的关联，因此在相同 Ne 下，有性壁垒高于无性壁垒；当有害突变的效应更小时，这一差距更大（图 18.3a） [45]。
 
 ### 18.2.2 靶标大小
 
@@ -26,21 +26,25 @@ Kimura 讨论了自然选择怎样调节突变率。他重新审视了突变率�
 
 ### 18.2.3 基因组大小与漂变
 
-Ne 较小的谱系应携带更多内含子、可移动元件和基因间 DNA [8, 10]。
+Ne 较小的谱系应携带更多内含子、可移动元件和基因间 DNA [8, 10]。劣势小于约 1/(2 Ne) 的插入预期表现为有效中性，因此 Ne 较小时，可积累的额外 DNA 长度应更大（图 18.3b） [8, 47]。
 
 ### 18.2.4 细胞器
 
 突变率低的细胞器基因组应比突变率高的更大、非编码 DNA 更多 [11, 14]。
 
+### 18.2.5 转录、翻译与剪接
+
+转录、翻译和剪接的错误率应高于复制错误率，因为每次错误都是瞬时的；如果同一漂变壁垒适用，这些错误率应随 Ne 增大而下降（图 18.4） [5]。这一论证的更严格形式允许大 Ne 物种在各个基因上局部减轻错误的危害，而不是依靠代价高昂的全局校对 [68]。
+
 ## 18.3 支持证据
 
 ### 18.3.1 微生物
 
-DNA 微生物每个基因组的突变率几乎恒定 [2]；基因组小的细菌和基因组大的真核生物合起来，符合突变率随 Ne 和编码 DNA 增加而下降的关系 [6]。
+DNA 微生物每个基因组的突变率几乎恒定 [2]；基因组小的细菌和基因组大的真核生物合起来，符合突变率随 Ne 和编码 DNA 增加而下降的关系 [6]。Sung 等估计，*Mesoplasma florum* 每次细胞分裂每个位点的碱基替换率为 9.78 × 10⁻⁹，*Chlamydomonas reinhardtii* 为 6.76 × 10⁻¹¹；在各个类群中，编码 DNA 的全基因组突变率 uGe 解释了其随 Ne 变化的 84% [6]。
 
 ### 18.3.2 脊椎动物
 
-在来自 68 种哺乳动物、鱼类、鸟类和爬行动物的 151 个亲子三联体中，每代突变率相差 40 倍；长期 Ne 较大的物种每代突变率往往较低，符合漂变壁垒的预测（图 18.1） [15]。
+在来自 68 种哺乳动物、鱼类、鸟类和爬行动物的 151 个亲子三联体中，每代突变率相差 40 倍；长期 Ne 较大的物种每代突变率往往较低，符合漂变壁垒的预测（图 18.1） [15]。Wang 和 Obbard 汇总了覆盖 134 种真核生物的 140 项突变积累和亲子测序研究。在考虑系统发育和世代时间之后，核苷酸多样性对突变率的双对数梯度为 0.535（95% CI 0.259–0.832），低于突变率与 Ne 相互独立时预期的梯度 1；这符合 Ne 较大的群体突变率较低的格局 [67]。
 
 ### 18.3.3 细菌基因组
 
@@ -58,7 +62,7 @@ DNA 微生物每个基因组的突变率几乎恒定 [2]；基因组小的细菌
 
 ### 18.4.1 系统发育
 
-在 Lynch 和 Conery 使用的约 30 个物种中，考虑系统发育之后，Neu 与基因数、内含子大小和数目、转座子数目或基因组大小之间的显著关联全部消失 [22]。
+在 Lynch 和 Conery 使用的约 30 个物种中，考虑系统发育之后，Neu 与基因数、内含子大小和数目、转座子数目或基因组大小之间的显著关联全部消失 [22]。后来的再分析在不同的树和枝长下得到同样结论 [71]。Whitney 和 Garland 援引 Charlesworth 和 Barton，指出 Ne 与发育速率和体型混杂在一起 [22, 47]。Charlesworth 和 Barton 还指出，在果蝇等类群中，转座子插入大多处于低频率，因此插入的固定并不是元件丰度的全部解释 [47]。Daubin 和 Moran 发现，在当时可获得的配对中，细菌基因组大小并不随全基因组 Ka/Ks 变化，而且 Ne 小的共生体倾向于丢失基因，而不是积累非编码 DNA [65]。
 
 ### 18.4.2 Ne 的估计
 
@@ -74,7 +78,7 @@ Monroe 等报道，拟南芥基因体中的突变减少一半，必需基因中�
 
 ### 18.4.5 其他限制
 
-决定突变率的也可能是保真的生理代价，而不是漂变 [1, 4]。
+决定突变率的也可能是保真的生理代价，而不是漂变 [1, 4]。转录错误率也不符合按 Ne 简单单调排序：Xiong 等汇总的测得速率为 *Escherichia coli* 8.23 × 10⁻⁵、*Buchnera aphidicola* 4.67 × 10⁻⁵、*Caenorhabditis elegans* 4.1 × 10⁻⁶，并论证如果选择使这些错误的后果在局部变得无害，大 Ne 物种可以耐受更高的全局错误率 [68, 69]。
 
 ## 18.5 地位与理由
 
@@ -90,7 +94,7 @@ Monroe 等报道，拟南芥基因体中的突变减少一半，必需基因中�
 
 ### 18.6.1 突变率
 
-拟南芥突变积累系给出每代每个位点约 7 × 10⁻⁹ 个替换，以 G:C→A:T 转换为主 [27, 28]；单核苷酸突变在转座子和着丝粒区更常见 [28]。
+拟南芥突变积累系给出每代每个位点约 7 × 10⁻⁹ 个替换，以 G:C→A:T 转换为主 [27, 28]；单核苷酸突变在转座子和着丝粒区更常见 [28]。在一项系统发育荟萃分析中，植物支系根部的估计值为每代每个碱基对 3.66 × 10⁻⁹，但浮萍接近 0.22 × 10⁻⁹，而其他植物平均约 19.8 × 10⁻⁹；作者指出，多数植物的高突变率可能反映了生殖细胞系并未分离 [67]。
 
 ### 18.6.2 多年生植物的体细胞突变
 
@@ -116,7 +120,7 @@ Monroe 等报道，拟南芥基因体中的突变减少一半，必需基因中�
 
 ### 18.7.3 分析
 
-(1) 在系统发育校正下用 log 突变率对 log Ne 回归，并比较 Ne 的不同时间窗口 [15]。(2) 在 Ne 多次转变的类群内，检验基因组大小或内含子密度与 dN/dS 的关系 [18]。(3) 在多年生作物的克隆中，比较基因内和重复序列中的体细胞突变密度 [31]。脚本 [`scripts/ch18_drift_barrier_figures.py`](../scripts/ch18_drift_barrier_figures.py) 计算一个简单漂变壁垒模型中的平稳突变率（图 18.2）。
+(1) 在系统发育校正下用 log 突变率对 log Ne 回归，并比较 Ne 的不同时间窗口 [15]。(2) 在 Ne 多次转变的类群内，检验基因组大小或内含子密度与 dN/dS 的关系 [18]。(3) 在多年生作物的克隆中，比较基因内和重复序列中的体细胞突变密度 [31]。脚本 [`scripts/ch18_drift_barrier_figures.py`](../scripts/ch18_drift_barrier_figures.py) 计算一个简单漂变壁垒模型中的平稳突变率（图 18.2）。脚本 [`scripts/fig18_3_drift_barrier_thresholds.py`](../scripts/fig18_3_drift_barrier_thresholds.py) 绘出 ΔU 的无性和有性壁垒值，以及额外 DNA 的示例代价（图 18.3）。脚本 [`scripts/fig18_4_error_rate_barriers.py`](../scripts/fig18_4_error_rate_barriers.py) 绘出 Lynch 汇总的转录和翻译错误率（图 18.4）。
 
 ### 18.7.4 什么结果会推翻理论
 
@@ -128,7 +132,7 @@ Monroe 等报道，拟南芥基因体中的突变减少一半，必需基因中�
 
 2012 年，对 78 个冰岛亲子三联体（父亲平均年龄 29.7 岁）进行测序，得出人类新生突变率为每代每个核苷酸 1.20 × 10⁻⁸，且父亲年龄每增加一岁，突变数增加约两个 [32]。在 1,548 个冰岛三联体中，Jónsson 等发现，母亲来源的新生突变每年增加 0.37 个（95% CI 0.32–0.43），父亲来源的每年增加 1.51 个（95% CI 1.45–1.57），同时母亲来源的突变类型随年龄发生变化 [33]。提出的原因各不相同。在人类生殖细胞系数据集中，Gao 等报道，雄性突变偏倚并非由精子发生驱动，且相当大比例的突变并非源于复制 [34]。通过比较橄榄狒狒（*Papio anubis*）与人类家系，Wu 等估计狒狒的突变率为每代每个碱基对 0.57 × 10⁻⁸，且存在约 4:1 的雄性偏倚，这进一步动摇了生殖细胞系突变追随细胞分裂次数的假设 [35]。相比之下，对 30 只夜猴（*Aotus nancymaae*）进行测序得到每代每个位点 0.81 × 10⁻⁸ 的突变率，而 Thomas 等基于生殖寿命模型提出，仅生活史性状就能解释灵长类动物、或许还有广泛多细胞生物之间每代突变率的变异 [36]。在黑猩猩、大猩猩和猩猩三联体中，Besenbacher 等估计的年突变率分别为人类年突变率的 1.50 ± 0.10、1.51 ± 0.23 和 1.42 ± 0.22 倍，提示人类近期很可能经历了突变率放缓 [37]。
 
-分析流程的选择也会影响比较结果：在五个分析同一个恒河猴家系的实验室之间，Bergeron 等报道的估计突变率相差近两倍，尽管该差异不具统计学显著性 [38]。在小鼠和人类原代成纤维细胞中，体细胞突变率比生殖细胞系突变率高出近两个数量级，且小鼠的这两种突变率都显著高于人类 [40]。突变谱也会演化：以 SNV 变异作为替代指标，Harris 和 Pritchard 发现了物种间和人类群体间的突变谱差异，其中包括约 15,000 至 2000 年前欧洲人群中一次 TCC → TTC 突变的激增，这可能源于某个遗传修饰因子 [39]。对人类群体数据进行矩阵分解识别出九种生殖细胞系突变组分，其中七种被提出了机制 [41]；而在 10 种灵长类动物中，突变谱存在变异，同时 CpG 转换比其他替换更接近分子钟 [42]。在拟南芥中，Monroe 等报道基因体中的突变率减少一半，必需基因中减少三分之二 [25]；而 Liu 和 Zhang 将多出来的突变归因于多核苷酸串中的测序错误，并且在酵母和人类中没有看到这种格局 [26]。
+分析流程的选择也会影响比较结果：在五个分析同一个恒河猴家系的实验室之间，Bergeron 等报道的估计突变率相差近两倍，尽管该差异不具统计学显著性 [38]。在小鼠和人类原代成纤维细胞中，体细胞突变率比生殖细胞系突变率高出近两个数量级，且小鼠的这两种突变率都显著高于人类 [40]。突变谱也会演化：以 SNV 变异作为替代指标，Harris 和 Pritchard 发现了物种间和人类群体间的突变谱差异，其中包括约 15,000 至 2000 年前欧洲人群中一次 TCC → TTC 突变的激增，这可能源于某个遗传修饰因子 [39]。对人类群体数据进行矩阵分解识别出九种生殖细胞系突变组分，其中七种被提出了机制 [41]；而在 10 种灵长类动物中，突变谱存在变异，同时 CpG 转换比其他替换更接近分子钟 [42]。在拟南芥中，Monroe 等报道基因体中的突变率减少一半，必需基因中减少三分之二 [25]；而 Liu 和 Zhang 将多出来的突变归因于多核苷酸串中的测序错误，并且在酵母和人类中没有看到这种格局 [26]。Bénitière 等分析了 53 种后生动物的 3,496 个转录组样本，发现全基因组可变剪接率随 Ne 的替代指标下降而上升；这一格局主要由低丰度异构体主导，而这些异构体中功能性剪接事件较少，符合剪接准确性受漂变壁垒限制的情形 [70]。
 
 ### 18.8.2 构建性中性进化：复杂性的一种可能的非适应路径
 
@@ -183,6 +187,14 @@ Monroe 等报道，拟南芥基因体中的突变减少一半，必需基因中�
 
 **图 18.2.** (a) 漂变壁垒模型平稳状态下全基因组平均有害突变率 U 与 Ne 的关系。U 以 25% 为一级在阶梯上移动；降低保真度的突变是提高保真度的突变的四倍；下降一级的好处等于它所去掉的负荷中仍与它连锁的比例 c（c = 1 为完全连锁，c = 0.05 为可重组）。点线的斜率为 −1。(b) 模型说明了什么。用 [`scripts/ch18_drift_barrier_figures.py`](../scripts/ch18_drift_barrier_figures.py) 生成；计算是确定性的。
 
+![图 18.3](../figures/ch18/fig18_3_drift_barrier_thresholds.png)
+
+**图 18.3.** 漂变壁垒阈值。(a) 仍高于 Lynch 所推导壁垒的最小全基因组降低量 ΔU：无性群体中为 1/Ne，自由重组时对 s = 0.01 和 s = 0.001 为 1/(2 Ne s)。(b) 额外 DNA 的示例突变代价，s = uL，其中 u = 10⁻⁸ 为每代每个位点。水平线标出 Ne = 10⁴、10⁶ 和 10⁸ 时的 1/(2 Ne)。该计算不是拟合数据集。用 [`scripts/fig18_3_drift_barrier_thresholds.py`](../scripts/fig18_3_drift_barrier_thresholds.py) 生成；计算是确定性的。壁垒公式依据 [45]。
+
+![图 18.4](../figures/ch18/fig18_4_error_rate_barriers.png)
+
+**图 18.4.** Lynch 汇总的转录和翻译错误率。(a) 每个碱基的转录错误率：*Escherichia coli* 为 1 × 10⁻⁵，*Saccharomyces cerevisiae* 为 2 × 10⁻⁶ 至 3 × 10⁻⁴，小麦为 1 × 10⁻³。酵母的数值是一个范围，不是单一均值。(b) 每个密码子的翻译错误率：*E. coli* 为 6 × 10⁻⁴，酵母为 2 × 10⁻³，兔网织红细胞为 3 × 10⁻⁴，小鼠肝为 1 × 10⁻³。这些估计来自不同方法。用 [`scripts/fig18_4_error_rate_barriers.py`](../scripts/fig18_4_error_rate_barriers.py) 生成。数值依据 [5]。
+
 ## 参考文献
 
 1. Kimura M (1967) On the evolutionary adjustment of spontaneous mutation rates. *Genetical Research* 9:23-34. https://doi.org/10.1017/S0016672300010284
@@ -228,7 +240,10 @@ Monroe 等报道，拟南芥基因体中的突变减少一半，必需基因中�
 [41] Seplyarskiy VB, Soldatov RA, Koch E, et al. (2021) Population sequencing data reveal a compendium of mutational processes in the human germ line. *Science* 373:1030-1035. https://doi.org/10.1126/science.aba7408
 [42] Moorjani P, Amorim CEG, Arndt PF, et al. (2016) Variation in the molecular clock of primates. *Proceedings of the National Academy of Sciences* 113:10607-10612. https://doi.org/10.1073/pnas.1600374113
 [43] Stoltzfus A (1999) On the Possibility of Constructive Neutral Evolution. *Journal of Molecular Evolution* 49:169-181. https://doi.org/10.1007/pl00006540
+[44] Lynch M (2008) The Cellular, Developmental and Population-Genetic Determinants of Mutation-Rate Evolution. *Genetics* 180:933-943. https://doi.org/10.1534/genetics.108.090456
+[45] Lynch M (2011) The Lower Bound to the Evolution of Mutation Rates. *Genome Biology and Evolution* 3:1107-1118. https://doi.org/10.1093/gbe/evr066
 [46] Fernández A, Lynch M (2011) Non-adaptive origins of interactome complexity. *Nature* 474:502-505. https://doi.org/10.1038/nature09992
+[47] Charlesworth B, Barton NH (2004) Genome Size: Does Bigger Mean Worse? *Current Biology* 14:R233-R235. https://doi.org/10.1016/j.cub.2004.02.054
 [48] Muñoz-Gómez SA, Bilolikar G, Wideman JG, et al. (2021) Constructive Neutral Evolution 20 Years Later. *Journal of Molecular Evolution* 89:172-182. https://doi.org/10.1007/s00239-021-09996-y
 [49] Pillai AS, Chandler SA, Liu Y, et al. (2020) Origin of complexity in haemoglobin evolution. *Nature* 581:480-485. https://doi.org/10.1038/s41586-020-2292-y
 [50] Hochberg GKA, Liu Y, Marklund EG, et al. (2020) A hydrophobic ratchet entrenches molecular complexes. *Nature* 588:503-508. https://doi.org/10.1038/s41586-020-3021-2
@@ -246,3 +261,10 @@ Monroe 等报道，拟南芥基因体中的突变减少一半，必需基因中�
 [62] Long H, Sung W, Kucukyildirim S, et al. (2018) Evolutionary determinants of genome-wide nucleotide composition. *Nature Ecology & Evolution* 2:237-240. https://doi.org/10.1038/s41559-017-0425-y
 [63] Novák P, Guignard MS, Neumann P, et al. (2020) Repeat-sequence turnover shifts fundamentally in species with large genomes. *Nature Plants* 6:1325-1329. https://doi.org/10.1038/s41477-020-00785-x
 [64] Kapusta A, Suh A, Feschotte C (2017) Dynamics of genome size evolution in birds and mammals. *Proceedings of the National Academy of Sciences* 114:E1460-E1469. https://doi.org/10.1073/pnas.1616702114
+[65] Daubin V, Moran NA (2004) Comment on "The Origins of Genome Complexity". *Science* 306:978. https://doi.org/10.1126/science.1098469
+[66] Lynch M, Conery JS (2004) Response to Comment on "The Origins of Genome Complexity". *Science* 306:978. https://doi.org/10.1126/science.1100559
+[67] Wang Y, Obbard DJ (2023) Experimental estimates of germline mutation rate in eukaryotes: a phylogenetic meta-analysis. *Evolution Letters* 7:216-226. https://doi.org/10.1093/evlett/qrad027
+[68] Xiong K, McEntee JP, Porfirio DJ, et al. (2017) Drift Barriers to Quality Control When Genes Are Expressed at Different Levels. *Genetics* 205:397-407. https://doi.org/10.1534/genetics.116.192567
+[69] Traverse CC, Ochman H (2016) Conserved rates and patterns of transcription errors across bacterial growth states and lifestyles. *Proceedings of the National Academy of Sciences* 113:3311-3316. https://doi.org/10.1073/pnas.1525329113
+[70] Bénitière F, Necsulea A, Duret L (2024) Random genetic drift sets an upper limit on mRNA splicing accuracy in metazoans. *eLife* 13:RP93629. https://doi.org/10.7554/eLife.93629
+[71] Whitney KD, Boussau B, Baack EJ, et al. (2011) Drift and Genome Complexity Revisited. *PLoS Genetics* 7:e1002092. https://doi.org/10.1371/journal.pgen.1002092
