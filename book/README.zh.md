@@ -35,6 +35,8 @@ python -B ch09_sweeps_figures.py ../figures/ch09
 python -B ch10_genetic_load_figures.py ../figures/ch10
 python -B ch11_muller_ratchet_figures.py ../figures/ch11
 python -B ch12_introgression_figures.py ../figures/ch12
+python -B fig12_3_abba_baba_fd.py ../figures/ch12
+python -B fig12_4_recombination_barrier.py ../figures/ch12
 python -B ch12b_clines_figures.py ../figures/ch12b
 python -B ch13_fisher_geometric_figures.py ../figures/ch13
 python -B ch14_population_structure_figures.py ../figures/ch14
