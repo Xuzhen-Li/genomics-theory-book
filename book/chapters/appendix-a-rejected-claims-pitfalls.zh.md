@@ -102,6 +102,8 @@
 | [12b](12b-clines-tension-zones-gene-flow-barriers.zh.md) | 12b.1 | 依据报道数值重绘（Mallet 1990） | [fig12b_1_heliconius_cline_widths.png](../figures/ch12b/fig12b_1_heliconius_cline_widths.png) |
 | [12b](12b-clines-tension-zones-gene-flow-barriers.zh.md) | 12b.2 | 本书绘制 | [fig12b_2_simulated_clines.png](../figures/ch12b/fig12b_2_simulated_clines.png) |
 | [12b](12b-clines-tension-zones-gene-flow-barriers.zh.md) | 12b.3 | 本书绘制 | [fig12b_3_tension_zone_schematic.png](../figures/ch12b/fig12b_3_tension_zone_schematic.png) |
+| [12b](12b-clines-tension-zones-gene-flow-barriers.zh.md) | 12b.4 | 本书绘制 | [fig12b_4_cline_width_stepped_tails.png](../figures/ch12b/fig12b_4_cline_width_stepped_tails.png) |
+| [12b](12b-clines-tension-zones-gene-flow-barriers.zh.md) | 12b.5 | 本书绘制 | [fig12b_5_barrier_coupling_ld.png](../figures/ch12b/fig12b_5_barrier_coupling_ld.png) |
 | [13](13-fisher-fundamental-theorem-geometric-model.zh.md) | 13.1 | 转载（Simon 2018, Fig. 2） | [simon2018_fig2.jpg](../figures/ch13/published/simon2018_fig2.jpg) |
 | [13](13-fisher-fundamental-theorem-geometric-model.zh.md) | 13.2 | 本书绘制 | [fig13_2_fisher_geometric_model.png](../figures/ch13/fig13_2_fisher_geometric_model.png) |
 | [14](14-population-structure.zh.md) | 14.1 | 转载（1001 Genomes Consortium 2016, Fig. 3） | [genomes2016_fig3.jpg](../figures/ch14/published/genomes2016_fig3.jpg) |

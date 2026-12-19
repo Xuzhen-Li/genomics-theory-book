@@ -42,6 +42,8 @@ python -B ch12_introgression_figures.py ../figures/ch12
 python -B fig12_3_abba_baba_fd.py ../figures/ch12
 python -B fig12_4_recombination_barrier.py ../figures/ch12
 python -B ch12b_clines_figures.py ../figures/ch12b
+python -B fig12b_4_cline_width_stepped_tails.py ../figures/ch12b
+python -B fig12b_5_barrier_coupling_ld.py ../figures/ch12b
 python -B ch13_fisher_geometric_figures.py ../figures/ch13
 python -B ch14_population_structure_figures.py ../figures/ch14
 python -B fig14_3_fst_heterozygosity_jost_d.py ../figures/ch14
