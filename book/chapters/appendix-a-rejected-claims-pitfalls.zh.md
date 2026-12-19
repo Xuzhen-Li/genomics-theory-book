@@ -97,6 +97,10 @@
 | [8](08-linked-selection.zh.md) | 8.6 | 本书绘制 | [fig08_6_lewontin_ceiling.png](../figures/ch08/fig08_6_lewontin_ceiling.png) |
 | [9](09-hard-soft-sweeps.zh.md) | 9.1 | 转载（Garud 2015, Fig. 4） | [garud2015_fig4.png](../figures/ch09/published/garud2015_fig4.png) |
 | [9](09-hard-soft-sweeps.zh.md) | 9.2 | 本书绘制 | [fig09_2_soft_sweep_probability.png](../figures/ch09/fig09_2_soft_sweep_probability.png) |
+| [9](09-hard-soft-sweeps.zh.md) | 9.3 | 本书绘制 | [fig09_3_soft_sweep_regimes.png](../figures/ch09/fig09_3_soft_sweep_regimes.png) |
+| [9](09-hard-soft-sweeps.zh.md) | 9.4 | 本书绘制 | [fig09_4_spatial_sweep_signatures.png](../figures/ch09/fig09_4_spatial_sweep_signatures.png) |
+| [9](09-hard-soft-sweeps.zh.md) | 9.5 | 本书绘制 | [fig09_5_ewens_standing_transition.png](../figures/ch09/fig09_5_ewens_standing_transition.png) |
+| [9](09-hard-soft-sweeps.zh.md) | 9.6 | 本书绘制 | [fig09_6_spatial_rs_footprints.png](../figures/ch09/fig09_6_spatial_rs_footprints.png) |
 | [10](10-genetic-load-domestication.zh.md) | 10.1 | 转载（Kim 2021, Fig. 4） | [kim2021_fig4.png](../figures/ch10/published/kim2021_fig4.png) |
 | [10](10-genetic-load-domestication.zh.md) | 10.2 | 本书绘制 | [fig10_2_load_bottleneck.png](../figures/ch10/fig10_2_load_bottleneck.png) |
 | [11](11-muller-ratchet-sex.zh.md) | 11.1 | 转载（Lovell 2017, Fig. 4） | [lovell2017_fig4.png](../figures/ch11/published/lovell2017_fig4.png) |
