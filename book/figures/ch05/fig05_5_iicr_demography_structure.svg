@@ -333,34 +333,44 @@ z
     <g id="ytick_6">
      <g id="line2d_22">
       <g>
-       <use xlink:href="#mae72467050" x="295.937008" y="132.170079" style="stroke: #000000; stroke-width: 0.5"/>
+       <use xlink:href="#mae72467050" x="295.937008" y="147.288189" style="stroke: #000000; stroke-width: 0.5"/>
       </g>
      </g>
      <g id="text_23">
-      <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: end" x="289.937008" y="134.718174" transform="rotate(-0 289.937008 134.718174)">1</text>
+      <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: end" x="289.937008" y="149.836285" transform="rotate(-0 289.937008 149.836285)">1</text>
      </g>
     </g>
     <g id="ytick_7">
      <g id="line2d_23">
       <g>
-       <use xlink:href="#mae72467050" x="295.937008" y="83.03622" style="stroke: #000000; stroke-width: 0.5"/>
+       <use xlink:href="#mae72467050" x="295.937008" y="113.272441" style="stroke: #000000; stroke-width: 0.5"/>
       </g>
      </g>
      <g id="text_24">
-      <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: end" x="289.937008" y="85.584316" transform="rotate(-0 289.937008 85.584316)">2</text>
+      <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: end" x="289.937008" y="115.820537" transform="rotate(-0 289.937008 115.820537)">2</text>
      </g>
     </g>
     <g id="ytick_8">
      <g id="line2d_24">
       <g>
-       <use xlink:href="#mae72467050" x="295.937008" y="33.902362" style="stroke: #000000; stroke-width: 0.5"/>
+       <use xlink:href="#mae72467050" x="295.937008" y="79.256693" style="stroke: #000000; stroke-width: 0.5"/>
       </g>
      </g>
      <g id="text_25">
-      <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: end" x="289.937008" y="36.450458" transform="rotate(-0 289.937008 36.450458)">3</text>
+      <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: end" x="289.937008" y="81.804789" transform="rotate(-0 289.937008 81.804789)">3</text>
      </g>
     </g>
-    <g id="text_26">
+    <g id="ytick_9">
+     <g id="line2d_25">
+      <g>
+       <use xlink:href="#mae72467050" x="295.937008" y="45.240945" style="stroke: #000000; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_26">
+      <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: end" x="289.937008" y="47.789041" transform="rotate(-0 289.937008 47.789041)">4</text>
+     </g>
+    </g>
+    <g id="text_27">
      <text style="font-size: 8px; font-family: 'Liberation Sans'; text-anchor: middle" x="280.360758" y="103.91811" transform="rotate(-90 280.360758 103.91811)">Pairwise IICR</text>
     </g>
    </g>
@@ -384,125 +394,116 @@ L 489.826772 181.303937
 L 489.826772 26.532283 
 " style="fill: none; stroke: #000000; stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
-   <g id="line2d_25">
-    <path d="M 295.937008 132.170079 
-L 319.688504 132.170079 
-L 320.173228 171.477165 
-L 344.409449 171.477165 
-L 344.409449 132.170079 
-L 489.826772 132.170079 
-L 489.826772 132.170079 
+   <g id="line2d_26">
+    <path d="M 295.937008 147.288189 
+L 319.688504 147.288189 
+L 320.173228 174.500787 
+L 344.409449 174.500787 
+L 344.409449 147.288189 
+L 489.826772 147.288189 
+L 489.826772 147.288189 
 " clip-path="url(#p0d8f57b4d6)" style="fill: none; stroke: #f77e12; stroke-width: 1.4; stroke-linecap: square"/>
    </g>
-   <g id="line2d_26">
-    <path d="M 295.937008 132.170079 
-L 299.814803 135.947669 
-L 303.692598 139.434825 
-L 308.055118 143.03845 
-L 312.417638 146.331915 
-L 316.780157 149.341915 
-L 321.142677 152.092849 
-L 325.989921 154.872651 
-L 330.837165 157.387921 
-L 335.684409 159.663831 
-L 341.016378 161.917991 
-L 346.348346 163.937345 
-L 352.165039 165.901151 
-L 358.466457 167.778821 
-L 364.767874 169.427595 
-L 371.554016 170.979141 
-L 378.824882 172.417303 
-L 386.580472 173.731247 
-L 395.305512 174.978695 
-L 404.515276 176.07322 
-L 414.694488 177.064 
-L 426.327874 177.968685 
-L 439.415433 178.757874 
-L 454.44189 179.436535 
-L 472.376693 180.014058 
-L 489.826772 180.404019 
-L 489.826772 180.404019 
+   <g id="line2d_27">
+    <path d="M 295.937008 147.288189 
+L 300.299528 150.215884 
+L 304.662047 152.891596 
+L 309.509291 155.595388 
+L 314.356535 158.04188 
+L 319.688504 160.464992 
+L 325.020472 162.635699 
+L 330.837165 164.746695 
+L 336.653858 166.618981 
+L 342.955276 168.409144 
+L 349.741417 170.093742 
+L 357.012283 171.655233 
+L 364.767874 173.081854 
+L 373.008189 174.367255 
+L 382.217953 175.567584 
+L 391.912441 176.607409 
+L 403.061102 177.572387 
+L 415.663937 178.42672 
+L 429.720945 179.15102 
+L 446.201575 179.771555 
+L 466.075276 180.286971 
+L 489.826772 180.680917 
+L 489.826772 180.680917 
 " clip-path="url(#p0d8f57b4d6)" style="fill: none; stroke: #1f72ae; stroke-width: 1.4; stroke-linecap: square"/>
    </g>
-   <g id="text_27">
+   <g id="text_28">
     <text style="font-weight: 700; font-size: 10px; font-family: 'Liberation Sans'; text-anchor: start" x="264.914646" y="18.236925" transform="rotate(-0 264.914646 18.236925)">b</text>
    </g>
-   <g id="line2d_27">
-    <path d="M 295.937008 132.170079 
-L 489.826772 132.170079 
-L 489.826772 132.170079 
+   <g id="line2d_28">
+    <path d="M 295.937008 147.288189 
+L 489.826772 147.288189 
+L 489.826772 147.288189 
 " clip-path="url(#p0d8f57b4d6)" style="fill: none; stroke-dasharray: 4.07,1.76; stroke-dashoffset: 0; stroke: #333333; stroke-width: 1.1"/>
    </g>
-   <g id="line2d_28">
-    <path d="M 295.937008 132.170079 
-L 299.814803 128.086927 
-L 304.177323 123.159679 
-L 309.024567 117.350754 
-L 316.295433 108.24241 
-L 325.989921 96.130291 
-L 330.837165 90.413734 
-L 335.199685 85.595371 
-L 339.07748 81.623505 
-L 342.955276 77.9732 
-L 346.833071 74.658042 
-L 350.226142 72.033682 
-L 353.619213 69.661981 
-L 357.012283 67.533062 
-L 360.890079 65.380142 
-L 364.767874 63.503507 
-L 368.645669 61.877692 
-L 372.523465 60.47663 
-L 376.885984 59.137309 
-L 381.733228 57.903144 
-L 386.580472 56.894866 
-L 391.912441 56.001524 
-L 398.213858 55.180302 
-L 405.484724 54.476693 
-L 413.725039 53.911769 
-L 423.904252 53.449677 
-L 436.991811 53.097597 
-L 454.926614 52.857262 
-L 484.010079 52.718887 
-L 489.826772 52.707345 
-L 489.826772 52.707345 
+   <g id="line2d_29">
+    <path d="M 295.937008 147.288189 
+L 300.299528 144.093798 
+L 305.146772 140.263172 
+L 310.963465 135.36936 
+L 330.352441 118.764844 
+L 335.199685 115.044161 
+L 339.562205 111.966061 
+L 343.924724 109.171569 
+L 347.80252 106.934929 
+L 351.680315 104.930524 
+L 355.55811 103.151107 
+L 359.92063 101.403024 
+L 364.28315 99.902329 
+L 368.645669 98.624229 
+L 373.492913 97.433994 
+L 378.824882 96.364676 
+L 384.641575 95.436792 
+L 390.942992 94.658266 
+L 398.213858 93.987574 
+L 406.938898 93.420549 
+L 417.602835 92.969858 
+L 431.175118 92.636386 
+L 450.07937 92.411762 
+L 481.586457 92.287533 
+L 489.826772 92.275527 
+L 489.826772 92.275527 
 " clip-path="url(#p0d8f57b4d6)" style="fill: none; stroke: #119b76; stroke-width: 1.5; stroke-linecap: square"/>
    </g>
    <g id="legend_2">
-    <g id="line2d_29">
-     <path d="M 299.787008 33.028475 
-L 305.387008 33.028475 
-L 310.987008 33.028475 
+    <g id="line2d_30">
+     <path d="M 300.487008 33.728475 
+L 306.087008 33.728475 
+L 311.687008 33.728475 
 " style="fill: none; stroke: #f77e12; stroke-width: 1.4; stroke-linecap: square"/>
     </g>
-    <g id="text_28">
-     <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: start" x="316.587008" y="35.478475" transform="rotate(-0 316.587008 35.478475)">panmixia, bottleneck</text>
-    </g>
-    <g id="line2d_30">
-     <path d="M 299.787008 43.097811 
-L 305.387008 43.097811 
-L 310.987008 43.097811 
-" style="fill: none; stroke-dasharray: 4.07,1.76; stroke-dashoffset: 0; stroke: #333333; stroke-width: 1.1"/>
-    </g>
     <g id="text_29">
-     <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: start" x="316.587008" y="45.547811" transform="rotate(-0 316.587008 45.547811)">panmixia, constant</text>
+     <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: start" x="317.287008" y="36.178475" transform="rotate(-0 317.287008 36.178475)">panmixia, bottleneck</text>
     </g>
     <g id="line2d_31">
-     <path d="M 299.787008 53.167147 
-L 305.387008 53.167147 
-L 310.987008 53.167147 
-" style="fill: none; stroke: #1f72ae; stroke-width: 1.4; stroke-linecap: square"/>
+     <path d="M 300.487008 43.797811 
+L 306.087008 43.797811 
+L 311.687008 43.797811 
+" style="fill: none; stroke-dasharray: 4.07,1.76; stroke-dashoffset: 0; stroke: #333333; stroke-width: 1.1"/>
     </g>
     <g id="text_30">
-     <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: start" x="316.587008" y="55.617147" transform="rotate(-0 316.587008 55.617147)">panmixia, growth</text>
+     <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: start" x="317.287008" y="46.247811" transform="rotate(-0 317.287008 46.247811)">panmixia, constant</text>
     </g>
     <g id="line2d_32">
-     <path d="M 299.787008 63.236483 
-L 305.387008 63.236483 
-L 310.987008 63.236483 
-" style="fill: none; stroke: #119b76; stroke-width: 1.5; stroke-linecap: square"/>
+     <path d="M 300.487008 53.867147 
+L 306.087008 53.867147 
+L 311.687008 53.867147 
+" style="fill: none; stroke: #1f72ae; stroke-width: 1.4; stroke-linecap: square"/>
     </g>
     <g id="text_31">
-     <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: start" x="316.587008" y="65.686483" transform="rotate(-0 316.587008 65.686483)">two demes, constant size</text>
+     <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: start" x="317.287008" y="56.317147" transform="rotate(-0 317.287008 56.317147)">panmixia, growth</text>
+    </g>
+    <g id="line2d_33">
+     <path d="M 300.487008 63.936483 
+L 306.087008 63.936483 
+L 311.687008 63.936483 
+" style="fill: none; stroke: #119b76; stroke-width: 1.5; stroke-linecap: square"/>
+    </g>
+    <g id="text_32">
+     <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: start" x="317.287008" y="66.386483" transform="rotate(-0 317.287008 66.386483)">two demes, constant size</text>
     </g>
    </g>
   </g>

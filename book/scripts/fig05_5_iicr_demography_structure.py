@@ -133,13 +133,14 @@ def main():
     ax_b.plot(t, iicr_island, color=bs.GREEN, lw=1.5,
               label="two demes, constant size", zorder=4)
     ax_b.set_xlim(0, T_MAX)
-    ax_b.set_ylim(0, 3.15)
+    # Headroom keeps the four-line legend above the green plateau near 2.62.
+    ax_b.set_ylim(0, 4.55)
     ax_b.set_xticks([0, 1, 2, 3, 4])
-    ax_b.set_yticks([0, 1, 2, 3])
+    ax_b.set_yticks([0, 1, 2, 3, 4])
     ax_b.set_xlabel("Time before present (2 N_0 generations)")
     ax_b.set_ylabel("Pairwise IICR")
     ax_b.legend(frameon=False, loc="upper left", fontsize=7,
-                handlelength=1.6, borderaxespad=0.15)
+                handlelength=1.6, borderaxespad=0.25)
 
     ax_a.text(-0.16, 1.04, "a", transform=ax_a.transAxes, fontsize=10,
               fontweight="bold", va="bottom")

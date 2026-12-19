@@ -93,16 +93,26 @@ def main():
     ax_b.set_yticks([0, 2, 4, 6, 8])
     ax_b.set_xlabel("Sample size n")
     ax_b.set_ylabel("Expected time (2N generations)")
-    ax_b.legend(frameon=False, loc="upper left", fontsize=7,
-                handlelength=1.6, borderaxespad=0.2)
+    # Right-middle sits in the open band between the two curves.
+    ax_b.legend(frameon=False, loc="center right", fontsize=7,
+                handlelength=1.6, borderaxespad=0.4)
     ax_b.text(39.2, 2.18, "2", ha="right", va="bottom", fontsize=7, color="#333333")
     # Mark the n = 10 values used in the chapter.
     ax_b.plot([10], [expected_tmrca(10)], "o", ms=3.5, color=bs.BLUE, zorder=4)
     ax_b.plot([10], [expected_ttotal(10)], "o", ms=3.5, color=bs.ORANGE, zorder=4)
     ax_b.text(11.2, expected_tmrca(10) - 0.55, "1.80", fontsize=7,
               color="#000000", ha="left", va="top")
-    ax_b.text(11.2, expected_ttotal(10) + 0.18, "5.66", fontsize=7,
-              color="#000000", ha="left", va="bottom")
+    # Place 5.66 above-left of the point, clear of the curve and the legend.
+    ax_b.text(6.8, 7.55, "5.66", fontsize=7, color="#000000",
+              ha="right", va="center", zorder=5)
+    ax_b.annotate(
+        "",
+        xy=(10, expected_ttotal(10)),
+        xytext=(7.05, 7.35),
+        arrowprops=dict(arrowstyle="-", color="#333333", lw=0.6,
+                        shrinkA=0, shrinkB=3),
+        zorder=4,
+    )
 
     ax_a.text(-0.16, 1.04, "a", transform=ax_a.transAxes, fontsize=10,
               fontweight="bold", va="bottom")
