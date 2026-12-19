@@ -27,6 +27,8 @@
 
 - **有效群体大小不等于普查数量。** 种植在数百万公顷上的作物，长期有效群体大小可以很小（[第 3](03-neutral-theory.zh.md)、[4](04-nearly-neutral-theory.zh.md) 和 [8 章](08-linked-selection.zh.md)）。由多样性估计的有效群体大小还取决于估计时所用的突变率（[第 18 章](18-drift-barrier-mutational-hazard.zh.md)）。
 - **离群值需要零模型。** 没有模拟的中性分布，经验离群值不能证明选择（[第 9 章](09-hard-soft-sweeps.zh.md)）；在克隆或有结构的样本中，偏离哈迪–温伯格比例是预期之中的（[第 2 章](02-hardy-weinberg.zh.md)）。
+- **不显著的哈迪–温伯格检验不能证明随机交配。** 在 n = 200 且 FIS = 0.05 时，图 2.6a 中精确检验的功效为 0.0955；次要等位基因频率较低时，卡方检验会抬高 I 类错误（[第 2 章](02-hardy-weinberg.zh.md)）。
+- **哈迪–温伯格偏离可以就是关联信号。** 用哈迪–温伯格 P 值过滤病例，或过滤合并后的病例–对照样本，可能丢掉偏离反映疾病关联、拷贝数变异或合并旁系同源位点的标记（[第 2 章](02-hardy-weinberg.zh.md)）。
 - **聚类和 FST 是概括，不是历史。** FST 是衡量结构的好指标，但很少能准确给出迁移个体数 [15]；漂变强或模型不合适时，聚类条形图可能误导 [16]（[第 14 章](14-population-structure.zh.md)）。
 - **物种不是独立的数据点。** 控制系统发育之后，有效群体大小与基因组属性之间的相关就不再显著 [17]（[第 15](15-c-value-enigma.zh.md) 和 [18 章](18-drift-barrier-mutational-hazard.zh.md)）。
 - **活性不等于功能。** 生化活性、少数被征用的转座子或一个大效应插入，都不能说明大部分 DNA 有功能 [2, 4]（[第 16](16-junk-dna-encode.zh.md) 和 [17 章](17-selfish-dna-transposable-elements.zh.md)）。
@@ -65,7 +67,7 @@
 
 ## A.6 图索引
 
-全书有 30 幅转载图，每幅都以 CC BY 4.0 发表并在图注中注明出处；另有 37 幅为本书绘制的图，脚本在 `book/scripts/` 中；此外还有下面的图 A.1。
+全书有 30 幅转载图，每幅都以 CC BY 4.0 发表并在图注中注明出处；另有 56 幅为本书绘制的图，脚本在 `book/scripts/` 中；此外还有下面的图 A.1。
 
 | 章 | 图 | 类型 | 文件 |
 |---|---|---|---|
@@ -75,6 +77,9 @@
 | [2](02-hardy-weinberg.zh.md) | 2.1 | 转载（Stoeckel 2014, Fig. 1） | [stoeckel2014_fig1.png](../figures/ch02/published/stoeckel2014_fig1.png) |
 | [2](02-hardy-weinberg.zh.md) | 2.2 | 本书绘制 | [fig02_2_heterozygosity_departures_sim.png](../figures/ch02/fig02_2_heterozygosity_departures_sim.png) |
 | [2](02-hardy-weinberg.zh.md) | 2.3 | 本书绘制 | [fig02_3_reading_departures_schematic.png](../figures/ch02/fig02_3_reading_departures_schematic.png) |
+| [2](02-hardy-weinberg.zh.md) | 2.4 | 本书绘制 | [fig02_4_definetti_xlinked_hwe.png](../figures/ch02/fig02_4_definetti_xlinked_hwe.png) |
+| [2](02-hardy-weinberg.zh.md) | 2.5 | 本书绘制 | [fig02_5_selfing_fis_equilibrium.png](../figures/ch02/fig02_5_selfing_fis_equilibrium.png) |
+| [2](02-hardy-weinberg.zh.md) | 2.6 | 本书绘制 | [fig02_6_hwe_test_power.png](../figures/ch02/fig02_6_hwe_test_power.png) |
 | [3](03-neutral-theory.zh.md) | 3.1 | 转载（Williamson 2014, Fig. 1） | [williamson2014_fig1.png](../figures/ch03/published/williamson2014_fig1.png) |
 | [3](03-neutral-theory.zh.md) | 3.2 | 本书绘制 | [fig03_2_neutral_rate_sim.png](../figures/ch03/fig03_2_neutral_rate_sim.png) |
 | [3](03-neutral-theory.zh.md) | 3.3 | 本书绘制 | [fig03_3_mk_test_schematic.png](../figures/ch03/fig03_3_mk_test_schematic.png) |

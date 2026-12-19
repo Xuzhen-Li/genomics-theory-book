@@ -23,6 +23,9 @@ A book about classic theories in genetics and genome evolution, and how well eac
 cd book/scripts
 python -B ch01_mendel_figures.py ../figures/ch01
 python -B ch02_hwe_figures.py ../figures/ch02
+python -B fig02_4_definetti_xlinked_hwe.py ../figures/ch02
+python -B fig02_5_selfing_fis_equilibrium.py ../figures/ch02
+python -B fig02_6_hwe_test_power.py ../figures/ch02
 python -B ch03_neutral_figures.py ../figures/ch03
 python -B fig03_3_fixation_neutral_identities.py ../figures/ch03
 python -B fig03_4_dfe_spectrum_nearly_neutral.py ../figures/ch03
