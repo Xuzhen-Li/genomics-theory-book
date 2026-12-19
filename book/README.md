@@ -39,6 +39,10 @@ python -B ch07_recombination_ld_figures.py ../figures/ch07
 python -B fig07_3_ld_equilibrium_bounds.py ../figures/ch07
 python -B fig07_4_admixture_ld_lorenz.py ../figures/ch07
 python -B ch08_linked_selection_figures.py ../figures/ch08
+python -B fig08_3_sweep_bgs_footprints.py ../figures/ch08
+python -B fig08_4_lewontin_paradox.py ../figures/ch08
+python -B fig08_5_bgs_vs_recurrent_hitchhiking.py ../figures/ch08
+python -B fig08_6_lewontin_ceiling.py ../figures/ch08
 python -B ch09_sweeps_figures.py ../figures/ch09
 python -B fig09_3_soft_sweep_regimes.py ../figures/ch09
 python -B fig09_4_spatial_sweep_signatures.py ../figures/ch09
