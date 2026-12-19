@@ -45,6 +45,8 @@ python -B ch11_muller_ratchet_figures.py ../figures/ch11
 python -B ch12_introgression_figures.py ../figures/ch12
 python -B fig12_3_abba_baba_fd.py ../figures/ch12
 python -B fig12_4_recombination_barrier.py ../figures/ch12
+python -B fig12_5_d_versus_fd.py ../figures/ch12
+python -B fig12_6_purging_tracts.py ../figures/ch12
 python -B ch12b_clines_figures.py ../figures/ch12b
 python -B ch13_fisher_geometric_figures.py ../figures/ch13
 python -B fig13_3_kimura_fixation_cost_complexity.py ../figures/ch13
