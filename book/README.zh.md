@@ -40,6 +40,10 @@ python -B fig07_3_ld_equilibrium_bounds.py ../figures/ch07
 python -B fig07_4_admixture_ld_lorenz.py ../figures/ch07
 python -B ch08_linked_selection_figures.py ../figures/ch08
 python -B ch09_sweeps_figures.py ../figures/ch09
+python -B fig09_3_soft_sweep_regimes.py ../figures/ch09
+python -B fig09_4_spatial_sweep_signatures.py ../figures/ch09
+python -B fig09_5_ewens_standing_transition.py ../figures/ch09
+python -B fig09_6_spatial_rs_footprints.py ../figures/ch09
 python -B ch10_genetic_load_figures.py ../figures/ch10
 python -B ch11_muller_ratchet_figures.py ../figures/ch11
 python -B ch12_introgression_figures.py ../figures/ch12
