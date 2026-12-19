@@ -74,6 +74,8 @@ def simulate(map_len, adaptive, rng):
     # Recipient chromosomes carry the ancestral allele 0 at selected sites.
     geno = ancestry.copy()
 
+    # L = 60 loci leave L - 1 intervals. Dividing the map length by L - 1
+    # makes the expected number of crossovers per chromosome equal to R.
     rec_prob = map_len / float(L - 1)
     anc_hist = []
     tract_hist = []
@@ -87,6 +89,8 @@ def simulate(map_len, adaptive, rng):
         if adaptive:
             adp_hist.append(float(geno[:, adp_site].mean()))
             bg = ancestry.copy()
+            # Background ancestry excludes the adaptive locus, so panel (d)
+            # can separate the selected allele from the surrounding donor tract.
             bg[:, adp_site] = 0
             bg_hist.append(float(bg.mean()))
         if t == T_MAX:
@@ -98,6 +102,8 @@ def simulate(map_len, adaptive, rng):
             fitness = fitness * np.where(geno[:, adp_site] == 1, 1.0 + S_ADP, 1.0)
         fitness = np.clip(fitness, 1e-12, None)
         probs = fitness / fitness.sum()
+        # Selection acts on the first parent only. The mate is drawn uniformly,
+        # so recombination still mixes a selected chromosome with a random one.
         parents = rng.choice(N, size=N, replace=True, p=probs)
         mates = rng.choice(N, size=N, replace=True)
         new_anc = np.empty_like(ancestry)
@@ -181,12 +187,15 @@ def main():
                   marker=markers[r], ms=3.2, markevery=5, label="R = %.2f" % r)
     ax_a.set_xlabel("Generations after admixture")
     ax_a.set_ylabel("Mean donor ancestry")
-    ax_a.set_xlim(0, T_MAX)
-    ax_a.set_ylim(0.0, 0.30)
+    ax_a.set_xlim(-1.2, 41.2)
+    ax_a.set_xticks([0, 10, 20, 30, 40])
+    ax_a.set_ylim(-0.015, 0.30)
+    ax_a.set_yticks([0.00, 0.05, 0.10, 0.15, 0.20, 0.25, 0.30])
     ax_a.legend(frameon=False, loc="upper right", fontsize=7, title="Map length")
     ax_b.set_xlabel("Generations after admixture")
     ax_b.set_ylabel("Mean donor tract length (loci)")
-    ax_b.set_xlim(0, T_MAX)
+    ax_b.set_xlim(-1.2, 41.2)
+    ax_b.set_xticks([0, 10, 20, 30, 40])
     ax_b.legend(frameon=False, loc="upper right", fontsize=7, title="Map length")
 
     maps = np.array(MAPS)
@@ -199,7 +208,10 @@ def main():
     ax_c.set_xlabel("Map length R (morgans)")
     ax_c.set_ylabel("Donor ancestry at generation 40")
     ax_c.set_xlim(0.0, 2.15)
-    ax_c.legend(frameon=False, loc="upper left", fontsize=7)
+    ax_c.set_xticks([0.00, 0.50, 1.00, 1.50, 2.00])
+    ax_c.set_ylim(-0.04, 0.28)
+    ax_c.set_yticks([0.00, 0.05, 0.10, 0.15, 0.20, 0.25])
+    ax_c.legend(frameon=False, loc="upper left", fontsize=7, borderaxespad=0.6)
     for r, y in zip(MAPS, del_final):
         print("panel c deleterious R=%.2f ancestry40=%.3f" % (r, y))
     for r, y in zip(MAPS, adp_final):
@@ -214,8 +226,10 @@ def main():
               label="Donor ancestry, load only")
     ax_d.set_xlabel("Generations after admixture")
     ax_d.set_ylabel("Frequency or ancestry")
-    ax_d.set_xlim(0, T_MAX)
-    ax_d.set_ylim(0.0, 1.02)
+    ax_d.set_xlim(-1.2, 41.2)
+    ax_d.set_xticks([0, 10, 20, 30, 40])
+    ax_d.set_ylim(-0.04, 1.02)
+    ax_d.set_yticks([0.0, 0.2, 0.4, 0.6, 0.8, 1.0])
     ax_d.legend(frameon=False, loc="upper left", fontsize=7)
     print(
         "panel d R=0.40 adaptive t0=%.3f t20=%.3f t40=%.3f background t40=%.3f load-only t40=%.3f"
