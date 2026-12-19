@@ -59,6 +59,8 @@ python -B fig11_6_epistasis_fisher_muller.py ../figures/ch11
 python -B ch12_introgression_figures.py ../figures/ch12
 python -B fig12_3_abba_baba_fd.py ../figures/ch12
 python -B fig12_4_recombination_barrier.py ../figures/ch12
+python -B fig12_5_d_versus_fd.py ../figures/ch12
+python -B fig12_6_purging_tracts.py ../figures/ch12
 python -B ch12b_clines_figures.py ../figures/ch12b
 python -B fig12b_4_cline_width_stepped_tails.py ../figures/ch12b
 python -B fig12b_5_barrier_coupling_ld.py ../figures/ch12b
