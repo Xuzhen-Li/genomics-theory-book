@@ -1,0 +1,509 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="453.543307pt" height="243.779528pt" viewBox="0 0 453.543307 243.779528" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-19T12:27:13.615652</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 243.779528 
+L 453.543307 243.779528 
+L 453.543307 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 15.04131 97.706835 
+L 215.35869 97.706835 
+Q 219.260976 97.706835 219.260976 93.757606 
+L 219.260976 48.999685 
+Q 219.260976 45.050457 215.35869 45.050457 
+L 15.04131 45.050457 
+Q 11.139024 45.050457 11.139024 48.999685 
+L 11.139024 93.757606 
+Q 11.139024 97.706835 15.04131 97.706835 
+z
+" clip-path="url(#pbb63b5e0af)" style="fill: #f4f7fb; stroke: #c7d6e6; stroke-width: 0.65; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 15.04131 159.79748 
+L 108.045808 159.79748 
+Q 111.948094 159.79748 111.948094 155.848252 
+L 111.948094 108.23811 
+Q 111.948094 104.288882 108.045808 104.288882 
+L 15.04131 104.288882 
+Q 11.139024 104.288882 11.139024 108.23811 
+L 11.139024 155.848252 
+Q 11.139024 159.79748 15.04131 159.79748 
+z
+" clip-path="url(#pbb63b5e0af)" style="fill: #fcf7f7; stroke: #dfb3b3; stroke-width: 0.65; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 122.354192 159.79748 
+L 215.35869 159.79748 
+Q 219.260976 159.79748 219.260976 155.848252 
+L 219.260976 108.23811 
+Q 219.260976 104.288882 215.35869 104.288882 
+L 122.354192 104.288882 
+Q 118.451906 104.288882 118.451906 108.23811 
+L 118.451906 155.848252 
+Q 118.451906 159.79748 122.354192 159.79748 
+z
+" clip-path="url(#pbb63b5e0af)" style="fill: #edf8f4; stroke: #9ecbb9; stroke-width: 0.65; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 14.174135 180.201827 
+L 216.225865 180.201827 
+Q 219.260976 180.201827 219.260976 177.130205 
+L 219.260976 168.354142 
+Q 219.260976 165.28252 216.225865 165.28252 
+L 14.174135 165.28252 
+Q 11.139024 165.28252 11.139024 168.354142 
+L 11.139024 177.130205 
+Q 11.139024 180.201827 14.174135 180.201827 
+z
+" clip-path="url(#pbb63b5e0af)" style="fill: #dee4f0; stroke: #9bb7d6; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 15.04131 232.2 
+L 215.35869 232.2 
+Q 219.260976 232.2 219.260976 228.250772 
+L 219.260976 190.074898 
+Q 219.260976 186.125669 215.35869 186.125669 
+L 15.04131 186.125669 
+Q 11.139024 186.125669 11.139024 190.074898 
+L 11.139024 228.250772 
+Q 11.139024 232.2 15.04131 232.2 
+z
+" clip-path="url(#pbb63b5e0af)" style="fill: #fdf3e7; stroke: #e2b480; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 46.042809 58.653354 
+L 209.288466 58.653354 
+Q 211.673197 58.653354 211.673197 56.239937 
+L 211.673197 54.045921 
+Q 211.673197 51.632504 209.288466 51.632504 
+L 46.042809 51.632504 
+Q 43.658079 51.632504 43.658079 54.045921 
+L 43.658079 56.239937 
+Q 43.658079 58.653354 46.042809 58.653354 
+z
+" clip-path="url(#pbb63b5e0af)" style="fill: #1f72ae"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 45.826016 73.133858 
+L 76.177134 73.133858 
+Q 78.345071 73.133858 78.345071 70.939843 
+L 78.345071 68.307024 
+Q 78.345071 66.113008 76.177134 66.113008 
+L 45.826016 66.113008 
+Q 43.658079 66.113008 43.658079 68.307024 
+L 43.658079 70.939843 
+Q 43.658079 73.133858 45.826016 73.133858 
+z
+" clip-path="url(#pbb63b5e0af)" style="fill: #6c9ac4"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 104.360315 73.133858 
+L 209.50526 73.133858 
+Q 211.673197 73.133858 211.673197 70.939843 
+L 211.673197 68.307024 
+Q 211.673197 66.113008 209.50526 66.113008 
+L 104.360315 66.113008 
+Q 102.192378 66.113008 102.192378 68.307024 
+L 102.192378 70.939843 
+Q 102.192378 73.133858 104.360315 73.133858 
+z
+" clip-path="url(#pbb63b5e0af)" style="fill: #6c9ac4"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 17.642835 210.918047 
+L 47.993953 210.918047 
+L 47.993953 201.703181 
+L 17.642835 201.703181 
+z
+" clip-path="url(#pbb63b5e0af)" style="fill: #595594"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 47.993953 210.918047 
+L 130.375559 210.918047 
+L 130.375559 201.703181 
+L 47.993953 201.703181 
+z
+" clip-path="url(#pbb63b5e0af)" style="fill: #f6dede; stroke-dasharray: 2.775,1.2; stroke-dashoffset: 0; stroke: #cc312c; stroke-width: 0.75; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 130.375559 210.918047 
+L 154.222866 210.918047 
+L 154.222866 201.703181 
+L 130.375559 201.703181 
+z
+" clip-path="url(#pbb63b5e0af)" style="fill: #595594"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 7.9px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="115.2" y="28.001321" transform="rotate(-0 115.2 28.001321)">Diploid heterozygosity &amp; clonal SV dynamics</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 6.3px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #6b6b6b" x="115.2" y="39.659977" transform="rotate(-0 115.2 39.659977)">High allelic divergence shaped by clonal propagation</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 6.1px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #1f72ae" x="16.558866" y="56.721542" transform="rotate(-0 16.558866 56.721542)">Hap 1</text>
+   </g>
+   <g id="patch_13">
+    <path d="M 78.345071 59.311559 
+L 102.192378 59.311559 
+L 102.192378 50.974299 
+L 78.345071 50.974299 
+z
+" clip-path="url(#pbb63b5e0af)" style="fill: #119b76; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 143.383181 59.311559 
+L 171.566362 59.311559 
+L 171.566362 50.974299 
+L 143.383181 50.974299 
+z
+" clip-path="url(#pbb63b5e0af)" style="fill: #595594; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 6.1px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #595594" x="16.558866" y="71.202046" transform="rotate(-0 16.558866 71.202046)">Hap 2</text>
+   </g>
+   <g id="patch_15">
+    <path d="M 78.345071 73.133858 
+L 102.192378 73.133858 
+L 102.192378 66.113008 
+L 78.345071 66.113008 
+z
+" clip-path="url(#pbb63b5e0af)" style="fill: #f6dede; stroke-dasharray: 2.22,0.96; stroke-dashoffset: 0; stroke: #cc312c; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 143.383181 73.792063 
+L 171.566362 73.792063 
+L 171.566362 65.454803 
+L 143.383181 65.454803 
+z
+" clip-path="url(#pbb63b5e0af)" style="fill: #f77e12; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #b0201c" x="90.268724" y="83.023852" transform="rotate(-0 90.268724 83.023852)">Hemizygous gene</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #a34f00" x="157.474772" y="83.023852" transform="rotate(-0 157.474772 83.023852)">Het. coding SV / inv.</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="115.2" y="93.116325" transform="rotate(-0 115.2 93.116325)">Pinot Noir: 11.2% diff. · Chardonnay: 1 in 7 hemizygous · Phased SVs</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 6.5px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #b0201c" x="61.543559" y="113.864834" transform="rotate(-0 61.543559 113.864834)">Purifying selection</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="61.543559" y="129.098183" transform="rotate(-0 61.543559 129.098183)">Strong selection acts</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="61.543559" y="140.945868" transform="rotate(-0 61.543559 140.945868)">against SVs, especially</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="61.543559" y="152.793553" transform="rotate(-0 61.543559 152.793553)">inversions &amp; translocations</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 6.5px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #0b6e52" x="168.856441" y="113.864834" transform="rotate(-0 168.856441 113.864834)">Clonal propagation</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="168.856441" y="129.098183" transform="rotate(-0 168.856441 129.098183)">SVs accrue as recessive</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="168.856441" y="140.945868" transform="rotate(-0 168.856441 140.945868)">heterozygotes in clones</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #0b6e52" x="168.856441" y="152.793553" transform="rotate(-0 168.856441 152.793553)">1,620 markers (15 clones)</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 6.1px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="115.2" y="174.320787" transform="rotate(-0 115.2 174.320787)">Wild–cultivated SV outliers: sex-determination &amp; berry-colour loci</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #a34f00" x="115.2" y="195.460974" transform="rotate(-0 115.2 195.460974)">Tempranillo Blanco: chromothripsis-like somatic loss</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #b0201c" x="89.184756" y="207.859071" transform="rotate(-0 89.184756 207.859071)">−313 genes (incl. MYB)</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="186.741921" y="207.863349" transform="rotate(-0 186.741921 207.863349)">Berry-colour loss</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="115.2" y="224.75727" transform="rotate(-0 115.2 224.75727)">Hemizygous deletion; no sexual transmission (low gamete viability)</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_17">
+    <path d="M 239.493543 68.570306 
+L 438.553701 68.570306 
+Q 442.431496 68.570306 442.431496 66.055963 
+L 442.431496 48.036512 
+Q 442.431496 45.52217 438.553701 45.52217 
+L 239.493543 45.52217 
+Q 235.615748 45.52217 235.615748 48.036512 
+L 235.615748 66.055963 
+Q 235.615748 68.570306 239.493543 68.570306 
+z
+" clip-path="url(#pe46390542a)" style="fill: #f7f8fa; stroke: #c8cfd6; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 239.493543 96.507439 
+L 438.553701 96.507439 
+Q 442.431496 96.507439 442.431496 93.993097 
+L 442.431496 78.767359 
+Q 442.431496 76.253017 438.553701 76.253017 
+L 239.493543 76.253017 
+Q 235.615748 76.253017 235.615748 78.767359 
+L 235.615748 93.993097 
+Q 235.615748 96.507439 239.493543 96.507439 
+z
+" clip-path="url(#pe46390542a)" style="fill: #f4f7fb; stroke: #a8c3df; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 239.493543 127.238287 
+L 438.553701 127.238287 
+Q 442.431496 127.238287 442.431496 124.723945 
+L 442.431496 106.704493 
+Q 442.431496 104.190151 438.553701 104.190151 
+L 239.493543 104.190151 
+Q 235.615748 104.190151 235.615748 106.704493 
+L 235.615748 124.723945 
+Q 235.615748 127.238287 239.493543 127.238287 
+z
+" clip-path="url(#pe46390542a)" style="fill: #edf8f4; stroke: #9ecbb9; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 239.493543 155.873849 
+L 438.553701 155.873849 
+Q 442.431496 155.873849 442.431496 153.359507 
+L 442.431496 137.43534 
+Q 442.431496 134.920998 438.553701 134.920998 
+L 239.493543 134.920998 
+Q 235.615748 134.920998 235.615748 137.43534 
+L 235.615748 153.359507 
+Q 235.615748 155.873849 239.493543 155.873849 
+z
+" clip-path="url(#pe46390542a)" style="fill: #efeff8; stroke: #b5b2d6; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 7.9px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="339.023622" y="28.004978" transform="rotate(-0 339.023622 28.004978)">Grapevine genome &amp; pangenome resources</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 6.3px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #6b6b6b" x="339.023622" y="39.469829" transform="rotate(-0 339.023622 39.469829)">From homozygous drafts to SV-aware pangenomes</text>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 6.3px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="242.07874" y="54.753935" transform="rotate(-0 242.07874 54.753935)">1. Early homozygous &amp; phased references</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="242.07874" y="63.669562" transform="rotate(-0 242.07874 63.669562)">3 ancestral genomes; Pinot Noir (11.2% diff.); Cabernet Sauvignon</text>
+   </g>
+   <g id="text_25">
+    <text style="font-weight: 700; font-size: 6.3px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #1f72ae" x="242.07874" y="84.562856" transform="rotate(-0 242.07874 84.562856)">2. PN_T2T complete reference genome</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="242.07874" y="92.388936" transform="rotate(-0 242.07874 92.388936)">Telomere-to-telomere complete grapevine reference assembly</text>
+   </g>
+   <g id="text_27">
+    <text style="font-weight: 700; font-size: 6.3px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #0b6e52" x="242.07874" y="113.421916" transform="rotate(-0 242.07874 113.421916)">3. Wild North American super-pangenome (9 genomes)</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="242.07874" y="122.337543" transform="rotate(-0 242.07874 122.337543)">Reference-unbiased: sex, Pierce’s disease resistance &amp; salt tolerance</text>
+   </g>
+   <g id="text_29">
+    <text style="font-weight: 700; font-size: 6.3px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #595594" x="242.07874" y="143.461319" transform="rotate(-0 242.07874 143.461319)">4. Grapepan v.1.0 (236,449 grapevine SVs)</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="242.07874" y="151.559785" transform="rotate(-0 242.07874 151.559785)">SV-enabled pangenome improving trait heritability estimates</text>
+   </g>
+   <g id="patch_21">
+    <path d="M 339.023622 71.126185 
+Q 339.023622 72.40873 339.023622 72.727843 
+" clip-path="url(#pe46390542a)" style="fill: none; stroke: #6b6b6b; stroke-linecap: round"/>
+    <path d="M 340.723622 69.927843 
+L 339.023622 72.727843 
+L 337.323622 69.927843 
+z
+" clip-path="url(#pe46390542a)" style="fill: #6b6b6b; stroke: #6b6b6b; stroke-linecap: round"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 339.023622 99.063319 
+Q 339.023622 100.345864 339.023622 100.664977 
+" clip-path="url(#pe46390542a)" style="fill: none; stroke: #6b6b6b; stroke-linecap: round"/>
+    <path d="M 340.723622 97.864977 
+L 339.023622 100.664977 
+L 337.323622 97.864977 
+z
+" clip-path="url(#pe46390542a)" style="fill: #6b6b6b; stroke: #6b6b6b; stroke-linecap: round"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 339.023622 129.794166 
+Q 339.023622 131.076711 339.023622 131.395824 
+" clip-path="url(#pe46390542a)" style="fill: none; stroke: #6b6b6b; stroke-linecap: round"/>
+    <path d="M 340.723622 128.595824 
+L 339.023622 131.395824 
+L 337.323622 128.595824 
+z
+" clip-path="url(#pe46390542a)" style="fill: #6b6b6b; stroke: #6b6b6b; stroke-linecap: round"/>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_24">
+    <path d="M 288 220.620472 
+L 442.204724 220.620472 
+L 442.204724 177.227717 
+L 288 177.227717 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="mc5cfe64faa" d="M 0 0 
+L 0 2.5 
+" style="stroke: #000000; stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#mc5cfe64faa" x="288" y="220.620472" style="stroke: #000000; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_31">
+      <text style="font-size: 6.4px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle" x="288" y="231.279847" transform="rotate(-0 288 231.279847)">0%</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#mc5cfe64faa" x="331.315934" y="220.620472" style="stroke: #000000; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_32">
+      <text style="font-size: 6.4px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle" x="331.315934" y="231.279847" transform="rotate(-0 331.315934 231.279847)">50%</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#mc5cfe64faa" x="374.631868" y="220.620472" style="stroke: #000000; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_33">
+      <text style="font-size: 6.4px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle" x="374.631868" y="231.279847" transform="rotate(-0 374.631868 231.279847)">100%</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#mc5cfe64faa" x="417.947801" y="220.620472" style="stroke: #000000; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_34">
+      <text style="font-size: 6.4px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle" x="417.947801" y="231.279847" transform="rotate(-0 417.947801 231.279847)">150%</text>
+     </g>
+    </g>
+    <g id="text_35">
+     <text style="font-size: 6.6px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="365.102362" y="239.931703" transform="rotate(-0 365.102362 239.931703)">Relative estimated heritability (baseline = 100%)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_5"/>
+     <g id="text_36">
+      <text style="font-size: 6.2px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #1a1a1a" transform="translate(250.888375 208.370962)">Without SVs</text>
+      <text style="font-size: 6.2px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #1a1a1a" transform="translate(257.777156 215.118911)">(baseline)</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_6"/>
+     <g id="text_37">
+      <text style="font-size: 6.2px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #1a1a1a" transform="translate(259.506375 187.707745)">With SVs</text>
+      <text style="font-size: 6.2px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #1a1a1a" transform="translate(238.594938 194.455694)">(Grapepan v.1.0)</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_25">
+    <path d="M 288 220.620472 
+L 288 177.227717 
+" style="fill: none; stroke: #000000; stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 288 220.620472 
+L 442.204724 220.620472 
+" style="fill: none; stroke: #000000; stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 288 214.628139 
+L 374.631868 214.628139 
+L 374.631868 203.883267 
+L 288 203.883267 
+z
+" clip-path="url(#p747877b349)" style="fill: #bfbfbf"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 288 193.964922 
+L 374.631868 193.964922 
+L 374.631868 183.220049 
+L 288 183.220049 
+z
+" clip-path="url(#p747877b349)" style="fill: #dee4f0"/>
+   </g>
+   <g id="patch_29">
+    <path d="M 374.631868 193.964922 
+L 394.366607 193.964922 
+L 394.366607 183.220049 
+L 374.631868 183.220049 
+z
+" clip-path="url(#p747877b349)" style="fill: #595594"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 374.631868 220.620472 
+L 374.631868 177.227717 
+" clip-path="url(#p747877b349)" style="fill: none; stroke-dasharray: 2.59,1.12; stroke-dashoffset: 0; stroke: #6b6b6b; stroke-width: 0.7"/>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 6.1px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #6b6b6b" x="377.663983" y="210.834316" transform="rotate(-0 377.663983 210.834316)">100% (ref.)</text>
+   </g>
+   <g id="text_39">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #595594" x="397.156153" y="190.244173" transform="rotate(-0 397.156153 190.244173)">+22.78% avg.</text>
+   </g>
+  </g>
+  <g id="text_40">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="5.44252" y="13.741177" transform="rotate(-0 5.44252 13.741177)">a</text>
+  </g>
+  <g id="text_41">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="229.492913" y="13.741177" transform="rotate(-0 229.492913 13.741177)">b</text>
+  </g>
+  <g id="text_42">
+   <text style="font-weight: 700; font-size: 6.9px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="238.110236" y="171.133968" transform="rotate(-0 238.110236 171.133968)">Grapepan v.1.0: average heritability gain from including SVs</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pbb63b5e0af">
+   <rect x="6.80315" y="18.283465" width="216.793701" height="219.401575"/>
+  </clipPath>
+  <clipPath id="pe46390542a">
+   <rect x="231.307087" y="18.283465" width="215.433071" height="139.685669"/>
+  </clipPath>
+  <clipPath id="p747877b349">
+   <rect x="288" y="177.227717" width="154.204724" height="43.392756"/>
+  </clipPath>
+ </defs>
+</svg>

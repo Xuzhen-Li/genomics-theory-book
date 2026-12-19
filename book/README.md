@@ -77,6 +77,18 @@ python -B fig46_1_hamiltons_rule_levels.py ../figures/ch46
 python -B fig46_2_monogamy_social_chromosome.py ../figures/ch46
 python -B fig46_3_parent_of_origin_imprinting.py ../figures/ch46
 python -B fig46_4_crispr_homing_gene_drive.py ../figures/ch46
+python -B fig50_1_auxin_phyllotaxis.py ../figures/ch50
+python -B fig50_2_flc_cold_memory.py ../figures/ch50
+python -B fig50_3_c4_grass_origins.py ../figures/ch50
+python -B fig50_4_grapevine_sex_locus.py ../figures/ch50
+python -B fig60_1_variation_graph_sv.py ../figures/ch60
+python -B fig60_2_complete_chromosome.py ../figures/ch60
+python -B fig60_3_sv_counts_technologies.py ../figures/ch60
+python -B fig60_4_grapevine_structural_variants.py ../figures/ch60
+python -B fig61_1_tree_sequence_arg.py ../figures/ch61
+python -B fig61_2_supervised_ml_workflow.py ../figures/ch61
+python -B fig61_3_protein_structure_scale.py ../figures/ch61
+python -B fig61_4_sequence_to_function.py ../figures/ch61
 python -B appA_status_figures.py ../figures/appA
 ```
 
