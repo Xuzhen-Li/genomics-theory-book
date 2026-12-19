@@ -5,16 +5,17 @@ No random numbers.
 
 Panel (a) plots the expected unfolded site-frequency spectrum in a sample of
 20 chromosomes. The neutral spectrum uses the infinite-sites weights 1/i.
-The selected spectra mix those weights with the diffusion density of a
-derived allele under genic selection, averaged over a gamma distribution of
-deleterious effects with mean |s| = 0.001 and shape 0.23, at Ne = 10,000.
+The selected spectrum integrates the unnormalised Poisson random-field
+counts over a gamma distribution of deleterious effects with mean |s| = 0.001
+and shape 0.23, at Ne = 10,000, and normalises only after that integral.
 The selected spectrum is shifted toward rare alleles. This is a computed
 illustration of the contrast used in DFE inference, not a fitted data set.
 
 Panel (b) plots the share of new deleterious mutations with |4 Ne s| < 1
 under gamma distributions with shapes 0.23 and 0.40 and the same mean
-|s| = 0.001. The share falls as Ne rises, and it falls more slowly for the
-smaller shape, which places more mass near neutrality.
+|s| = 0.001, from the regularised incomplete-gamma CDF. The share falls as
+Ne rises, and it falls more slowly for the smaller shape, which places more
+mass near neutrality.
 """
 import math
 import os
@@ -37,44 +38,48 @@ def gamma_pdf(s, shape, mean):
     return (s ** (shape - 1.0) * np.exp(-s / scale)) / (math.gamma(shape) * scale ** shape)
 
 
-def stationary_density(x, scaled_s):
-    """Unnormalised density of derived-allele frequency under genic selection.
+def selection_ratio(x, gamma):
+    """(1 - exp(-gamma (1-x))) / (1 - exp(-gamma)), stable for large |gamma|."""
+    x = np.asarray(x, dtype=float)
+    if abs(gamma) < 1e-12:
+        return 1.0 - x
+    if gamma < 0.0:
+        a = -gamma
+        # (e^{-a x} - e^{-a}) / (1 - e^{-a}); exponents are <= 0, so no overflow.
+        return (np.exp(-a * x) - np.exp(-a)) / (-np.expm1(-a))
+    return np.expm1(-gamma * (1.0 - x)) / np.expm1(-gamma)
 
-    scaled_s is 4 Ne s. The neutral limit is proportional to 1/x for the
-    infinite-sites sojourn, which is the form used for the neutral spectrum.
+
+def stationary_density(x, scaled_s):
+    """Infinite-sites frequency density Phi(x; gamma).
+
+    Phi(x; gamma) = 2 / (x (1-x)) * (1 - exp(-gamma (1-x))) / (1 - exp(-gamma)).
+    The neutral limit is 2/x. The factor 2 cancels after the spectrum is
+    normalised, but the unnormalised counts must keep the same scale for
+    every selection coefficient.
     """
     x = np.asarray(x, dtype=float)
-    if abs(scaled_s) < 1e-10:
-        return 1.0 / x
-    # Wright density for genic selection, written to stay finite near 0 and 1.
-    with np.errstate(over="ignore", invalid="ignore", divide="ignore"):
-        num = 1.0 - np.exp(-scaled_s * (1.0 - x))
-        den = x * (1.0 - x) * (1.0 - np.exp(-scaled_s))
-        dens = num / den
-    dens = np.where(np.isfinite(dens), dens, 0.0)
-    return dens
+    return 2.0 / (x * (1.0 - x)) * selection_ratio(x, scaled_s)
 
 
-def sample_sfs_for_s(s, ne, n):
-    """Expected unfolded sample counts, normalised to sum to 1 over 1..n-1."""
-    scaled = 4.0 * ne * s
-    # Integrate the frequency density against binomial sampling.
-    grid = np.linspace(1.0e-6, 1.0 - 1.0e-6, 4000)
-    dens = stationary_density(grid, scaled)
-    weights = []
+def frequency_grid():
+    """Nodes dense near 0 and 1, where the frequency density is steep."""
+    t = np.linspace(0.0, 1.0, 20001)
+    # Cosine spacing clusters points at both ends; drop the exact endpoints.
+    x = 0.5 * (1.0 - np.cos(np.pi * t))
+    return x[1:-1]
+
+
+def unnormalized_counts(s, ne, n, grid):
+    """Expected polymorphic counts E[xi_i | s], not yet normalised."""
+    gamma = 4.0 * ne * s
+    dens = stationary_density(grid, gamma)
+    weights = np.empty(n - 1, dtype=float)
     for i in range(1, n):
-        # Binomial probability of i derived alleles, times the frequency density.
-        log_binom = (
-            math.lgamma(n + 1) - math.lgamma(i + 1) - math.lgamma(n - i + 1)
-        )
+        log_binom = math.lgamma(n + 1) - math.lgamma(i + 1) - math.lgamma(n - i + 1)
         binom = np.exp(log_binom + i * np.log(grid) + (n - i) * np.log(1.0 - grid))
-        weights.append(float(np.trapezoid(binom * dens, grid)))
-    weights = np.asarray(weights, dtype=float)
-    total = weights.sum()
-    if total <= 0.0:
-        weights = np.array([1.0 / i for i in range(1, n)], dtype=float)
-        total = weights.sum()
-    return weights / total
+        weights[i - 1] = float(np.trapezoid(binom * dens, grid))
+    return weights
 
 
 def neutral_sfs(n):
@@ -82,26 +87,59 @@ def neutral_sfs(n):
     return w / w.sum()
 
 
-def dfe_sfs_trapz(shape, mean, ne, n):
-    s_grid = np.logspace(-8, -1, 80)
+def dfe_log_grid():
+    # Log spacing resolves the gamma singularity at s = 0. The lower end is
+    # far below the nearly neutral boundary at Ne = 10,000.
+    return np.logspace(-16, -1, 481)
+
+
+def dfe_sfs(shape, mean, ne, n):
+    """Mix unnormalised counts over the DFE, then normalise once."""
+    grid = frequency_grid()
+    s_grid = dfe_log_grid()
     pdf = gamma_pdf(s_grid, shape, mean)
-    mass = float(np.trapezoid(pdf, s_grid))
-    pdf = pdf / mass
-    spectra = np.vstack([sample_sfs_for_s(-s_abs, ne, n) for s_abs in s_grid])
-    mixed = np.trapezoid(spectra * pdf[:, None], s_grid, axis=0)
-    mixed = mixed / mixed.sum()
-    return mixed
+    counts = np.vstack([unnormalized_counts(-s_abs, ne, n, grid) for s_abs in s_grid])
+    mixed = np.trapezoid(counts * pdf[:, None], s_grid, axis=0)
+    total = float(mixed.sum())
+    if not np.isfinite(total) or total <= 0.0:
+        raise SystemExit("DFE spectrum integral failed")
+    return mixed / total
+
+
+def gamma_cdf(x, shape, mean):
+    """Regularised lower incomplete-gamma CDF of a gamma law with given mean."""
+    if x <= 0.0:
+        return 0.0
+    scale = mean / shape
+    z = x / scale
+    # Series for the lower incomplete gamma, stable for the small arguments
+    # used by the nearly neutral cutoffs in this figure.
+    term = 1.0 / shape
+    total = term
+    for k in range(1, 10000):
+        term *= z / (shape + k)
+        total += term
+        if abs(term) < 1e-18 * abs(total):
+            break
+    else:
+        raise SystemExit("gamma CDF series did not converge")
+    return float(math.exp(shape * math.log(z) - z + math.log(total) - math.lgamma(shape)))
 
 
 def nearly_neutral_share(shape, mean, ne):
+    """P(|4 Ne s| < 1) = P(|s| < 1/(4 Ne)) under the deleterious gamma DFE."""
     cutoff = 1.0 / (4.0 * ne)
-    s_grid = np.logspace(-12, -1, 20000)
-    pdf = gamma_pdf(s_grid, shape, mean)
-    mass = float(np.trapezoid(pdf, s_grid))
-    inside = s_grid <= cutoff
-    if not np.any(inside):
-        return 0.0
-    return float(np.trapezoid(pdf[inside], s_grid[inside]) / mass)
+    return gamma_cdf(cutoff, shape, mean)
+
+
+def save_deterministic(fig, path_noext):
+    probs = bs.check(fig)
+    if probs:
+        raise SystemExit("figure check failed for %s:\n  %s" % (path_noext, "\n  ".join(probs)))
+    fig.savefig(path_noext + ".png", dpi=300)
+    fig.savefig(path_noext + ".svg", metadata={"Date": None})
+    bs._PANELS.clear()
+    print("saved", path_noext)
 
 
 def main():
@@ -117,7 +155,7 @@ def main():
 
     counts = np.arange(1, N_SAMPLE)
     neu = neutral_sfs(N_SAMPLE)
-    sel = dfe_sfs_trapz(SHAPE_A, MEAN_S, NE_SFS, N_SAMPLE)
+    sel = dfe_sfs(SHAPE_A, MEAN_S, NE_SFS, N_SAMPLE)
     width = 0.38
     ax_a.bar(counts - width / 2.0, neu, width=width, color=bs.BLUE, label="neutral", zorder=2)
     ax_a.bar(counts + width / 2.0, sel, width=width, color=bs.ORANGE, label="gamma DFE", zorder=2)
@@ -160,13 +198,15 @@ def main():
         ax.text(-0.18, 1.04, lab, transform=ax.transAxes, fontsize=10, fontweight="bold", va="bottom")
 
     path = os.path.join(out, "fig03_4_dfe_spectrum_nearly_neutral")
-    bs.save(fig, path)
+    save_deterministic(fig, path)
     svg = path + ".svg"
     text = open(svg, encoding="utf-8").read()
     n_img = text.count("<image")
     print("svg image count", n_img)
     if n_img:
         raise SystemExit("SVG is not pure vector")
+    if "<dc:date>" in text:
+        raise SystemExit("SVG still contains a date")
 
 
 if __name__ == "__main__":
