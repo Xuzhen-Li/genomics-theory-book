@@ -75,6 +75,8 @@ python -B ch26_sex_chromosome_figures.py ../figures/ch26
 python -B ch27_dmi_figures.py ../figures/ch27
 python -B ch28_epigenetic_inheritance_figures.py ../figures/ch28
 python -B ch29_pangenome_figures.py ../figures/ch29
+python -B fig29_3_arabidopsis_pangenome_occupancy.py ../figures/ch29
+python -B fig29_4_hgt_call_criteria.py ../figures/ch29
 python -B ch30_missing_heritability_figures.py ../figures/ch30
 python -B ch31_quantitative_figures.py ../figures/ch31
 python -B ch32_colonisation_figures.py ../figures/ch32
