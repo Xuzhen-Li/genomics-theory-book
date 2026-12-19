@@ -29,6 +29,8 @@ python -B fig04_3_kimura_substitution_vs_ne.py ../figures/ch04
 python -B fig04_4_dfe_weighted_rate_vs_ne.py ../figures/ch04
 python -B ch05_coalescent_figures.py ../figures/ch05
 python -B ch06_molecular_clock_figures.py ../figures/ch06
+python -B fig06_3_overdispersed_clock.py ../figures/ch06
+python -B fig06_4_time_dependent_rates.py ../figures/ch06
 python -B ch07_recombination_ld_figures.py ../figures/ch07
 python -B ch08_linked_selection_figures.py ../figures/ch08
 python -B ch09_sweeps_figures.py ../figures/ch09
@@ -75,6 +77,8 @@ python -B ch28_epigenetic_inheritance_figures.py ../figures/ch28
 python -B fig28_3_inter_vs_transgenerational.py ../figures/ch28
 python -B fig28_4_sequence_vs_epiallele.py ../figures/ch28
 python -B ch29_pangenome_figures.py ../figures/ch29
+python -B fig29_3_arabidopsis_pangenome_occupancy.py ../figures/ch29
+python -B fig29_4_hgt_call_criteria.py ../figures/ch29
 python -B ch30_missing_heritability_figures.py ../figures/ch30
 python -B ch31_quantitative_figures.py ../figures/ch31
 python -B ch32_colonisation_figures.py ../figures/ch32
