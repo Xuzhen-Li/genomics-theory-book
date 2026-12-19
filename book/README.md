@@ -29,6 +29,8 @@ python -B fig04_3_kimura_substitution_vs_ne.py ../figures/ch04
 python -B fig04_4_dfe_weighted_rate_vs_ne.py ../figures/ch04
 python -B ch05_coalescent_figures.py ../figures/ch05
 python -B ch06_molecular_clock_figures.py ../figures/ch06
+python -B fig06_3_overdispersed_clock.py ../figures/ch06
+python -B fig06_4_time_dependent_rates.py ../figures/ch06
 python -B ch07_recombination_ld_figures.py ../figures/ch07
 python -B ch08_linked_selection_figures.py ../figures/ch08
 python -B ch09_sweeps_figures.py ../figures/ch09
