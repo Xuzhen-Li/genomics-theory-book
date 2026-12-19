@@ -34,6 +34,8 @@ python -B ch06_molecular_clock_figures.py ../figures/ch06
 python -B fig06_3_overdispersed_clock.py ../figures/ch06
 python -B fig06_4_time_dependent_rates.py ../figures/ch06
 python -B ch07_recombination_ld_figures.py ../figures/ch07
+python -B fig07_3_ld_equilibrium_bounds.py ../figures/ch07
+python -B fig07_4_admixture_ld_lorenz.py ../figures/ch07
 python -B ch08_linked_selection_figures.py ../figures/ch08
 python -B ch09_sweeps_figures.py ../figures/ch09
 python -B ch10_genetic_load_figures.py ../figures/ch10
