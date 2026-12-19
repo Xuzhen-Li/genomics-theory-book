@@ -11,7 +11,7 @@ than two discrete clouds. Uneven sampling changes the spacing of
 points along those axes. A two-population sample is shown as a contrast.
 
 The simulation is schematic: 240 haploid genomes, 800 loci, frequencies
-built from a Gaussian random field with length scale 0.18 on the unit
+built from a Gaussian random field with length scale 0.35 on the unit
 interval. It is not a fit to a published genotype matrix.
 """
 import os
@@ -123,8 +123,9 @@ def main():
     ymin = min(scores[:, 0].min(), scores[:, 1].min())
     ymax = max(scores[:, 0].max(), scores[:, 1].max())
     pad = 0.12 * (ymax - ymin)
-    ax_a.set_ylim(ymin - pad, ymax + pad)
-    ax_a.legend(frameon=False, loc="lower right", fontsize=7)
+    # Extra headroom so the legend sits above the left-hand scores.
+    ax_a.set_ylim(ymin - pad, ymax + pad + 1.6)
+    ax_a.legend(frameon=False, loc="upper left", fontsize=7)
 
     bins = [
         (x < 0.34, bs.BLUE, "left third"),
@@ -162,8 +163,9 @@ def main():
     bx = scores_2[:, 0]
     by = scores_2[:, 1]
     ax_d.set_xlim(bx.min() - 0.14 * (bx.max() - bx.min()), bx.max() + 0.14 * (bx.max() - bx.min()))
-    ax_d.set_ylim(by.min() - 0.16 * (by.max() - by.min()), by.max() + 0.16 * (by.max() - by.min()))
-    ax_d.legend(frameon=False, loc="center", fontsize=7)
+    # Extra headroom so the legend sits above both clouds, in the empty centre.
+    ax_d.set_ylim(by.min() - 0.16 * (by.max() - by.min()), by.max() + 0.16 * (by.max() - by.min()) + 1.8)
+    ax_d.legend(frameon=False, loc="upper center", fontsize=7)
 
     for ax, panel in ((ax_a, "a"), (ax_b, "b"), (ax_c, "c"), (ax_d, "d")):
         ax.text(-0.18, 1.06, panel, transform=ax.transAxes, fontsize=10, fontweight="bold", va="bottom")
