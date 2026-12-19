@@ -12,9 +12,9 @@
 
 ### 4.1.2 历史与关键论文
 
-太田在 1992 年综述了这一理论 [3]，后来又把它推广到基因调控，论证近中性的范围取决于 Ne，漂变对调控进化也可能重要 [4]。太田和 Gillespie 把它放在中性理论的发展史中 [5]，Akashi 等在 2012 年综述了它的结构与证据 [6]。1979 年，Kimura 提出了一个模型，其中针对突变体的选择系数服从伽马分布，并将选择系数介于 0 和 1/(2Ne) 之间的等位基因定义为有效中性突变速率；在此模型下，平均杂合度随 Ne 升高的速度远慢于恒定中性比例下的情况 [32]。1999 年，Gillespie 模拟了八种模型，并按群体大小增大时替代速率的变化将其划分为 Ohta（下降）、Kimura（接近突变速率）和 Darwin（无界上升）三个区域 [33]。
+太田在 1992 年综述了这一理论 [3]，后来又把它推广到基因调控，论证近中性的范围取决于 Ne，漂变对调控进化也可能重要 [4]。太田和 Gillespie 把它放在中性理论的发展史中 [5]，Akashi 等在 2012 年综述了它的结构与证据 [6]。1979 年，Kimura 提出了一个模型，其中针对突变体的选择系数服从伽马分布，并把选择系数介于 0 和 1/(2Ne) 之间的等位基因所对应的突变速率定义为有效中性突变速率；在此模型下，平均杂合度随 Ne 升高的速度远慢于恒定中性比例下的情况 [32]。1999 年，Gillespie 模拟了八种模型，并按群体大小增大时替代速率的变化将其划分为 Ohta（下降）、Kimura（接近突变速率）和 Darwin（无界上升）三个区域 [33]。
 
-定量模型分成两族。在移位模型中，每个新突变相对于当前等位基因都是有害的，每次固定之后平均适合度被重新设定。在固定模型（又称 house-of-cards 模型）中，突变效应的分布是固定的，因此已经爬向更高适合度的群体产生的突变大多有害，但仍会产生一些有利突变 [5, 71]。太田和 Tachida 模拟了选择系数还在局部群体之间波动的近中性突变；较大的群体选择更有效，而当群体被再分时，杂合度随群体大小上升得更陡 [71]。Tachida 随后表明，当 4Nσ 约为 1 时（σ 为突变效应的标准差），有利突变和近中性突变都会固定，并且替代速率随 4Nσ 升高而下降 [72]。太田和 Tachida 把同一框架推广到带有局部灭绝和再定居的再分群体：灭绝和低迁移使选择不如相同总大小的随机交配群体有效 [73]。Araki 和 Tachida 后来发现，当群体缩小的阶段足够长时，周期性瓶颈会抬高替代速率的方差，因为只有一部分群体的适合度下降，恢复之后才出现有利替代 [74]。Charlesworth 和 Eyre-Walker 论证，若存在一类轻微有害突变，就应存在一类轻微有利的回复突变；群体扩张随后可引起替代速率的短暂上升，岛屿与大陆的比较与这一预测一致 [75]。
+定量模型分成两族。在移位模型中，每个新突变相对于当前等位基因都是有害的，每次固定之后平均适合度被重新设定。在固定模型（又称 house-of-cards 模型）中，突变效应的分布是固定的，因此已经爬向更高适合度的群体产生的突变大多有害，但仍会产生一些有利突变 [5, 71]。太田和 Tachida 模拟了选择系数还在局部群体之间波动的近中性突变；较大的群体选择更有效，而当群体被再分时，杂合度随群体大小上升得更陡 [71]。Tachida 随后表明，当 4Nσ 约为 1 时（σ 为突变效应的标准差），有利突变和近中性突变都会固定，并且替代速率随 4Nσ 升高而下降 [72]。太田把同一框架推广到带有局部灭绝和再定居的再分群体：灭绝和低迁移使选择不如相同总大小的随机交配群体有效 [73]。Araki 和 Tachida 后来发现，当群体缩小的阶段足够长时，周期性瓶颈会抬高替代速率的方差，因为只有一部分群体的适合度下降，恢复之后才出现有利替代 [74]。Charlesworth 和 Eyre-Walker 论证，若存在一类轻微有害突变，就应存在一类轻微有利的回复突变；群体扩张随后可引起替代速率的短暂上升，岛屿与大陆的比较与这一预测一致 [75]。
 
 Lynch 和 Conery 把这一逻辑从单个突变推广到基因组结构：重复基因、内含子和可移动元件可能是在生物体变大、长期 Ne 下降时被动扩散的 [7]。这一漂变壁垒论证在第 18 章讨论 [8]。
 
@@ -269,7 +269,7 @@ Tataru 等在不依赖种间分歧数据的情况下，从非折叠位点频率�
 70. Kimura M (1962) On the probability of fixation of mutant genes in a population. *Genetics* 47:713-719. https://doi.org/10.1093/genetics/47.6.713
 71. Ohta T, Tachida H (1990) Theoretical study of near neutrality. I. Heterozygosity and rate of mutant substitution. *Genetics* 126:219-229. https://doi.org/10.1093/genetics/126.1.219
 72. Tachida H (1991) A study on a nearly neutral mutation model in finite populations. *Genetics* 128:183-192. https://doi.org/10.1093/genetics/128.1.183
-73. Ohta T, Tachida H (1992) Theoretical study of near neutrality. II. Effect of subdivided population structure with local extinction and recolonization. *Genetics* 130:917-923. https://doi.org/10.1093/genetics/130.4.917
+73. Ohta T (1992) Theoretical study of near neutrality. II. Effect of subdivided population structure with local extinction and recolonization. *Genetics* 130:917-923. https://doi.org/10.1093/genetics/130.4.917
 74. Araki H, Tachida H (1997) Bottleneck effect on evolutionary rate in the nearly neutral mutation model. *Genetics* 147:907-914. https://doi.org/10.1093/genetics/147.2.907
 75. Charlesworth J, Eyre-Walker A (2007) The other side of the nearly neutral theory, evidence of slightly advantageous back-mutations. *Proceedings of the National Academy of Sciences* 104:16992-16997. https://doi.org/10.1073/pnas.0705456104
 76. Eyre-Walker A, Woolfit M, Phelps T (2006) The distribution of fitness effects of new deleterious amino acid mutations in humans. *Genetics* 173:891-900. https://doi.org/10.1534/genetics.106.057570
