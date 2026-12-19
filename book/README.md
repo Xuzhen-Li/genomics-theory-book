@@ -93,6 +93,10 @@ python -B fig50_1_auxin_phyllotaxis.py ../figures/ch50
 python -B fig50_2_flc_cold_memory.py ../figures/ch50
 python -B fig50_3_c4_grass_origins.py ../figures/ch50
 python -B fig50_4_grapevine_sex_locus.py ../figures/ch50
+python -B fig51_1_prebiotic_synthesis_routes.py ../figures/ch51
+python -B fig51_2_protocell_rna_copying.py ../figures/ch51
+python -B fig51_3_luca_reconstructions.py ../figures/ch51
+python -B fig51_4_minimal_synthetic_cells.py ../figures/ch51
 python -B fig60_1_variation_graph_sv.py ../figures/ch60
 python -B fig60_2_complete_chromosome.py ../figures/ch60
 python -B fig60_3_sv_counts_technologies.py ../figures/ch60
