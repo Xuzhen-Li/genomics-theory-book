@@ -126,6 +126,10 @@
 | [18](18-drift-barrier-mutational-hazard.zh.md) | 18.2 | 本书绘制 | [fig18_2_drift_barrier.png](../figures/ch18/fig18_2_drift_barrier.png) |
 | [19](19-gene-duplication-ohno-subfunctionalization.zh.md) | 19.1 | 转载（Qiao 2019, Fig. 3） | [qiao2019_fig3.png](../figures/ch19/published/qiao2019_fig3.png) |
 | [19](19-gene-duplication-ohno-subfunctionalization.zh.md) | 19.2 | 本书绘制 | [fig19_2_subfunctionalization.png](../figures/ch19/fig19_2_subfunctionalization.png) |
+| [19](19-gene-duplication-ohno-subfunctionalization.zh.md) | 19.3 | 本书绘制 | [fig19_3_duplicate_fate_routes.png](../figures/ch19/fig19_3_duplicate_fate_routes.png) |
+| [19](19-gene-duplication-ohno-subfunctionalization.zh.md) | 19.4 | 本书绘制 | [fig19_4_plant_retention_asymmetry.png](../figures/ch19/fig19_4_plant_retention_asymmetry.png) |
+| [19](19-gene-duplication-ohno-subfunctionalization.zh.md) | 19.5 | 本书绘制 | [fig19_5_duplicate_halflife_survival.png](../figures/ch19/fig19_5_duplicate_halflife_survival.png) |
+| [19](19-gene-duplication-ohno-subfunctionalization.zh.md) | 19.6 | 本书绘制 | [fig19_6_walsh_neo_versus_pseudo.png](../figures/ch19/fig19_6_walsh_neo_versus_pseudo.png) |
 | [20](20-gene-balance-dosage.zh.md) | 20.1 | 转载（Cheng 2012, Fig. 3） | [cheng2012_fig3.png](../figures/ch20/published/cheng2012_fig3.png) |
 | [20](20-gene-balance-dosage.zh.md) | 20.2 | 本书绘制 | [fig20_2_reciprocal_retention.png](../figures/ch20/fig20_2_reciprocal_retention.png) |
 | [21](21-polyploidy-dead-end.zh.md) | 21.1 | 转载（One Thousand Plant Transcriptomes Initiative 2019, Fig. 4） | [onekp2019_fig4.png](../figures/ch21/published/onekp2019_fig4.png) |
