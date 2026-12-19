@@ -28,6 +28,8 @@ python -B ch04_nearly_neutral_figures.py ../figures/ch04
 python -B fig04_3_kimura_substitution_vs_ne.py ../figures/ch04
 python -B fig04_4_dfe_weighted_rate_vs_ne.py ../figures/ch04
 python -B ch05_coalescent_figures.py ../figures/ch05
+python -B fig05_4_kingman_waiting_times.py ../figures/ch05
+python -B fig05_5_iicr_demography_structure.py ../figures/ch05
 python -B ch06_molecular_clock_figures.py ../figures/ch06
 python -B fig06_3_overdispersed_clock.py ../figures/ch06
 python -B fig06_4_time_dependent_rates.py ../figures/ch06
