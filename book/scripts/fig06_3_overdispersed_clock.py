@@ -6,7 +6,7 @@ Seed 20261126.
 Panel (a) draws 48 lineages of equal duration. Under a Poisson clock each
 lineage count is Poisson with mean 12, so the index of dispersion
 R = Var / Mean is near 1. Under an overdispersed clock each lineage first
-draws a gamma rate multiplier with mean 1 and shape 0.5, then a Poisson
+draws a gamma rate multiplier with mean 1 and shape 2, then a Poisson
 count, which raises R above 1.
 Panel (b) plots the realised R for both simulations against the Poisson
 expectation R = 1. The figure is a simulation, not a replot of published
@@ -57,10 +57,13 @@ def main():
     ax_a.plot(x, over, "s", ms=3.2, color=bs.ORANGE, mec="none", label="overdispersed clock", zorder=3)
     ax_a.axhline(MEAN, color="#333333", lw=0.8, ls="--", zorder=2)
     ax_a.set_xlim(0, N_LIN + 1)
-    ax_a.set_ylim(0, max(28, int(over.max()) + 3))
+    # Bottom padding keeps y = 0 markers clear of the axis spine.
+    # Extra headroom keeps the high counts, including lineage 34, clear of the legend.
+    ax_a.set_ylim(-2.0, max(28, int(over.max()) + 12))
+    ax_a.set_yticks([0, 10, 20, 30, 40])
     ax_a.set_xlabel("Lineage")
     ax_a.set_ylabel("Substitutions on the lineage")
-    ax_a.legend(frameon=False, loc="upper right", fontsize=7, handletextpad=0.4)
+    ax_a.legend(frameon=False, loc="upper right", fontsize=7, handletextpad=0.4, borderaxespad=0.3)
     # Place the mean label left of the legend and above the dashed line.
     ax_a.text(1.2, MEAN + 1.15, "mean 12", fontsize=7, color="#333333", ha="left", va="bottom")
 
