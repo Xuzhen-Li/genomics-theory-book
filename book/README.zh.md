@@ -39,8 +39,18 @@ python -B ch07_recombination_ld_figures.py ../figures/ch07
 python -B fig07_3_ld_equilibrium_bounds.py ../figures/ch07
 python -B fig07_4_admixture_ld_lorenz.py ../figures/ch07
 python -B ch08_linked_selection_figures.py ../figures/ch08
+python -B fig08_3_sweep_bgs_footprints.py ../figures/ch08
+python -B fig08_4_lewontin_paradox.py ../figures/ch08
+python -B fig08_5_bgs_vs_recurrent_hitchhiking.py ../figures/ch08
+python -B fig08_6_lewontin_ceiling.py ../figures/ch08
 python -B ch09_sweeps_figures.py ../figures/ch09
+python -B fig09_3_soft_sweep_regimes.py ../figures/ch09
+python -B fig09_4_spatial_sweep_signatures.py ../figures/ch09
+python -B fig09_5_ewens_standing_transition.py ../figures/ch09
+python -B fig09_6_spatial_rs_footprints.py ../figures/ch09
 python -B ch10_genetic_load_figures.py ../figures/ch10
+python -B fig10_3_haldane_muller_dominance.py ../figures/ch10
+python -B fig10_4_inbreeding_masked_load.py ../figures/ch10
 python -B ch11_muller_ratchet_figures.py ../figures/ch11
 python -B fig11_3_haigh_click_rate_phase.py ../figures/ch11
 python -B fig11_4_hill_robertson_cost_of_sex.py ../figures/ch11
@@ -50,6 +60,8 @@ python -B ch12_introgression_figures.py ../figures/ch12
 python -B fig12_3_abba_baba_fd.py ../figures/ch12
 python -B fig12_4_recombination_barrier.py ../figures/ch12
 python -B ch12b_clines_figures.py ../figures/ch12b
+python -B fig12b_4_cline_width_stepped_tails.py ../figures/ch12b
+python -B fig12b_5_barrier_coupling_ld.py ../figures/ch12b
 python -B ch13_fisher_geometric_figures.py ../figures/ch13
 python -B fig13_3_kimura_fixation_cost_complexity.py ../figures/ch13
 python -B fig13_4_ftns_split_orr_steps.py ../figures/ch13
@@ -90,6 +102,8 @@ python -B ch25_centromere_drive_figures.py ../figures/ch25
 python -B fig25_3_female_meiosis_drive.py ../figures/ch25
 python -B fig25_4_satellite_turnover_routes.py ../figures/ch25
 python -B ch26_sex_chromosome_figures.py ../figures/ch26
+python -B fig26_3_faster_x_ne_scaling.py ../figures/ch26
+python -B fig26_4_strata_degeneration.py ../figures/ch26
 python -B ch27_dmi_figures.py ../figures/ch27
 python -B ch28_epigenetic_inheritance_figures.py ../figures/ch28
 python -B fig28_3_inter_vs_transgenerational.py ../figures/ch28

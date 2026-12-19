@@ -91,8 +91,16 @@
 | [7](07-recombination-ld.zh.md) | 7.2 | 本书绘制 | [fig07_2_ld_decay.png](../figures/ch07/fig07_2_ld_decay.png) |
 | [8](08-linked-selection.zh.md) | 8.1 | 转载（Corbett-Detig 2015, Fig. 1） | [corbettdetig2015_fig1.png](../figures/ch08/published/corbettdetig2015_fig1.png) |
 | [8](08-linked-selection.zh.md) | 8.2 | 本书绘制 | [fig08_2_background_selection.png](../figures/ch08/fig08_2_background_selection.png) |
+| [8](08-linked-selection.zh.md) | 8.3 | 本书绘制 | [fig08_3_sweep_bgs_footprints.png](../figures/ch08/fig08_3_sweep_bgs_footprints.png) |
+| [8](08-linked-selection.zh.md) | 8.4 | 本书绘制 | [fig08_4_lewontin_paradox.png](../figures/ch08/fig08_4_lewontin_paradox.png) |
+| [8](08-linked-selection.zh.md) | 8.5 | 本书绘制 | [fig08_5_bgs_vs_recurrent_hitchhiking.png](../figures/ch08/fig08_5_bgs_vs_recurrent_hitchhiking.png) |
+| [8](08-linked-selection.zh.md) | 8.6 | 本书绘制 | [fig08_6_lewontin_ceiling.png](../figures/ch08/fig08_6_lewontin_ceiling.png) |
 | [9](09-hard-soft-sweeps.zh.md) | 9.1 | 转载（Garud 2015, Fig. 4） | [garud2015_fig4.png](../figures/ch09/published/garud2015_fig4.png) |
 | [9](09-hard-soft-sweeps.zh.md) | 9.2 | 本书绘制 | [fig09_2_soft_sweep_probability.png](../figures/ch09/fig09_2_soft_sweep_probability.png) |
+| [9](09-hard-soft-sweeps.zh.md) | 9.3 | 本书绘制 | [fig09_3_soft_sweep_regimes.png](../figures/ch09/fig09_3_soft_sweep_regimes.png) |
+| [9](09-hard-soft-sweeps.zh.md) | 9.4 | 本书绘制 | [fig09_4_spatial_sweep_signatures.png](../figures/ch09/fig09_4_spatial_sweep_signatures.png) |
+| [9](09-hard-soft-sweeps.zh.md) | 9.5 | 本书绘制 | [fig09_5_ewens_standing_transition.png](../figures/ch09/fig09_5_ewens_standing_transition.png) |
+| [9](09-hard-soft-sweeps.zh.md) | 9.6 | 本书绘制 | [fig09_6_spatial_rs_footprints.png](../figures/ch09/fig09_6_spatial_rs_footprints.png) |
 | [10](10-genetic-load-domestication.zh.md) | 10.1 | 转载（Kim 2021, Fig. 4） | [kim2021_fig4.png](../figures/ch10/published/kim2021_fig4.png) |
 | [10](10-genetic-load-domestication.zh.md) | 10.2 | 本书绘制 | [fig10_2_load_bottleneck.png](../figures/ch10/fig10_2_load_bottleneck.png) |
 | [11](11-muller-ratchet-sex.zh.md) | 11.1 | 转载（Lovell 2017, Fig. 4） | [lovell2017_fig4.png](../figures/ch11/published/lovell2017_fig4.png) |
@@ -102,6 +110,8 @@
 | [12b](12b-clines-tension-zones-gene-flow-barriers.zh.md) | 12b.1 | 依据报道数值重绘（Mallet 1990） | [fig12b_1_heliconius_cline_widths.png](../figures/ch12b/fig12b_1_heliconius_cline_widths.png) |
 | [12b](12b-clines-tension-zones-gene-flow-barriers.zh.md) | 12b.2 | 本书绘制 | [fig12b_2_simulated_clines.png](../figures/ch12b/fig12b_2_simulated_clines.png) |
 | [12b](12b-clines-tension-zones-gene-flow-barriers.zh.md) | 12b.3 | 本书绘制 | [fig12b_3_tension_zone_schematic.png](../figures/ch12b/fig12b_3_tension_zone_schematic.png) |
+| [12b](12b-clines-tension-zones-gene-flow-barriers.zh.md) | 12b.4 | 本书绘制 | [fig12b_4_cline_width_stepped_tails.png](../figures/ch12b/fig12b_4_cline_width_stepped_tails.png) |
+| [12b](12b-clines-tension-zones-gene-flow-barriers.zh.md) | 12b.5 | 本书绘制 | [fig12b_5_barrier_coupling_ld.png](../figures/ch12b/fig12b_5_barrier_coupling_ld.png) |
 | [13](13-fisher-fundamental-theorem-geometric-model.zh.md) | 13.1 | 转载（Simon 2018, Fig. 2） | [simon2018_fig2.jpg](../figures/ch13/published/simon2018_fig2.jpg) |
 | [13](13-fisher-fundamental-theorem-geometric-model.zh.md) | 13.2 | 本书绘制 | [fig13_2_fisher_geometric_model.png](../figures/ch13/fig13_2_fisher_geometric_model.png) |
 | [14](14-population-structure.zh.md) | 14.1 | 转载（1001 Genomes Consortium 2016, Fig. 3） | [genomes2016_fig3.jpg](../figures/ch14/published/genomes2016_fig3.jpg) |
