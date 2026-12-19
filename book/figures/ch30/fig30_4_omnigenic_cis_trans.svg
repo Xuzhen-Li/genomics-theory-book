@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="555.590551pt" height="334.488189pt" viewBox="0 0 555.590551 334.488189" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 334.488189 
+L 555.590551 334.488189 
+L 555.590551 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 155.565354 280.970079 
+L 322.24252 280.970079 
+L 322.24252 53.51811 
+L 155.565354 53.51811 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m3c475e2ca8" d="M 0 0 
+L 0 2.5 
+" style="stroke: #000000; stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#m3c475e2ca8" x="155.565354" y="280.970079" style="stroke: #000000; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: middle" x="155.565354" y="292.06627" transform="rotate(-0 155.565354 292.06627)">0.0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m3c475e2ca8" x="188.900787" y="280.970079" style="stroke: #000000; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: middle" x="188.900787" y="292.06627" transform="rotate(-0 188.900787 292.06627)">0.2</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#m3c475e2ca8" x="222.23622" y="280.970079" style="stroke: #000000; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: middle" x="222.23622" y="292.06627" transform="rotate(-0 222.23622 292.06627)">0.4</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m3c475e2ca8" x="255.571654" y="280.970079" style="stroke: #000000; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: middle" x="255.571654" y="292.06627" transform="rotate(-0 255.571654 292.06627)">0.6</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#m3c475e2ca8" x="288.907087" y="280.970079" style="stroke: #000000; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: middle" x="288.907087" y="292.06627" transform="rotate(-0 288.907087 292.06627)">0.8</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m3c475e2ca8" x="322.24252" y="280.970079" style="stroke: #000000; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: middle" x="322.24252" y="292.06627" transform="rotate(-0 322.24252 292.06627)">1.0</text>
+     </g>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 8px; font-family: 'Liberation Sans'; text-anchor: middle" x="238.903937" y="303.363633" transform="rotate(-0 238.903937 303.363633)">Share of heritability</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_7">
+      <defs>
+       <path id="maf77b8eb9c" d="M 0 0 
+L -2.5 0 
+" style="stroke: #000000; stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#maf77b8eb9c" x="155.565354" y="113.088864" style="stroke: #000000; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 7px; font-family: 'Liberation Sans'" transform="translate(81.982698 112.089963)">Expression heritability</text>
+      <text style="font-size: 7px; font-family: 'Liberation Sans'" transform="translate(99.090042 119.708615)">of a typical gene</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#maf77b8eb9c" x="155.565354" y="221.399325" style="stroke: #000000; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 7px; font-family: 'Liberation Sans'" transform="translate(101.443792 220.400424)">Trait heritability,</text>
+      <text style="font-size: 7px; font-family: 'Liberation Sans'" transform="translate(62.904417 228.019076)">core genes not co-regulated</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 155.565354 141.249584 
+L 205.568504 141.249584 
+L 205.568504 84.928144 
+L 155.565354 84.928144 
+z
+" clip-path="url(#p83f37ce74d)" style="fill: #1f72ae"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 155.565354 249.560045 
+L 205.568504 249.560045 
+L 205.568504 193.238605 
+L 155.565354 193.238605 
+z
+" clip-path="url(#p83f37ce74d)" style="fill: #1f72ae"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 205.568504 141.249584 
+L 322.24252 141.249584 
+L 322.24252 84.928144 
+L 205.568504 84.928144 
+z
+" clip-path="url(#p83f37ce74d)" style="fill: #f77e12"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 205.568504 249.560045 
+L 322.24252 249.560045 
+L 322.24252 193.238605 
+L 205.568504 193.238605 
+z
+" clip-path="url(#p83f37ce74d)" style="fill: #f77e12"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 155.565354 280.970079 
+L 155.565354 53.51811 
+" style="fill: none; stroke: #000000; stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 155.565354 280.970079 
+L 322.24252 280.970079 
+" style="fill: none; stroke: #000000; stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Liberation Sans'; text-anchor: middle" x="180.566929" y="114.900387" transform="rotate(-0 180.566929 114.900387)">30%</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Liberation Sans'; text-anchor: middle" x="263.905512" y="114.900387" transform="rotate(-0 263.905512 114.900387)">70%</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Liberation Sans'; text-anchor: middle" x="180.566929" y="223.210849" transform="rotate(-0 180.566929 223.210849)">30%</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Liberation Sans'; text-anchor: middle" x="263.905512" y="223.210849" transform="rotate(-0 263.905512 223.210849)">70%</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Liberation Sans'; text-anchor: start" x="52.225512" y="28.668421" transform="rotate(-0 52.225512 28.668421)">a</text>
+   </g>
+   <g id="legend_1">
+    <g id="patch_9">
+     <path d="M 234.999551 41.195926 
+L 248.999551 41.195926 
+L 248.999551 36.295926 
+L 234.999551 36.295926 
+z
+" style="fill: #1f72ae"/>
+    </g>
+    <g id="text_15">
+     <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: start" x="254.599551" y="41.195926" transform="rotate(-0 254.599551 41.195926)">Cis</text>
+    </g>
+    <g id="patch_10">
+     <path d="M 278.710176 41.195926 
+L 292.710176 41.195926 
+L 292.710176 36.295926 
+L 278.710176 36.295926 
+z
+" style="fill: #f77e12"/>
+    </g>
+    <g id="text_16">
+     <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: start" x="298.310176" y="41.195926" transform="rotate(-0 298.310176 41.195926)">Trans</text>
+    </g>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_11">
+    <path d="M 354.866797 116.66948 
+L 534.078085 116.66948 
+Q 536.478236 116.66948 536.478236 113.297839 
+L 536.478236 41.369499 
+Q 536.478236 37.997858 534.078085 37.997858 
+L 354.866797 37.997858 
+Q 352.466646 37.997858 352.466646 41.369499 
+L 352.466646 113.297839 
+Q 352.466646 116.66948 354.866797 116.66948 
+z
+" clip-path="url(#p129a2b10e5)" style="fill: #dee4f0; stroke: #333333; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 354.866797 206.579906 
+L 534.078085 206.579906 
+Q 536.478236 206.579906 536.478236 203.208265 
+L 536.478236 131.279924 
+Q 536.478236 127.908283 534.078085 127.908283 
+L 354.866797 127.908283 
+Q 352.466646 127.908283 352.466646 131.279924 
+L 352.466646 203.208265 
+Q 352.466646 206.579906 354.866797 206.579906 
+z
+" clip-path="url(#p129a2b10e5)" style="fill: #f6dede; stroke: #333333; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 354.866797 296.490331 
+L 534.078085 296.490331 
+Q 536.478236 296.490331 536.478236 293.11869 
+L 536.478236 221.19035 
+Q 536.478236 217.818709 534.078085 217.818709 
+L 354.866797 217.818709 
+Q 352.466646 217.818709 352.466646 221.19035 
+L 352.466646 293.11869 
+Q 352.466646 296.490331 354.866797 296.490331 
+z
+" clip-path="url(#p129a2b10e5)" style="fill: #f0f0f0; stroke: #333333; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans'; text-anchor: start" x="354.866797" y="48.036628" transform="rotate(-0 354.866797 48.036628)">Core genes</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 7px; font-family: 'Liberation Sans'" transform="translate(354.866797 68.539948)">Direct effects on the trait.</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'" transform="translate(354.866797 77.080085)">Cis share about 30% when</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'" transform="translate(354.866797 84.928425)">co-regulation is weak.</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans'; text-anchor: start" x="354.866797" y="137.947053" transform="rotate(-0 354.866797 137.947053)">Peripheral genes</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 7px; font-family: 'Liberation Sans'" transform="translate(354.866797 157.758577)">Act in trans on core genes.</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'" transform="translate(354.866797 166.298713)">About 70% of expression</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'" transform="translate(354.866797 174.83885)">heritability is trans.</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans'; text-anchor: start" x="354.866797" y="227.857479" transform="rotate(-0 354.866797 227.857479)">Co-regulated cores</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 7px; font-family: 'Liberation Sans'" transform="translate(354.866797 247.669002)">Co-regulation can push the</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'" transform="translate(354.866797 256.209139)">trans share toward nearly</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'" transform="translate(354.866797 264.749275)">100% of trait heritability.</text>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Liberation Sans'; text-anchor: start" x="344.466142" y="19.035161" transform="rotate(-0 344.466142 19.035161)">b</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p83f37ce74d">
+   <rect x="155.565354" y="53.51811" width="166.677165" height="227.451969"/>
+  </clipPath>
+  <clipPath id="p129a2b10e5">
+   <rect x="344.466142" y="26.759055" width="200.012598" height="280.970079"/>
+  </clipPath>
+ </defs>
+</svg>
