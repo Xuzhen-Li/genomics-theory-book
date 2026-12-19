@@ -77,9 +77,11 @@ def main():
     box(ax_b, 0.18, 0.52, 0.64, 0.14, "Smaller genomes allow\nsmaller guard cells", bs.GREY_LIGHT)
     box(ax_b, 0.18, 0.26, 0.64, 0.14, "Denser stomata and veins\nraise gas-exchange capacity", "#DDF2EC")
     box(ax_b, 0.18, 0.02, 0.64, 0.14, "Upper limit of area-based\nphotosynthesis can rise", bs.RED_BG)
-    arrow(ax_b, (0.50, 0.78), (0.50, 0.67))
-    arrow(ax_b, (0.50, 0.52), (0.50, 0.41))
-    arrow(ax_b, (0.50, 0.26), (0.50, 0.17))
+    # FancyBboxPatch pad=0.012 expands each box outward. Start each arrow just
+    # below the padded bottom of the upper box and end at the padded top of the lower box.
+    arrow(ax_b, (0.50, 0.765), (0.50, 0.672))
+    arrow(ax_b, (0.50, 0.505), (0.50, 0.412))
+    arrow(ax_b, (0.50, 0.245), (0.50, 0.172))
     print("Figure 15.4b nucleotype path drawn")
 
     ax_a.text(-0.18, 1.04, "a", transform=ax_a.transAxes, fontsize=10, fontweight="bold", va="bottom")
