@@ -1,6 +1,6 @@
 # 第 1 章 孟德尔遗传及其例外
 
-**地位：已验证。** 颗粒式遗传、1:1 分离以及不连锁位点的自由组合，是生物学中证据最充分的结论之一。目前已知的各种例外（连锁、分离偏离、亲本来源效应、副突变、细胞器遗传、多体分离）改变的是比例，而不是“基因是离散单位”这一点。
+**地位：已验证。** 颗粒式遗传、1:1 分离以及不连锁位点的自由组合，是生物学中证据最充分的结论之一。目前已知的各种例外（连锁、分离偏离、亲本来源效应、副突变、细胞器遗传、多体分离、基因转换）改变的是比例，而不是“基因是离散单位”这一点。
 
 本仓库相关条目：[mendelian-segregation](../../theories/mendelian-segregation/THEORY.md)、[chimera-tunica-corpus-meristem-layers](../../theories/chimera-tunica-corpus-meristem-layers/THEORY.md)。
 
@@ -12,11 +12,25 @@
 
 ### 1.1.2 历史与关键论文
 
-1866 年的论文在 1900 年前后被重新发现，对它的解读至今仍有争论。van Dijk、Weissing 和 Ellis 认为孟德尔对遗传的兴趣来自当地的植物改良传统 [1]；van Dijk 等认为他后来的山柳菊研究并不是重复豌豆比例的失败尝试 [2]。
+孟德尔的论文于 1865 年在布尔诺学会宣读，1866 年刊出 [58, 59]。他先检验豌豆品种的稳定性：从种子商处得到 34 个品种并进行了两年试验；其中一个品种是混杂批次，其余品种都产生了相同且稳定的后代；从这些品种中选出 22 个用于杂交，并且它们保持原类型 [59]。实验只选用可按离散对立性状评分的性状，他把只表现为“或多或少”的性状排除在外 [59]。每项实验都做了正反交，两种亲本形式分别用作母本和父本 [59]。他在杂种世代记录显性，再让杂种自交并计数大量后代：种子形状实验中 253 株得到 7,324 粒种子，子叶颜色实验中 258 株得到 8,023 粒种子 [59]。隐性性状在下一代重新出现；表现显性性状的植株则分为稳定类型与分离类型 [59]。
+
+这篇论文在 1900 年再次被提出。de Vries、Correns 和 Tschermak 各自发表了杂种比例，并把它与孟德尔的规则联系起来 [60, 61, 62]。Bateson 针对生物统计学派的批评为孟德尔的结果辩护，并刊出豌豆论文的英译 [63]。van Dijk、Weissing 和 Ellis 认为孟德尔对遗传的兴趣来自当地的植物改良传统 [1]；van Dijk 等认为他后来的山柳菊研究并不是重复豌豆比例的失败尝试 [2]。
 
 染色体学说为这些规律提供了物质基础：减数分裂时同源染色体的分离方式与“因子”的分离方式一致 [3]。Morgan 在果蝇中发现一个随 X 染色体传递的因子 [4]，Sturtevant 用共同遗传的频率把六个性连锁因子排成一条直线，得到第一张遗传图谱 [5]。因此连锁是自由组合律最早、也最大的例外，而且得到了解释，而非被忽视。
 
-Fisher 在 1936 年重新分析孟德尔的数据，认为它们与期望比例吻合得过好 [6]。这一指控被反复检验：Hartl 和 Fairbanks 检视了“造假”的说法 [7]；Pires 和 Branco 假设实验中存在无意识偏差，给出一个既拟合数据又不与 Fisher 分析矛盾的概率模型 [8]；Weeden 发现数据存在偏向期望比例的偏差，但无法判断它来自对模糊植株的错分还是有意造假 [9]；Ellis 等重新考察了当时的品种和计数，认为分离比例并没有明显偏离期望 [10]；Radick 则主张把关于造假的争论转向对孟德尔遗产的更广泛审视 [11]。这些论文都没有质疑定律本身。
+Johannsen 把可遗传的构成与观察到的性状分开。他把基因型定义为配子或合子中全部基因的总和，把表型定义为可通过观察或测量区分的任何类型 [74]。
+
+### 1.1.3 孟德尔–Fisher 争论
+
+Weldon 在 1902 年提出生物统计学批评。他检查了包括 Telephone 在内的商品豌豆品种，报告子叶颜色从绿色到橙黄色连续变化，常见花斑种子，以及绿色与黄色的混合。他写道，把黄色和绿色当作互斥的对立性状，或把孟德尔的显性与分离当作 Telephone 的历史，是“显然荒谬的” [64]。Bateson 1902 年的辩护回应了这一批评，并重印了孟德尔的论文 [63]。
+
+Fisher 在 1936 年重新分析孟德尔的数据，认为它们与期望比例吻合得过好 [6]。这一指控被反复检验。Edwards 追问这些结果是否真的过于接近期望 [65]。Fairbanks 和 Rytting 综述了五项争论，其中包括计数的拟合，并得出结论认为孟德尔没有伪造数据 [66]。Franklin、Edwards、Fairbanks、Hartl 和 Seidenfeld 把相互竞争的解读汇成一卷 [67]。Hartl 和 Fairbanks 检视了“造假”的说法 [7]；Pires 和 Branco 假设实验中存在无意识偏差，给出一个既拟合数据又不与 Fisher 分析矛盾的概率模型 [8]；Weeden 发现数据存在偏向期望比例的偏差，但无法判断它来自对模糊植株的错分还是有意造假 [9]；Ellis 等重新考察了当时的品种和计数，认为分离比例并没有明显偏离期望 [10]；Radick 则主张把关于造假的争论转向对孟德尔遗产的更广泛审视 [11]。这些论文都没有质疑定律本身。造假并未被确立为事实。相互竞争的解读仍然并存：计数异常接近期望、对这种接近的植物学与统计学解释，以及对实验记录的辩护。
+
+### 1.1.4 从离散因子到连续变异
+
+生物统计学派把连续变异当作遗传的主要问题。十年之内出现了同一变异的孟德尔式说明。East 报告了玉米系谱栽培：两个独立的黄色胚乳因子给出黄色对白色 15:1 的比例，黄色籽粒之间还有渐变色泽；他认为若干累加的孟德尔单位可以产生表面上连续的变异 [69]。East 把 Nilsson-Ehle 的燕麦和小麦结果作为平行证据：在一个小麦杂交中，F2 红粒对白粒为 63:1，East 把它解释为三个不可区分、彼此独立的红色因子 [69]。East 后来测量了两个 *Nicotiana longiflora* 品种杂交的花冠长度，亲本均值为 93.30 mm 和 40.54 mm，F1 均值为 63.53 mm，并用多个孟德尔因子解释大小遗传 [70]。
+
+Fisher 1918 年的论文刊于《爱丁堡皇家学会会报》1919 年卷，把一个测量值的方差分解为组成原因 [68]。对单个孟德尔因子，他把贡献拆成加性部分和剩余的显性部分。他用 epistacy 一词表示因子之间的非加性互作，并把环境当作方差的其余原因。他用同胞相关超出亲子相关的部分来分开显性与环境 [68]。Wright 在孟德尔遗传和交配制度下推导亲子之间的生物统计关系 [71]，并由预期纯合度的增加定义近交系数 [72]。Haldane 1924 年关于孟德尔群体中选择的论述，此处依据 1990 年重印本引用；该重印本重印了 *Transactions of the Cambridge Philosophical Society* 上的论文 [73]。重印本摘要指出，当两性融合不影响所选性状时选择最有效，而对稀有常染色体隐性性状选择很无效 [73]。图 1.4 说明同一座桥梁：许多加性位点把离散的 F2 分布变成接近连续的分布，Fisher 的分解则分开加性方差、显性方差和环境方差。
 
 ## 1.2 理论预测
 
@@ -40,15 +54,25 @@ F1 杂合子 Aa 自交得到 1 AA : 2 Aa : 1 aa，A 为显性时表型为 3:1。
 
 基因是可分离的离散单位；孟德尔记录的性状差异应能对应到具体的 DNA 变化。
 
+### 1.2.6 从孟德尔比例到连续性状
+
+若许多位点各自加上一个小剂量，离散的 F2 类别就会变多。在效应相等的加性 F2 模型中，每个位点以 1/4、1/2、1/4 的概率贡献剂量 0、1 或 2。n 个独立位点之和的均值为 n，方差为 n/2。当 n = 20 时，离散分布接近具有相同均值和方差的高斯分布（图 1.4）。该图是数学说明，不是数据。均值 = n 和方差 = n/2 是这种 F2 编码的性质。它们不是经验遗传力。Fisher 的分解把表型方差分成遗传部分和环境部分，并把遗传方差分成加性部分和显性部分 [68]。East 的多因子杂交是同一座桥梁的实验对应 [69, 70]。
+
+### 1.2.7 上位、外显率与表现度
+
+当因子相互作用，或某一基因型并不总是产生通常表型时，孟德尔比例也会改变。Bateson、Saunders 和 Punnett 报告，香豌豆的有色花在两个不同等位基因对的因子同时存在时出现，两个白花亲本可以产生紫色后代 [75]。Bateson 后来把显性限制在同一等位基因对内部的关系，并引入上位（epistatic）和下位（hypostatic）两词，指掩盖其他因子效应的因子 [76]。不完全外显改变表型比例，并不使基因融合。Timoféeff-Ressovsky 发现，*Drosophila funebris* 的隐性翅脉性状 radius incompletus 并非在每一只纯合蝇中都表现出来，而且不同纯合品系的表现程度不同 [77]。Gardner 和 Ratty 发现，*Drosophila melanogaster* 的瘤状头取决于一个伴性母体效应基因和一个第三染色体上的半显性基因；在 22°C 下，近交品系可见性状的外显率约为 76%，表现度从轻微不规则到巨大的头部增生不等 [78]。
+
 ## 1.3 支持证据
 
 ### 1.3.1 孟德尔所研究性状背后基因的分子克隆
 
-最有力的现代证据来自分子层面：孟德尔本人研究的性状基因已被克隆。皱粒等位基因 r 在淀粉分支酶 I 基因中带有类转座子插入 [12]。茎长基因 Le 编码赤霉素 3β-羟化酶，矮秆等位基因只有一个氨基酸变化 [13, 14]。子叶颜色基因 I 编码叶绿素降解所需的 stay-green 蛋白 [15, 16]。白花基因 A 编码花青素途径的转录因子 [17]。Ellis 等在 150 周年时总结了孟德尔基因的研究现状 [18]，Sussmilch 等讨论了其余三个性状的候选基因 [19]，Feng 等解释了最后三个性状：叶绿素合酶基因上游约 100 kb 的缺失导致黄色豆荚；一个带 Ogre 插入的 MYB 基因和一个带提前终止密码子的 CLE 肽基因解释了可食荚等位基因；CIK 类共受体激酶基因外显子中 5 bp 的缺失与一个修饰位点共同关联带化茎 [20]。这些单基因性状都作为孟德尔单位分离，并定位到单个位点。
+最有力的现代证据来自分子层面：孟德尔本人研究的性状基因已被克隆。皱粒等位基因 r 在淀粉分支酶 I 基因中带有类转座子插入 [12]。茎长基因 Le 编码赤霉素 3β-羟化酶，矮秆等位基因只有一个氨基酸变化 [13, 14]。子叶颜色基因 I 编码叶绿素降解所需的 stay-green 蛋白 [15, 16]。白花基因 A 编码花青素途径的转录因子 [17]。Ellis 等在 150 周年时总结了孟德尔基因的研究现状 [18]。Sussmilch 等讨论了其余三个性状的候选基因 [19]。Shirasawa 等在豆荚形状、豆荚颜色和花序位置的基因仍未鉴定时，确定了一个控制豆荚颜色的基因组区域 [82]。
+
+随后的豌豆基因组组装把这些位点放到染色体上。Kreplak 等报告了豌豆第一份带注释的染色体级参考基因组 [79]。Yang 等改进了参考基因组，构建了 116 份材料的泛基因组，并用 QTL 分析重新发现了 *Le/le* 和 *R/r* [80]。Liu 等组装了‘浙豌 1 号’，重测序 314 份材料，报告了茎长、花色、子叶颜色和种子形状的因果单倍型，以及控制荚形和种脐颜色的基因 [81]。Kreplak 等后来发布了更连续的 Caméor 组装 [83]。Feng 等解释了最后三个孟德尔性状：叶绿素合酶基因上游约 100 kb 的缺失导致黄色豆荚；一个带 Ogre 插入的 MYB 基因和一个带提前终止密码子的 CLE 肽基因解释了可食荚等位基因；CIK 类共受体激酶基因外显子中 5 bp 的缺失与一个修饰位点共同关联带化茎 [20]。该文扩展数据图 1 把七个性状放到七条染色体上：成熟荚形在第 1 和第 5 染色体，子叶颜色在第 2 染色体，种子形状和未熟荚色在第 3 染色体，花序位置在第 4 染色体，茎长在第 5 染色体，种皮和花色在第 6 染色体 [20]。全部七个性状现在都对应到已鉴定的基因或与基因相连的结构变化 [12, 13, 14, 15, 16, 17, 20]。成熟荚形涉及两个基因 P 和 V，带化茎有一个修饰位点 [20]。此处不报告豌豆收集材料中的等位基因频率。
 
 ### 1.3.2 作物中的单位点遗传，以葡萄果色为例
 
-作物育种每天都在用同样的逻辑。葡萄果皮颜色在杂交中表现为单个位点：Kobayashi 等发现 VvmybA1 中的反转录转座子插入与白色果皮相关 [21]，Walker 等证明白色葡萄来自两个相邻、相似的 MYB 调控基因的突变 [22]。鲜食葡萄无核性的主要来源与 MADS-box 基因 VviAGL11 的一个错义突变相关 [23]。
+作物育种每天都在用同样的逻辑。葡萄果皮颜色在杂交中表现为单个位点：Kobayashi 等发现 VvmybA1 中的反转录转座子插入与白色果皮相关 [21]，Walker 等表明白色葡萄来自两个相邻、相似的 MYB 调控基因的突变 [22]。鲜食葡萄无核性的主要来源与 MADS-box 基因 VviAGL11 的一个错义突变相关 [23]。
 
 ## 1.4 反面证据与例外
 
@@ -62,9 +86,11 @@ F1 杂合子 Aa 自交得到 1 AA : 2 Aa : 1 aa，A 为显性时表型为 3:1。
 
 Sandler 和 Novitski 提出“减数分裂驱动”：杂合子产生两类配子的比例不等，从而改变群体中的基因频率 [24]。驱动因子是自私地提高自身传递率的遗传变异，往往以基因组其余部分为代价 [25]。水稻 S5 位点由三个紧密连锁基因组成的“杀手-保护者”系统，同时造成籼粳杂种不育和分离偏离 [26]。作图研究需要专门的偏离统计；Coulton 等用模拟基因型比较了各种检验和多重检验校正 [27]。
 
+在一些作图群体中，偏离很常见。Hall 和 Willis 在 539 株 *Mimulus guttatus* F2 中对 154 个标记基因分型，发现近一半标记（48%）出现显著的传递比率扭曲 [91]。Seymour 等筛查了 492 个通过质量控制的 *Arabidopsis thaliana* F2 群体：经错误发现率校正后，62 个群体（12.6%）出现传递比率扭曲；用较不保守的阈值时，122 个群体（24.8%）被判为偏离 [92]。这些是作图群体中的比例。它们不是对全部有性真核生物的普查。
+
 ### 1.4.3 亲本来源效应
 
-在玉米胚乳中，R-mottled 表型只在 R 等位基因经花粉亲本传递时出现；Kermicle 证明这取决于有性传递的方式，而不只是剂量 [28]。
+在玉米胚乳中，R-mottled 表型只在 R 等位基因经花粉亲本传递时出现；Kermicle 表明这取决于有性传递的方式，而不只是剂量 [28]。
 
 ### 1.4.4 副突变
 
@@ -72,21 +98,25 @@ Brink 描述了玉米 R 位点上一种定向且可能可逆的变化 [29]；现
 
 ### 1.4.5 细胞器遗传
 
-Baur 对花叶天竺葵的研究表明质体携带遗传因子、随机分配，并且在该物种中经卵和精子双亲传递；Hagemann 认为质体遗传理论的功劳应只归于 Baur [31]。
+Correns 报告了 *Mirabilis jalapa* 浅绿和花叶品系的遗传，并简要涉及 *Urtica pilulifera* 和 *Lunaria annua*，指出五个叶绿素性状分属四种遗传类型 [87]。Baur 对花叶天竺葵的研究表明质体携带遗传因子、随机分配，并且在该物种中经卵和精子双亲传递 [88]；Hagemann 认为质体遗传理论的功劳应只归于 Baur [31]。Rhoades 报告了玉米雄性不育的细胞质遗传 [89]，后来得出结论：卵细胞质起主要作用，部分不育植株的花粉不传递不育，并且与所检测的核标记没有连锁 [90]。
 
 ### 1.4.6 多体分离
 
 同源多倍体的配子带两个等位基因，配子系列不同于二倍体期望 [32]；双减数又带来进一步偏离，平衡检验必须把它纳入模型 [33]。
 
+### 1.4.7 基因转换
+
+Holliday 描述了真菌中的基因转换：杂合位点通常给出四分体 2:2 比例，但也出现一个等位基因出现三次、另一个出现一次的异常四分体 [84]。Meselson 和 Radding 提出重组可由单链转移起始，随后可能变成双链交换 [85]。Yang 等测序了 40 株拟南芥 F2 及其亲本，报告小的基因转换片段占全部重组事件的 90% 以上（很可能接近 99%）[86]。基因转换可以使一次减数分裂在某一位点上不是 1:1。颗粒式基因仍然成立。
+
 ## 1.5 地位与理由
 
 ### 1.5.1 地位标签及其理由
 
-**已验证。** “孟德尔记录的性状是单个、可分离的单位”这一预测，已在 DNA 层面对他全部七个豌豆性状得到证实 [18, 20]，分离比例在有性真核生物中普遍重现。各种例外本身也是孟德尔式的：它们都由可识别的基因、染色体或细胞器引起。没有得到验证的是更强的说法，即每个位点在每个杂交中都 1:1 分离；驱动和杀手系统说明并非如此 [24, 26]。
+**已验证。** “孟德尔记录的性状是单个、可分离的单位”这一预测，已在 DNA 层面对他全部七个豌豆性状得到验证 [18, 20]，分离比例在有性真核生物中普遍重现。各种例外本身也是孟德尔式的：它们都由可识别的基因、染色体或细胞器引起。没有得到验证的是更强的说法，即每个位点在每个杂交中都 1:1 分离；驱动和杀手系统说明并非如此 [24, 26]。
 
 ### 1.5.2 什么结果会改变判断
 
-“已验证”标签建立在两个不同的论断之上：遗传是颗粒式的，且 1:1 分离是二倍体有性杂交中的默认基线。只有当等位基因在没有可识别的遗传或表观遗传机制的情况下，常规性地跨代融合为不可逆的中间状态时，颗粒式遗传才会被推翻。如果跨有性真核生物的全基因组调查显示，减数分裂驱动、杀手-保护者位点或其他传递扭曲因子在典型杂交中使很大比例的位点发生分离偏离，而非仅作为局部例外存在，那么“1:1 分离是普遍默认规则”这一更宽泛的论断将转向“部分验证” [24, 25, 26]。传递比率扭曲（TRD）在遗传作图群体中很常见，除自私驱动外的许多过程也能产生这种现象 [42] [需补引: the fraction of loci in a typical cross that show distortion across sexual eukaryotes]。同样，如果有证据表明非 DNA 遗传在没有基于序列或 RNA 介导的机制（如副突变）的情况下常规性地打破等位基因分离，那么颗粒式模型将被迫修正 [29, 30]。
+“已验证”标签建立在两个不同的论断之上：遗传是颗粒式的，且 1:1 分离是二倍体有性杂交中的默认基线。只有当等位基因在没有可识别的遗传或表观遗传机制的情况下，常规性地跨代融合为不可逆的中间状态时，颗粒式遗传才会被推翻。如果跨有性真核生物的全基因组调查显示，减数分裂驱动、杀手-保护者位点或其他传递扭曲因子在典型杂交中使很大比例的位点发生分离偏离，而非仅作为局部例外存在，那么“1:1 分离是普遍默认规则”这一更宽泛的论断将转向“部分验证” [24, 25, 26]。传递比率扭曲（TRD）在遗传作图群体中很常见，除自私驱动外的许多过程也能产生这种现象 [42]。在一个 539 株的 *Mimulus* F2 中，48% 的标记发生偏离 [91]。在 492 个 *Arabidopsis* F2 群体中，经错误发现率校正后 12.6% 出现偏离，用较不保守的阈值时为 24.8% [92]。这些比例描述的是作图群体。跨有性真核生物的偏离普查仍然缺失。同样，如果有证据表明非 DNA 遗传在没有基于序列或 RNA 介导的机制（如副突变）的情况下常规性地打破等位基因分离，那么颗粒式模型将被迫修正 [29, 30]。
 
 ## 1.6 植物、作物与葡萄
 
@@ -104,7 +134,7 @@ Baur 对花叶天竺葵的研究表明质体携带遗传因子、随机分配，
 
 ### 1.6.4 嵌合体
 
-茎尖是一个分层的分生组织（meristem），外层是**原套（tunica）**（表层的一个或多个细胞层），内层是**原体（corpus）**（下方的细胞团）。当某个体细胞突变在其中一层固定下来，植株就可以作为**周缘嵌合体（periclinal chimera）**持续存在，不同的细胞层各自维持独立的基因型 [37]。在曼陀罗属（*Datura*）中，Satina、Blakeslee 和 Avery 利用周缘嵌合体中的诱导多倍体，证明了茎尖有三个细胞层（germ layers）[37]。在葡萄属（*Vitis*）中，茎尖分生组织分为两层：**L1** 是外层，**L2** 是内层 [38]。L2 产生配子。因为扦插无性繁殖会把两层同时带入新梢，周缘嵌合体可以在克隆世代间保持稳定 [38]。从整片葡萄叶提取的 DNA 混合了 L1 和 L2 的细胞。在莫尼耶皮诺（Pinot Meunier）中，叶片 DNA 在 VVS2 简单重复序列（SSR）位点上显示出三个等位基因 [38]。通过**体细胞胚胎发生（somatic embryogenesis）**（不经有性杂交，由体细胞再生植株）将两层分离后，再生植株具有各不相同的 DNA 图谱，也不同于亲本，并出现新的表型 [38]。这些遗传差异反映的是单个克隆品种内部的不同体细胞层，而不是孟德尔分离。分层结构也影响哪些变异可以遗传或被清除：局限于 L1 的突变对 L2 不可见，因而不会进入配子，而分生组织中细胞谱系之间的竞争可能清除某一层（见 11.4 节和 11.7 节）。
+茎尖是一个分层的分生组织（meristem），外层是**原套（tunica）**（表层的一个或多个细胞层），内层是**原体（corpus）**（下方的细胞团）。当某个体细胞突变在其中一层固定下来，植株就可以作为**周缘嵌合体（periclinal chimera）**持续存在，不同的细胞层各自维持独立的基因型 [37]。在曼陀罗属（*Datura*）中，Satina、Blakeslee 和 Avery 利用周缘嵌合体中的诱导多倍体，表明茎尖有三个细胞层（germ layers）[37]。在葡萄属（*Vitis*）中，茎尖分生组织分为两层：**L1** 是外层，**L2** 是内层 [38]。L2 产生配子。因为扦插无性繁殖会把两层同时带入新梢，周缘嵌合体可以在克隆世代间保持稳定 [38]。从整片葡萄叶提取的 DNA 混合了 L1 和 L2 的细胞。在莫尼耶皮诺（Pinot Meunier）中，叶片 DNA 在 VVS2 简单重复序列（SSR）位点上显示出三个等位基因 [38]。通过**体细胞胚胎发生（somatic embryogenesis）**（不经有性杂交，由体细胞再生植株）将两层分离后，再生植株具有各不相同的 DNA 图谱，也不同于亲本，并出现新的表型 [38]。这些遗传差异反映的是单个克隆品种内部的不同体细胞层，而不是孟德尔分离。分层结构也影响哪些变异可以遗传或被清除：局限于 L1 的突变对 L2 不可见，因而不会进入配子，而分生组织中细胞谱系之间的竞争可能清除某一层（见 11.4 节和 11.7 节）。
 
 ## 1.7 用公开数据检验
 
@@ -130,60 +160,64 @@ Baur 对花叶天竺葵的研究表明质体携带遗传因子、随机分配，
 
 ## 1.8 近年新发现（2015–2026）
 
-1957 年减数分裂驱动的命名 [24]、Burt 2003 年的构想 [39] 以及 2012 年水稻 S5 的论文 [26] 均早于 2015 年；2015–2026 年的发现见 [25] 以及 [40] 至 [57]。
+1957 年减数分裂驱动的命名 [24]、Burt 2003 年的构想 [39] 以及 2012 年水稻 S5 的论文 [26] 均早于 2015 年。本章引用的 2015–2026 年论文包括 [25]、[27]、[40] 至 [57] 和 [59]，以及 [79] 至 [116] 中的 2015–2026 年研究。该编号区间里的其余文献，是用于历史和例外的更早来源。
 
 ### 1.8.1 减数分裂驱动与传递比率扭曲的全基因组图谱
 
-在 2015 年之前，减数分裂驱动于 1957 年被命名 [24]，而 2012 年三基因组成的水稻 S5 位点表明连锁元件可以将分离偏离与杂种不育耦合起来 [26]。在 2015–2026 年间，Lindholm 等综述了驱动因子的扩散及其限制，指出只要二倍体产生单倍体阶段就可能出现驱动，并可能影响配子发生、育性、个体行为、交配系统、种群存续和生殖隔离 [25]。
+在 2015 年之前，减数分裂驱动于 1957 年被命名 [24]，而 2012 年三基因组成的水稻 S5 位点表明连锁元件可以将分离偏离与杂种不育耦合起来 [26]。在 2015–2026 年间，Lindholm 等综述了驱动因子的扩散及其限制，指出只要二倍体产生单倍体阶段就可能出现驱动，并可能影响配子发生、育性、个体行为、交配系统、群体存续和生殖隔离 [25]。
 
 Fishman 和 McIntosh 综述了植物和动物中传递比率扭曲的检测方法与成因，指出它在作图群体中很常见，可能源于非自私过程或杂合亲本与基因分型后代之间任何环节的选择 [42]。Coulton 等用模拟基因型数据评估了偏离检验方法 [27]；基因型检测、测序深度和亲本鉴定仍需核查。对两株 *Arabidopsis lyrata* x *A. halleri* F1 杂种进行混合花粉与体细胞测序，在两份花粉样本中均发现三个偏离位点，并估算出大约每 244,000 年出现一个新的高频扭曲因子，这一估计仅来自一对物种的两株 F1 杂种 [43]。在水稻中，一个野生与栽培种杂种不育 QTL 编码一套毒素-解毒因子（toxin-antidote）系统 [45]，Sc 拷贝数变异在 *japonica*–*indica* 杂种中造成分离偏离 [46]，而两个 RHS12 基因作为天然基因驱动使雄配子传递发生偏离 [47]。雌性减数分裂的不对称性有利于自私着丝粒，在杂种小鼠中它们通过一条特定通路从纺锤体微管上脱离 [48]；着丝粒驱动及其对着丝粒蛋白演化的可能影响见综述 [49]。
 
 ### 1.8.2 工程基因驱动：人为设计的非孟德尔遗传
 
-非孟德尔传递如今也成为一种人为设计的工具。Burt 提出改造位点特异性自私基因，以使遗传发生偏离并在自然种群中扩散特定性状或遗传负荷 [39]。Hammond 等利用 CRISPR-Cas9 在 *Anopheles gambiae* 中构建了靶向雌性繁殖的基因驱动，在三个靶位点实现了 91.4% 至 99.6% 的传递率，表明工程元件可以被设计用来打破 1:1 孟德尔遗传 [40]。
+非孟德尔传递如今也成为一种人为设计的工具。Burt 提出改造位点特异性自私基因，以使遗传发生偏离并在自然群体中扩散特定性状或遗传负荷 [39]。Hammond 等利用 CRISPR-Cas9 在 *Anopheles gambiae* 中构建了靶向雌性繁殖的基因驱动，在三个靶位点实现了 91.4% 至 99.6% 的传递率，表明工程元件可以被设计用来打破 1:1 孟德尔遗传 [40]。
 
-与天然驱动因子一样，这类构建体即使存在适合度代价也能扩散 [25, 39, 50]，但在野生种群中取得成功面临两重限制。第一，在笼养的 *Anopheles gambiae* 中，一种针对雌性育性的驱动得以扩散，但在 25 代内，靶位点上抗切割的功能性突变以符合正选择的速率扩散开来 [50]。在 *Drosophila melanogaster* 中，抗性等位基因在生殖系以及受精后经母源沉积的 Cas9 作用下高频形成 [52]。相反，在笼养 *Anopheles gambiae* 中靶向 *doublesex* 的驱动在 7 至 11 代内携带率达到 100% 并导致种群崩溃，在那些实验中并未选择出抗性等位基因 [51]。第二，自我扩散型驱动引发了生态与生物安全方面的担忧 [需补引: ecological and biosafety concerns of self-propagating drives]。一项建模研究得出结论，即使是已报道中效率最低的驱动也可能具有高度入侵性，少量释放即可入侵本地及相连种群 [53] [需补引: field or containment studies of ecological risk of engineered gene drives]。
+与天然驱动因子一样，这类构建体即使存在适合度代价也能扩散 [25, 39, 50]，但在野生群体中取得成功面临两重限制。第一，在笼养的 *Anopheles gambiae* 中，一种针对雌性育性的驱动得以扩散，但在 25 代内，靶位点上抗切割的功能性突变以符合正选择的速率扩散开来 [50]。在 *Drosophila melanogaster* 中，抗性等位基因在生殖系以及受精后经母源沉积的 Cas9 作用下高频形成 [52]。相反，在笼养 *Anopheles gambiae* 中靶向 *doublesex* 的驱动在 7 至 11 代内携带率达到 100% 并导致群体崩溃，在那些实验中并未选择出抗性等位基因 [51]。第二，自我扩散型驱动引发了生态与生物安全方面的担忧。Esvelt 等阐述了 RNA 导向基因驱动的能力、限制和预防策略，并呼吁就生态效应和跨境扩散进行公开讨论 [93]。Oye 等主张在基因驱动用于野外之前填补监管空白，并建议分子封闭、受控田间试验和逐案评估 [94]。Akbari 等建议实验室基因驱动工作同时采用分子、生态、生殖和屏障封闭 [95]。一项建模研究得出结论，即使是已报道中效率最低的驱动也可能具有高度入侵性，少量释放即可入侵本地及相连群体 [53]。
+
+在本章核实过的论文中，没有记录到工程化自我扩散基因驱动的田间释放。最接近的证据来自封闭实验和另一类释放。Hammond 等在年龄结构的 *Anopheles gambiae* 大型室内笼中测试了 *doublesex* 驱动；驱动得以扩散，在一年内抑制了群体，并且在那些笼中没有选择出抗性 [96]。Lanzaro 等讨论了带基因驱动的转基因蚊田间试验的选址，并把实体岛屿视为最佳候选；他们没有报告释放 [97]。Yao 等报告了 2019 年在布基纳法索对遗传修饰不育雄性 *Anopheles coluzzii* 的标记-释放-重捕；那次释放是不育雄蚊试验，不是基因驱动 [98]。
 
 ### 1.8.3 泛基因组中的有无变异与“单一参考”的位点观
 
 经典孟德尔记法将位点建模为带有替代等位基因的固定染色体位置。Liao 等利用 47 个分相二倍体组装构建了人类泛基因组参考；相对于 GRCh38，它增加了 1.19 亿个碱基对的常染色质多态序列（其中约 9,000 万来自结构变异）和 1,115 个基因重复 [41]。与基于 GRCh38 的流程相比，用该泛基因组分析短读长数据使小变异发现错误减少了 34%，并使每个单倍型检出的结构变异增加了 104% [41]。
 
-这一转变可能影响分离计数。结构变异本身就是孟德尔部分性状的分子基础：皱粒涉及类转座子插入 [12]，黄色豆荚涉及叶绿素合酶基因上游约 100 kb 的缺失 [20]。作为一项此处未检验的推断，在单一线性参考基因组下，结构等位基因可能表现为缺失基因型、无效等位基因或虚假的分离偏离，而在泛基因组下则可能被记录为替代单倍型。植物组装体显示出类似的变异：大豆基于图的泛基因组揭示了将短读长比对到单一参考基因组无法检出的变异 [54]，水稻泛基因组揭示了仅凭 SNP 和单一参考无法检出的表型相关变异 [55]；26 个玉米基因组显示总基因集存在高度变异 [56]；在霞多丽（Chardonnay）葡萄中，七分之一的基因是半合子，而结构变异在克隆谱系中作为隐性杂合子不断积累 [57] [需补引: crop or plant studies showing Mendelian segregation of presence-absence variants in crosses]。
+这一转变可能影响分离计数。结构变异本身就是孟德尔部分性状的分子基础：皱粒涉及类转座子插入 [12]，黄色豆荚涉及叶绿素合酶基因上游约 100 kb 的缺失 [20]。作为一项此处未检验的推断，在单一线性参考基因组下，结构等位基因可能表现为缺失基因型、无效等位基因或虚假的分离偏离，而在泛基因组下则可能被记录为替代单倍型。植物组装体显示出类似的变异：大豆基于图的泛基因组揭示了将短读长比对到单一参考基因组无法检出的变异 [54]，水稻泛基因组揭示了仅凭 SNP 和单一参考无法检出的表型相关变异 [55]；26 个玉米基因组显示总基因集存在高度变异 [56]；在霞多丽（Chardonnay）葡萄中，七分之一的基因是半合子，而结构变异在克隆谱系中作为隐性杂合子不断积累 [57]。
+
+有无变异可以放到遗传图谱上。Shen 等在 209 株高粱 F2 中把 325 个 PAV 标记与 49 个 SSR 标记作图；112 个标记（104 个 PAV 和 8 个 SSR）在 P < 0.05 时偏离期望的孟德尔比例 [99]。Fu 等在 91 个玉米互交 B73 × Mo17 重组自交系上定位了插入缺失多态标记，其中包括有无型 PCR 多态，并发现该 IBM 群体中约 32% 的骨架标记出现显著分离偏离 [100]。这些研究表明 PAV 标记可以分离并被作图。它们并不确立每一个 PAV 都普遍符合 3:1 或 1:1。
 
 ## 1.9 常见错误
 
-- 把 3:1 的表型比例当作单基因的证明：在小家系中，两个连锁基因或一个显性抑制基因也能给出同样的比例。
+- 把 3:1 的表型比例当作单基因的证据：在小家系中，两个连锁基因或一个显性抑制基因也能给出同样的比例。
 - 在检查基因型检测、深度和亲本鉴定之前，就把作图家系中的偏离解读为生物学现象。
 - 把同一品种克隆之间的差异叫作“分离”。
 - 把混合叶片 DNA 中某个 SSR 位点上的三个等位基因当作三个分生组织层或孟德尔分离的证据：葡萄中三等位基因的叶片图谱可能来自携带不同等位基因的两个独立细胞层（L1 和 L2），因此层数应直接测定，而不应根据混合叶片组织来假定 [38]。
 - 在未核查是否可能反映未被代表的变异之前，就把单一参考短读长数据中的缺失基因型或表观偏离解读为非孟德尔生物学现象 [54, 55]。
-- 在未考虑适合度代价、其他限制因素或抗性等位基因的情况下，假定天然或工程驱动因子会横扫至固定 [25, 39, 50]。
+- 在未考虑适合度代价、其他限制因素或抗性等位基因的情况下，假定天然或工程驱动因子会扩散并达到固定 [25, 39, 50]。
 
 ## 1.10 未解决的问题
 
 ### 1.10.1 驱动和杀手-保护者系统在作物杂种中有多常见？它们是否限制了育种引入野生等位基因的位置？
 
-在水稻中，杀手-保护者、毒素-解毒因子和剂量抑制位点在 *indica*–*japonica* 杂交以及野生与栽培种杂交中引起杂种不育和分离偏离 [26, 45, 46, 47]，而只要二倍体产生单倍体阶段就可能发生驱动 [25]。在水稻之外，这类位点阻断野生种向作物渐渗的频率有多高仍不清楚 [需补引: surveys of segregation distortion and killer-protector loci in crops other than rice, and in wild-to-crop introgression]。分离偏离在作图群体中很常见 [42]，尽管不同统计方法的检出效果存在差异 [27]。解决这一问题需要跨多个属的大规模、深度测序的作物-野生种杂交家系，并结合精细定位，以将自私位点与一般的杂种不亲和区分开来。
+在水稻中，杀手-保护者、毒素-解毒因子和剂量抑制位点在 *indica*–*japonica* 杂交以及野生与栽培种杂交中引起杂种不育和分离偏离 [26, 45, 46, 47]，而只要二倍体产生单倍体阶段就可能发生驱动 [25]。Zamir 和 Tadmor 发现，在 *Lens*、*Capsicum* 和 *Lycopersicon* 的种间后代中，114 个基因中有 61 个（54%）偏离单基因比例，而种内后代中 52 个基因里有 7 个（13%）偏离 [101]。Endo 综述了来自 *Aegilops* 的杀配子染色体：它们在小麦中优先传递，因为缺少这些染色体的配子会不育 [102]。Berube 等描述了玉米–大刍草杂种中的大刍草花粉驱动，这是第 5 染色体上依赖 RNAi 的花粉驱动 [103]。Ricou 等鉴定了拟南芥地方自然群体中一个花粉杀手的基因 [104]。在水稻之外，这类位点阻断野生种向作物渐渗的频率有多高仍不清楚。分离偏离在作图群体中很常见 [42]，尽管不同统计方法的检出效果存在差异 [27]。解决这一问题需要跨多个属的大规模、深度测序的作物-野生种杂交家系，并结合精细定位，以将自私位点与一般的杂种不亲和区分开来。作物-野生种驱动和杀手区段的频率仍然未知。
 
 ### 1.10.2 在减数分裂很少的克隆繁殖多年生作物中，类似副突变的状态有多稳定？
 
-副突变在玉米中得以确立，后来在小鼠中也有记录，其中 RNA 介导的表观遗传变化可遗传多代 [29, 30]。在葡萄等克隆繁殖的多年生作物中，类似的等位基因间状态转移是否会在数十年的无性繁殖中出现并持续存在，目前在很大程度上尚未检验 [需补引: empirical studies of paramutation or heritable epialleles in clonally propagated perennials]。克隆葡萄品种可能携带周缘嵌合体 [38]，且结构变异在克隆谱系中作为隐性杂合子积累 [57]，因此任何检验都需要从同一材料中区分 DNA 变化与可逆的表观遗传状态。对同一品种的体细胞胚胎发生再生植株和有性自交后代进行配对的全基因组、甲基化组和小 RNA 测序，将能直接检验有丝分裂稳定性和减数分裂持续性。
+副突变在玉米中得以确立，后来在小鼠中也有记录，其中 RNA 介导的表观遗传变化可遗传多代 [29, 30]。本章没有核实到葡萄副突变论文。最接近的证据来自其他系统和葡萄甲基化。Ong-Abdullah 等表明，油棕中与 Karma 相关的 LINE 低甲基化导致 mantled 体细胞无性系变异，回复体中甲基化的恢复解释了非孟德尔遗传 [105]。Varela 等发现，在两个葡萄园中种植的 Malbec 植株，其 DNA 甲基化差异依赖于克隆 [106]。在葡萄等克隆繁殖的多年生作物中，类似的等位基因间状态转移是否会在数十年的无性繁殖中出现并持续存在，仍然未经检验。克隆葡萄品种可能携带周缘嵌合体 [38]，且结构变异在克隆谱系中作为隐性杂合子积累 [57]，因此任何检验都需要从同一材料中区分 DNA 变化与可逆的表观遗传状态。对同一品种的体细胞胚胎发生再生植株和有性自交后代进行配对的全基因组、甲基化组和小 RNA 测序，将能直接检验有丝分裂稳定性和减数分裂持续性。葡萄副突变仍然未经检验。
 
 ### 1.10.3 像葡萄 SDR 这样重组被抑制的性别区域，如何长期保持单倍型完整？
 
-在葡萄属（*Vitis*）中，性别决定区（SDR）在已研究的野生种中保持保守边界且不发生重组，而栽培两性花葡萄则通过至少两次独立重组产生了嵌合的雄性–雌性单倍型 [36]。重组抑制维持了不育因子之间的连锁，但理论预测不重组区域会积累有害变异（见关于 Muller 棘轮的第 11 章）[需补引: population-genetic analyses of mutation load or gene conversion in the Vitis SDR]。目前野生和栽培 *Vitis* 中已具备单倍型解析的 X、Y 和 Yh 组装 [34, 35]。通过比较群体基因组学测量有害负荷、结构重排和低水平基因转换，将有助于阐明 SDR 单倍型如何避免退化。
+在葡萄属（*Vitis*）中，性别决定区（SDR）在已研究的野生种中保持保守边界且不发生重组，而栽培两性花葡萄则通过至少两次独立重组产生了嵌合的雄性–雌性单倍型 [36]。Massonnet 等后来表明，葡萄 SDR 约为 200 kb，同源区域存在于开花植物中，*Vitis* 和 *Muscadinia* 的 SDR 重组受到抑制，而 *Tetrastigma* 似乎仍发生重组 [107]。Xiao 等比较了葡萄的杂交、自交和克隆，报告自交清除大部分有害和结构负荷，而克隆将其掩盖；经过九代自交后，基因组的 4.3% 仍保持杂合 [108]。这些论文没有普查 *Vitis* SDR 内部的突变负荷或基因转换。重组抑制维持了不育因子之间的连锁，但理论预测不重组区域会积累有害变异（见关于 Muller 棘轮的第 11 章）。目前野生和栽培 *Vitis* 中已具备单倍型解析的 X、Y 和 Yh 组装 [34, 35]。通过比较群体基因组学测量有害负荷、结构重排和低水平基因转换，将有助于阐明 SDR 单倍型如何避免退化。负荷与转换问题仍然开放。
 
 ### 1.10.4 传递扭曲在野生群体中多大程度改变等位基因频率？
 
-Sandler 和 Novitski 表明，配子的不等传递可以改变群体基因频率 [24]，Lindholm 等综述了驱动因子的扩散及其限制，指出其对配子发生、育性、交配系统、种群存续和生殖隔离的影响 [25]。作图群体的偏离模式已有综述 [42]，而对两株 *Arabidopsis lyrata* x *A. halleri* F1 杂种的混合花粉测序估算出大约每 244,000 年出现一个新的高频扭曲因子 [43]。不过，在自然界中，传递扭曲在多大程度上驱动持续的等位基因频率变化，而不是被适合度代价、抑制因子或遗传漂变所遏制，仍是一个开放问题。当家系大小提供足够功效时，实验室杂交可以检测到偏离（图 1.3）。对野生等位基因频率进行时间序列监测，并结合来自同一种群的受控杂交，将能把活跃驱动与选择和漂变区分开来 [需补引: time-series field measurements of meiotic driver allele frequencies in wild populations]。
+Sandler 和 Novitski 表明，配子的不等传递可以改变群体基因频率 [24]，Lindholm 等综述了驱动因子的扩散及其限制，指出其对配子发生、育性、交配系统、群体存续和生殖隔离的影响 [25]。作图群体的偏离模式已有综述 [42]，而对两株 *Arabidopsis lyrata* x *A. halleri* F1 杂种的混合花粉测序估算出大约每 244,000 年出现一个新的高频扭曲因子 [43]。Manser 等追踪一个野生家鼠群体，发现 t 单倍型频率在 5.5 年内显著下降，他们的模型部分归因于多雄交配 [109]。同一系统的后续系列报告，682 窝中有 47% 由不止一只雄鼠所生，携带驱动的雄鼠在精子竞争中受损，驱动频率在 4.5 年内下降 [110]。这些是小鼠 t 单倍型的野外系列。它们不是对其他驱动因子的一般答案。不过，在自然界中，传递扭曲在多大程度上驱动持续的等位基因频率变化，而不是被适合度代价、抑制因子或遗传漂变所遏制，仍是一个开放问题。当家系大小提供足够功效时，实验室杂交可以检测到偏离（图 1.3）。对野生等位基因频率进行时间序列监测，并结合来自同一群体的受控杂交，将能把活跃驱动与选择和漂变区分开来。
 
 ### 1.10.5 副突变、印记和驱动是否共享机制，还是彼此独立的现象？
 
-亲本来源效应、副突变和减数分裂驱动都偏离孟德尔期望，但它们已知的机制各不相同。玉米 R-mottled 胚乳取决于传递亲本的性别 [28]，副突变涉及同源等位基因之间由 RNA 介导的反式表观遗传转换 [29, 30]，而减数分裂驱动依赖于自私变异或杀手-保护者基因 [25, 26]，或杂种小鼠中利用特定通路的自私着丝粒 [48]。果蝇（*Drosophila*）雄性驱动研究聚焦于异染色质调控、小 RNA 通路和核转运 [44]，且 RNA 介导玉米和小鼠中的副突变 [30]，但机制重叠尚未确立 [需补引: direct tests of molecular overlap between imprinting, paramutation and meiotic drive]。现有证据来自不同的模式系统 [26, 28, 29, 30, 44, 48]。在同时表现出多种现象的物种中扰动候选 RNA 沉默和染色质通路，将能检验是否存在共享机制。
+亲本来源效应、副突变和减数分裂驱动都偏离孟德尔期望，但它们已知的机制各不相同。玉米 R-mottled 胚乳取决于传递亲本的性别 [28]，副突变涉及同源等位基因之间由 RNA 介导的反式表观遗传转换 [29, 30]，而减数分裂驱动依赖于自私变异或杀手-保护者基因 [25, 26]，或杂种小鼠中利用特定通路的自私着丝粒 [48]。果蝇（*Drosophila*）雄性驱动研究聚焦于异染色质调控、小 RNA 通路和核转运 [44]，且 RNA 介导玉米和小鼠中的副突变 [30]。本章没有核实到表明印记、副突变和驱动共享同一套机制的直接检验。最接近的分别发表的论文是：Watanabe 等发现 piRNA 通路是小鼠印记 *Rasgrf1* 位点从头甲基化所必需的 [111]；de Vanssay 等描述了果蝇中与 piRNA 产生位点出现相关的副突变 [112]。机制重叠尚未确立。现有证据来自不同的模式系统 [26, 28, 29, 30, 44, 48, 111, 112]。在同时表现出多种现象的物种中扰动候选 RNA 沉默和染色质通路，将能检验是否存在共享机制。重叠问题仍然开放。
 
 ### 1.10.6 非孟德尔元件的适合度代价是多少，能否测量？
 
-自私驱动因子往往以损害基因组其余部分和个体为代价发挥作用，限制其入侵的因素见综述 [25]。工程基因驱动面临类似的权衡：它们可以在存在负面适合度效应的情况下引入性状 [50]，而在笼养 *Anopheles gambiae* 的 *doublesex* 驱动中，产卵量下降直至种群崩溃 [51]。然而，在自然系统中，将驱动因子的内在代价与不重组单倍型中连锁的有害突变区分开来十分困难 [需补引: empirical studies separating intrinsic driver fitness costs from linked mutational load]。此处引用的实验证据来自笼养 *Anopheles gambiae* 驱动 [40, 50, 51]，而天然驱动因子见综述 [25]。在等基因系中对驱动位点进行靶向编辑，并结合自然条件下的适合度测定，将能把内在代价与连锁负荷分离开来。
+自私驱动因子往往以损害基因组其余部分和个体为代价发挥作用，限制其入侵的因素见综述 [25]。工程基因驱动面临类似的权衡：它们可以在存在负面适合度效应的情况下引入性状 [50]，而在笼养 *Anopheles gambiae* 的 *doublesex* 驱动中，产卵量下降直至群体崩溃 [51]。Fishman 和 Saunders 发现，*Mimulus* 中一个与着丝粒相关的驱动等位基因具有雌性传递优势，纯合子花粉活力下降 [113]。Fishman 和 Kelly 后来在野外测量了隐性结实代价，并写道这些代价最可能来自有害突变的搭载 [114]。Navarro-Domínguez 等发现，*Drosophila melanogaster* 的 *SD-Mal* 染色体积累了致死突变、过量非同义突变和过量转座元件插入 [115]。Larner 等测量了雌性 *Drosophila pseudoobscura* 中一个 X 连锁驱动因子的强烈隐性适合度代价 [116]。在自然系统中，将驱动因子的内在代价与不重组单倍型中连锁的有害突变区分开来仍然困难。此处引用的实验证据来自笼养 *Anopheles gambiae* 驱动 [40, 50, 51]，而天然驱动因子见综述 [25]。在等基因系中对驱动位点进行靶向编辑，并结合自然条件下的适合度测定，将能把内在代价与连锁负荷分离开来。
 
 ## 图
 
@@ -193,11 +227,15 @@ Sandler 和 Novitski 表明，配子的不等传递可以改变群体基因频�
 
 ![图 1.2](../figures/ch01/fig01_2_mendel_exceptions_schematic.png)
 
-**图 1.2.** 孟德尔两条定律与六类例外。本书绘制的示意图（图中文字为英文）。
+**图 1.2.** 该示意图画出孟德尔两条定律与该图中的六类例外。基因转换见 1.4.7 节。本书绘制的示意图（图中文字为英文）。
 
 ![图 1.3](../figures/ch01/fig01_3_segregation_power_sim.png)
 
 **图 1.3.** 1:1 卡方检验检测分离偏离的功效随家系大小的变化（k 为某一等位基因的传递比例）。模拟数据，每点 20,000 次；由 [`scripts/ch01_mendel_figures.py`](../scripts/ch01_mendel_figures.py) 生成。
+
+![图 1.4](../figures/ch01/fig01_4_polygenic_convergence.png)
+
+**图 1.4.** 从孟德尔遗传到数量遗传的桥梁。图 (a)：n = 1、2、5 和 20 个加性位点的精确 F2 分布；当 n = 20 时，离散分布接近具有相同均值和方差的高斯分布；这是数学说明，不是数据。图 (b)：Fisher 方差分解 VP = VG + VE 以及 VG = VA + VD；图中数字来自加性 F2 模型，不是经验估计。图中文字为英文。由 [`scripts/fig01_4_polygenic_convergence.py`](../scripts/fig01_4_polygenic_convergence.py) 生成。
 
 ## 参考文献
 
@@ -258,3 +296,62 @@ Sandler 和 Novitski 表明，配子的不等传递可以改变群体基因频�
 55. Qin P, Lu H, Du H, et al. (2021) Pan-genome analysis of 33 genetically diverse rice accessions reveals hidden genomic variations. *Cell* 184:3542-3558.e16. https://doi.org/10.1016/j.cell.2021.04.046
 56. Hufford MB, Seetharam AS, Woodhouse MR, et al. (2021) De novo assembly, annotation, and comparative analysis of 26 diverse maize genomes. *Science* 373:655-662. https://doi.org/10.1126/science.abg5289
 57. Zhou Y, Minio A, Massonnet M, et al. (2019) The population genetics of structural variants in grapevine domestication. *Nature Plants* 5:965-979. https://doi.org/10.1038/s41477-019-0507-8
+58. Mendel G (1866) Versuche über Pflanzen-Hybriden. Im Verlage des Vereines. https://doi.org/10.5962/bhl.title.61004
+59. Abbott S, Fairbanks DJ (2016) Experiments on Plant Hybrids by Gregor Mendel. *Genetics* 204:407-422. https://doi.org/10.1534/genetics.116.195198
+60. de Vries H (1900) Das Spaltungsgesetz der Bastarde. *Berichte der Deutschen Botanischen Gesellschaft* 18:83-90. https://doi.org/10.1111/j.1438-8677.1900.tb04884.x
+61. Correns C (1900) G. Mendel's Regel über das Verhalten der Nachkommenschaft der Rassenbastarde. *Berichte der Deutschen Botanischen Gesellschaft* 18:158-168. https://doi.org/10.1111/j.1438-8677.1900.tb04893.x
+62. Tschermak E (1900) Ueber künstliche Kreuzung bei Pisum sativum. *Berichte der Deutschen Botanischen Gesellschaft* 18:232-239. https://doi.org/10.1111/j.1438-8677.1900.tb04903.x
+63. Bateson W, Mendel G, Wheeler WM (1902) Mendel's principles of heredity; a defence. University press. https://doi.org/10.5962/bhl.title.46238
+64. Weldon WFR (1902) MENDEL'S LAWS OF ALTERNATIVE INHERITANCE IN PEAS. *Biometrika* 1:228-254. https://doi.org/10.1093/biomet/1.2.228
+65. Edwards AWF (1986) ARE MENDEL'S RESULTS REALLY TOO CLOSE? *Biological Reviews* 61:295-312. https://doi.org/10.1111/j.1469-185x.1986.tb00656.x
+66. Fairbanks DJ, Rytting B (2001) Mendelian controversies: a botanical and historical review. *American Journal of Botany* 88:737-752. https://doi.org/10.2307/2657027
+67. Franklin A, Edwards AWF, Fairbanks DJ, et al. (2008) Ending the Mendel-Fisher Controversy. University of Pittsburgh Press. https://doi.org/10.2307/j.ctv10tq47g
+68. Fisher RA (1918) XV.—The Correlation between Relatives on the Supposition of Mendelian Inheritance. *Transactions of the Royal Society of Edinburgh* 52:399-433. https://doi.org/10.1017/s0080456800012163
+69. East EM (1910) A Mendelian Interpretation of Variation that is Apparently Continuous. *The American Naturalist* 44:65-82. https://doi.org/10.1086/279117
+70. East EM (1916) Studies On Size Inheritance in Nicotiana. *Genetics* 1:164-176. https://doi.org/10.1093/genetics/1.2.164
+71. Wright S (1921) SYSTEMS OF MATING. I. THE BIOMETRIC RELATIONS BETWEEN PARENT AND OFFSPRING. *Genetics* 6:111-123. https://doi.org/10.1093/genetics/6.2.111
+72. Wright S (1922) Coefficients of Inbreeding and Relationship. *The American Naturalist* 56:330-338. https://doi.org/10.1086/279872
+73. Haldane JBS (1990) A mathematical theory of natural and artificial selection—I. *Bulletin of Mathematical Biology* 52:209-240. https://doi.org/10.1007/BF02459574
+74. Johannsen W (1911) The Genotype Conception of Heredity. *The American Naturalist* 45:129-159. https://doi.org/10.1086/279202
+75. Bateson W, Saunders ER, Punnett RC (1906) Further experiments on inheritance in sweet peas and stocks: preliminary account. *Proceedings of the Royal Society of London. Series B, Containing Papers of a Biological Character* 77:236-238. https://doi.org/10.1098/rspb.1906.0013
+76. Bateson W, Mendel G (1909) Mendel's principles of heredity. University Press. https://doi.org/10.5962/bhl.title.44575
+77. Timoféeff-Ressovsky NW (1927) STUDIES ON THE PHENOTYPIC MANIFESTATION OF HEREDITARY FACTORS. I. ON THE PHENOTYPIC MANIFESTATION OF THE GENOVARIATION RADIUS INCOMPLETUS IN DROSOPHILA FUNEBRIS. *Genetics* 12:128-198. https://doi.org/10.1093/genetics/12.2.128
+78. Gardner EJ, Ratty FJ (1952) PENETRANCE AND EXPRESSIVITY OF TUMOROUS HEAD IN DROSOPHILA MELANOGASTER AND RELATIVE VIABILITY OF FLIES CARRYING TUMOROUS HEAD GENES. *Genetics* 37:49-61. https://doi.org/10.1093/genetics/37.1.49
+79. Kreplak J, Madoui MA, Cápal P, et al. (2019) A reference genome for pea provides insight into legume genome evolution. *Nature Genetics* 51:1411-1422. https://doi.org/10.1038/s41588-019-0480-1
+80. Yang T, Liu R, Luo Y, et al. (2022) Improved pea reference genome and pan-genome highlight genomic features and evolutionary characteristics. *Nature Genetics* 54:1553-1563. https://doi.org/10.1038/s41588-022-01172-2
+81. Liu N, Lyu X, Zhang X, et al. (2024) Reference genome sequence and population genomic analysis of peas provide insights into the genetic basis of Mendelian and other agronomic traits. *Nature Genetics* 56:1964-1974. https://doi.org/10.1038/s41588-024-01867-8
+82. Shirasawa K, Sasaki K, Hirakawa H, et al. (2021) Genomic region associated with pod color variation in pea (Pisum sativum). *G3 Genes|Genomes|Genetics* 11:jkab081. https://doi.org/10.1093/g3journal/jkab081
+83. Kreplak J, Novák P, Ávila Robledillo L, et al. (2026) A new genome assembly of the pea cultivar ‘Caméor’ provides resources for functional genomics and genetics. *Scientific Data* 13:1079. https://doi.org/10.1038/s41597-026-07347-4
+84. Holliday R (1964) A mechanism for gene conversion in fungi. *Genetical Research* 5:282-304. https://doi.org/10.1017/S0016672300001233
+85. Meselson MS, Radding CM (1975) A general model for genetic recombination. *Proceedings of the National Academy of Sciences* 72:358-361. https://doi.org/10.1073/pnas.72.1.358
+86. Yang S, Yuan Y, Wang L, et al. (2012) Great majority of recombination events in Arabidopsis are gene conversion events. *Proceedings of the National Academy of Sciences* 109:20992-20997. https://doi.org/10.1073/pnas.1211827110
+87. Correns C (1908) Vererbungsversuche mit blass(gelb)grünen. *Zeitschrift für Induktive Abstammungs- und Vererbungslehre* 1:291-329. https://doi.org/10.1007/bf01990602
+88. Baur E (1908) Das Wesen und die Erblichkeitsverhältnisse der „Varietates albomarginatae hort.“ von Pelargonium zonale. *Zeitschrift für Induktive Abstammungs- und Vererbungslehre* 1:330-351. https://doi.org/10.1007/bf01990603
+89. Rhoades MM (1931) Cytoplasmic Inheritance of Male Sterility in Zea mays. *Science* 73:340-341. https://doi.org/10.1126/science.73.1891.340
+90. Rhoades MM (1933) The cytoplasmic inheritance of male sterility in Zea mays. *Journal of Genetics* 27:71-93. https://doi.org/10.1007/bf02984382
+91. Hall MC, Willis JH (2005) Transmission Ratio Distortion in Intraspecific Hybrids of Mimulus guttatus. *Genetics* 170:375-386. https://doi.org/10.1534/genetics.104.038653
+92. Seymour DK, Chae E, Arioz BI, et al. (2019) Transmission ratio distortion is frequent in Arabidopsis thaliana controlled crosses. *Heredity* 122:294-304. https://doi.org/10.1038/s41437-018-0107-9
+93. Esvelt KM, Smidler AL, Catteruccia F, et al. (2014) Concerning RNA-guided gene drives for the alteration of wild populations. *eLife* 3:e03401. https://doi.org/10.7554/eLife.03401
+94. Oye KA, Esvelt K, Appleton E, et al. (2014) Regulating gene drives. *Science* 345:626-628. https://doi.org/10.1126/science.1254287
+95. Akbari OS, Bellen HJ, Bier E, et al. (2015) Safeguarding gene drive experiments in the laboratory. *Science* 349:927-929. https://doi.org/10.1126/science.aac7932
+96. Hammond A, Pollegioni P, Persampieri T, et al. (2021) Gene-drive suppression of mosquito populations in large cages as a bridge between lab and field. *Nature Communications* 12:4589. https://doi.org/10.1038/s41467-021-24790-6
+97. Lanzaro GC, Campos M, Crepeau M, et al. (2021) Selection of sites for field trials of genetically engineered mosquitoes with gene drive. *Evolutionary Applications* 14:2147-2161. https://doi.org/10.1111/eva.13283
+98. Yao FA, Millogo AA, Epopa PS, et al. (2022) Mark-release-recapture experiment in Burkina Faso demonstrates reduced fitness and dispersal of genetically-modified sterile malaria mosquitoes. *Nature Communications* 13:796. https://doi.org/10.1038/s41467-022-28419-0
+99. Shen X, Liu ZQ, Mocoeur A, et al. (2015) PAV markers in Sorghum bicolour: genome pattern, affected genes and pathways, and genetic linkage map construction. *Theoretical and Applied Genetics* 128:623-637. https://doi.org/10.1007/s00122-015-2458-4
+100. Fu Y, Wen TJ, Ronin YI, et al. (2006) Genetic Dissection of Intermated Recombinant Inbred Lines Using a New Genetic Map of Maize. *Genetics* 174:1671-1683. https://doi.org/10.1534/genetics.106.060376
+101. Zamir D, Tadmor Y (1986) Unequal Segregation of Nuclear Genes in Plants. *Botanical Gazette* 147:355-358. https://doi.org/10.1086/337602
+102. Endo TR (1990) Gametocidal chromosomes and their induction of chromosome mutations in wheat. *The Japanese Journal of Genetics* 65:135-152. https://doi.org/10.1266/jjg.65.135
+103. Berube B, Ernst E, Cahn J, et al. (2024) Teosinte Pollen Drive guides maize diversification and domestication by RNAi. *Nature* 633:380-388. https://doi.org/10.1038/s41586-024-07788-0
+104. Ricou A, Simon M, Duflos R, et al. (2025) Identification of novel genes responsible for a pollen killer present in local natural populations of Arabidopsis thaliana. *PLOS Genetics* 21:e1011451. https://doi.org/10.1371/journal.pgen.1011451
+105. Ong-Abdullah M, Ordway JM, Jiang N, et al. (2015) Loss of Karma transposon methylation underlies the mantled somaclonal variant of oil palm. *Nature* 525:533-537. https://doi.org/10.1038/nature15365
+106. Varela A, Ibañez VN, Alonso R, et al. (2021) Vineyard environments influence Malbec grapevine phenotypic traits and DNA methylation patterns in a clone-dependent way. *Plant Cell Reports* 40:111-125. https://doi.org/10.1007/s00299-020-02617-w
+107. Massonnet M, Cochetel N, Ricciardi V, et al. (2025) Evolutionary conservation of the grape sex-determining region in angiosperms and emergence of dioecy in Vitaceae. *Nature Communications* 16:6047. https://doi.org/10.1038/s41467-025-61387-9
+108. Xiao H, Wang Y, Liu W, et al. (2025) Impacts of reproductive systems on grapevine genome and breeding. *Nature Communications* 16:2031. https://doi.org/10.1038/s41467-025-56817-7
+109. Manser A, Lindholm AK, König B, et al. (2011) POLYANDRY AND THE DECREASE OF A SELFISH GENETIC ELEMENT IN A WILD HOUSE MOUSE POPULATION. *Evolution* 65:2435-2447. https://doi.org/10.1111/j.1558-5646.2011.01336.x
+110. Manser A, König B, Lindholm AK (2020) Polyandry blocks gene drive in a wild house mouse population. *Nature Communications* 11:5590. https://doi.org/10.1038/s41467-020-18967-8
+111. Watanabe T, Tomizawa S, Mitsuya K, et al. (2011) Role for piRNAs and Noncoding RNA in de Novo DNA Methylation of the Imprinted Mouse Rasgrf1 Locus. *Science* 332:848-852. https://doi.org/10.1126/science.1203919
+112. de Vanssay A, Bougé AL, Boivin A, et al. (2012) Paramutation in Drosophila linked to emergence of a piRNA-producing locus. *Nature* 490:112-115. https://doi.org/10.1038/nature11416
+113. Fishman L, Saunders A (2008) Centromere-Associated Female Meiotic Drive Entails Male Fitness Costs in Monkeyflowers. *Science* 322:1559-1562. https://doi.org/10.1126/science.1161406
+114. Fishman L, Kelly JK (2015) Centromere-associated meiotic drive and female fitness variation in Mimulus. *Evolution* 69:1208-1218. https://doi.org/10.1111/evo.12661
+115. Navarro-Domínguez B, Chang CH, Brand CL, et al. (2022) Epistatic selection on a selfish Segregation Distorter supergene – drive, recombination, and genetic load. *eLife* 11:e78981. https://doi.org/10.7554/eLife.78981
+116. Larner W, Price T, Holman L, et al. (2019) An X-linked meiotic drive allele has strong, recessive fitness costs in female Drosophila pseudoobscura. *Proceedings of the Royal Society B: Biological Sciences* 286:20192038. https://doi.org/10.1098/rspb.2019.2038
