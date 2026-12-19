@@ -78,6 +78,8 @@ The book has 30 reproduced figures, each published under CC BY 4.0 and credited 
 | [3](03-neutral-theory.md) | 3.1 | Reproduced (Williamson 2014, Fig. 1) | [williamson2014_fig1.png](../figures/ch03/published/williamson2014_fig1.png) |
 | [3](03-neutral-theory.md) | 3.2 | Drawn for the book | [fig03_2_neutral_rate_sim.png](../figures/ch03/fig03_2_neutral_rate_sim.png) |
 | [3](03-neutral-theory.md) | 3.3 | Drawn for the book | [fig03_3_mk_test_schematic.png](../figures/ch03/fig03_3_mk_test_schematic.png) |
+| [3](03-neutral-theory.md) | 3.4 | Drawn for the book | [fig03_3_fixation_neutral_identities.png](../figures/ch03/fig03_3_fixation_neutral_identities.png) |
+| [3](03-neutral-theory.md) | 3.5 | Drawn for the book | [fig03_4_dfe_spectrum_nearly_neutral.png](../figures/ch03/fig03_4_dfe_spectrum_nearly_neutral.png) |
 | [4](04-nearly-neutral-theory.md) | 4.1 | Reproduced (Galtier 2016, Fig. 3) | [galtier2016_fig3.png](../figures/ch04/published/galtier2016_fig3.png) |
 | [4](04-nearly-neutral-theory.md) | 4.2 | Drawn for the book | [fig04_2_fixation_and_dfe.png](../figures/ch04/fig04_2_fixation_and_dfe.png) |
 | [5](05-coalescent.md) | 5.1 | Reproduced (Chikhi 2018, Fig. 1) | [chikhi2018_fig1.jpg](../figures/ch05/published/chikhi2018_fig1.jpg) |
