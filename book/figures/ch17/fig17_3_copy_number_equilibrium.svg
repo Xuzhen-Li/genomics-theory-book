@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-19T00:00:00</dc:date>
+    
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -226,9 +226,6 @@ L 233.348031 26.532283
 " style="fill: none; stroke: #000000; stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_15">
-    <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: start; fill: #111111" x="155.321107" y="158.456718" transform="rotate(-0 155.321107 158.456718)">n* = 30</text>
-   </g>
-   <g id="text_16">
     <text style="font-weight: 700; font-size: 10px; font-family: 'Liberation Sans'; text-anchor: start" x="8.571969" y="18.060043" transform="rotate(-0 8.571969 18.060043)">a</text>
    </g>
    <g id="line2d_17">
@@ -248,6 +245,14 @@ z
     <g clip-path="url(#pf9deabeff0)">
      <use xlink:href="#mc7da4ee122" x="147.321107" y="141.360527" style="fill: #222222; stroke: #222222"/>
     </g>
+   </g>
+   <g id="patch_7">
+    <path d="M 171.581505 115.359347 
+Q 160.474496 127.26333 149.367486 139.167312 
+" style="fill: none; stroke: #333333; stroke-width: 0.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: start; fill: #111111" x="165.321107" y="111.887382" transform="rotate(-0 165.321107 111.887382)">n* = 30</text>
    </g>
    <g id="legend_1">
     <g id="line2d_18">
@@ -280,7 +285,7 @@ L 61.759843 54.217147
    </g>
   </g>
   <g id="axes_2">
-   <g id="patch_7">
+   <g id="patch_8">
     <path d="M 276.207874 185.725984 
 L 457.171654 185.725984 
 L 457.171654 26.532283 
@@ -410,22 +415,22 @@ L 446.204152 178.489907
 L 446.204152 178.489907 
 " clip-path="url(#pf162b21d55)" style="fill: none; stroke: #1f72ae; stroke-width: 1.6; stroke-linecap: square"/>
    </g>
-   <g id="patch_8">
+   <g id="patch_9">
     <path d="M 276.207874 185.725984 
 L 276.207874 26.532283 
 " style="fill: none; stroke: #000000; stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
-   <g id="patch_9">
+   <g id="patch_10">
     <path d="M 457.171654 185.725984 
 L 457.171654 26.532283 
 " style="fill: none; stroke: #000000; stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
-   <g id="patch_10">
+   <g id="patch_11">
     <path d="M 276.207874 185.725984 
 L 457.171654 185.725984 
 " style="fill: none; stroke: #000000; stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
-   <g id="patch_11">
+   <g id="patch_12">
     <path d="M 276.207874 26.532283 
 L 457.171654 26.532283 
 " style="fill: none; stroke: #000000; stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>

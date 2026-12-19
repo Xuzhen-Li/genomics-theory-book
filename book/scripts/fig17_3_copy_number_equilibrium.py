@@ -40,12 +40,13 @@ def nstar(u, v, a, b):
     return np.maximum(raw, 0.0)
 
 
-def fix_svg_date(path):
+def strip_svg_date(path):
     text = open(path, encoding="utf-8").read()
-    if "<dc:date>" in text:
-        old = text.split("<dc:date>")[1].split("</dc:date>")[0]
-        text = text.replace(old, "2026-12-19T00:00:00")
-        open(path, "w", encoding="utf-8").write(text)
+    while "<dc:date>" in text:
+        start = text.index("<dc:date>")
+        end = text.index("</dc:date>") + len("</dc:date>")
+        text = text[:start] + text[end:]
+    open(path, "w", encoding="utf-8").write(text)
 
 
 def main():
@@ -84,15 +85,20 @@ def main():
     ax_a.set_xlabel("Transposition rate u")
     ax_a.set_ylabel("Equilibrium copies n*")
     ax_a.legend(frameon=False, loc="upper left", fontsize=7, handlelength=2.0, borderaxespad=0.3)
+    # Place the label above-right of the marker, in the gap between the
+    # blue b = 0.0005 curve and the orange b = 0.00025 curve. The previous
+    # offset put the text on the green b = 0.001 curve.
     ax_a.annotate(
         "n* = 30",
         xy=(U_MARK, NSTAR_MARK),
-        xytext=(8, -12),
+        xytext=(18, 28),
         textcoords="offset points",
         fontsize=7,
         color="#111111",
         ha="left",
-        va="top",
+        va="bottom",
+        arrowprops=dict(arrowstyle="-", color="#333333", lw=0.6, shrinkA=0, shrinkB=3),
+        zorder=5,
     )
 
     v = np.linspace(0.0, 0.018, 400)
@@ -129,7 +135,7 @@ def main():
 
     path = os.path.join(out, "fig17_3_copy_number_equilibrium")
     bs.save(fig, path)
-    fix_svg_date(path + ".svg")
+    strip_svg_date(path + ".svg")
 
 
 if __name__ == "__main__":
