@@ -5,12 +5,14 @@ Seed 20261126 is fixed; the calculations themselves are deterministic.
 
 Panel (a) draws two equilibrium clines at dispersal sigma = 1 and selection
 s = 0.05. The haploid environmental step obeys
-    0 = (sigma^2 / 2) p'' + sign(x) s p (1 - p)
-and is solved on a grid. The underdominant tension zone uses the exact
+    0 = (sigma^2 / 2) p'' + sign(x) s p (1 - p).
+Its first integral gives the exact centre slope sqrt(s) / (sigma * sqrt(3)),
+so the steady-state width is sqrt(3) sigma / sqrt(s). The profile is built
+from that first integral. The underdominant tension zone uses the exact
 profile p = (1 + tanh(2 x / w)) / 2 with w = sqrt(8) sigma / sqrt(s)
-(Bazykin 1969; Barton 1979). Width is the inverse of the maximum slope.
+(Barton 1979). Width is the inverse of the maximum slope.
 Panel (b) plots those widths against sigma / sqrt(s) for s = 0.02, 0.05
-and 0.10 at sigma = 1, with the weak-selection lines w = sqrt(3) sigma / sqrt(s)
+and 0.10 at sigma = 1, with the lines w = sqrt(3) sigma / sqrt(s)
 and w = sqrt(8) sigma / sqrt(s).
 Panel (c) is a two-locus stepping-stone recursion: 121 demes, nearest-neighbour
 migration m = 0.20 so sigma^2 = m, underdominance s = 0.05 at the selected
@@ -56,24 +58,34 @@ def underdominance_profile(x, sigma, s):
     return p, w
 
 
-def solve_environmental_cline(sigma, s, half=70.0, n=2801, steps=180000):
-    """Haploid step environment, reflecting no-flux is not used; ends are fixed."""
+def environmental_slope(p):
+    """Centre-to-edge slope of the haploid step cline, in units of sqrt(s)/sigma."""
+    p = np.asarray(p, dtype=float)
+    # First integral of 0.5 p_yy + sign(y) p (1-p) = 0, with y = x sqrt(s)/sigma.
+    rad = 2.0 / 3.0 - 2.0 * p ** 2 + 4.0 * p ** 3 / 3.0
+    rad = np.maximum(rad, 0.0)
+    return np.sqrt(rad)
+
+
+def solve_environmental_cline(sigma, s, half=70.0, n=14001):
+    """Steady haploid environmental cline from the first integral.
+
+    The exact width is sqrt(3) sigma / sqrt(s). The profile is obtained by
+    integrating dy = dp / p_y from the centre, then reflecting about p = 1/2.
+    """
+    scale = sigma / np.sqrt(s)
+    p_right = np.linspace(0.5, 1.0 - 1e-8, 20001)
+    slope = environmental_slope(p_right)
+    # dy/dp = 1 / slope; cumulative integral from the centre.
+    dp = np.diff(p_right)
+    mid_slope = 0.5 * (slope[:-1] + slope[1:])
+    y_right = np.concatenate([[0.0], np.cumsum(dp / mid_slope)])
+    y = np.concatenate([-y_right[:0:-1], y_right])
+    p = np.concatenate([1.0 - p_right[:0:-1], p_right])
     x = np.linspace(-half, half, n)
-    dx = x[1] - x[0]
-    diffusion = 0.5 * sigma ** 2
-    dt = 0.12 * dx * dx / (2.0 * diffusion)
-    p = 1.0 / (1.0 + np.exp(-x / (1.5 * sigma / np.sqrt(s))))
-    sign = np.sign(x)
-    sign[n // 2] = 0.0
-    for _ in range(steps):
-        lap = np.zeros_like(p)
-        lap[1:-1] = (p[2:] - 2.0 * p[1:-1] + p[:-2]) / dx ** 2
-        sel = sign * s * p * (1.0 - p)
-        p = p + dt * (diffusion * lap + sel)
-        p[0] = 0.0
-        p[-1] = 1.0
-        p = np.clip(p, 0.0, 1.0)
-    return x, p
+    y_query = x / scale
+    p_x = np.interp(y_query, y, p, left=0.0, right=1.0)
+    return x, p_x
 
 
 def two_locus_clines(r, s=0.05, m=0.20, n=121, gens=6000):

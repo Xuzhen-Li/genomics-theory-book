@@ -16,8 +16,11 @@ reference span L = 40 sigma:
     m_e / m = L / (L + B).
 Panel (c) plots linkage disequilibrium across the two-locus stepping stone
 used for Figure 12b.4c, at r = 0.02 and r = 0.005, after 6,000 generations.
-The script also prints four-locus mean cline widths against theta; those
-widths are quoted in the chapter and are not drawn here.
+    The script also prints four-locus mean cline widths against theta; those
+widths are quoted in the chapter and are not drawn here. The multilocus
+recursion uses exact diploid zygotic selection: the fitness of a zygote is
+the product, over loci, of 1 - s when the two haplotypes differ at that
+locus and 1 otherwise.
 """
 import os
 import sys
@@ -174,7 +177,7 @@ def main():
     barriers = np.array(barriers)
     ratios = np.array(ratios)
 
-    ax_a.plot(theta, barriers / SIGMA, color=bs.BLUE, lw=1.5, marker="o", ms=3.6)
+    ax_a.plot(theta, barriers / SIGMA, color=bs.BLUE, lw=1.5, marker="o", ms=3.2)
     ax_a.set_xlabel("Coupling ratio θ = s / r")
     ax_a.set_ylabel("Barrier strength B / σ")
     ax_a.set_xlim(0.0, 5.2)
@@ -182,9 +185,10 @@ def main():
     ax_a.set_ylim(0.0, 110.0)
     ax_a.set_yticks([0, 20, 40, 60, 80, 100])
     ax_a.axvline(1.0, color="#333333", lw=0.7, ls=":")
-    ax_a.text(1.12, max(barriers / SIGMA) * 0.92, "θ = 1", fontsize=6.5, color="#333333", va="top")
+    ax_a.text(1.12, 100.0, "θ = 1", fontsize=7, color="#333333", va="top")
 
-    ax_b.plot(theta, ratios, color=bs.ORANGE, lw=1.5, marker="s", ms=3.4)
+    ax_b.plot(theta, ratios, color=bs.ORANGE, lw=1.4, marker="s", ms=3.0,
+              markerfacecolor="white", markeredgewidth=0.9, markeredgecolor=bs.ORANGE)
     ax_b.set_xlabel("Coupling ratio θ = s / r")
     ax_b.set_ylabel("Effective migration m_e / m")
     ax_b.set_xlim(0.0, 5.2)
@@ -192,7 +196,7 @@ def main():
     ax_b.set_ylim(0.0, 1.08)
     ax_b.set_yticks([0.0, 0.2, 0.4, 0.6, 0.8, 1.0])
     ax_b.axvline(1.0, color="#333333", lw=0.7, ls=":")
-    ax_b.text(1.12, 0.18, "θ = 1", fontsize=6.5, color="#333333", va="bottom")
+    ax_b.text(1.12, 0.16, "θ = 1", fontsize=7, color="#333333", va="bottom")
 
     print("Figure 12b.5c linkage disequilibrium")
     for r, col, ls, lab in (
@@ -209,7 +213,7 @@ def main():
     ax_c.set_yticks([0.00, 0.05, 0.10, 0.15, 0.20, 0.25, 0.30])
     ax_c.set_xlabel("Deme")
     ax_c.set_ylabel("Linkage disequilibrium D")
-    ax_c.legend(frameon=False, loc="upper right", fontsize=6.5, handlelength=2.2)
+    ax_c.legend(frameon=False, loc="upper right", fontsize=7, handlelength=2.2)
 
     print("Figure 12b.5 multilocus widths, s=0.05, m=0.20")
     theta_m = (0.25, 0.50, 1.00, 2.00, 4.00)
