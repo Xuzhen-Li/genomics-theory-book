@@ -59,6 +59,8 @@ python -B ch20_gene_balance_figures.py ../figures/ch20
 python -B fig20_3_complex_assembly.py ../figures/ch20
 python -B fig20_4_ohnolog_cnv.py ../figures/ch20
 python -B ch21_polyploidy_figures.py ../figures/ch21
+python -B fig21_3_minority_cytotype_fitness.py ../figures/ch21
+python -B fig21_4_kpg_wgd_dates.py ../figures/ch21
 python -B ch22_fractionation_figures.py ../figures/ch22
 python -B fig22_3_te_methylation_dosage.py ../figures/ch22
 python -B fig22_4_class_bias_ratios.py ../figures/ch22
