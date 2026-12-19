@@ -120,6 +120,10 @@ The book has 30 reproduced figures, each published under CC BY 4.0 and credited 
 | [15](15-c-value-enigma.md) | 15.2 | Drawn for the book | [fig15_2_genome_size_balance.png](../figures/ch15/fig15_2_genome_size_balance.png) |
 | [16](16-junk-dna-encode.md) | 16.1 | Reproduced (Rands 2014, Fig. 3) | [rands2014_fig3.png](../figures/ch16/published/rands2014_fig3.png) |
 | [16](16-junk-dna-encode.md) | 16.2 | Drawn for the book | [fig16_2_mutational_load_limit.png](../figures/ch16/fig16_2_mutational_load_limit.png) |
+| [16](16-junk-dna-encode.md) | 16.3 | Drawn for the book | [fig16_3_functional_fraction_estimates.png](../figures/ch16/fig16_3_functional_fraction_estimates.png) |
+| [16](16-junk-dna-encode.md) | 16.4 | Drawn for the book | [fig16_4_plant_genome_repeat_content.png](../figures/ch16/fig16_4_plant_genome_repeat_content.png) |
+| [16](16-junk-dna-encode.md) | 16.5 | Drawn for the book | [fig16_5_graur_load_bound.png](../figures/ch16/fig16_5_graur_load_bound.png) |
+| [16](16-junk-dna-encode.md) | 16.6 | Drawn for the book | [fig16_6_cvalue_genome_partition.png](../figures/ch16/fig16_6_cvalue_genome_partition.png) |
 | [17](17-selfish-dna-transposable-elements.md) | 17.1 | Reproduced (Carrier 2012, Fig. 3) | [carrier2012_fig3.png](../figures/ch17/published/carrier2012_fig3.png) |
 | [17](17-selfish-dna-transposable-elements.md) | 17.2 | Drawn for the book | [fig17_2_element_invasion.png](../figures/ch17/fig17_2_element_invasion.png) |
 | [18](18-drift-barrier-mutational-hazard.md) | 18.1 | Reproduced (Bergeron 2023, Fig. 3) | [bergeron2023_fig3.png](../figures/ch18/published/bergeron2023_fig3.png) |

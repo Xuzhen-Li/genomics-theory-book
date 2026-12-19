@@ -70,6 +70,8 @@ python -B fig15_4_equilibrium_and_nucleotype.py ../figures/ch15
 python -B ch16_junk_dna_figures.py ../figures/ch16
 python -B fig16_3_functional_fraction_estimates.py ../figures/ch16
 python -B fig16_4_plant_genome_repeat_content.py ../figures/ch16
+python -B fig16_5_graur_load_bound.py ../figures/ch16
+python -B fig16_6_cvalue_genome_partition.py ../figures/ch16
 python -B ch17_selfish_dna_figures.py ../figures/ch17
 python -B fig17_3_copy_number_equilibrium.py ../figures/ch17
 python -B fig17_4_genome_size_te_bursts.py ../figures/ch17
