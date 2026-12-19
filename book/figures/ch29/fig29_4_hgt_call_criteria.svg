@@ -1,0 +1,320 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="555.590551pt" height="430.866142pt" viewBox="0 0 555.590551 430.866142" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-19T00:00:00</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 430.866142 
+L 555.590551 430.866142 
+L 555.590551 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Liberation Sans'; text-anchor: start" x="11.338583" y="17.484998" transform="rotate(-0 11.338583 17.484998)">a</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans'; text-anchor: start" x="30.047244" y="16.028943" transform="rotate(-0 30.047244 16.028943)">Rule out other explanations before an HGT call</text>
+   </g>
+   <g id="patch_2">
+    <path d="M 21.452598 170.07874 
+L 137.287559 170.07874 
+Q 141.732283 170.07874 141.732283 167.405611 
+L 141.732283 53.696751 
+Q 141.732283 51.023622 137.287559 51.023622 
+L 21.452598 51.023622 
+Q 17.007874 51.023622 17.007874 53.696751 
+L 17.007874 167.405611 
+Q 17.007874 170.07874 21.452598 170.07874 
+z
+" clip-path="url(#pc561e8c39e)" style="fill: #f6dede; stroke: #cc312c; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 157.515591 170.07874 
+L 273.350551 170.07874 
+Q 277.795276 170.07874 277.795276 167.405611 
+L 277.795276 53.696751 
+Q 277.795276 51.023622 273.350551 51.023622 
+L 157.515591 51.023622 
+Q 153.070866 51.023622 153.070866 53.696751 
+L 153.070866 167.405611 
+Q 153.070866 170.07874 157.515591 170.07874 
+z
+" clip-path="url(#pc561e8c39e)" style="fill: #dee4f0; stroke: #1f72ae; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 293.578583 170.07874 
+L 409.413543 170.07874 
+Q 413.858268 170.07874 413.858268 167.405611 
+L 413.858268 53.696751 
+Q 413.858268 51.023622 409.413543 51.023622 
+L 293.578583 51.023622 
+Q 289.133858 51.023622 289.133858 53.696751 
+L 289.133858 167.405611 
+Q 289.133858 170.07874 293.578583 170.07874 
+z
+" clip-path="url(#pc561e8c39e)" style="fill: #f0f0f0; stroke: #333333; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 429.641575 170.07874 
+L 545.476535 170.07874 
+Q 549.92126 170.07874 549.92126 167.405611 
+L 549.92126 53.696751 
+Q 549.92126 51.023622 545.476535 51.023622 
+L 429.641575 51.023622 
+Q 425.19685 51.023622 425.19685 53.696751 
+L 425.19685 167.405611 
+Q 425.19685 170.07874 429.641575 170.07874 
+z
+" clip-path="url(#pc561e8c39e)" style="fill: #fdf3e7; stroke: #a34f00; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 21.452598 277.795276 
+L 534.137953 277.795276 
+Q 538.582677 277.795276 538.582677 275.122147 
+L 538.582677 190.893601 
+Q 538.582677 188.220472 534.137953 188.220472 
+L 21.452598 188.220472 
+Q 17.007874 188.220472 17.007874 190.893601 
+L 17.007874 275.122147 
+Q 17.007874 277.795276 21.452598 277.795276 
+z
+" clip-path="url(#pc561e8c39e)" style="fill: #eaf4ee; stroke: #0b6e52; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Liberation Sans'; text-anchor: start" x="11.338583" y="300.949565" transform="rotate(-0 11.338583 300.949565)">b</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans'; text-anchor: start" x="30.047244" y="299.49351" transform="rotate(-0 30.047244 299.49351)">Cautions when reading a transfer claim</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 21.452598 408.188976 
+L 171.303307 408.188976 
+Q 175.748031 408.188976 175.748031 405.515848 
+L 175.748031 325.822735 
+Q 175.748031 323.149606 171.303307 323.149606 
+L 21.452598 323.149606 
+Q 17.007874 323.149606 17.007874 325.822735 
+L 17.007874 405.515848 
+Q 17.007874 408.188976 21.452598 408.188976 
+z
+" clip-path="url(#pc561e8c39e)" style="fill: #dee4f0; stroke: #1f72ae; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 202.869921 408.188976 
+L 352.72063 408.188976 
+Q 357.165354 408.188976 357.165354 405.515848 
+L 357.165354 325.822735 
+Q 357.165354 323.149606 352.72063 323.149606 
+L 202.869921 323.149606 
+Q 198.425197 323.149606 198.425197 325.822735 
+L 198.425197 405.515848 
+Q 198.425197 408.188976 202.869921 408.188976 
+z
+" clip-path="url(#pc561e8c39e)" style="fill: #f0f0f0; stroke: #333333; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 384.287244 408.188976 
+L 534.137953 408.188976 
+Q 538.582677 408.188976 538.582677 405.515848 
+L 538.582677 325.822735 
+Q 538.582677 323.149606 534.137953 323.149606 
+L 384.287244 323.149606 
+Q 379.84252 323.149606 379.84252 325.822735 
+L 379.84252 405.515848 
+Q 379.84252 408.188976 384.287244 408.188976 
+z
+" clip-path="url(#pc561e8c39e)" style="fill: #f6dede; stroke: #cc312c; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 79.370079 170.07874 
+Q 79.370079 178.015748 79.370079 185.058329 
+" clip-path="url(#pc561e8c39e)" style="fill: none; stroke: #333333; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 80.970079 181.858329 
+L 79.370079 185.058329 
+L 77.770079 181.858329 
+z
+" clip-path="url(#pc561e8c39e)" style="fill: #333333; stroke: #333333; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 215.433071 170.07874 
+Q 215.433071 178.015748 215.433071 185.058329 
+" clip-path="url(#pc561e8c39e)" style="fill: none; stroke: #333333; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 217.033071 181.858329 
+L 215.433071 185.058329 
+L 213.833071 181.858329 
+z
+" clip-path="url(#pc561e8c39e)" style="fill: #333333; stroke: #333333; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 351.496063 170.07874 
+Q 351.496063 178.015748 351.496063 185.058329 
+" clip-path="url(#pc561e8c39e)" style="fill: none; stroke: #333333; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 353.096063 181.858329 
+L 351.496063 185.058329 
+L 349.896063 181.858329 
+z
+" clip-path="url(#pc561e8c39e)" style="fill: #333333; stroke: #333333; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 487.559055 170.07874 
+Q 487.559055 178.015748 487.559055 185.058329 
+" clip-path="url(#pc561e8c39e)" style="fill: none; stroke: #333333; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 489.159055 181.858329 
+L 487.559055 185.058329 
+L 485.959055 181.858329 
+z
+" clip-path="url(#pc561e8c39e)" style="fill: #333333; stroke: #333333; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 32.791181 268.724409 
+L 182.64189 268.724409 
+Q 187.086614 268.724409 187.086614 266.051281 
+L 187.086614 224.909349 
+Q 187.086614 222.23622 182.64189 222.23622 
+L 32.791181 222.23622 
+Q 28.346457 222.23622 28.346457 224.909349 
+L 28.346457 266.051281 
+Q 28.346457 268.724409 32.791181 268.724409 
+z
+" clip-path="url(#pc561e8c39e)" style="fill: #ffffff; stroke: #0b6e52; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 202.869921 268.724409 
+L 352.72063 268.724409 
+Q 357.165354 268.724409 357.165354 266.051281 
+L 357.165354 224.909349 
+Q 357.165354 222.23622 352.72063 222.23622 
+L 202.869921 222.23622 
+Q 198.425197 222.23622 198.425197 224.909349 
+L 198.425197 266.051281 
+Q 198.425197 268.724409 202.869921 268.724409 
+z
+" clip-path="url(#pc561e8c39e)" style="fill: #ffffff; stroke: #0b6e52; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 372.948661 268.724409 
+L 522.79937 268.724409 
+Q 527.244094 268.724409 527.244094 266.051281 
+L 527.244094 224.909349 
+Q 527.244094 222.23622 522.79937 222.23622 
+L 372.948661 222.23622 
+Q 368.503937 222.23622 368.503937 224.909349 
+L 368.503937 266.051281 
+Q 368.503937 268.724409 372.948661 268.724409 
+z
+" clip-path="url(#pc561e8c39e)" style="fill: #ffffff; stroke: #0b6e52; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #111111" x="79.370079" y="68.02548" transform="rotate(-0 79.370079 68.02548)">Contamination</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 6.5px; font-family: 'Liberation Sans'; fill: #222222" transform="translate(42.875118 92.400553)">Koutsovoulos et al. 2016;</text>
+    <text style="font-size: 6.5px; font-family: 'Liberation Sans'; fill: #222222" transform="translate(35.465118 99.584196)">Steinegger and Salzberg 2020</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; fill: #111111" transform="translate(51.359688 129.63141)">DNA from another</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; fill: #111111" transform="translate(48.053282 137.151283)">organism mixed into</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; fill: #111111" transform="translate(58.750704 145.362953)">the assembly</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #111111" x="215.433071" y="67.217355" transform="rotate(-0 215.433071 67.217355)">Introgression</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 6.5px; font-family: 'Liberation Sans'; fill: #222222" transform="translate(192.132094 92.784459)">Close relative of</text>
+    <text style="font-size: 6.5px; font-family: 'Liberation Sans'; fill: #222222" transform="translate(197.729204 99.584196)">the recipient</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; fill: #111111" transform="translate(185.862446 129.63141)">Vertical inheritance</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; fill: #111111" transform="translate(185.085336 137.151283)">or hybridization can</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; fill: #111111" transform="translate(192.280024 145.362953)">move the gene</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #111111" x="351.496063" y="67.217355" transform="rotate(-0 351.496063 67.217355)">Organelle DNA</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 6.5px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #222222" x="351.496063" y="92.784459" transform="rotate(-0 351.496063 92.784459)">Kleine et al. 2009</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; fill: #111111" transform="translate(326.282391 129.502895)">NUMT or NUPT:</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; fill: #111111" transform="translate(321.535516 137.151283)">organelle DNA now</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; fill: #111111" transform="translate(329.899422 146.05475)">in the nucleus</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #111111" x="487.559055" y="67.234855" transform="rotate(-0 487.559055 67.234855)">Graft or parasite</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 6.5px; font-family: 'Liberation Sans'; fill: #222222" transform="translate(447.449485 92.142076)">Stegemann and Bock 2009;</text>
+    <text style="font-size: 6.5px; font-family: 'Liberation Sans'; fill: #222222" transform="translate(464.13011 99.584196)">Yang et al. 2016</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; fill: #111111" transform="translate(459.352336 129.538988)">Contact can move</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; fill: #111111" transform="translate(455.846868 137.151283)">DNA between plants</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; fill: #111111" transform="translate(460.133821 145.362953)">or from a parasite</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #111111" x="277.795276" y="203.115557" transform="rotate(-0 277.795276 203.115557)">Retained HGT call: all three criteria</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; fill: #111111" transform="translate(75.418645 243.283176)">Phylogenetic nesting</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; fill: #111111" transform="translate(76.972864 251.297766)">in the donor lineage</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; fill: #111111" transform="translate(248.808713 243.283176)">Physical linkage to</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; fill: #111111" transform="translate(256.204651 251.297766)">recipient DNA</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; fill: #111111" transform="translate(417.139641 243.974973)">Absence from close</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; fill: #111111" transform="translate(410.912922 251.297766)">relatives of the recipient</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans'; text-anchor: start; fill: #111111" x="26.07874" y="338.044691" transform="rotate(-0 26.07874 338.044691)">Phylogeny is not enough</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; fill: #111111" transform="translate(26.07874 358.644453)">Phylogeny alone is not enough.</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; fill: #111111" transform="translate(26.07874 367.053203)">A nested gene tree can still</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; fill: #111111" transform="translate(26.07874 376.153749)">come from contamination.</text>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans'; text-anchor: start; fill: #111111" x="207.496063" y="338.044691" transform="rotate(-0 207.496063 338.044691)">Assembly context</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; fill: #111111" transform="translate(207.496063 358.644453)">Synteny and assembly context</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; fill: #111111" transform="translate(207.496063 367.053203)">help separate contaminants</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; fill: #111111" transform="translate(207.496063 375.461953)">from genes in recipient DNA.</text>
+   </g>
+   <g id="text_25">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans'; text-anchor: start; fill: #111111" x="388.913386" y="338.044691" transform="rotate(-0 388.913386 338.044691)">Patchy presence</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; fill: #111111" transform="translate(388.913386 359.336249)">Differential loss can mimic</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; fill: #111111" transform="translate(388.913386 367.053203)">patchy distribution among</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans'; fill: #111111" transform="translate(388.913386 375.461953)">related species.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pc561e8c39e">
+   <rect x="0" y="0" width="555.590551" height="430.866142"/>
+  </clipPath>
+ </defs>
+</svg>
