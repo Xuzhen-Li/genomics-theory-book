@@ -116,7 +116,7 @@ def main():
     ax_b.text(8.0, ymax * 0.90, "intermediate", color="#1F1F1F", fontsize=6.5, ha="left")
     ax_b.text(18.0, 20.0, "slow", color=bs.ORANGE_TXT, fontsize=6.5, ha="left")
     ax_b.text(
-        0.97, 0.62,
+        0.90, 0.62,
         "N = 100, 300, 1,000,\n3,000 and 10,000",
         transform=ax_b.transAxes, fontsize=6.5, color="#1F1F1F",
         ha="right", va="center",
