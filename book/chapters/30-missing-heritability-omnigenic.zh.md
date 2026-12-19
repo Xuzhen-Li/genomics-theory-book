@@ -8,17 +8,21 @@
 
 ### 30.1.1 理论的陈述
 
-遗传力由 Wright 和 Fisher 作为一个可估计的群体参数提出，至今仍是理解选择响应和预测疾病风险的关键 [2]。无穷小模型认为一个性状是极多个小效应之和，它在数量遗传学中有很长的历史，可以作为多位点孟德尔模型的极限得到论证 [3]。最初的 GWAS 出现时，人们预期常见性状和疾病应有的遗传成分并没有找到 [4]。数百个关联变异只能解释家族聚集的一小部分，剩下的遗失遗传力本身成了一个问题 [5]。随后出现两类解释。一类认为 GWAS 缺乏统计功效，找不到许多弱效应，也漏掉了稀有变异；另一类认为家系研究因基因互作、共享环境或假设不成立而高估了遗传力 [6]。已开发出多种方法，在无亲缘关系个体中利用来自芯片、插补或全基因组测序数据的单核苷酸多态性（SNP）来估计狭义遗传力 h² [41]。基于真实全基因组序列的模拟表明，这类 SNP 遗传力估计可能对潜在致因变异的频率、效应大小和连锁不平衡假设高度敏感 [41]。在最初的十年里，GWAS 设计促进了群体遗传学和复杂性状遗传学、疾病生物学以及向新疗法转化方面的发现，而据预测，下一个十年的研究将使用数百万份插补芯片样本和数十万份全基因组序列 [39]。
+遗传力由 Wright 和 Fisher 作为一个可估计的群体参数提出，至今仍是理解选择响应和预测疾病风险的关键 [2, 95]。无穷小模型认为一个性状是极多个小效应之和，它在数量遗传学中有很长的历史，可以作为多位点孟德尔模型的极限得到论证 [3]。最初的 GWAS 出现时，人们预期常见性状和疾病应有的遗传成分并没有找到 [4]。数百个关联变异只能解释家族聚集的一小部分，剩下的遗失遗传力本身成了一个问题 [5]。随后出现两类解释。一类认为 GWAS 缺乏统计功效，找不到许多弱效应，也漏掉了稀有变异；另一类认为家系研究因基因互作、共享环境或假设不成立而高估了遗传力 [6]。已开发出多种方法，在无亲缘关系个体中利用来自芯片、插补或全基因组测序数据的单核苷酸多态性（SNP）来估计狭义遗传力 h² [41]。基于真实全基因组序列的模拟表明，这类 SNP 遗传力估计可能对潜在致因变异的频率、效应大小和连锁不平衡假设高度敏感 [41]。在最初的十年里，GWAS 设计促进了群体遗传学和复杂性状遗传学、疾病生物学以及向新疗法转化方面的发现，而据预测，下一个十年的研究将使用数百万份插补芯片样本和数十万份全基因组序列 [39, 65]。
+
+数量遗传学把表型方差分解为 VP = VG + VE，再把遗传方差分解为 VG = VA + VD + VI，其中 VA 是加性方差，VD 是显性方差，VI 是互作方差 [66, 77, 78]。广义遗传力是 H² = VG/VP。狭义遗传力是 h² = VA/VP，也是进入选择响应的那个量 [2, 66]。SNP 遗传力 h²_SNP 是无亲缘关系个体中由一组给定 SNP 所标记的 VP 份额。GREML 用基因组亲缘关系矩阵 A 来估计它，写作 Var(y) = A σ²_g + I σ²_e，以及 h²_SNP = σ²_g/(σ²_g + σ²_e) [9, 15, 64]。因为芯片只标记基因组的一部分，除非测序数据找回未被标记的变异，否则 h²_SNP 是 h² 的下界 [11, 64, 74]。因此 SNP 遗传力与双生子或家系 h² 不是同一个参数；当显性或上位性对 VG 有贡献时，二者也都不同于 H² [64, 72]。
+
+Fisher 的无穷小模型把性状看作无穷多个效应无穷小的位点之和，因此在孟德尔遗传下，后代育种值仍近似围绕中亲值呈正态分布 [1, 3]。多基因结构是这一图景的有限位点版本：数十到数万个致因变异，每个效应都小，仍可产生近乎连续的性状 [3, 68]。全基因模型是这一谱系高端的一个机制性特例：大部分遗传力由外周基因通过对一小组核心基因的反式作用来承担 [7, 8]。
 
 ### 30.1.2 历史与关键论文
 
-Fisher 在孟德尔遗传的框架下解释亲属之间的相关，引入方差作为变异性的度量，并把总方差分解给各个原因 [1]。以身高为例，到 2010 年已鉴定出约 40 个变异，合计解释约 5% 的变异，而双生子遗传力约为 80% [6]。2017 年，Boyle、Li 和 Pritchard 提出全基因模型：关联信号散布在基因组的大部分区域，包括许多与疾病没有明显联系的基因附近，因为在与疾病相关的细胞中表达的所有基因都能影响核心基因的功能，而大部分遗传力来自核心通路之外的基因 [7]。Liu、Li 和 Pritchard 随后给出一个形式化模型：外周基因的弱反式 eQTL 效应通过核心基因的表达起作用 [8]。在他们 2019 年的形式化模型中，遗传贡献被划分为直接的核心基因效应和间接的外周反式效应；如果核心基因倾向于受到共同调控，外周变异就可能被放大，直到弱反式效应驱动几乎全部遗传方差 [8]。
+Fisher 在孟德尔遗传的框架下解释亲属之间的相关，引入方差作为变异性的度量，并把总方差分解给各个原因 [1]。Wright 用同一方差分解，在豚鼠毛色斑驳中把遗传与环境分开 [95]。Kempthorne 和 Cockerham 随后写出存在显性和上位性时的亲属协方差，因此双生子或同胞相关不必等于 h² 的一半 [77, 78]。以身高为例，到 2010 年已鉴定出约 40 个变异，合计解释约 5% 的变异，而双生子遗传力约为 80% [6, 74]。Yang 等随后估计，在 3925 名无亲缘关系的人中，294,831 个 SNP 解释了身高方差的 0.45（标准误 = 0.08），表明许多遗失遗传力隐藏在未达到全基因组显著的变异中 [9, 97]。2017 年，Boyle、Li 和 Pritchard 提出全基因模型：关联信号散布在基因组的大部分区域，包括许多与疾病没有明显联系的基因附近，因为在与疾病相关的细胞中表达的所有基因都能影响核心基因的功能，而大部分遗传力来自核心通路之外的基因 [7]。Liu、Li 和 Pritchard 随后给出一个形式化模型：外周基因的弱反式 eQTL 效应通过核心基因的表达起作用 [8]。在他们 2019 年的形式化模型中，遗传贡献被划分为直接的核心基因效应和间接的外周反式效应；如果核心基因倾向于受到共同调控，外周变异就可能被放大，直到弱反式效应驱动几乎全部遗传方差 [8]。
 
 ## 30.2 预测
 
 ### 30.2.1 遗传力是隐藏的，而不是遗失的
 
-如果大部分遗传力在许多小效应中，那么同时拟合所有 SNP 解释的方差应远多于显著位点，并且随着样本增大，显著位点捕获的遗传力应增加（图 30.2） [9, 10]。按等位基因频率和连锁不平衡对 SNP 分箱的估计量对致因结构假设较不敏感 [41]，而一种闭式的生物样本库规模估计量在解析结果和模拟中对不同遗传结构具有稳健性 [42]。
+如果大部分遗传力在许多小效应中，那么同时拟合所有 SNP 解释的方差应远多于显著位点，并且随着样本增大，显著位点捕获的遗传力应增加（图 30.2） [9, 10]。在这种结构下，随着标记从芯片改进到插补再到全基因组测序，h²_SNP 应向家系 h² 靠近（图 30.3） [11, 64, 74]。按等位基因频率和连锁不平衡对 SNP 分箱的估计量对致因结构假设较不敏感 [41]，而一种闭式的生物样本库规模估计量在解析结果和模拟中对不同遗传结构具有稳健性 [42]。由这些效应构建的多基因分数，其预测准确度应随样本量和 h² 上升，并随独立位点数目增加而下降 [71, 80]。
 
 ### 30.2.2 稀有变异
 
@@ -26,21 +30,21 @@ Fisher 在孟德尔遗传的框架下解释亲属之间的相关，引入方差�
 
 ### 30.2.3 分母被高估
 
-如果家系估计因互作或共享环境而偏高，避开这些偏差的方法应给出较低的遗传力（图 30.1） [13, 14]。
+如果家系估计因互作或共享环境而偏高，避开这些偏差的方法应给出较低的遗传力（图 30.1 和图 30.3） [13, 14]。在经典双生子对照中，h² 常被估计为 2(r_MZ − r_DZ)。该公式假定两类双生子环境相同、随机交配，并且没有随亲缘关系升高的额外共享环境 [2, 72, 98]。如果同卵双生子比异卵双生子共享更多环境，共享环境会同时抬高两个相关，从而抬高 h² [98]。选型交配会使异卵双生子和其他同胞的遗传相关高于二分之一，因此忽略选型的双生子对照可能误分配加性方差 [69, 76]。显性和上位性使 H² 高于 h²，并可使家系相似看起来大于 GWAS 能够标记的加性方差 [13, 77, 78]。
 
 ### 30.2.4 全基因结构
 
-如果全基因模型成立，关联信号应覆盖基因组的大部分，而大部分遗传力应来自核心通路之外的基因 [7, 8]。据提出，互联的调控网络使在与疾病相关的细胞中表达的所有基因都有可能影响核心基因功能 [7]；分层 LD score 回归在 48 个性状中的 34 个中检测到组织特异性表达基因附近的遗传力富集 [53]。
+如果全基因模型成立，关联信号应覆盖基因组的大部分，而大部分遗传力应来自核心通路之外的基因 [7, 8]。据提出，互联的调控网络使在与疾病相关的细胞中表达的所有基因都有可能影响核心基因功能 [7]；分层 LD score 回归在 48 个性状中的 34 个中检测到组织特异性表达基因附近的遗传力富集 [53]。在形式化模型中，表型取决于 M 个核心基因的表达，Yi − Ȳ = Σ_j γ_j (x_ij − x̄_j) + ε_Yi，因此性状方差分解为核心基因的顺式方差、核心基因的反式方差，以及核心基因之间的遗传协方差 [8]。对典型基因，约 70% 的表达遗传力来自反式作用，文献范围为 60–90%（图 30.4） [8]。如果核心基因不受共同调控，约 30% 的性状遗传力位于核心基因的顺式区域，70% 来自反式作用，主要来自外周基因；如果核心基因受到共同调控，协方差项可以把反式份额推向接近 100% [8]。
 
 ## 30.3 支持证据
 
 ### 30.3.1 所有 SNP 一起
 
-在 3925 名无亲缘关系的人中拟合 294,831 个 SNP，解释了身高 45% 的方差；大部分遗传力并没有遗失，只是单个效应太小，通不过严格的检验，因而没有被发现 [9]。这一方法实现在 GCTA 软件中 [15]。对六种疾病，表型相关–基因型相关回归估计常见变异解释 41–68% 的遗传力（平均 60%） [16]。在使用真实全基因组序列的模拟比较中，按次要等位基因频率和连锁不平衡对 SNP 分箱的方法在芯片、插补和测序数据上表现出对遗传结构假设和混杂因素较低的敏感性 [41]。
+在 3925 名无亲缘关系的人中拟合 294,831 个 SNP，解释了身高 45% 的方差（0.45，标准误 = 0.08）；大部分遗传力并没有遗失，只是单个效应太小，通不过严格的检验，因而没有被发现 [9]。这一方法实现在 GCTA 软件中 [15]。在后来用于测序分析的同一样本中，SNP GREML 给出身高估计 0.48（标准误 = 0.02） [11]。在 44,126 名无亲缘关系个体的约 1700 万个插补变异上，GREML-LDMS 估计插补变异解释身高方差的 55.5%（标准误 = 2.3%），作者在校正插补标记不完全后把身高遗传力放在 60–70% [74]。对六种疾病，表型相关–基因型相关回归估计常见变异解释 41–68% 的遗传力（平均 60%） [16]。随后提出了易患性尺度方法，使同一 SNP 遗传力思路可以用于病例–对照疾病数据 [79]。在使用真实全基因组序列的模拟比较中，按次要等位基因频率和连锁不平衡对 SNP 分箱的方法在芯片、插补和测序数据上表现出对遗传结构假设和混杂因素较低的敏感性 [41]。这些已发表的身高估计见图 30.3。
 
 ### 30.3.2 以身高为检验
 
-在 253,288 人中，697 个显著变异解释了身高遗传力的五分之一，而所有常见变异合起来捕获了 60%，提示存在数千个致因变异 [10]。在 540 万人中，12,111 个独立的显著 SNP 几乎解释了身高的全部常见 SNP 遗传力；它们聚集在 7209 个区段中，覆盖基因组的约 21% [17]。在样本外，这 12,111 个 SNP 在欧洲血统人群中解释了 40% 的表型方差，而所有 HapMap 3 SNP 解释了 45% [17]；83 个次要等位基因频率为 0.1–4.8% 的编码变异的效应最高达到每个等位基因 2 厘米 [40]。
+在 253,288 人中，697 个显著变异解释了身高遗传力的五分之一，而所有常见变异合起来捕获了 60%，提示存在数千个致因变异 [10]。后来一项约 70 万人的荟萃分析找到 3290 个近独立的身高 SNP，解释了身高方差的 24.6%（标准误 = 1.3%），而常见 SNP 遗传力为 48.3%（标准误 = 3.7%） [94]。在 540 万人中，12,111 个独立的显著 SNP 几乎解释了身高的全部常见 SNP 遗传力；它们聚集在 7209 个区段中，覆盖基因组的约 21% [17]。在样本外，这 12,111 个 SNP 在欧洲血统人群中解释了 40% 的表型方差，而所有 HapMap 3 SNP 解释了 45% [17]；83 个次要等位基因频率为 0.1–4.8% 的编码变异的效应最高达到每个等位基因 2 厘米 [40]。
 
 ### 30.3.3 是多基因性，而不是混杂
 
@@ -48,11 +52,11 @@ LD Score 回归表明，在许多大型 GWAS 中，检验统计量的膨胀大�
 
 ### 30.3.4 稀有变异
 
-25,465 名无亲缘关系者的全基因组测序数据给出身高遗传力 0.68、体重指数遗传力 0.30，并富集于处在低连锁不平衡中的低频变异；稀有变异是仍然遗失的遗传力的一个主要来源 [11]。在 394,783 份 UK Biobank 外显子组的 22 个性状中，稀有编码变异负荷平均解释了 1.3%（标准误 = 0.03%）的表型方差 [44]；454,787 份 UK Biobank 外显子组发现了 564 个与性状相关的基因，其中 91% 的稀有变异关联独立于常见变异信号 [45]。
+25,465 名无亲缘关系者的全基因组测序数据给出身高遗传力 0.68（标准误 = 0.10）、体重指数遗传力 0.30（标准误 = 0.10），并富集于处在低连锁不平衡中的低频变异；稀有变异是仍然遗失的遗传力的一个主要来源 [11]。在该分析中，MAF < 0.1 的变异若处于低连锁不平衡，解释了身高方差的 0.31；若处于高连锁不平衡，只解释 0.03 [11]。一篇配套短文把 0.68 与家系估计之间的剩余差距，看作更稀有变异和残余家系偏差的问题 [99]。在 394,783 份 UK Biobank 外显子组的 22 个性状中，稀有编码变异负荷平均解释了 1.3%（标准误 = 0.03%）的表型方差 [44]；454,787 份 UK Biobank 外显子组发现了 564 个与性状相关的基因，其中 91% 的稀有变异关联独立于常见变异信号 [45]。
 
 ### 30.3.5 有偏的家系估计
 
-在 54,888 名父母双方都有基因型的冰岛人中，亲缘不平衡回归避开了大部分环境偏差，估计身高遗传力为 55.4%，受教育程度为 17.0%，提示另一些估计被环境效应抬高（图 30.1） [14]。父母未传递的等位基因仍会影响子女；对受教育程度，未传递多基因分数的效应是已传递分数效应的 29.9% [21]。在一项涉及约 300 万人的受教育程度 GWAS 中，控制父母多基因指数后的直接效应约占多基因指数与受教育程度及其他表型关联的一半，同时还存在强烈的配偶选型交配 [62]。
+在 54,888 名父母双方都有基因型的冰岛人中，亲缘不平衡回归避开了大部分环境偏差，估计身高遗传力为 55.4%（标准误 = 4.4%），受教育程度为 17.0%（标准误 = 9.4%），提示另一些估计被环境效应抬高（图 30.1 和图 30.3） [14]。八个国家的成年身高双生子研究在 AE 模型下估计男性遗传力为 0.87–0.93，而女性在 ACE 模型下为 0.68–0.84，女性的共享环境分量更大 [75]。身高常用的家系或双生子值约为 0.80 [6, 74]。父母未传递的等位基因仍会影响子女；对受教育程度，未传递多基因分数的效应是已传递分数效应的 29.9% [21]。在 24,662 对配偶中，身高相关位点上伴侣之间的相关为 0.200（标准误 = 0.004），与表型相关 0.201 相符 [69]。在一项涉及约 300 万人的受教育程度 GWAS 中，控制父母多基因指数后的直接效应约占多基因指数与受教育程度及其他表型关联的一半，同时还存在强烈的配偶选型交配 [62]。跨性状选型交配普遍存在，并会抬高遗传相关估计 [76]。在 UK Biobank 的 860 亿对个体中，表型协方差在无亲缘关系对中跟随 SNP 遗传力，在近亲中跟随系谱遗传力；全同胞身高估计（0.66，标准误 = 0.07）在计入选型交配后与近亲估计（0.82，标准误 = 0.04）相符 [93]。
 
 ### 30.3.6 功效充足的杂交
 
@@ -60,7 +64,7 @@ LD Score 回归表明，在许多大型 GWAS 中，检验统计量的膨胀大�
 
 ### 30.3.7 选择使遗传结构变平
 
-负选择清除关键区域中的大效应突变，留下散布在数千个较不关键区域中的常见关联；遗传力在常见 SNP 中的分布比在低频 SNP 中均匀约四倍 [23]。28 个性状中有 23 个出现负选择的特征 [20]，这与影响性状的变异同时影响适合度的模型一致 [12, 24]。在 33 个性状中，选择约束还阻止了功能重要区域携带致因效应大幅增大的常见 SNP [23]；表现出负选择特征的 23 个 UK Biobank 性状包括生殖、心血管和人体测量性状以及受教育程度 [20]。
+负选择清除关键区域中的大效应突变，留下散布在数千个较不关键区域中的常见关联；遗传力在常见 SNP 中的分布比在低频 SNP 中均匀约四倍 [23]。在 56 个性状中，低连锁不平衡 SNP 的每个 SNP 遗传力更大，最年轻的 20% 常见 SNP 解释的遗传力是最年老 20% 的 3.9 倍 [92]。28 个性状中有 23 个出现负选择的特征 [20]，这与影响性状的变异同时影响适合度的模型一致 [12, 24]。在 33 个性状中，选择约束还阻止了功能重要区域携带致因效应大幅增大的常见 SNP [23]；表现出负选择特征的 23 个 UK Biobank 性状包括生殖、心血管和人体测量性状以及受教育程度 [20]。
 
 ## 30.4 反面证据与难点
 
@@ -70,11 +74,11 @@ LD Score 回归表明，在许多大型 GWAS 中，检验统计量的膨胀大�
 
 ### 30.4.2 SNP 遗传力有自己的偏差
 
-基于 SNP 的估计可能对 SNP 之间不均匀的连锁不平衡高度敏感，偏差方向取决于遗传结构 [27]。在病例–对照设计中，限制性最大似然会低估常见变异带来的遗传力 [16]。全基因组序列模拟确认了对致因变异频率、效应大小和连锁不平衡假设的强烈敏感性 [41]，而在 22 个 UK Biobank 性状中，现有的生物样本库规模方法与一种不依赖遗传结构的闭式估计量相比差异最高达 30% [42]。
+基于 SNP 的估计可能对 SNP 之间不均匀的连锁不平衡高度敏感，偏差方向取决于遗传结构 [27]。一种按次要等位基因频率、连锁不平衡和基因型确定性加权 SNP 的 LDAK 模型，在 19 个性状中给出的常见 SNP 遗传力估计平均比 GCTA 高 43% [73]。在病例–对照设计中，限制性最大似然会低估常见变异带来的遗传力 [16]。全基因组序列模拟确认了对致因变异频率、效应大小和连锁不平衡假设的强烈敏感性 [41]，而在 22 个 UK Biobank 性状中，现有的生物样本库规模方法与一种不依赖遗传结构的闭式估计量相比差异最高达 30% [42]。
 
 ### 30.4.3 核心基因难以找到
 
-全基因模型假设每种疾病的核心基因数目相对较少；它可能低估了生物学的复杂性，寻找核心基因不应主导实验设计 [28]。生物学效应最关键的基因，常常不同于常见变异关联最强的基因 [23]。此外，目前已识别的顺式 eQTL 仅解释了一小部分 GWAS 信号；GWAS 位点和顺式 eQTL 位点在与转录起始位点的距离、选择约束和调控复杂性方面存在系统性差异，提示它们偏向于不同类型的变异 [47]。
+全基因模型假设每种疾病的核心基因数目相对较少；它可能低估了生物学的复杂性，寻找核心基因不应主导实验设计 [28]。生物学效应最关键的基因，常常不同于常见变异关联最强的基因 [23]。此外，目前已识别的顺式 eQTL 仅解释了一小部分 GWAS 信号；GWAS 位点和顺式 eQTL 位点在与转录起始位点的距离、选择约束和调控复杂性方面存在系统性差异，提示它们偏向于不同类型的变异 [47]。即使对生物学更清楚的三个分子性状——尿酸、IGF-1 和睾酮——领先通路也只解释约 10% 的 SNP 遗传力，其余大部分由约 4000–12,000 个致因变异构成的多基因背景承担 [67]。这一格局支持遗传力扩散到核心基因之外，但它本身并不能指出哪些外周基因在反式起作用 [8, 67]。
 
 ### 30.4.4 大效应候选基因没有重复出来
 
@@ -82,7 +86,7 @@ LD Score 回归表明，在许多大型 GWAS 中，检验统计量的膨胀大�
 
 ### 30.4.5 可迁移性
 
-这 12,111 个身高 SNP 在欧洲血统人群中解释约 40% 的表型方差，而在其他血统中只解释约 10–20% [17]；全基因模型也被用来解释为什么多基因分数在群体之间迁移效果差 [30]。在 2008–2017 年间，67% 的多基因评分研究仅使用欧洲血统参与者，3.8% 研究了非洲、西班牙裔或原住民队列 [55]；现有的多基因风险分数在欧洲血统个体中的准确度比在其他血统中高出数倍 [54]。
+这 12,111 个身高 SNP 在欧洲血统人群中解释约 40% 的表型方差，而在其他血统中只解释约 10–20% [17]；全基因模型也被用来解释为什么多基因分数在群体之间迁移效果差 [30]。在 2008–2017 年间，67% 的多基因评分研究仅使用欧洲血统参与者，3.8% 研究了非洲、西班牙裔或原住民队列 [55]；现有的多基因风险分数在欧洲血统个体中的准确度比在其他血统中高出数倍 [54]。可迁移性失败有三个可分开的原因：连锁不平衡改变了哪个标签 SNP 跟踪致因变异，次要等位基因频率改变了该变异携带的方差 2p(1 − p)β²，环境和基因–环境互作改变了检验分数的表型尺度 [54, 56, 61]。预测准确度还取决于分数如何构建，包括聚类、收缩和发现样本的选择 [81, 82]。对行为性状，多基因分数可能把直接遗传效应与间接的父母效应和群体效应混在一起，因此可迁移的分数并不自动等于可迁移的因果模型 [96]。
 
 ## 30.5 地位与理由
 
@@ -102,11 +106,11 @@ LD Score 回归表明，在许多大型 GWAS 中，检验统计量的膨胀大�
 
 ### 30.6.2 基因组预测
 
-育种者不需要找到每一个位点。在模拟中，用贝叶斯方法同时估计约 50,000 个标记单倍型的效应，预测遗传值的准确度为 0.85，而只纳入最大效应时为 0.32 [34]。
+育种者不需要找到每一个位点。在模拟中，用贝叶斯方法同时估计约 50,000 个标记单倍型的效应，预测遗传值的准确度为 0.85，而只纳入最大效应时为 0.32 [34]。基因组选择把标记效应当作随机效应，并使用基因组亲缘关系矩阵（如 GBLUP），或使用收缩先验（如贝叶斯字母方法） [83, 90, 91]。对连续性状，Daetwyler、Villanueva 和 Woolliams 给出准确度上界 r_gĝ = √[λ h² / (1 + λ h²)]，其中 λ = n_P/n_G 是每个位点的表型记录数 [71]。因此准确度随样本量和 h² 上升，并随独立位点数目增加而下降 [71, 87]。在玉米中，全基因组预测被提出作为捕获标记辅助选择会漏掉的小效应位点的途径 [85]。在优良热带水稻品系中，预测准确度取决于性状结构、训练群体组成、标记数目和统计模型 [86]。作物基因组选择综述把同样的数量遗传学参数——h²、训练规模、亲缘关系和标记密度——当作玉米、水稻、小麦和其他作物中准确度的主要控制因素 [70, 84, 88, 89]。
 
 ### 30.6.3 葡萄
 
-在为 127 个性状测定表型的 279 个葡萄品种组成的群体中，更密的标记提高了 SNP 解释的遗传方差比例，找到 489 个可靠位点，一半响应变量的预测准确度超过 0.42 [35]。在多个群体中，对杂交组合均值的基因组预测平均预测能力达到 0.6，在组合内部为 0.26 [36]。纳入葡萄泛基因组中的结构变异，使估计的遗传力平均提高 22.78% [37]；在杂合的无性繁殖作物中，隐藏遗传力的一部分可能位于 SNP 芯片无法标记的变异中。
+在为 127 个性状测定表型的 279 个葡萄品种组成的群体中，更密的标记提高了 SNP 解释的遗传方差比例，找到 489 个可靠位点，一半响应变量的预测准确度超过 0.42 [35]。在多个群体中，对杂交组合均值的基因组预测平均预测能力达到 0.6，在组合内部为 0.26 [36]。对一个有结构的 3000 个个体、约 90,000 个 SNP 的葡萄群体模拟发现，预测准确度为 0.2 到 0.9，最高值出现在用核心收集品训练联合 GWAS–基因组选择模型时 [100]。在两个实际育种计划中，GBLUP 预测能力平均为 0.41 和 0.44，各性状范围为 0.04 到 0.87 [101]。纳入葡萄泛基因组中的结构变异，使估计的遗传力平均提高 22.78% [37]；在杂合的无性繁殖作物中，隐藏遗传力的一部分可能位于 SNP 芯片无法标记的变异中。
 
 ## 30.7 用公开数据检验
 
@@ -120,7 +124,7 @@ LD Score 回归表明，在许多大型 GWAS 中，检验统计量的膨胀大�
 
 ### 30.7.3 分析
 
-(1) 比较显著位点解释的方差与所有 SNP 给出的 SNP 遗传力 [9]。(2) 检查检验统计量的膨胀来自多基因性而不是分层 [18]。(3) 比较芯片 SNP、测序数据和家系内设计给出的遗传力 [11, 14]。(4) 在基因集之间划分遗传力，检验少数核心基因是否承担很大份额 [7, 23]。脚本 [`scripts/ch30_missing_heritability_figures.py`](../scripts/ch30_missing_heritability_figures.py) 展示显著位点中的遗传力份额如何取决于样本大小和致因变异的数目（图 30.2）。
+(1) 比较显著位点解释的方差与所有 SNP 给出的 SNP 遗传力 [9]。(2) 检查检验统计量的膨胀来自多基因性而不是分层 [18]。(3) 比较芯片 SNP、测序数据和家系内设计给出的遗传力（图 30.3） [11, 14, 74]。(4) 在基因集之间划分遗传力，检验少数核心基因是否承担很大份额，并比较表达遗传力的顺式与反式贡献（图 30.4） [7, 8, 23]。脚本 [`scripts/ch30_missing_heritability_figures.py`](../scripts/ch30_missing_heritability_figures.py) 展示显著位点中的遗传力份额如何取决于样本大小和致因变异的数目（图 30.2）。
 
 ### 30.7.4 什么结果会推翻理论
 
@@ -187,6 +191,14 @@ Boyle、Li 和 Pritchard 提出，互联的调控网络使在与疾病相关的�
 
 **图 30.2.** (a) 随 GWAS 样本增大，全基因组显著变异承担的 SNP 遗传力（h² = 0.5）份额；遗传力分布在 1,000、10,000 或 100,000 个独立致因变异上，各变异的贡献服从指数分布；一个变异的期望检验统计量达到 P = 5 × 10⁻⁸ 的阈值时，记为被找到。数值仅作示意。(b) 模型说明了什么。用 [`scripts/ch30_missing_heritability_figures.py`](../scripts/ch30_missing_heritability_figures.py) 生成；计算是确定性的。
 
+![图 30.3](../figures/ch30/fig30_3_height_heritability_estimators.png)
+
+**图 30.3.** 人类身高方差份额的已发表估计。(a) 双生子或家系 h² 常被引用为 0.80。全基因组测序 GREML-LDMS 在 25,465 名无亲缘关系者中给出 0.68（标准误 = 0.10）。插补 GREML-LDMS 在 44,126 名无亲缘关系者中给出 0.555（标准误 = 0.023）。亲缘不平衡回归在 54,888 名冰岛人中给出 0.554（标准误 = 0.044）。芯片 GREML 在 3925 名无亲缘关系者中给出 0.45（标准误 = 0.08），测序样本中的 SNP GREML 给出 0.48（标准误 = 0.02）。误差线为已发表的标准误。(b) 各估计量包含什么。家系和双生子估计可能被共享环境和选型交配抬高。芯片和测序估计只找回所用变异标记到的方差。RDR 使用孟德尔分离，低于常用的双生子值。用 [`scripts/fig30_3_height_heritability_estimators.py`](../scripts/fig30_3_height_heritability_estimators.py) 生成。
+
+![图 30.4](../figures/ch30/fig30_4_omnigenic_cis_trans.png)
+
+**图 30.4.** Liu、Li 和 Pritchard 全基因模型下的顺式与反式份额。(a) 典型基因约 30% 的表达遗传力为顺式、70% 为反式；反式份额的文献范围为 60–90%，该文采用 70%。如果核心基因不受共同调控，同样的 30/70 划分适用于性状遗传力，反式份额主要来自外周基因。(b) 核心基因直接作用于性状。外周基因以反式起作用。如果核心基因受到共同调控，反式效应可以承担几乎全部性状遗传力；该文把这一范围表述为 70% 到接近 100%，而不是单一的点估计。用 [`scripts/fig30_4_omnigenic_cis_trans.py`](../scripts/fig30_4_omnigenic_cis_trans.py) 生成。
+
 ## 参考文献
 
 1. Fisher RA (1919) The correlation between relatives on the supposition of Mendelian inheritance. *Transactions of the Royal Society of Edinburgh* 52:399-433. https://doi.org/10.1017/S0080456800012163
@@ -252,3 +264,41 @@ Boyle、Li 和 Pritchard 提出，互联的调控网络使在与疾病相关的�
 61. Kachuri L, Chatterjee N, Hirbo J, et al. (2024) Principles and methods for transferring polygenic risk scores across global populations. *Nature Reviews Genetics* 25:8-25. https://doi.org/10.1038/s41576-023-00637-2
 62. Okbay A, Wu Y, Wang N, et al. (2022) Polygenic prediction of educational attainment within and between families from genome-wide association analyses in 3 million individuals. *Nature Genetics* 54:437-449. https://doi.org/10.1038/s41588-022-01016-z
 63. Mostafavi H, Harpak A, Agarwal I, et al. (2020) Variable prediction accuracy of polygenic scores within an ancestry group. *eLife* 9:e48376. https://doi.org/10.7554/elife.48376
+64. Yang J, Zeng J, Goddard ME, Wray NR, Visscher PM (2017) Concepts, estimation and interpretation of SNP-based heritability. *Nature Genetics* 49:1304-1310. https://doi.org/10.1038/ng.3941
+65. Visscher PM, Brown MA, McCarthy MI, Yang J (2012) Five Years of GWAS Discovery. *The American Journal of Human Genetics* 90:7-24. https://doi.org/10.1016/j.ajhg.2011.11.029
+66. Hill WG (2010) Understanding and using quantitative genetic variation. *Philosophical Transactions of the Royal Society B: Biological Sciences* 365:73-85. https://doi.org/10.1098/rstb.2009.0203
+67. Sinnott-Armstrong N, Naqvi S, Rivas M, Pritchard JK (2021) GWAS of three molecular traits highlights core genes and pathways alongside a highly polygenic background. *eLife* 10:e58615. https://doi.org/10.7554/eLife.58615
+68. Sella G, Barton NH (2019) Thinking About the Evolution of Complex Traits in the Era of Genome-Wide Association Studies. *Annual Review of Genomics and Human Genetics* 20:461-493. https://doi.org/10.1146/annurev-genom-083115-022316
+69. Robinson MR, Kleinman A, Graff M, et al. (2017) Genetic evidence of assortative mating in humans. *Nature Human Behaviour* 1:0016. https://doi.org/10.1038/s41562-016-0016
+70. Crossa J, Pérez-Rodríguez P, Cuevas J, et al. (2017) Genomic Selection in Plant Breeding: Methods, Models, and Perspectives. *Trends in Plant Science* 22:961-975. https://doi.org/10.1016/j.tplants.2017.08.011
+71. Daetwyler HD, Villanueva B, Woolliams JA (2008) Accuracy of Predicting the Genetic Risk of Disease Using a Genome-Wide Approach. *PLOS ONE* 3:e3395. https://doi.org/10.1371/journal.pone.0003395
+72. Tenesa A, Haley CS (2013) The heritability of human disease: estimation, uses and abuses. *Nature Reviews Genetics* 14:139-149. https://doi.org/10.1038/nrg3377
+73. the UCLEB Consortium, Speed D, Cai N, et al. (2017) Reevaluation of SNP heritability in complex human traits. *Nature Genetics* 49:986-992. https://doi.org/10.1038/ng.3865
+74. The LifeLines Cohort Study, Yang J, Bakshi A, et al. (2015) Genetic variance estimation with imputed variants finds negligible missing heritability for human height and body mass index. *Nature Genetics* 47:1114-1120. https://doi.org/10.1038/ng.3390
+75. Silventoinen K, Sammalisto S, Perola M, et al. (2003) Heritability of Adult Body Height: A Comparative Study of Twin Cohorts in Eight Countries. *Twin Research* 6:399-408. https://doi.org/10.1375/136905203770326402
+76. Border R, Athanasiadis G, Buil A, et al. (2022) Cross-trait assortative mating is widespread and inflates genetic correlation estimates. *Science* 378:754-761. https://doi.org/10.1126/science.abo2059
+77. Kempthorne O (1954) The correlation between relatives in a random mating population. *Proceedings of the Royal Society of London. Series B - Biological Sciences* 143:103-113. https://doi.org/10.1098/rspb.1954.0056
+78. Cockerham CC (1954) An Extension of the Concept of Partitioning Hereditary Variance for Analysis of Covariances among Relatives when Epistasis Is Present. *Genetics* 39:859-882. https://doi.org/10.1093/genetics/39.6.859
+79. Lee SH, Wray NR, Goddard ME, Visscher PM (2011) Estimating Missing Heritability for Disease from Genome-wide Association Studies. *The American Journal of Human Genetics* 88:294-305. https://doi.org/10.1016/j.ajhg.2011.02.002
+80. Dudbridge F (2013) Power and Predictive Accuracy of Polygenic Risk Scores. *PLOS Genetics* 9:e1003348. https://doi.org/10.1371/journal.pgen.1003348
+81. Choi SW, Mak TSH, O’Reilly PF (2020) Tutorial: a guide to performing polygenic risk score analyses. *Nature Protocols* 15:2759-2772. https://doi.org/10.1038/s41596-020-0353-1
+82. Wray NR, Yang J, Hayes BJ, et al. (2013) Pitfalls of predicting complex traits from SNPs. *Nature Reviews Genetics* 14:507-515. https://doi.org/10.1038/nrg3457
+83. Goddard ME, Hayes BJ (2007) Genomic selection. *Journal of Animal Breeding and Genetics* 124:323-330. https://doi.org/10.1111/j.1439-0388.2007.00702.x
+84. Heffner EL, Sorrells ME, Jannink J (2009) Genomic Selection for Crop Improvement. *Crop Science* 49:1-12. https://doi.org/10.2135/cropsci2008.08.0512
+85. Bernardo R, Yu J (2007) Prospects for Genomewide Selection for Quantitative Traits in Maize. *Crop Science* 47:1082-1090. https://doi.org/10.2135/cropsci2006.11.0690
+86. Spindel J, Begum H, Akdemir D, et al. (2015) Genomic Selection and Association Mapping in Rice (Oryza sativa): Effect of Trait Genetic Architecture, Training Population Composition, Marker Number and Statistical Model on Accuracy of Rice Genomic Selection in Elite, Tropical Rice Breeding Lines. *PLOS Genetics* 11:e1004982. https://doi.org/10.1371/journal.pgen.1004982
+87. Daetwyler HD, Pong-Wong R, Villanueva B, Woolliams JA (2010) The Impact of Genetic Architecture on Genome-Wide Evaluation Methods. *Genetics* 185:1021-1031. https://doi.org/10.1534/genetics.110.116855
+88. Jannink JL, Lorenz AJ, Iwata H (2010) Genomic selection in plant breeding: from theory to practice. *Briefings in Functional Genomics* 9:166-177. https://doi.org/10.1093/bfgp/elq001
+89. Desta ZA, Ortiz R (2014) Genomic selection: genome-wide prediction in plant improvement. *Trends in Plant Science* 19:592-601. https://doi.org/10.1016/j.tplants.2014.05.006
+90. VanRaden PM (2008) Efficient Methods to Compute Genomic Predictions. *Journal of Dairy Science* 91:4414-4423. https://doi.org/10.3168/jds.2007-0980
+91. Habier D, Fernando RL, Dekkers JCM (2007) The Impact of Genetic Relationship Information on Genome-Assisted Breeding Values. *Genetics* 177:2389-2397. https://doi.org/10.1534/genetics.107.081190
+92. Gazal S, Finucane HK, Furlotte NA, et al. (2017) Linkage disequilibrium–dependent architecture of human complex traits shows action of negative selection. *Nature Genetics* 49:1421-1427. https://doi.org/10.1038/ng.3954
+93. Kemper KE, Yengo L, Zheng Z, et al. (2021) Phenotypic covariance across the entire spectrum of relatedness for 86 billion pairs of individuals. *Nature Communications* 12:1050. https://doi.org/10.1038/s41467-021-21283-4
+94. Yengo L, Sidorenko J, Kemper KE, et al. (2018) Meta-analysis of genome-wide association studies for height and body mass index in ∼700000 individuals of European ancestry. *Human Molecular Genetics* 27:3641-3649. https://doi.org/10.1093/hmg/ddy271
+95. Wright S (1920) The Relative Importance of Heredity and Environment in Determining the Piebald Pattern of Guinea-Pigs. *Proceedings of the National Academy of Sciences* 6:320-332. https://doi.org/10.1073/pnas.6.6.320
+96. Abdellaoui A, Verweij KJH (2021) Dissecting polygenic signals from genome-wide association studies on human behaviour. *Nature Human Behaviour* 5:686-694. https://doi.org/10.1038/s41562-021-01110-y
+97. Visscher PM, Yang J, Goddard ME (2010) A Commentary on ‘Common SNPs Explain a Large Proportion of the Heritability for Human Height’ by Yang et al. (2010). *Twin Research and Human Genetics* 13:517-524. https://doi.org/10.1375/twin.13.6.517
+98. Felson J (2014) What can we learn from twin studies? A comprehensive evaluation of the equal environments assumption. *Social Science Research* 43:184-199. https://doi.org/10.1016/j.ssresearch.2013.10.004
+99. Young AI (2022) Discovering missing heritability in whole-genome sequencing data. *Nature Genetics* 54:224-226. https://doi.org/10.1038/s41588-022-01012-3
+100. Fodor A, Segura V, Denis M, et al. (2014) Genome-Wide Prediction Methods in Highly Diverse and Heterozygous Species: Proof-of-Concept through Simulation in Grapevine. *PLOS ONE* 9:e110436. https://doi.org/10.1371/journal.pone.0110436
+101. Brault C, Segura V, Roques M, et al. (2024) Enhancing grapevine breeding efficiency through genomic prediction and selection index. *G3: Genes, Genomes, Genetics* 14:jkae038. https://doi.org/10.1093/g3journal/jkae038

@@ -82,6 +82,8 @@ python -B ch29_pangenome_figures.py ../figures/ch29
 python -B fig29_3_arabidopsis_pangenome_occupancy.py ../figures/ch29
 python -B fig29_4_hgt_call_criteria.py ../figures/ch29
 python -B ch30_missing_heritability_figures.py ../figures/ch30
+python -B fig30_3_height_heritability_estimators.py ../figures/ch30
+python -B fig30_4_omnigenic_cis_trans.py ../figures/ch30
 python -B ch31_quantitative_figures.py ../figures/ch31
 python -B ch32_colonisation_figures.py ../figures/ch32
 python -B ch33_coevolution_figures.py ../figures/ch33
