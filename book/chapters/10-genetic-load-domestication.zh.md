@@ -26,7 +26,7 @@ Kimura 询问，若要使遗传负荷最小，会偏好怎样的突变率和显�
 
 ### 10.2.1 负荷与突变率
 
-在平衡时，不完全隐性突变造成的负荷接近基因组有害突变率，几乎与效应大小无关 [1, 3]。图 10.3 把这种无关性写成数值。在 u = 1×10⁻⁵ 每个基因拷贝时，对 s = 0.001、0.01、0.1 和 1，h = 0.50 时 L/u = 2.0000。在完全隐性极限 h = 0 时，同样四个 s 值的 L/u = 1.0000，且在 s = 0.01 时平衡频率 q̂ = 0.0316，与 √(u / s) 相符。中间显性度位于这两个极限之间：在 s = 0.01 且 h = 0.02 时，L/u = 1.4699，q̂ = 0.0235；在 s = 1 且 h = 0.02 时，L/u = 1.9771。因此更强的选择会降低 q̂，但一旦 h 离开 0，负荷仍接近 2u。Kimura、Maruyama 和 Crow 表明，这一大群体结果在小群体中会被修正，漂变可使突变负荷相对无限群体值升高或降低 [73]。
+在平衡时，不完全隐性突变造成的负荷接近基因组有害突变率，几乎与效应大小无关 [1, 3]。图 10.3 把这种无关性写成数值。在 u = 1×10⁻⁵ 每个基因拷贝时，对 s = 0.001、0.01、0.1 和 1，h = 0.50 时 L/u = 2.0000。在完全隐性极限 h = 0 时，同样四个 s 值的 L/u = 1.0000，且在 s = 0.01 时平衡频率 q̂ = 0.0316，与 √(u / s) 相符。中间显性度位于这两个极限之间：在 s = 0.01 且 h = 0.02 时，L/u = 1.4699，q̂ = 0.0235；在 s = 1 且 h = 0.02 时，L/u = 1.9771。因此更强的选择会降低 q̂，但一旦 h 离开 0，负荷仍接近 2u。当 h ≫ √(u / s) 时，加性近似成立；低于这一尺度时，L/u 从接近 1 的隐性极限移向接近 2 的 Haldane–Muller 值。Kimura、Maruyama 和 Crow 表明，这一大群体结果在小群体中会被修正，漂变可使突变负荷相对无限群体值升高或降低 [73]。
 
 ### 10.2.2 遗传负荷的四种类型
 
@@ -34,7 +34,7 @@ Kimura 询问，若要使遗传负荷最小，会偏好怎样的突变率和显�
 
 ### 10.2.3 显性度、近交与清除
 
-显性度 h 决定有害等位基因是否在杂合子中表达。完全隐性致死等位基因在保持杂合时对实现负荷贡献很小，却贡献很大的掩蔽负荷，近交会使其暴露 [4, 79, 80]。轻度有害的加性等位基因在任何时候都对实现负荷有贡献，近交时几乎不增加额外负荷。图 10.4 使用与图 10.3 相同的突变–选择平衡，并报告 5,000 个位点的负荷。掩蔽负荷定义为 L(F = 1) − L(F = 0)。对轻度加性类，s = 0.002，h = 0.5，在 F = 0、0.25、0.5 和 1 时实现负荷 = 0.0999。对强有害近隐性类，s = 0.5，h = 0.02，在 F = 0 时实现负荷 = 0.0968，随后在 F = 0.25 时为 0.6639，在 F = 0.50 时为 1.2310，在 F = 1 时为 2.3653。对 s = 0.5，掩蔽负荷在 h = 0 时为 11.1057，在 h = 0.02 时为 2.2685，在 h = 0.10 时为 0.3793，在 h = 0.50 时为 0.0000。在 F 从 0 跳到 1 之后，一代选择清除的等位基因比例，对隐性致死（s = 1，h = 0）为 1.0000，对轻度加性等位基因（s = 0.002，h = 0.5）为 0.0020。
+显性度 h 决定有害等位基因是否在杂合子中表达。完全隐性致死等位基因在保持杂合时对实现负荷贡献很小，却贡献很大的掩蔽负荷，近交会使其暴露 [4, 79, 80]。轻度有害的加性等位基因在任何时候都对实现负荷有贡献，近交时几乎不增加额外负荷。图 10.4 使用与图 10.3 相同的突变–选择平衡，并报告 5,000 个位点的负荷。掩蔽负荷定义为 L(F = 1) − L(F = 0)。对轻度加性类，s = 0.002，h = 0.5，在 F = 0、0.25、0.5 和 1 时实现负荷 = 0.0999。对强有害近隐性类，s = 0.5，h = 0.02，在 F = 0 时实现负荷 = 0.0968，随后在 F = 0.25 时为 0.6639，在 F = 0.50 时为 1.2310，在 F = 1 时为 2.3653。对 s = 0.5，掩蔽负荷在 h = 0 时为 11.1057，在 h = 0.02 时为 2.2685，在 h = 0.10 时为 0.3793，在 h = 0.50 时为 0.0000。5,000 个位点上大于 1 的合计，例如 2.3653 和 11.1057，处于对数适合度或致死当量尺度，平均适合度约为 e^(−L)。在 F 从 0 跳到 1 之后，一代选择清除的等位基因比例，对隐性致死（s = 1，h = 0）为 1.0000，对轻度加性等位基因（s = 0.002，h = 0.5）为 0.0020。
 
 Kirkpatrick 和 Jarne 分析了瓶颈如何改变近交衰退和遗传负荷 [83]。Balick 等表明，显性度控制对瓶颈的响应：加性或显性有害等位基因可以略增，而完全或部分隐性等位基因可以急剧减少 [82]。García-Dorado 把近交、清除、突变和普通选择当作缩小群体适合度下降的共同原因 [77]。Caballero、Bravo 和 Wang 综述了近交负荷和清除对小群体短期存活与保护管理的含义 [78]。Bataillon 和 Kirkpatrick 表明，有限群体中由轻度有害突变引起的近交衰退取决于群体大小 [88]。Byers 和 Waller 询问植物群体是否清除其遗传负荷，以及群体大小和交配历史如何影响近交衰退 [120]。Crnokrak 和 Barrett 综述了清除的实验证据 [121]。Husband 和 Schemske 比较了植物近交衰退的幅度和时间 [122]。Huber 等论证，基因表达驱动显性度的进化 [99]。Szpiech 等发现，长纯合片段富集有害变异 [98]。
 
@@ -241,7 +241,7 @@ T2T-CHM13 补全了人类基因组剩余的 8%，提供了除 Y 染色体外所�
 
 ![图 10.4](../figures/ch10/fig10_4_inbreeding_masked_load.png)
 
-**图 10.4.** 与图 10.3 相同的平衡，5,000 个位点的负荷。掩蔽负荷 = L(F=1) − L(F=0)。(a) 实现负荷对近交系数 F。轻度加性类，s = 0.002，h = 0.5：在 F = 0、0.25、0.5 和 1 时实现负荷 = 0.0999。强有害近隐性类，s = 0.5，h = 0.02：在 F = 0 时实现负荷 = 0.0968；在 F = 0.25 时为 0.6639；在 F = 0.50 时为 1.2310；在 F = 1 时为 2.3653。(b) F = 0 时的掩蔽负荷对显性度 h。对 s = 0.5 的掩蔽负荷：h = 0 时为 11.1057；h = 0.02 时为 2.2685；h = 0.10 时为 0.3793；h = 0.50 时为 0.0000。(c) F 从 0 跳到 1 之后的一代清除：清除的等位基因比例，对隐性致死（s = 1，h = 0）为 1.0000，对轻度加性等位基因（s = 0.002，h = 0.5）为 0.0020。由 [`scripts/fig10_4_inbreeding_masked_load.py`](../scripts/fig10_4_inbreeding_masked_load.py) 生成。
+**图 10.4.** 与图 10.3 相同的平衡，5,000 个位点的负荷。掩蔽负荷 = L(F=1) − L(F=0)。(a) 实现负荷对近交系数 F。轻度加性类，s = 0.002，h = 0.5：在 F = 0、0.25、0.5 和 1 时实现负荷 = 0.0999。强有害近隐性类，s = 0.5，h = 0.02：在 F = 0 时实现负荷 = 0.0968；在 F = 0.25 时为 0.6639；在 F = 0.50 时为 1.2310；在 F = 1 时为 2.3653。(b) F = 0 时的掩蔽负荷对显性度 h。对 s = 0.5 的掩蔽负荷：h = 0 时为 11.1057；h = 0.02 时为 2.2685；h = 0.10 时为 0.3793；h = 0.50 时为 0.0000。大于 1 的合计，包括 2.3653 和 11.1057，处于对数适合度或致死当量尺度，平均适合度约为 e^(−L)。(c) F 从 0 跳到 1 之后的一代清除：清除的等位基因比例，对隐性致死（s = 1，h = 0）为 1.0000，对轻度加性等位基因（s = 0.002，h = 0.5）为 0.0020。由 [`scripts/fig10_4_inbreeding_masked_load.py`](../scripts/fig10_4_inbreeding_masked_load.py) 生成。
 
 ## 参考文献
 
@@ -344,7 +344,7 @@ T2T-CHM13 补全了人类基因组剩余的 8%，提供了除 Y 染色体外所�
 97. Gravel S (2016) When Is Selection Effective?. *Genetics* 203:451-462. https://doi.org/10.1534/genetics.115.184630
 98. Szpiech ZA, Xu J, Pemberton TJ, et al. (2013) Long Runs of Homozygosity Are Enriched for Deleterious Variation. *The American Journal of Human Genetics* 93:90-102. https://doi.org/10.1016/j.ajhg.2013.05.003
 99. Huber CD, Durvasula A, Hancock AM, Lohmueller KE (2018) Gene expression drives the evolution of dominance. *Nature Communications* 9:2750. https://doi.org/10.1038/s41467-018-05281-7
-100. Ng PC (2003) SIFT: predicting amino acid changes that affect protein function. *Nucleic Acids Research* 31:3812-3814. https://doi.org/10.1093/nar/gkg509
+100. Ng PC, Henikoff S (2003) SIFT: predicting amino acid changes that affect protein function. *Nucleic Acids Research* 31:3812-3814. https://doi.org/10.1093/nar/gkg509
 101. Choi Y, Sims GE, Murphy S, Miller JR, Chan AP (2012) Predicting the Functional Effect of Amino Acid Substitutions and Indels. *PLoS ONE* 7:e46688. https://doi.org/10.1371/journal.pone.0046688
 102. Cooper GM, Stone EA, Asimenos G, Green ED, Batzoglou S, Sidow A (2005) Distribution and intensity of constraint in mammalian genomic sequence. *Genome Research* 15:901-913. https://doi.org/10.1101/gr.3577405
 103. Davydov EV, Goode DL, Sirota M, Cooper GM, Sidow A, Batzoglou S (2010) Identifying a High Fraction of the Human Genome to be under Selective Constraint Using GERP++. *PLoS Computational Biology* 6:e1001025. https://doi.org/10.1371/journal.pcbi.1001025

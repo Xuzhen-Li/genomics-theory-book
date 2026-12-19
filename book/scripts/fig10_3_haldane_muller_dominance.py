@@ -130,17 +130,31 @@ def main():
     ax_a.set_yticks([1.0, 1.25, 1.5, 1.75, 2.0])
     ax_a.set_xlabel(r"Dominance $h$")
     ax_a.set_ylabel(r"Equilibrium load $L/u$")
-    ax_a.legend(frameon=False, loc="lower right", fontsize=7, handlelength=2.4)
+    ax_a.legend(
+        frameon=False,
+        loc="center right",
+        bbox_to_anchor=(0.98, 0.46),
+        fontsize=7,
+        handlelength=2.4,
+        borderaxespad=0.2,
+    )
     ax_a.text(0.28, 2.06, r"$L/u \approx 2$", fontsize=7, color="#222222", ha="left", va="bottom")
     ax_a.text(0.18, 0.90, r"$L/u \approx 1$", fontsize=7, color="#222222", ha="left", va="bottom")
 
     ax_b.set_xlim(0.0, 0.5)
     ax_b.set_yscale("log")
-    ax_b.set_ylim(5.0e-6, 0.45)
+    ax_b.set_ylim(5.0e-6, 0.90)
     ax_b.set_xticks([0.0, 0.1, 0.2, 0.3, 0.4, 0.5])
     ax_b.set_xlabel(r"Dominance $h$")
     ax_b.set_ylabel(r"Equilibrium frequency $\hat{q}$")
-    ax_b.legend(frameon=False, loc="upper right", fontsize=7, handlelength=2.4)
+    ax_b.legend(
+        frameon=False,
+        loc="upper right",
+        bbox_to_anchor=(0.97, 0.99),
+        fontsize=7,
+        handlelength=2.4,
+        borderaxespad=0.15,
+    )
     ax_b.text(0.04, 0.20, r"near $h=0$: $\hat{q}\approx\sqrt{u/s}$", fontsize=7, color="#222222", ha="left", va="bottom")
     ax_b.text(0.24, 1.15e-3, r"larger $h$: $\hat{q}\approx u/(h s)$", fontsize=7, color="#222222", ha="left", va="center")
 
