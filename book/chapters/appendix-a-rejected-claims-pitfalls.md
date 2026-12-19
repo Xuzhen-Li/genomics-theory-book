@@ -34,6 +34,7 @@ Several famous claims survive, but only after their scope was reduced. The neutr
 - **Small first studies overestimate.** The first association study often reports a stronger effect than later ones [14] ([Chapter 30](30-missing-heritability-omnigenic.md)).
 - **Heritability depends on the estimator.** Family designs can be inflated by shared environment or interactions [18, 19], and variance explained by significant hits is not the whole genetic contribution ([Chapter 30](30-missing-heritability-omnigenic.md)).
 - **Clonal crops are special.** Clone-to-clone differences are not segregation ([Chapter 1](01-mendelian-inheritance.md)); somatic variants among clones are not population polymorphisms ([Chapter 6](06-molecular-clock.md)); clonal crops are not frozen genomes ([Chapter 11](11-muller-ratchet-sex.md)); in Chardonnay one gene in seven is hemizygous because of structural variants [20] ([Chapter 29](29-pangenomes-organelle-transfer-hgt.md)); and methylation contexts differ in how well they track clonal lineage ([Chapter 28](28-transgenerational-epigenetic-inheritance.md)).
+- **Satellite turnover is not a drive assay.** Homogenisation, unequal crossover, molecular drive and transposon invasion also change centromeric arrays, and a complete assembly maps sequence without counting eggs ([Chapter 25](25-centromere-drive.md)). One holocentric result is not the holocentric result: *Luzula* and Cyperaceae disagree on CenH3 positive selection ([Chapter 25](25-centromere-drive.md)).
 
 ## A.5 Glossary of terms and symbols
 
@@ -142,6 +143,10 @@ The book has 30 reproduced figures, each published under CC BY 4.0 and credited 
 | [24](24-codon-usage-bias.md) | 24.2 | Drawn for the book | [fig24_2_codon_selection.png](../figures/ch24/fig24_2_codon_selection.png) |
 | [25](25-centromere-drive.md) | 25.1 | Reproduced (Maheshwari 2015, Fig. 3) | [maheshwari2015_fig3.png](../figures/ch25/published/maheshwari2015_fig3.png) |
 | [25](25-centromere-drive.md) | 25.2 | Drawn for the book | [fig25_2_centromere_drive.png](../figures/ch25/fig25_2_centromere_drive.png) |
+| [25](25-centromere-drive.md) | 25.3 | Drawn for the book | [fig25_3_female_meiosis_drive.png](../figures/ch25/fig25_3_female_meiosis_drive.png) |
+| [25](25-centromere-drive.md) | 25.4 | Drawn for the book | [fig25_4_satellite_turnover_routes.png](../figures/ch25/fig25_4_satellite_turnover_routes.png) |
+| [25](25-centromere-drive.md) | 25.5 | Drawn for the book | [fig25_5_female_male_meiosis_cost.png](../figures/ch25/fig25_5_female_male_meiosis_cost.png) |
+| [25](25-centromere-drive.md) | 25.6 | Drawn for the book | [fig25_6_satellite_cenpa_suppressor.png](../figures/ch25/fig25_6_satellite_cenpa_suppressor.png) |
 | [26](26-sex-chromosomes-y-degeneration-haldane.md) | 26.1 | Reproduced (Muyle 2012, Fig. 1) | [muyle2012_fig1.png](../figures/ch26/published/muyle2012_fig1.png) |
 | [26](26-sex-chromosomes-y-degeneration-haldane.md) | 26.2 | Drawn for the book | [fig26_2_haldane_dominance.png](../figures/ch26/fig26_2_haldane_dominance.png) |
 | [27](27-dobzhansky-muller-incompatibilities.md) | 27.1 | Reproduced (Zuellig 2018, Fig. 7) | [zuellig2018_fig7.png](../figures/ch27/published/zuellig2018_fig7.png) |
