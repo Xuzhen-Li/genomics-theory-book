@@ -48,6 +48,8 @@ python -B ch19_duplication_figures.py ../figures/ch19
 python -B ch20_gene_balance_figures.py ../figures/ch20
 python -B ch21_polyploidy_figures.py ../figures/ch21
 python -B ch22_fractionation_figures.py ../figures/ch22
+python -B fig22_3_te_methylation_dosage.py ../figures/ch22
+python -B fig22_4_class_bias_ratios.py ../figures/ch22
 python -B ch23_gbgc_figures.py ../figures/ch23
 python -B ch24_codon_usage_figures.py ../figures/ch24
 python -B ch25_centromere_drive_figures.py ../figures/ch25
