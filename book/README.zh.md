@@ -39,6 +39,8 @@ python -B ch12b_clines_figures.py ../figures/ch12b
 python -B ch13_fisher_geometric_figures.py ../figures/ch13
 python -B ch14_population_structure_figures.py ../figures/ch14
 python -B ch15_c_value_figures.py ../figures/ch15
+python -B fig15_3_plant_genome_size_spectrum.py ../figures/ch15
+python -B fig15_4_equilibrium_and_nucleotype.py ../figures/ch15
 python -B ch16_junk_dna_figures.py ../figures/ch16
 python -B fig16_3_functional_fraction_estimates.py ../figures/ch16
 python -B fig16_4_plant_genome_repeat_content.py ../figures/ch16
