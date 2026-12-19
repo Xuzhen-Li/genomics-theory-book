@@ -218,7 +218,20 @@ ax_rho.set_ylim(0, 4.4)
 ax_rho.set_yticks([0, 1, 2, 3])
 ax_rho.set_ylabel("Recombination\n(cM/Mb)")
 ax_rho.tick_params(labelbottom=False)
-ax_rho.text(10.0, 4.05, "centromere", ha="center", va="top", fontsize=7, color="#000000")
+# Place the label to the right of the dotted centromere line so the line
+# does not pass through any character. A white bbox keeps the glyphs clear
+# of the grey centromere band.
+ax_rho.text(
+    10.40,
+    4.05,
+    "centromere",
+    ha="left",
+    va="top",
+    fontsize=7,
+    color="#000000",
+    bbox=dict(facecolor="white", edgecolor="none", pad=0.4),
+    zorder=3,
+)
 ax_rho.text(
     0.02,
     0.90,
