@@ -65,6 +65,18 @@ python -B ch40_domains_endosymbiosis_figures.py ../figures/ch40
 python -B ch41_fitness_landscapes_figures.py ../figures/ch41
 python -B ch42_time_series_adna_figures.py ../figures/ch42
 python -B ch43_local_adaptation_rescue_figures.py ../figures/ch43
+python -B fig44_1_chesson_coexistence.py ../figures/ch44
+python -B fig44_2_richness_productivity.py ../figures/ch44
+python -B fig44_3_four_processes_continuum.py ../figures/ch44
+python -B fig44_4_early_warning_tipping.py ../figures/ch44
+python -B fig45_1_plasticity_first_accommodation.py ../figures/ch45
+python -B fig45_2_niche_construction_inheritance.py ../figures/ch45
+python -B fig45_3_plasticity_evidence_continuum.py ../figures/ch45
+python -B fig45_4_eco_evolutionary_feedbacks.py ../figures/ch45
+python -B fig46_1_hamiltons_rule_levels.py ../figures/ch46
+python -B fig46_2_monogamy_social_chromosome.py ../figures/ch46
+python -B fig46_3_parent_of_origin_imprinting.py ../figures/ch46
+python -B fig46_4_crispr_homing_gene_drive.py ../figures/ch46
 python -B appA_status_figures.py ../figures/appA
 ```
 

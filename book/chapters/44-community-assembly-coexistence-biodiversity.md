@@ -30,6 +30,11 @@ Coexistence theory measures stable coexistence by long-term recovery from low de
 
 In serpentine annual plant experiments, niche differences raised Shannon diversity over 50 per cent above an unstabilised null model after two generations, and growth rose when species were rare [31]. In tropical forest plants, evidence supports micro-topographic niches, regeneration trade-offs, Janzen–Connell pest effects and negative density dependence [35], while tests identify pathogens as important to plant coexistence [36]. Metacommunities (local communities linked by dispersal; Chapter 32) encompass patch-dynamics, species-sorting, mass-effects and neutral paradigms [39].
 
+![Figure 44.1](../figures/ch44/fig44_1_chesson_coexistence.png)
+
+**Figure 44.1. Stabilising and equalising mechanisms in modern coexistence theory.** Panel (a) shows a theoretical phase diagram relating stabilising niche differences to average fitness inequality: stable coexistence occurs when stabilising mechanisms overcome fitness ratios, equalising mechanisms reduce average fitness inequalities, negative niche differences generate priority effects and alternative stable states, and neutral equivalence lies at zero niche difference and equal fitness. Panel (b) shows an illustrative invasibility criterion plotting per capita growth rate against focal species relative abundance, contrasting positive growth when rare and a stable interior equilibrium under stabilising niches against neutral equivalence and competitive exclusion, anchored by serpentine annual plant experiments in which growth rose when rare and niche differences raised Shannon diversity by over 50%. Schematic drawn for this book with illustrative values, not an empirical dataset; made with [`scripts/fig44_1_chesson_coexistence.py`](../scripts/fig44_1_chesson_coexistence.py).
+Data source: [3, 5, 31, 33, 133]; [NEEDS SOURCE: public dataset for this panel].
+
 ### 44.2.3 Species–area and latitudinal diversity gradients
 
 Species-abundance distributions (SADs) form a hollow curve with many rare and few common species in every community, fitted by dozens of models [48]. For amphibians, birds and mammals across landmasses, species–area relationships (SARs) accelerate upwards in a triphasic logarithmic curve that collapses onto one universal function after rescaling area by mean range size, while endemics–area relationships approximate a power law with slope near 1 [40].
@@ -49,6 +54,11 @@ Across 15,848 bird, mammal, plant and butterfly communities globally, a maximum-
 Biodiversity loss raised how species loss alters ecosystem functioning [59]. Across eight European grassland sites, plant richness loss caused a log-linear decline in average aboveground biomass [20]; Price-equation partitioning of BIODEPTH showed positive overall complementarity and zero mean selection [65]. In a 7-year grassland experiment, 16-species plots reached 2.7 times monoculture biomass [61], while a decade-long prairie experiment showed higher richness increased temporal stability via portfolio and overyielding effects [62].
 
 Across 44 plant experiments, mixtures averaged 1.7 times monoculture biomass, exceeding the average monoculture in 79% and best in 12%, as complementarity grew through time [68]. Meta-analyses found 21–40% species loss reduced plant production by 5–10% [60], and 67 field studies showed biomass increases with richness in wild ecosystems [73]. Whether experimental effects grow and hold across larger spaces and longer times remains open: landscape scaling is uncertain [64], and theory predicts nonlinear scale dependence [72].
+
+![Figure 44.2](../figures/ch44/fig44_2_richness_productivity.png)
+
+**Figure 44.2. Plant species richness and ecosystem productivity across experiments and time.** Panel (a) shows aboveground biomass against plant species richness in grassland experiments, where mixtures averaged 1.7 times greater biomass than monocultures across 44 experiments and 16-species plots reached 2.7 times monoculture biomass over 7 years. Panel (b) illustrates how saturating early richness effects become stronger and more linear through time over 13- and 15-year grassland experiments as complementarity rises. Schematic drawn for this book with illustrative values, not an empirical dataset; made with [`scripts/fig44_2_richness_productivity.py`](../scripts/fig44_2_richness_productivity.py).
+Data source: [61, 67, 68]; [NEEDS SOURCE: public dataset for this panel].
 
 ### 44.3.3 Metabolic scaling in ecology
 
@@ -138,11 +148,21 @@ In 2010, a conceptual synthesis proposed organising community ecology by four cl
 
 Priority effects—niche preemption and niche modification from arrival order—generate historical contingency, yielding alternative stable states, transient states or compositional cycles when regional pools contain capable species and local dynamics are rapid [133]. Regional species pools are dynamic, shaped by metacommunity dynamics over short timescales and speciation, extinction and dispersal over long timescales [134]. A consumer–resource synthesis linked contemporary niche and modern coexistence theories: resource supply ratios act as equalising, impact overlap as stabilising and requirement overlap as both without qualitatively changing coexistence [33]. A mathematical framework showed demographic and environmental stochasticity combine into predictable community structure [103]. Statistically, `HMSC` unified environment, traits, phylogenies and associations in Bayesian joint models, noting observational data remain correlative [126], and iCAMP partitioned warming grassland microbes into 38% homogeneous selection and 59% ‘drift’, with warming lowering ‘drift’ and raising selection primarily on Bacillales [101]. Whether selection, drift, dispersal and speciation give one unifying theory of communities remains open.
 
+![Figure 44.3](../figures/ch44/fig44_3_four_processes_continuum.png)
+
+**Figure 44.3. Four processes of community assembly and the niche–neutral continuum.** Panel (a) illustrates how speciation and dispersal add species to local communities while selection, ecological drift and ongoing dispersal shape relative abundances, with neutral equivalence as the special limit without stabilising niche differences. Panel (b) contrasts a selection-dominated niche phase with a drift-dominated neutral phase and shows the quantitative partition of homogeneous selection (38%) and ‘drift’ (59%) estimated in a warming grassland microbial community. Schematic drawn for this book with illustrative values, not an empirical dataset; made with [`scripts/fig44_3_four_processes_continuum.py`](../scripts/fig44_3_four_processes_continuum.py).
+Data source: [1, 5, 85, 101]; [NEEDS SOURCE: public dataset for this panel].
+
 ### 44.8.2 Tipping points and early-warning signals
 
 In 2001, a synthesis of lakes, coral reefs, oceans, forests and arid lands reported gradual forcing can be interrupted by sudden state shifts after resilience loss [137]. Resilience quantification divides into critical slowing down methods (slower recovery from small perturbations) and probabilistic alternative-state estimates from long time series or satellite images [138]. Mean exit time (time to cross a threshold) was derived to estimate resilience from time series and applied to a grazed plant model, lake cyanobacteria and Pleistocene–Holocene climate data [143].
 
 Biological systems show low signal-to-noise ratios, motivating spatial autocorrelation and trait indicators alongside abundance [140]. Across five freshwater ecosystems with sudden, persistent transitions, four common indicators varied in reliability, showed low agreement and depended on system-specific knowledge to choose state variables [104]. In a trait-based model and fisheries data, combined abundance and trait indicators best predicted stock recovery [141], while deep learning trained on possible transition models predicted qualitative features of the new state with higher sensitivity and fewer false positives [142]. Conversely, spatial pattern formation can allow ecosystems to evade catastrophic tipping [144], abrupt shifts can stem from rapid external drivers or interacting disturbances [145], and trait evolution can alter tipping feedbacks [139]. Whether tipping points can be foreseen from early-warning signals remains open.
+
+![Figure 44.4](../figures/ch44/fig44_4_early_warning_tipping.png)
+
+**Figure 44.4. Early-warning signals and their limits before ecological tipping points.** Panel (a) illustrates critical slowing down—slower recovery from small perturbations, rising variance and rising autocorrelation—alongside flickering between alternative states before a threshold. Panel (b) contrasts indicator detection more than a year before food-web reorganisation completed in a 3-year whole-lake manipulation with variable reliability and low agreement among four indicators across five natural freshwater transitions. Schematic drawn for this book with illustrative values, not an empirical dataset; made with [`scripts/fig44_4_early_warning_tipping.py`](../scripts/fig44_4_early_warning_tipping.py).
+Data source: [98, 104, 165, 166]; [NEEDS SOURCE: public dataset for this panel].
 
 ### 44.8.3 Hypotheses for the latitudinal gradient
 
@@ -175,17 +195,6 @@ Generic early-warning signals have been proposed for tipping points in ecosystem
 ### 44.10.4 Is there a unifying theory of communities?
 
 Selection, drift, speciation and dispersal provide a general conceptual scheme [1], alongside stabilising and equalising coexistence mechanisms [3] and four metacommunity paradigms [39]. Whether they yield one unifying theory of communities remains open: empirical metacommunities often fit multiple paradigms and link weakly to assumptions [136]; niche–neutral balance varies across taxa, gradients and scales [2], with nearly 10% of multi-scale studies reversing direction [100]; priority effects create historical contingency [133]; and regional pools are dynamic [134]. Recent theory includes selection–drift phase-transition models [85], structured stochasticity frameworks [103] and efficient first-principles theories [132]. Confronting multi-scale models with manipulative experiments and dynamic species-pool data across taxa would clarify how far one quantitative theory can predict community assembly.
-
-## Figures
-
-**Figure 44.1. Four processes of community assembly and the niche–neutral continuum.** Panel (a) illustrates how speciation and dispersal add species to local communities while selection, ecological drift and ongoing dispersal shape relative abundances, with neutral equivalence as the special limit without stabilising niche differences. Panel (b) contrasts a selection-dominated niche phase with a drift-dominated neutral phase and shows the quantitative partition of homogeneous selection (38%) and ‘drift’ (59%) estimated in a warming grassland microbial community.
-Data source: [1, 5, 85, 101]; [NEEDS SOURCE: public dataset for this panel].
-
-**Figure 44.2. Plant species richness and ecosystem productivity across experiments and time.** Panel (a) shows aboveground biomass against plant species richness in grassland experiments, where mixtures averaged 1.7 times greater biomass than monocultures across 44 experiments and 16-species plots reached 2.7 times monoculture biomass over 7 years. Panel (b) illustrates how saturating early richness effects become stronger and more linear through time over 13- and 15-year grassland experiments as complementarity rises.
-Data source: [61, 67, 68]; [NEEDS SOURCE: public dataset for this panel].
-
-**Figure 44.3. Early-warning signals and their limits before ecological tipping points.** Panel (a) illustrates critical slowing down—slower recovery from small perturbations, rising variance and rising autocorrelation—alongside flickering between alternative states before a threshold. Panel (b) contrasts indicator detection more than a year before food-web reorganisation completed in a 3-year whole-lake manipulation with variable reliability and low agreement among four indicators across five natural freshwater transitions.
-Data source: [98, 104, 165, 166]; [NEEDS SOURCE: public dataset for this panel].
 
 ## References
 
