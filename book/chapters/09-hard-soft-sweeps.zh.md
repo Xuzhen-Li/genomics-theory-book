@@ -10,23 +10,33 @@
 
 群体通过对新突变或预先存在的遗传变异的选择来适应新环境 [44]。在硬扫荡中，单个新突变上升至固定，使连锁中性位点的杂合度随重组距离的函数而降低 [1, 9]。在软扫荡中，来自现存变异、反复突变或迁移的多个拷贝共同参与，留下较弱的足迹 [9, 10, 11]。Hermisson 和 Pennings 把软扫荡定义为多个受选择等位基因拷贝共同参与的替代，并表明这类清除在连锁中性变异上留下较弱的足迹 [9]。
 
+在大型随机交配群体中，具有杂合优势 s 的新加性突变固定概率约为 2s，因此多数有利突变在稀有时即丢失 [102]。这里的 s 是杂合优势，与 9.2.3 节现存变异所用的纯合优势 s_b 不同。在最终固定的条件下，受选择等位基因从 1 个拷贝上升到固定，所经历的时间约为 (2/s) log(2N) 代。在这段时间里，重组可以把连锁的中性谱系移出受选择背景。因此，一条谱系仍被困在该背景上的概率，随重组分数 r 相对 s 的增大而下降 [1, 2, 93]。Barton 的溯祖处理把清除产生的一致性写成 h[r/s] (2 N s)^(−2 r/s)，其中前因子 h[r/s] 在紧密连锁时趋于 1 [93]。因此，清除的自然空间坐标是无量纲比值 r/s，而不只是物理距离（图 9.6）。
+
+软扫荡改变这一谱系。若适应性等位基因有 m 个独立拷贝参与，紧密连锁的中性谱系仍可追溯到 m 条祖先单倍型，因此选择位点上的残留多样性不会降到零 [9, 10]。对于反复突变，Pennings 和 Hermisson 表明，样本中独立祖先单倍型的数目服从参数为 Θ = 2 Ne u 的 Ewens 抽样公式 [10, 94]。把 Θ 换成 M = 2 Ne m 后，同一公式描述反复迁移 [10]。
+
 ### 9.1.2 历史与关键论文
 
-Maynard Smith 和 Haigh 表明，当一个有利替代发生时，连锁中性位点的杂合度会降低，降低程度随与选择位点的重组距离增大而减弱 [1]。Kaplan、Hudson 和 Langley 用溯祖描述了这种搭便车效应，并表明在低交换区，强选择替代可大幅减少多态位点数 [2]。Tajima 提出了一个统计量，现称 Tajima’s D，它比较分离位点数与两两核苷酸差异的平均数，并仅用多态数据检验中性突变假说 [60]。Braverman、Hudson、Kaplan、Langley 和 Stephan 随后量化了搭便车对位点频率谱的效应：在简单的反复搭便车模型下，Tajima’s D 的期望值为很大的负值。他们还发现一些多样性降低的 Drosophila 位点，其频率谱缺少这种偏斜 [61]。Wiehe 和 Stephan 把反复搭便车当作稳态过程，其特征参数为 αv，即选择强度 α = 2Ns 与有利突变频率 v 的乘积，并把该模型用于 Drosophila melanogaster 的 DNA 多态数据 [62]。Fay 和 Wu 表明搭便车还会造成高频衍生变异过多，并用统计量 H 来度量 [3]。Kim 和 Stephan，以及后来的 Nielsen 等，把多样性降低和频率谱偏斜的空间模式变成复合似然检验，同时估计选择的位置和强度 [4, 5]。Kim 和 Stephan 后来表明，部分连锁的有利等位基因之间的干扰会降低其固定概率，并略微减弱给定替代的搭便车效应，在重组率相对较低的区域效应最大 [63]。另一类检验寻找围绕某个等位基因的长单倍型：该等位基因频率上升太快，重组来不及把单倍型打断 [6, 7, 8]。
+Maynard Smith 和 Haigh 表明，当一个有利替代发生时，连锁中性位点的杂合度会降低，降低程度随与选择位点的重组距离增大而减弱 [1]。Kaplan、Hudson 和 Langley 用溯祖描述了这种搭便车效应，并表明在低交换区，强选择替代可大幅减少多态位点数 [2]。Hudson 和 Kaplan 此前已表明，与受选择位点连锁的中性位点上的谱系过程，是完全连锁过程的修正 [103]。Stephan、Wiehe 和 Lenz 用扩散近似导出强选择替代后杂合度的降低；对单次替代，该降低取决于 s、重组分数和 α = 2 N s [97]。Barton 随后在不假定受选择等位基因从第一代起确定性上升的情况下，处理了搭便车对中性谱系的效应，并发现注定固定的等位基因往往比指数增长更快，从而加强搭便车，而清除留下的一致性仍保持同样的 r/s 形式 [93]。Durrett 和 Schweinsberg 表明，用逻辑斯蒂曲线代替早期随机阶段会产生可观误差，而折棒分割能更准确地近似清除 [96]。Tajima 提出了一个统计量，现称 Tajima’s D，它比较分离位点数与两两核苷酸差异的平均数，并仅用多态数据检验中性突变假说 [60]。Braverman、Hudson、Kaplan、Langley 和 Stephan 随后量化了搭便车对位点频率谱的效应：在简单的反复搭便车模型下，Tajima’s D 的期望值为很大的负值。他们还发现一些多样性降低的 Drosophila 位点，其频率谱缺少这种偏斜 [61]。Wiehe 和 Stephan 把反复搭便车当作稳态过程，其特征参数为 αv，即选择强度 α = 2Ns 与有利突变频率 v 的乘积，并把该模型用于 Drosophila melanogaster 的 DNA 多态数据 [62]。Fay 和 Wu 表明搭便车还会造成高频衍生变异过多，并用统计量 H 来度量 [3]。Kim 和 Stephan，以及后来的 Nielsen 等，把多样性降低和频率谱偏斜的空间模式变成复合似然检验，同时估计选择的位置和强度 [4, 5]。Kim 和 Stephan 后来表明，部分连锁的有利等位基因之间的干扰会降低其固定概率，并略微减弱给定替代的搭便车效应，在重组率相对较低的区域效应最大 [63]。另一类检验寻找围绕某个等位基因的长单倍型：该等位基因频率上升太快，重组来不及把单倍型打断 [6, 7, 8]。
 
-这些模型描述的是硬扫荡。Hermisson 和 Pennings 追问，如果选择作用于群体中已有的等位基因会怎样。他们分析二倍体群体，并把标度的有利突变率定义为 Θ_u = 4 Ne u。他们用扩散理论发现，当选择较弱、或选择系数和突变率都较高时，来自现存变异的适应占优；有多个拷贝共同参与的清除（他们称为软扫荡）足迹更弱，并且在突变率和/或选择系数较高时很可能出现 [9]。Innan 和 Kim 模拟了驯化过程中的强人工选择，并表明先前为中性的等位基因固定后，连锁变异不一定被清除；降低程度强烈依赖于该等位基因的初始频率 [64]。Pennings 和 Hermisson 随后分析单倍体群体，定义 Θ = 2 Ne u 和 M = 2 Ne m，并用溯祖理论表明，选择阶段中的反复突变或迁移在现实突变率下也可使软扫荡的可能性变大 [10]。在一篇姊妹论文中，他们表明，在生物学上现实的反复有利突变率下，多态水平和频率谱对中性的偏离远弱于经典的单一起源清除，而连锁不平衡信号可以更强 [65]。Przeworski、Coop 和 Wall 表明，对现存变异的选择可能留下较弱的信号，且常常使稀有等位基因减少，这与基因组扫描原本要找的模式不同 [11]。Messer 和 Petrov 综述了产生软扫荡的机制，并认为软扫荡可能是许多物种中适应的主要方式 [66]。后来的批评对这类全基因组结论提出异议，理由是现实群体历史下的硬扫荡和中性模型可以产生同样的汇总统计量 [23, 24]。
+这些模型描述的是硬扫荡。Ewens 此前已给出中性无限等位基因模型下等位基因计数的抽样分布；Pennings 和 Hermisson 后来把该分布用于来自反复突变的清除的祖先单倍型 [10, 94]。Hermisson 和 Pennings 追问，如果选择作用于群体中已有的等位基因会怎样。他们分析二倍体群体，并把标度的有利突变率定义为 Θ_u = 4 Ne u。他们用扩散理论发现，当选择较弱、或选择系数和突变率都较高时，来自现存变异的适应占优；有多个拷贝共同参与的清除（他们称为软扫荡）足迹更弱，并且在突变率和/或选择系数较高时很可能出现 [9]。Orr 和 Betancourt 表明，当适应从突变–选择平衡开始时，Haldane 筛——即不利于隐性有利突变建成的偏倚——不再成立，因为先前有害的等位基因已经以杂合子形式存在 [98]。Innan 和 Kim 模拟了驯化过程中的强人工选择，并表明先前为中性的等位基因固定后，连锁变异不一定被清除；降低程度强烈依赖于该等位基因的初始频率 [64]。Pennings 和 Hermisson 随后分析单倍体群体，定义 Θ = 2 Ne u 和 M = 2 Ne m，并用溯祖理论表明，选择阶段中的反复突变或迁移在现实突变率下也可使软扫荡的可能性变大 [10]。在一篇姊妹论文中，他们表明，在生物学上现实的反复有利突变率下，多态水平和频率谱对中性的偏离远弱于经典的单一起源清除，而连锁不平衡信号可以更强 [65]。Przeworski、Coop 和 Wall 表明，对现存变异的选择可能留下较弱的信号，且常常使稀有等位基因减少，这与基因组扫描原本要找的模式不同 [11]。Messer 和 Petrov 综述了产生软扫荡的机制，并认为软扫荡可能是许多物种中适应的主要方式 [66]。后来的批评对这类全基因组结论提出异议，理由是现实群体历史下的硬扫荡和中性模型可以产生同样的汇总统计量 [23, 24]。Coop 和 Ralph 把反复完全清除模型推广到并不扫荡至固定的受选择等位基因，并发现在大型群体中，只有受选择等位基因最初的快速上升主导连锁谱系 [99]。Barton 综述了来自单个有利突变的搭便车，以及来自松散连锁位点上可遗传适合度变异的搭便车 [100]。Gillespie 的伪搭便车模型把连锁替代的随机效应当作遗传拖曳，其溯祖过程可以出现多重合并 [101]。
 
 ## 9.2 预测
 
 ### 9.2.1 硬扫荡的足迹
 
-硬扫荡会产生以选择位点为中心的多样性降低，附近稀有和高频衍生等位基因过多，以及一条高频长单倍型 [3, 4, 7]。当频率谱偏向稀有变异时，预期 Tajima’s D 为负 [60, 61]；当高频衍生等位基因过多时，预期 Fay 和 Wu 的 H 为负 [3]。低谷宽度随选择系数增大而增加，随局部重组率增大而缩小 [1, 4]。图 9.4 示意硬扫荡和软扫荡的这些空间信号。
+硬扫荡会产生以选择位点为中心的多样性降低，附近稀有和高频衍生等位基因过多，以及一条高频长单倍型 [3, 4, 7]。当频率谱偏向稀有变异时，预期 Tajima’s D 为负 [60, 61]；当高频衍生等位基因过多时，预期 Fay 和 Wu 的 H 为负 [3]。低谷宽度随选择系数增大而增加，随局部重组率增大而缩小 [1, 4]。Kim 和 Nielsen 表明，清除还会在选择位点两侧各自产生强连锁不平衡，而两侧之间的连锁不平衡较弱 [95]。McVean 导出清除如何随受选择位点与中性位点的相对位置而增强、减弱甚至消除连锁不平衡 [104]。图 9.4 示意硬扫荡和软扫荡的这些空间信号。图 9.6 把同类信号绘在标度距离 r/s 上。
+
+图 9.4 和图 9.6 所用的标准搭便车近似是：一条谱系留在受选择背景上的概率为 p_nr(r/s) = (4 N s)^(−r/s)，因此完全硬扫荡后残留的两两多样性为 π/π_0 = 1 − p_nr²。在 4 N s = 1000 时，该近似在 r/s = 0.05 给出 π/π_0 = 0.4988。把 4 N s 提高到 10,000，同一点升至 0.6019；把 4 N s 降到 100，同一点降至 0.3690（图 9.6a）。在选择位点本身，硬扫荡近似把 π/π_0 设为 0，Tajima’s D 设为 −0.8780，H12 设为 1.0000，H2/H1 设为 0.0000（图 9.6）。这些曲线是对该近似的计算示意，不是已发表的基因组扫描。
 
 ### 9.2.2 软扫荡的足迹
 
 软扫荡会留下几条高频单倍型，每条都携带适应性等位基因，因此多样性降低较少，单倍型纯合度分散在两条或更多单倍型上（图 9.1）[10, 12]。对于不完全清除和来自现存变异的清除，单倍型统计量 nSL 保留了至少与经典单群体方法相当的检测功效，同时对重组率变异具有稳健性 [49]。Pennings 和 Hermisson 发现，反复突变会减弱清除在多样性和频率谱上的足迹，而选择位点周围的连锁不平衡仍可保持较强 [65]。Garud 等设计 H12，使检测硬扫荡和软扫荡的功效接近，并用 H2/H1 帮助区分两者，因为 H2 排除最常见单倍型，在多条单倍型仍存时更大 [12]。
 
-Schrider、Mendes、Hahn 和 Kern 表明，硬扫荡侧翼上的重组可以产生与软扫荡附近预期十分相似的模式，并且硬扫荡的肩部很难与不完全清除的中心区分 [67]。图 9.4 示意这些空间信号，包括硬扫荡的软肩部。知道选择位点的位置只能部分缓解这一问题，因为随机性可使扫描峰值离开真实目标，而且这种偏移在软扫荡中更严重 [67]。
+Schrider、Mendes、Hahn 和 Kern 表明，硬扫荡侧翼上的重组可以产生与软扫荡附近预期十分相似的模式，并且硬扫荡的肩部很难与不完全清除的中心区分 [67]。图 9.4 示意这些空间信号，包括硬扫荡的软肩部。图 9.6 在 r/s 轴上显示同一对照。在该示意中，具有 m = 3 条奠基单倍型的软扫荡在 r/s = 0 处有 π/π_0 = 0.6667、Tajima’s D = −0.3512、H12 = 0.5556 和 H2/H1 = 0.6667。硬扫荡肩部取在 r/s = 0.0605、且 0.25 < π/π_0 < 0.75 处，那里 π/π_0 = 0.5665、Tajima’s D = −0.3806、H12 = 0.2777、H2/H1 = 0.3369。因此肩部相对硬扫荡中心恢复了多样性并提高了 H2/H1，这也是侧翼窗口可以类似于软扫荡或不完全清除的原因 [67]。知道选择位点的位置只能部分缓解这一问题，因为随机性可使扫描峰值离开真实目标，而且这种偏移在软扫荡中更严重 [67]。
+
+![图 9.6](../figures/ch09/fig09_6_spatial_rs_footprints.png)
+
+**图 9.6.** 标度轴 r/s 上的示意性空间足迹；除曲线另行标明外，4 N s = 1000。(a) 硬扫荡、具有 m = 3 条奠基单倍型的软扫荡，以及 4 N s = 100 和 10,000 的硬扫荡，相对中性基线的核苷酸多样性。在 r/s = 0.05 处，4 N s = 100、1000 和 10,000 的硬扫荡取值分别为 0.3690、0.4988 和 0.6019。(b) Tajima’s D。在 r/s = 0 处，硬扫荡取值为 −0.8780，软扫荡取值为 −0.3512。(c) H12。在 r/s = 0 处，硬扫荡取值为 1.0000，软扫荡取值为 0.5556。(d) H2/H1。在 r/s = 0 处，硬扫荡取值为 0.0000，软扫荡取值为 0.6667。灰色条带标出硬扫荡肩部，那里 0.25 < π/π_0 < 0.75；在 r/s = 0.0605 处，该肩部有 π/π_0 = 0.5665 和 H2/H1 = 0.3369。曲线为计算示意，不是经验数据集。由 [`scripts/fig09_6_spatial_rs_footprints.py`](../scripts/fig09_6_spatial_rs_footprints.py) 生成。
 
 ### 9.2.3 何时预期软扫荡
 
@@ -42,7 +52,15 @@ Schrider、Mendes、Hahn 和 Kern 表明，硬扫荡侧翼上的重组可以产�
 
 **图 9.4.** 示意性搭便车扫描，参数为 s = 0.01、4Ns = 1000、每碱基重组率 1 × 10^−8。(a) 相对中性基线的核苷酸多样性。(b) Tajima’s D。(c) Fay 和 Wu 的 H。(d) 单倍型纯合度统计量 H12 和 H2/H1。硬扫荡曲线在目标位点显示深的多样性低谷、负的 Tajima’s D 和 Fay–Wu H、高 H12 和低 H2/H1。软扫荡曲线显示较浅的低谷和较高的 H2/H1。灰色条带标出硬扫荡的软肩部，那里多样性部分恢复。曲线为计算示意，不是经验数据集，也不是已发表的基因组扫描。由 [`scripts/fig09_4_spatial_sweep_signatures.py`](../scripts/fig09_4_spatial_sweep_signatures.py) 生成。
 
-如果选择开始前等位基因已经存在，当多个拷贝逃过随机丢失时，也预期出现软扫荡 [9, 11]。与新突变相比，来自现存变异的适应很可能导致更快的演化、更多小效应等位基因的固定以及更多隐性等位基因的扩散 [44]。Innan 和 Kim 表明，在强人工选择下，固定后留下的连锁变异量取决于先前为中性的等位基因的初始频率 [64]。
+Ewens 公式还给出完整的单倍型数目分布，而不只是 P(soft)。对含 n 个拷贝的样本，
+Pr(K = k | n, Θ) = Θ^k |S_n^(k)| / [Θ (Θ+1) … (Θ+n−1)]，
+其中 S_n^(k) 是第一类无符号斯特林数，且 E[K] = Σ_{i=0}^{n−1} Θ/(Θ+i) [10, 94]。对 n = 20，计算值为：Θ = 0.01 时 P(K = 1) = 0.9652，Θ = 0.10 时为 0.7067，Θ = 1 时为 0.0500；在同样三个速率下，E[K] 分别为 1.0353、1.3399 和 3.5977（图 9.5a,b）。在 Θ = 1 时，P(K ≥ 4) = 0.4978，因此样本常常携带四条或更多祖先单倍型。更大的样本提高 E[K]：在 Θ = 1 时，n = 50 的 E[K] = 4.4992（图 9.5b）。
+
+![图 9.5](../figures/ch09/fig09_5_ewens_standing_transition.png)
+
+**图 9.5.** Ewens 单倍型数目分布与现存变异建成。(a) 样本量为 n = 20 时，祖先单倍型数 K = 1、2、3 以及 K ≥ 4 的 Ewens 概率，横轴为 Pennings 和 Hermisson（2006）的单倍体速率 Θ = 2 Ne u。上轴给出 Hermisson 和 Pennings（2005）的二倍体标度 Θ_u = 4 Ne u = 2Θ。对 n = 20，P(K = 1) 在 Θ = 0.01 时为 0.9652，在 Θ = 0.10 时为 0.7067，在 Θ = 1 时为 0.0500。(b) n = 20 和 n = 50 的祖先单倍型期望数目。在 Θ = 1 时，n = 20 的 E[K] 为 3.5977，n = 50 的 E[K] 为 4.4992。(c) Hermisson 和 Pennings（2005）对现存变异的泊松近似；加性选择下，建成拷贝数的均值为 λ = 2 Ne s x。曲线是多于一个拷贝建成的无条件概率。在 2 Ne s = 200 且 x = 0.010 时，λ = 2.000，P(k > 1) = 0.5940。(d) n = 20 的过渡区间：P(K = 1)、P(K = 2) 和 P(K ≥ 3)，并标出 2006 年的区间 Θ < 0.01、0.01 < Θ < 1 和 Θ > 1。曲线由所引公式计算，不是经验样本。由 [`scripts/fig09_5_ewens_standing_transition.py`](../scripts/fig09_5_ewens_standing_transition.py) 生成。
+
+如果选择开始前等位基因已经存在，当多个拷贝逃过随机丢失时，也预期出现软扫荡 [9, 11]。Hermisson 和 Pennings 把该过程近似为：建成拷贝数服从均值为 λ = 2 h α_b x 的泊松分布，其中 α_b = 2 Ne s_b，x 是选择开始时的频率 [9]。对加性选择，h = 1/2，因此 λ = 2 Ne s x。多于一个拷贝建成的无条件概率为 1 − (1 + λ) exp(−λ)。在 2 Ne s = 200 且 x = 0.010 时，λ = 2.000，该概率为 0.5940；在 2 Ne s = 50 且 x = 0.050 时，λ = 2.500，该概率为 0.7127（图 9.5c）。这类第二型软扫荡中，参与的拷贝血缘同一；即使突变率很低，只要现存等位基因的相对优势较高，这类软扫荡也已经常见 [9]。与新突变相比，来自现存变异的适应很可能导致更快的演化、更多小效应等位基因的固定以及更多隐性等位基因的扩散 [44]。Innan 和 Kim 表明，在强人工选择下，固定后留下的连锁变异量取决于先前为中性的等位基因的初始频率 [64]。Wilson、Petrov 和 Messer 把反复突变理论扩展到群体大小变化，并表明瓶颈可以从起初的软扫荡中清除除一条以外的全部适应性谱系，从而使清除变硬 [109]。
 
 ### 9.2.4 扫描的可靠性
 
@@ -52,13 +70,13 @@ Schrider、Mendes、Hahn 和 Kern 表明，硬扫荡侧翼上的重组可以产�
 
 ### 9.3.1 人类个案
 
-长程单倍型检验找到了强的候选清除，包括与皮肤色素和毛囊发育有关的基因，以及同一群体中受选择的同一通路的成对基因 [8]。东非的乳糖酶持续性来自与欧洲不同的突变，位于不同的单倍型背景上，非洲等位基因显示延伸的单倍型纯合度，符合过去约 7,000 年内的一次清除 [14]。Voight 等在尚未固定的等位基因上发现了广泛的近期选择信号 [7]。Pickrell 等扫描了人类基因组多样性–CEPH 群体中的 53 个群体，细化了已知清除的地理分布，并报告了先前未被认识的候选位点，包括非非洲群体中 NRG–ERBB4 发育通路的基因 [69]。Barreiro 等分析了 280 万个 HapMap 二期 SNP，发现正选择提高了基因区域的群体分化，主要发生在非同义和 5′-UTR 变异上 [70]。Grossman 等提出多重信号复合（CMS），把多种清除足迹的检验结合起来，把群体特异的选择信号定位到中位数 55 千碱基，并识别已知和新的候选因果变异 [68]。
+长程单倍型检验找到了强的候选清除，包括与皮肤色素和毛囊发育有关的基因，以及同一群体中受选择的同一通路的成对基因 [8]。Enattah 等把成人型低乳糖酶活性定位到 47 kb 区间，并发现位于 LCT 上游约 14 kb 的变异 C/T−13910，在芬兰家系以及来自四个群体的 236 名个体中，与生化证实的乳糖酶非持续完全关联 [115]。Bersaglieri 等在 LCT 周围 3.2 Mb 内分型了 101 个 SNP，发现与乳糖酶持续性相关的两个等位基因标记一条常见单倍型，在北欧来源群体中频率约 77%，并且在超过 1 Mb 的范围内基本未被打断；他们估计强选择发生在过去 5,000–10,000 年内 [116]。东非的乳糖酶持续性来自与欧洲不同的突变，位于不同的单倍型背景上，非洲等位基因显示延伸的单倍型纯合度，符合过去约 7,000 年内的一次清除 [14]。Itan 等用欧洲新石器时代的群体扩散模拟推断，乳糖酶持续性与乳业可以共演化，并且 −13,910*T 等位基因在早期新石器时代中欧人中很少或缺失 [117]。Voight 等在尚未固定的等位基因上发现了广泛的近期选择信号 [7]。Pickrell 等扫描了人类基因组多样性–CEPH 群体中的 53 个群体，细化了已知清除的地理分布，并报告了先前未被认识的候选位点，包括非非洲群体中 NRG–ERBB4 发育通路的基因 [69]。Barreiro 等分析了 280 万个 HapMap 二期 SNP，发现正选择提高了基因区域的群体分化，主要发生在非同义和 5′-UTR 变异上 [70]。Grossman 等提出多重信号复合（CMS），把多种清除足迹的检验结合起来，把群体特异的选择信号定位到中位数 55 千碱基，并识别已知和新的候选因果变异 [68]。
 
-Peter、Huerta-Sanchez 和 Nielsen 对人类七个强清除使用近似贝叶斯计算（Approximate Bayesian Computation，ABC），推断 ADH1B、LCT 和 EDAR 似乎由新突变引发清除，ASPM 和 PSCA 最可能受现存变异影响，TRPV6 显示出选择信号，而 G6PD 既不符合中性模型也不符合清除模型，大概归因于平衡选择 [45]。Ferrer-Admetlla 等在 HapMap3 约鲁巴人数据上使用 nSL，发现了脂质代谢基因受选择的强证据 [49]。CLUES 后来推断了欧洲人中 MCM6 和汉族人中 EDAR 的频率轨迹，发现 EDAR 比先前声称的古老得多 [57]。
+Peter、Huerta-Sanchez 和 Nielsen 对人类七个强清除使用近似贝叶斯计算（Approximate Bayesian Computation，ABC），推断 ADH1B、LCT 和 EDAR 似乎由新突变引发清除，ASPM 和 PSCA 最可能受现存变异影响，TRPV6 显示出选择信号，而 G6PD 既不符合中性模型也不符合清除模型，大概归因于平衡选择 [45]。Ferrer-Admetlla 等在 HapMap3 约鲁巴人数据上使用 nSL，发现了脂质代谢基因受选择的强证据 [49]。CLUES 后来推断了欧洲人中 MCM6 和汉族人中 EDAR 的频率轨迹，发现 EDAR 比先前声称的古老得多 [57]。Stephens 等根据单倍型溯祖估计 CCR5-Δ32 等位基因约在 700 年前起源，范围为 275–1,875 年，并把欧亚频率梯度解释为与历史上的选择事件相一致 [122]。Sabeti 等后来用更密的图谱和全基因组对照重新评估该结论，发现 CCR5-Δ32 上的变异相对其他位点并不突出 [123]。Tishkoff 等发现，与疟疾抗性相关的 G6PD A− 和 Med 等位基因独立起源，并且频率上升快于漂变所能解释的速度；A− 被标定在过去 3,840–11,760 年，Med 被标定在过去 1,600–6,640 年 [124]。
 
 ### 9.3.2 果蝇中的软扫荡
 
-在 D. melanogaster 的杀虫剂抗性位点 Ace 上，多个抗性等位基因在群体内迅速且反复地产生，这意味着有效群体足够大，适应不受突变限制 [15]。Garud 等提出了 H12 和 H2/H1 统计量，发现北美果蝇中排名前 50 的峰更容易由软扫荡而不是硬扫荡产生（图 9.1）[12]。他们还指出，所综述的 D. melanogaster 三个已确认的近期适应案例都产生了软扫荡 [12]。Harris、Sackman 和 Jensen 后来重新检查了该研究，以及一项人类分类器研究和一项病毒分析，发现在现实群体历史下，硬扫荡和中性模型的假阳性率都非常高 [24]。
+在 D. melanogaster 的杀虫剂抗性位点 Ace 上，多个抗性等位基因在群体内迅速且反复地产生，这意味着有效群体足够大，适应不受突变限制 [15]。Mutero 等鉴定出五个与杀虫剂敏感性降低相关的 Ace 点突变，并发现多个突变可以组合在同一个蛋白上 [120]。Menozzi 等后来发现四个广泛分布的 Ace 突变 I161V、G265A、F330Y 和 G368A，它们单独或组合出现，并且大多数自然群体携带等位基因混合物 [121]。Daborn 等表明，D. melanogaster 的 DDT 抗性与 Cyp6g1 的过转录相关，并且仅该基因的过转录就足以且必要地产生抗性；抗性等位基因在 Cyp6g1 的 5′ 端携带 Accord 转座子插入，并已在全球扩散 [118]。Schmidt 等后来描述了 Cyp6g1 上涉及拷贝数变异和另外两个转座子插入的自然等位基因系列，更衍生的等位基因带来更强的 DDT 抗性 [119]。Garud 等提出了 H12 和 H2/H1 统计量，发现北美果蝇中排名前 50 的峰更容易由软扫荡而不是硬扫荡产生（图 9.1）[12]。他们还指出，所综述的 D. melanogaster 三个已确认的近期适应案例都产生了软扫荡 [12]。Garud、Messer 和 Petrov 后来重述了该单倍型分类，并报告同一北美扫描把 Ace、Cyp6g1 和 CHKov1 恢复为软扫荡位点 [110]。Harris、Sackman 和 Jensen 后来重新检查了该研究，以及一项人类分类器研究和一项病毒分析，发现在现实群体历史下，硬扫荡和中性模型的假阳性率都非常高 [24]。
 
 ### 9.3.3 机器学习
 
@@ -76,15 +94,15 @@ Stephan，以及 Hermisson 和 Pennings，总结了清除模型如何扩展到�
 
 ### 9.4.2 软扫荡的结论有争议
 
-Jensen 认为现有的经验和实验证据还不支持适应不受突变限制的模型 [23]。Harris、Sackman 和 Jensen 重新检查了三项报告软扫荡普遍存在的研究，发现在现实群体历史下，这些方法在硬扫荡和中性模型下的假阳性率都非常高 [24]。Elhaik 和 Graur 认为，人类 S/HIC 分析缺少用于训练的、有经验标签的基因组片段，因此来自模拟训练分类器的推断依赖于训练模拟 [78]。软肩部模拟表明，简单汇总统计量可能无法把硬扫荡与软扫荡分开，因为硬扫荡的侧翼可以类似于软扫荡 [67]。波动选择也可以在不固定的情况下维持多态性：在一个北美果园中，Bergland 等在 D. melanogaster 中发现了数百个呈季节性振荡的多态位点，这与平衡选择维持可能有数百万年之久的等位基因相一致 [55]。
+Jensen 认为现有的经验和实验证据还不支持适应不受突变限制的模型 [23]。Harris、Sackman 和 Jensen 重新检查了三项报告软扫荡普遍存在的研究，发现在现实群体历史下，这些方法在硬扫荡和中性模型下的假阳性率都非常高 [24]。Harris 和 Jensen 后来论证，选择的基因组扫描应被当作溯祖模型选择问题，因为现有方法在现实群体历史下往往真阳性率低或假阳性率高 [107]。Johri 等建议推断应从已经包含突变、重组、群体历史、纯化选择和背景选择的基线模型出发 [105]。Elhaik 和 Graur 认为，人类 S/HIC 分析缺少用于训练的、有经验标签的基因组片段，因此来自模拟训练分类器的推断依赖于训练模拟 [78]。软肩部模拟表明，简单汇总统计量可能无法把硬扫荡与软扫荡分开，因为硬扫荡的侧翼可以类似于软扫荡 [67]。波动选择也可以在不固定的情况下维持多态性：在一个北美果园中，Bergland 等在 D. melanogaster 中发现了数百个呈季节性振荡的多态位点，这与平衡选择维持可能有数百万年之久的等位基因相一致 [55]。
 
 ### 9.4.3 群体历史
 
-经验离群值扫描会漏掉许多、有时是大部分选择目标；在瓶颈之后、对隐性等位基因以及对现存变异的选择，假发现率更高，因此找到的位点是有偏的子集 [13]。Harris 等发现，在拟合良好的群体历史下，硬扫荡就能解释原先被读作软扫荡的数据 [24]。Cutter 和 Payseur 同样把群体历史视为比较物种间连锁选择信号时的遮蔽因素 [77]。
+经验离群值扫描会漏掉许多、有时是大部分选择目标；在瓶颈之后、对隐性等位基因以及对现存变异的选择，假发现率更高，因此找到的位点是有偏的子集 [13]。Jensen、Kim、DuMont、Aquadro 和 Bustamante 表明，Kim 和 Stephan 的复合似然比检验对未被发现的群体结构或近期瓶颈并不稳健，某些参数组合下假阳性率接近 90% [112]。Harris 等发现，在拟合良好的群体历史下，硬扫荡就能解释原先被读作软扫荡的数据 [24]。Cutter 和 Payseur 同样把群体历史视为比较物种间连锁选择信号时的遮蔽因素 [77]。
 
 ### 9.4.4 背景选择
 
-连锁位点上的纯化选择同样降低多样性并使频率谱偏斜，因此清除扫描需要包含它的零模型（第 8 章）[19]。因此，SweepFinder 通常只使用变异位点；Huber 等在模拟中表明，加入不变位点、外类群固定差异以及用于体现背景选择的局部降低的有效群体大小，能够在控制突变率变异的同时提高检测功效和定位精度 [59]。Braverman 等此前已发现一些多样性降低的 Drosophila 位点，其频率谱缺少简单搭便车所预期的稀有变异偏斜，这也是单凭多样性低谷不足以作出诊断的原因之一 [61]。
+连锁位点上的纯化选择同样降低多样性并使频率谱偏斜，因此清除扫描需要包含它的零模型（第 8 章）[19]。Charlesworth 和 Jensen 综述了选择清除、背景选择、联合超显性和 Hill–Robertson 干扰，并强调把这些足迹与群体历史分开的困难 [106]。Schrider 论证，背景选择并不模仿选择清除所产生的多样性、频率谱和连锁不平衡模式，因此这两种过程不能互相替代，用来解释局部低谷 [108]。Ewing 和 Jensen 发现，忽略背景选择可以使近似贝叶斯群体历史推断产生偏倚 [113]。Johri、Charlesworth 和 Jensen 表明，在评估适应过程之前，需要一个联合推断群体历史和纯化选择的零模型 [114]。因此，SweepFinder 通常只使用变异位点；Huber 等在模拟中表明，加入不变位点、外类群固定差异以及用于体现背景选择的局部降低的有效群体大小，能够在控制突变率变异的同时提高检测功效和定位精度 [59]。Braverman 等此前已发现一些多样性降低的 Drosophila 位点，其频率谱缺少简单搭便车所预期的稀有变异偏斜，这也是单凭多样性低谷不足以作出诊断的原因之一 [61]。
 
 ## 9.5 地位与理由
 
@@ -94,7 +112,7 @@ Jensen 认为现有的经验和实验证据还不支持适应不受突变限制�
 
 ### 9.5.2 什么结果会改变判断
 
-解决硬扫荡与软扫荡相对频率的问题，需要在不依赖脆弱群体历史假设的情况下区分不同的选择模式。分类器需要在现实群体历史模型 [24] 下通过低假阳性率验证，这些模型还应包含突变率变异和背景选择 [59]。来自古 DNA [30, 56] 的时间序列和演化重测序（evolve-and-resequence，E&R）实验 [51] 可以在选择过程中直接追踪等位基因轨迹，不过古代数据集仍受限于死后损伤、片段化、低覆盖度以及通常较低的样本量 [56]。若干类群中现已有经验研究，但它们并不共用一套硬扫荡与软扫荡流程。Booker、Jackson 和 Keightley 综述了跨物种应用的检测方法 [76]，Cutter 和 Payseur 综述了连锁选择信号为何在物种间不同，其中包括硬扫荡与软扫荡可能存在的差异 [77]。Colosimo 等表明，同一主效位点解释了两个相距很远的刺鱼群体中平行的骨板减少 [80]。Hohenlohe 等用测序 RAD 标签扫描海洋和淡水刺鱼群体，发现独立起源的淡水群体之间存在平行分化的基因组区域 [81]。Huang 等在水稻驯化中识别出 55 个选择清除 [84]。Lai 等推断，24 个非编码区域中的现存变异是一种鸣禽高低海拔适应的主要遗传来源 [82]。Ketchum、Matute 和 Schrider 对 Aedes aegypti 做了机器学习扫描，并报告软扫荡比硬扫荡更常见 [79]。目前还没有一套共同流程，在植物、动物和微生物之间报告硬扫荡与软扫荡的频率。
+解决硬扫荡与软扫荡相对频率的问题，需要在不依赖脆弱群体历史假设的情况下区分不同的选择模式。分类器需要在现实群体历史模型 [24] 下通过低假阳性率验证，这些模型还应包含突变率变异和背景选择 [59]。来自古 DNA [30, 56] 的时间序列和演化重测序（evolve-and-resequence，E&R）实验 [51] 可以在选择过程中直接追踪等位基因轨迹，不过古代数据集仍受限于死后损伤、片段化、低覆盖度以及通常较低的样本量 [56]。若干类群中现已有经验研究，但它们并不共用一套硬扫荡与软扫荡流程。Booker、Jackson 和 Keightley 综述了跨物种应用的检测方法 [76]，Cutter 和 Payseur 综述了连锁选择信号为何在物种间不同，其中包括硬扫荡与软扫荡可能存在的差异 [77]。Colosimo 等表明，同一主效位点解释了两个相距很远的刺鱼群体中平行的骨板减少 [80]。同一团队后来的研究把该位点鉴定为 EDA，并发现全球低骨板淡水群体反复使用来自一条祖先低骨板单倍型的 EDA 等位基因；该单倍型已超过二百万年，并且仍以低频率存在于海洋鱼中，这是通向平行适应的现存变异途径 [128]。Jones 等测序了海洋和淡水刺鱼，并得出结论：全球共享现存变异的再利用，包括染色体倒位，促成了反复的海洋–淡水分化 [129]。Hohenlohe 等用测序 RAD 标签扫描海洋和淡水刺鱼群体，发现独立起源的淡水群体之间存在平行分化的基因组区域 [81]。Huang 等在水稻驯化中识别出 55 个选择清除 [84]。Lai 等推断，24 个非编码区域中的现存变异是一种鸣禽高低海拔适应的主要遗传来源 [82]。Ketchum、Matute 和 Schrider 对 Aedes aegypti 做了机器学习扫描，并报告软扫荡比硬扫荡更常见 [79]。目前还没有一套共同流程，在植物、动物和微生物之间报告硬扫荡与软扫荡的频率。
 
 ## 9.6 植物、作物与葡萄
 
@@ -120,11 +138,11 @@ Wang 等发现，玉米驯化中对 teosinte branched1（tb1）的选择效应�
 
 ### 9.7.2 工具
 
-对于频率谱的复合似然扫描 [5]，SweepFinder2 提高了灵敏度、对突变率变异和背景选择的稳健性以及对重组图谱的支持 [47]，而 SweeD 提供了并行化、支持检查点的扩展版本，单线程顺序运行速度比 SweepFinder 最高快 22 倍，可扩展至数千条序列，并能从群体历史模型计算中性频率谱 [48]。Selscan 计算 iHS [7]；nSL 无需遗传图谱即可检测不完全硬扫荡和软扫荡，并对重组率变异具有稳健性 [49]。H12 和 H2/H1 针对软扫荡结构 [12]，diploS/HIC 对未定相数据进行分类 [17]，而 CLUES 在祖先重组图上近似计算全似然 [57]。Relate 估计数千个样本的全基因组谱系，并应用于千人基因组计划单倍型 [71]。tsinfer 在大型群体数据集中推断全基因组历史，并应用于千人基因组、西蒙斯基因组多样性计划和英国生物样本库 [72]。Wohns 等推断了现代和古代基因组的统一谱系 [73]。VolcanoFinder 根据受体物种的多态性扫描适应性渐渗 [91]。Lee 和 Coop 提出了一种复合似然方法，把独立突变、共享现存变异和基因流区分为趋同适应的不同方式 [83]。零模型模拟使用 msprime 或 discoal [74, 75]。msprime 为大样本模拟带重组的溯祖过程 [74]。discoal 在非平衡群体历史下模拟硬扫荡和软扫荡，包括对适应性等位基因反复突变的清除 [75]。
+对于频率谱的复合似然扫描 [5]，SweepFinder2 提高了灵敏度、对突变率变异和背景选择的稳健性以及对重组图谱的支持 [47]，而 SweeD 提供了并行化、支持检查点的扩展版本，单线程顺序运行速度比 SweepFinder 最高快 22 倍，可扩展至数千条序列，并能从群体历史模型计算中性频率谱 [48]。Vy 和 Kim 提出了一种检测不完全清除的复合似然方法，利用携带有利等位基因的染色体与不携带该等位基因的染色体之间的对比 [111]。Selscan 计算 iHS [7]；nSL 无需遗传图谱即可检测不完全硬扫荡和软扫荡，并对重组率变异具有稳健性 [49]。H12 和 H2/H1 针对软扫荡结构 [12]，diploS/HIC 对未定相数据进行分类 [17]，而 CLUES 在祖先重组图上近似计算全似然 [57]。Relate 估计数千个样本的全基因组谱系，并应用于千人基因组计划单倍型 [71]。tsinfer 在大型群体数据集中推断全基因组历史，并应用于千人基因组、西蒙斯基因组多样性计划和英国生物样本库 [72]。Wohns 等推断了现代和古代基因组的统一谱系 [73]。VolcanoFinder 根据受体物种的多态性扫描适应性渐渗 [91]。Lee 和 Coop 提出了一种复合似然方法，把独立突变、共享现存变异和基因流区分为趋同适应的不同方式 [83]。零模型模拟使用 msprime 或 discoal [74, 75]。msprime 为大样本模拟带重组的溯祖过程 [74]。discoal 在非平衡群体历史下模拟硬扫荡和软扫荡，包括对适应性等位基因反复突变的清除 [75]。
 
 ### 9.7.3 分析
 
-用远离基因的假定中性位点拟合群体历史模型，然后在该模型下模拟中性数据以及硬扫荡和软扫荡。在真实和模拟数据上计算扫描统计量，并按模拟而不是经验百分位设定阈值 [13]。只有当模拟表明在你的样本量和群体历史下两类可以区分时，才把窗口归为硬扫荡或软扫荡 [24]。外类群固定差异和局部有效群体大小降低可以控制突变率变异和背景选择 [59]。应纳入模拟硬扫荡侧翼上的窗口，因为这些肩部可以类似于软扫荡或不完全清除 [67]。脚本 [`scripts/ch09_sweeps_figures.py`](../scripts/ch09_sweeps_figures.py) 计算样本中适应性等位基因有多于一个起源的概率（图 9.2）。脚本 [`scripts/fig09_3_soft_sweep_regimes.py`](../scripts/fig09_3_soft_sweep_regimes.py) 绘制 2006 年单倍体区间（图 9.3）。脚本 [`scripts/fig09_4_spatial_sweep_signatures.py`](../scripts/fig09_4_spatial_sweep_signatures.py) 绘制示意性空间扫描（图 9.4）。
+用远离基因的假定中性位点拟合群体历史模型，然后在该模型下模拟中性数据以及硬扫荡和软扫荡。在真实和模拟数据上计算扫描统计量，并按模拟而不是经验百分位设定阈值 [13]。只有当模拟表明在你的样本量和群体历史下两类可以区分时，才把窗口归为硬扫荡或软扫荡 [24]。外类群固定差异和局部有效群体大小降低可以控制突变率变异和背景选择 [59]。应纳入模拟硬扫荡侧翼上的窗口，因为这些肩部可以类似于软扫荡或不完全清除 [67]。脚本 [`scripts/ch09_sweeps_figures.py`](../scripts/ch09_sweeps_figures.py) 计算样本中适应性等位基因有多于一个起源的概率（图 9.2）。脚本 [`scripts/fig09_3_soft_sweep_regimes.py`](../scripts/fig09_3_soft_sweep_regimes.py) 绘制 2006 年单倍体区间（图 9.3）。脚本 [`scripts/fig09_4_spatial_sweep_signatures.py`](../scripts/fig09_4_spatial_sweep_signatures.py) 绘制示意性空间扫描（图 9.4）。脚本 [`scripts/fig09_5_ewens_standing_transition.py`](../scripts/fig09_5_ewens_standing_transition.py) 绘制 Ewens 单倍型数目分布和现存变异建成曲线（图 9.5）。脚本 [`scripts/fig09_6_spatial_rs_footprints.py`](../scripts/fig09_6_spatial_rs_footprints.py) 绘制 r/s 轴上的示意性足迹（图 9.6）。
 
 ### 9.7.4 什么结果会推翻这一理论
 
@@ -140,7 +158,7 @@ Wang 等发现，玉米驯化中对 teosinte branched1（tb1）的选择效应�
 
 谱系方法现在能在早期推断无法处理的样本量上恢复树。Speidel 等提出 Relate，可扩展到超过 10,000 条序列，估计枝长、突变年龄和历史群体大小，并应用于来自 26 个人类群体的千人基因组计划单倍型 [71]。Kelleher 等提出 tsinfer，以与早期方法相当的精度推断全基因组历史，同时处理多得多的序列，并应用于千人基因组、西蒙斯基因组多样性计划和英国生物样本库 [72]。Wohns 等推断了现代和古代基因组的统一谱系，并用古代样本约束和标定亲缘关系 [73]。Relate 估计突变年龄 [71]。tsinfer 以及 Wohns 等推断谱系 [72, 73]。CLUES 推断选择和等位基因频率轨迹 [57]。
 
-Lai 等重测序了 80 个鸣禽基因组，并推断 24 个非编码区域中的现存变异是高低海拔适应的主要来源 [82]。Lee 和 Coop 提供了一种基于模型的检验，把独立突变、共享现存变异和基因流区分为趋同适应的途径 [83]。
+Lai 等重测序了 80 个鸣禽基因组，并推断 24 个非编码区域中的现存变异是高低海拔适应的主要来源 [82]。Lee 和 Coop 提供了一种基于模型的检验，把独立突变、共享现存变异和基因流区分为趋同适应的途径 [83]。Linnen 等研究了内布拉斯加沙丘上的浅色鹿鼠，并推断衍生的 Agouti 等位基因在沙丘形成之后重新起源，这是来自新突变的近期局部适应案例 [130]。Wootton 等发现 pfcrt 周围存在广泛连锁不平衡，并且至少有四次氯喹抗性奠基事件，其中一条抗性单倍型在亚洲和非洲大部分地区达到高频 [125]。Ariey 等把 K13 螺旋桨结构域中的突变与体外和体内青蒿素抗性联系起来 [126]。Anderson 等随后在 2001 年至 2014 年间追踪泰国西部的 kelch13，描述了 32 个独立编码突变，并把抗性上升解释为由较大突变目标和较高群体突变供给驱动的、仍在进行的软扫荡 [127]。
 
 ### 9.8.2 机器学习检测选择清除及其局限
 
@@ -207,6 +225,14 @@ Schrider 和 Kern 将监督式机器学习综述为群体基因组学中的新�
 ![图 9.4](../figures/ch09/fig09_4_spatial_sweep_signatures.png)
 
 **图 9.4.** 示意性搭便车扫描，参数为 s = 0.01、4Ns = 1000、每碱基重组率 1 × 10^−8。(a) 相对中性基线的核苷酸多样性。(b) Tajima’s D。(c) Fay 和 Wu 的 H。(d) 单倍型纯合度统计量 H12 和 H2/H1。硬扫荡曲线在目标位点显示深的多样性低谷、负的 Tajima’s D 和 Fay–Wu H、高 H12 和低 H2/H1。软扫荡曲线显示较浅的低谷和较高的 H2/H1。灰色条带标出硬扫荡的软肩部，那里多样性部分恢复。曲线为计算示意，不是经验数据集，也不是已发表的基因组扫描。由 [`scripts/fig09_4_spatial_sweep_signatures.py`](../scripts/fig09_4_spatial_sweep_signatures.py) 生成。
+
+![图 9.5](../figures/ch09/fig09_5_ewens_standing_transition.png)
+
+**图 9.5.** Ewens 单倍型数目分布与现存变异建成。(a) 样本量为 n = 20 时，祖先单倍型数 K = 1、2、3 以及 K ≥ 4 的 Ewens 概率，横轴为 Pennings 和 Hermisson（2006）的单倍体速率 Θ = 2 Ne u。上轴给出 Hermisson 和 Pennings（2005）的二倍体标度 Θ_u = 4 Ne u = 2Θ。对 n = 20，P(K = 1) 在 Θ = 0.01 时为 0.9652，在 Θ = 0.10 时为 0.7067，在 Θ = 1 时为 0.0500。(b) n = 20 和 n = 50 的祖先单倍型期望数目。在 Θ = 1 时，n = 20 的 E[K] 为 3.5977，n = 50 的 E[K] 为 4.4992。(c) Hermisson 和 Pennings（2005）对现存变异的泊松近似；加性选择下，建成拷贝数的均值为 λ = 2 Ne s x。曲线是多于一个拷贝建成的无条件概率。在 2 Ne s = 200 且 x = 0.010 时，λ = 2.000，P(k > 1) = 0.5940。(d) n = 20 的过渡区间：P(K = 1)、P(K = 2) 和 P(K ≥ 3)，并标出 2006 年的区间 Θ < 0.01、0.01 < Θ < 1 和 Θ > 1。曲线由所引公式计算，不是经验样本。由 [`scripts/fig09_5_ewens_standing_transition.py`](../scripts/fig09_5_ewens_standing_transition.py) 生成。
+
+![图 9.6](../figures/ch09/fig09_6_spatial_rs_footprints.png)
+
+**图 9.6.** 标度轴 r/s 上的示意性空间足迹；除曲线另行标明外，4 N s = 1000。(a) 硬扫荡、具有 m = 3 条奠基单倍型的软扫荡，以及 4 N s = 100 和 10,000 的硬扫荡，相对中性基线的核苷酸多样性。在 r/s = 0.05 处，4 N s = 100、1000 和 10,000 的硬扫荡取值分别为 0.3690、0.4988 和 0.6019。(b) Tajima’s D。在 r/s = 0 处，硬扫荡取值为 −0.8780，软扫荡取值为 −0.3512。(c) H12。在 r/s = 0 处，硬扫荡取值为 1.0000，软扫荡取值为 0.5556。(d) H2/H1。在 r/s = 0 处，硬扫荡取值为 0.0000，软扫荡取值为 0.6667。灰色条带标出硬扫荡肩部，那里 0.25 < π/π_0 < 0.75；在 r/s = 0.0605 处，该肩部有 π/π_0 = 0.5665 和 H2/H1 = 0.3369。曲线为计算示意，不是经验数据集。由 [`scripts/fig09_6_spatial_rs_footprints.py`](../scripts/fig09_6_spatial_rs_footprints.py) 生成。
 
 ## 参考文献
 
@@ -302,3 +328,41 @@ Schrider 和 Kern 将监督式机器学习综述为群体基因组学中的新�
 [90] Suarez-Gonzalez A, Lexer C, Cronk QCB (2018) Adaptive introgression: a plant perspective. *Biology Letters* 14:20170688. https://doi.org/10.1098/rsbl.2017.0688
 [91] Setter D, Mousset S, Cheng X, et al. (2020) VolcanoFinder: Genomic scans for adaptive introgression. *PLoS Genetics* 16:e1008867. https://doi.org/10.1371/journal.pgen.1008867
 [92] Hufford MB, Lubinksy P, Pyhäjärvi T, et al. (2013) The Genomic Signature of Crop-Wild Introgression in Maize. *PLoS Genetics* 9:e1003477. https://doi.org/10.1371/journal.pgen.1003477
+[93] Barton NH (1998) The effect of hitch-hiking on neutral genealogies. *Genetical Research* 72:123-133. https://doi.org/10.1017/s0016672398003462
+[94] Ewens WJ (1972) The sampling theory of selectively neutral alleles. *Theoretical Population Biology* 3:87-112. https://doi.org/10.1016/0040-5809(72)90035-4
+[95] Kim Y, Nielsen R (2004) Linkage Disequilibrium as a Signature of Selective Sweeps. *Genetics* 167:1513-1524. https://doi.org/10.1534/genetics.103.025387
+[96] Durrett R, Schweinsberg J (2004) Approximating selective sweeps. *Theoretical Population Biology* 66:129-138. https://doi.org/10.1016/j.tpb.2004.04.002
+[97] Stephan W, Wiehe THE, Lenz MW (1992) The effect of strongly selected substitutions on neutral polymorphism: Analytical results based on diffusion theory. *Theoretical Population Biology* 41:237-254. https://doi.org/10.1016/0040-5809(92)90045-u
+[98] Orr HA, Betancourt AJ (2001) Haldane's Sieve and Adaptation From the Standing Genetic Variation. *Genetics* 157:875-884. https://doi.org/10.1093/genetics/157.2.875
+[99] Coop G, Ralph P (2012) Patterns of Neutral Diversity Under General Models of Selective Sweeps. *Genetics* 192:205-224. https://doi.org/10.1534/genetics.112.141861
+[100] Barton NH (2000) Genetic hitchhiking. *Philosophical Transactions of the Royal Society B* 355:1553-1562. https://doi.org/10.1098/rstb.2000.0716
+[101] Gillespie JH (2000) Genetic Drift in an Infinite Population: The Pseudohitchhiking Model. *Genetics* 155:909-919. https://doi.org/10.1093/genetics/155.2.909
+[102] Kimura M (1962) On the probability of fixation of mutant genes in a population. *Genetics* 47:713-719. https://doi.org/10.1093/genetics/47.6.713
+[103] Hudson RR, Kaplan NL (1988) The coalescent process in models with selection and recombination. *Genetics* 120:831-840. https://doi.org/10.1093/genetics/120.3.831
+[104] McVean G (2007) The Structure of Linkage Disequilibrium Around a Selective Sweep. *Genetics* 175:1395-1406. https://doi.org/10.1534/genetics.106.062828
+[105] Johri P, Aquadro CF, Beaumont M, et al. (2022) Recommendations for improving statistical inference in population genomics. *PLOS Biology* 20:e3001669. https://doi.org/10.1371/journal.pbio.3001669
+[106] Charlesworth B, Jensen JD (2021) Effects of Selection at Linked Sites on Patterns of Genetic Variability. *Annual Review of Ecology, Evolution, and Systematics* 52:177-197. https://doi.org/10.1146/annurev-ecolsys-010621-044528
+[107] Harris RB, Jensen JD (2020) Considering Genomic Scans for Selection as Coalescent Model Choice. *Genome Biology and Evolution* 12:871-877. https://doi.org/10.1093/gbe/evaa093
+[108] Schrider DR (2020) Background Selection Does Not Mimic the Patterns of Genetic Diversity Produced by Selective Sweeps. *Genetics* 216:499-519. https://doi.org/10.1534/genetics.120.303469
+[109] Wilson BA, Petrov DA, Messer PW (2014) Soft Selective Sweeps in Complex Demographic Scenarios. *Genetics* 198:669-684. https://doi.org/10.1534/genetics.114.165571
+[110] Garud NR, Messer PW, Petrov DA (2021) Detection of hard and soft selective sweeps from Drosophila melanogaster population genomic data. *PLOS Genetics* 17:e1009373. https://doi.org/10.1371/journal.pgen.1009373
+[111] Vy HMT, Kim Y (2015) A Composite-Likelihood Method for Detecting Incomplete Selective Sweep from Population Genomic Data. *Genetics* 200:633-649. https://doi.org/10.1534/genetics.115.175380
+[112] Jensen JD, Kim Y, DuMont VB, et al. (2005) Distinguishing Between Selective Sweeps and Demography Using DNA Polymorphism Data. *Genetics* 170:1401-1410. https://doi.org/10.1534/genetics.104.038224
+[113] Ewing GB, Jensen JD (2016) The consequences of not accounting for background selection in demographic inference. *Molecular Ecology* 25:135-141. https://doi.org/10.1111/mec.13390
+[114] Johri P, Charlesworth B, Jensen JD (2020) Toward an Evolutionarily Appropriate Null Model: Jointly Inferring Demography and Purifying Selection. *Genetics* 215:173-192. https://doi.org/10.1534/genetics.119.303002
+[115] Enattah NS, Sahi T, Savilahti E, et al. (2002) Identification of a variant associated with adult-type hypolactasia. *Nature Genetics* 30:233-237. https://doi.org/10.1038/ng826
+[116] Bersaglieri T, Sabeti PC, Patterson N, et al. (2004) Genetic Signatures of Strong Recent Positive Selection at the Lactase Gene. *American Journal of Human Genetics* 74:1111-1120. https://doi.org/10.1086/421051
+[117] Itan Y, Powell A, Beaumont MA, et al. (2009) The Origins of Lactase Persistence in Europe. *PLoS Computational Biology* 5:e1000491. https://doi.org/10.1371/journal.pcbi.1000491
+[118] Daborn PJ, Yen JL, Bogwitz MR, et al. (2002) A Single P450 Allele Associated with Insecticide Resistance in Drosophila. *Science* 297:2253-2256. https://doi.org/10.1126/science.1074170
+[119] Schmidt JM, Good RT, Appleton B, et al. (2010) Copy Number Variation and Transposable Elements Feature in Recent, Ongoing Adaptation at the Cyp6g1 Locus. *PLoS Genetics* 6:e1000998. https://doi.org/10.1371/journal.pgen.1000998
+[120] Mutero A, Pralavorio M, Bride JM, et al. (1994) Resistance-associated point mutations in insecticide-insensitive acetylcholinesterase. *Proceedings of the National Academy of Sciences* 91:5922-5926. https://doi.org/10.1073/pnas.91.13.5922
+[121] Menozzi P, Shi MA, Brisson-Lougarre A, et al. (2004) Mutations of acetylcholinesterase which confer insecticide resistance in Drosophila melanogaster populations. *BMC Evolutionary Biology* 4:4. https://doi.org/10.1186/1471-2148-4-4
+[122] Stephens JC, Reich DE, Goldstein DB, et al. (1998) Dating the Origin of the CCR5-Δ32 AIDS-Resistance Allele by the Coalescence of Haplotypes. *American Journal of Human Genetics* 62:1507-1515. https://doi.org/10.1086/301867
+[123] Sabeti PC, Walsh E, Schaffner SF, et al. (2005) The Case for Selection at CCR5-Δ32. *PLoS Biology* 3:e378. https://doi.org/10.1371/journal.pbio.0030378
+[124] Tishkoff SA, Varkonyi R, Cahinhinan N, et al. (2001) Haplotype Diversity and Linkage Disequilibrium at Human G6PD: Recent Origin of Alleles That Confer Malarial Resistance. *Science* 293:455-462. https://doi.org/10.1126/science.1061573
+[125] Wootton JC, Feng X, Ferdig MT, et al. (2002) Genetic diversity and chloroquine selective sweeps in Plasmodium falciparum. *Nature* 418:320-323. https://doi.org/10.1038/nature00813
+[126] Ariey F, Witkowski B, Amaratunga C, et al. (2014) A molecular marker of artemisinin-resistant Plasmodium falciparum malaria. *Nature* 505:50-55. https://doi.org/10.1038/nature12876
+[127] Anderson TJC, Nair S, McDew-White M, et al. (2017) Population Parameters Underlying an Ongoing Soft Sweep in Southeast Asian Malaria Parasites. *Molecular Biology and Evolution* 34:131-144. https://doi.org/10.1093/molbev/msw228
+[128] Colosimo PF, Hosemann KE, Balabhadra S, et al. (2005) Widespread Parallel Evolution in Sticklebacks by Repeated Fixation of Ectodysplasin Alleles. *Science* 307:1928-1933. https://doi.org/10.1126/science.1107239
+[129] Jones FC, Grabherr MG, Chan YF, et al. (2012) The genomic basis of adaptive evolution in threespine sticklebacks. *Nature* 484:55-61. https://doi.org/10.1038/nature10944
+[130] Linnen CR, Kingsley EP, Jensen JD, et al. (2009) On the Origin and Spread of an Adaptive Allele in Deer Mice. *Science* 325:1095-1098. https://doi.org/10.1126/science.1175826

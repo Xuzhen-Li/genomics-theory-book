@@ -44,6 +44,10 @@ python -B fig08_4_lewontin_paradox.py ../figures/ch08
 python -B fig08_5_bgs_vs_recurrent_hitchhiking.py ../figures/ch08
 python -B fig08_6_lewontin_ceiling.py ../figures/ch08
 python -B ch09_sweeps_figures.py ../figures/ch09
+python -B fig09_3_soft_sweep_regimes.py ../figures/ch09
+python -B fig09_4_spatial_sweep_signatures.py ../figures/ch09
+python -B fig09_5_ewens_standing_transition.py ../figures/ch09
+python -B fig09_6_spatial_rs_footprints.py ../figures/ch09
 python -B ch10_genetic_load_figures.py ../figures/ch10
 python -B fig10_3_haldane_muller_dominance.py ../figures/ch10
 python -B fig10_4_inbreeding_masked_load.py ../figures/ch10
