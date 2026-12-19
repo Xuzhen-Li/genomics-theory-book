@@ -66,7 +66,10 @@ def main():
     ax_a.set_xlabel("GC allele among converted products (%)")
     ax_a.set_xticks([0, 20, 40, 50, 60, 80, 100])
     for yi, val in zip(y, values):
-        ax_a.text(val + 1.4, yi, "%.1f" % val, va="center", ha="left",
+        # Bars below 50% end left of the dashed line; park the label to the
+        # right of that line so the digits do not sit on the reference stroke.
+        label_x = 52.0 if val < 50 else val + 1.4
+        ax_a.text(label_x, yi, "%.1f" % val, va="center", ha="left",
                   fontsize=7, color="#000000")
     ax_a.plot([], [], color=bs.BLUE, lw=6, label="Non-crossover")
     ax_a.plot([], [], color=bs.ORANGE, lw=6, label="Crossover")
