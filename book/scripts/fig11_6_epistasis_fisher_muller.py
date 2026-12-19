@@ -5,7 +5,7 @@ Seed 20261126.
 
 Panels (a) and (b) iterate an infinite haploid mutation-count model to
 equilibrium. Fitness is exp(-s k^alpha), with alpha = 1 for multiplicative
-effects, alpha = 1.25 for synergistic epistasis and alpha = 0.70 for
+effects, alpha = 1.25 for synergistic epistasis and alpha = 0.80 for
 antagonistic epistasis. Sexual populations recombine freely.
 Panel (c) measures the waiting time until a double beneficial mutant exceeds
 frequency 0.50 in a two-locus haploid population.
@@ -249,9 +249,10 @@ def main():
                   marker="o", ms=3.4, label=name + ", sexual")
         ax_a.plot(U_GRID, eq[name]["asex_w"], color=colours[name], lw=1.2,
                   ls="--", marker="s", ms=3.2, label=name + ", asexual")
-    ax_a.set_xlim(0.15, 1.45)
+    ax_a.set_xlim(0.12, 1.48)
     ax_a.set_xticks([0.2, 0.4, 0.6, 0.8, 1.0, 1.2, 1.4])
-    ax_a.set_ylim(0.18, 1.02)
+    ax_a.set_ylim(0.12, 1.02)
+    ax_a.set_yticks([0.2, 0.4, 0.6, 0.8, 1.0])
     ax_a.set_xlabel("Genomic deleterious rate U")
     ax_a.set_ylabel("Equilibrium mean fitness")
     ax_a.set_title("Mutation load and epistasis")
@@ -262,26 +263,31 @@ def main():
                   marker="o", ms=3.4, label=name + ", sexual")
         ax_b.plot(U_GRID, eq[name]["asex_k"], color=colours[name], lw=1.2,
                   ls="--", marker="s", ms=3.2, label=name + ", asexual")
-    ax_b.set_xlim(0.15, 1.45)
+    ax_b.set_xlim(0.12, 1.48)
     ax_b.set_xticks([0.2, 0.4, 0.6, 0.8, 1.0, 1.2, 1.4])
+    ax_b.set_ylim(-6.0, 175.0)
+    ax_b.set_yticks([0, 20, 40, 60, 80, 100, 120, 140, 160])
     ax_b.set_xlabel("Genomic deleterious rate U")
     ax_b.set_ylabel("Equilibrium mean mutations")
     ax_b.set_title("Mutation number at equilibrium")
     ax_b.legend(frameon=False, loc="upper left", fontsize=7)
 
     ax_c.plot(R_FM, waits, color=bs.PURPLE, lw=1.3, marker="o", ms=4.0)
-    ax_c.set_xlim(-0.02, 0.52)
+    ax_c.set_xlim(-0.03, 0.53)
     ax_c.set_xticks([0.0, 0.1, 0.2, 0.3, 0.4, 0.5])
-    ax_c.set_ylim(0.0, max(waits) * 1.15)
+    ymax_c = max(waits) * 1.15
+    ax_c.set_ylim(-0.04 * ymax_c, ymax_c)
+    ax_c.set_yticks([0, 200, 400, 600, 800, 1000])
     ax_c.set_xlabel("Recombination probability r")
     ax_c.set_ylabel("Generations to AB frequency 0.50")
     ax_c.set_title("Fisher-Muller assembly")
 
     ax_d.plot(R_HR, pfix, color=bs.RED, lw=1.3, marker="o", ms=4.0)
     ax_d.axhline(2.0 * S_HR_BEN, color="#1F1F1F", ls=":", lw=0.8)
-    ax_d.set_xlim(-0.02, 0.52)
+    ax_d.set_xlim(-0.03, 0.53)
     ax_d.set_xticks([0.0, 0.1, 0.2, 0.3, 0.4, 0.5])
-    ax_d.set_ylim(0.0, 0.10)
+    ax_d.set_ylim(-0.006, 0.10)
+    ax_d.set_yticks([0.00, 0.02, 0.04, 0.06, 0.08, 0.10])
     ax_d.set_xlabel("Recombination probability r")
     ax_d.set_ylabel("Fixation probability")
     ax_d.set_title("Hill-Robertson hitchhiking")

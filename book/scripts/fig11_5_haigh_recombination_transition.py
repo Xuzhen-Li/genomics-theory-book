@@ -160,24 +160,48 @@ def main():
     ax_a.set_ylabel("Least-loaded class n0")
     ax_a.set_title("Haigh n0 = N exp(-U/s)")
     ax_a.legend(frameon=False, loc="upper right")
-    ax_a.text(8.55, 0.22, "n0 = 1", fontsize=7, color="#1F1F1F")
-    ax_a.text(2.15, 180.0, "n0 = 100", fontsize=7, color="#1F1F1F")
+    # Place contour labels in blank regions; short leaders point at the reference lines.
+    ax_a.annotate(
+        "n0 = 100",
+        xy=(5.70, 100.0),
+        xytext=(7.35, 380.0),
+        fontsize=7,
+        color="#1F1F1F",
+        ha="center",
+        va="center",
+        arrowprops=dict(arrowstyle="-", color="#1F1F1F", lw=0.6),
+        zorder=5,
+    )
+    ax_a.annotate(
+        "n0 = 1",
+        xy=(4.55, 1.0),
+        xytext=(3.15, 0.42),
+        fontsize=7,
+        color="#1F1F1F",
+        ha="center",
+        va="center",
+        arrowprops=dict(arrowstyle="-", color="#1F1F1F", lw=0.6),
+        zorder=5,
+    )
 
     for N in N_CLICK:
         ax_b.plot(US_GRID, rates[N], color=colours[N], lw=1.2,
                   marker=markers[N], ms=3.6, label="N = %d" % N)
-    ax_b.set_xlim(1.8, 10.2)
+    ax_b.set_xlim(1.7, 10.3)
     ymax_b = max(max(v) for v in rates.values()) * 1.18
-    ax_b.set_ylim(0.0, ymax_b)
+    ax_b.set_ylim(-0.05 * ymax_b, ymax_b)
+    ax_b.set_yticks([t for t in (0, 10, 20, 30, 40, 50, 60, 70, 80, 90) if t <= ymax_b])
     ax_b.set_xlabel("Scaled load U/s")
     ax_b.set_ylabel("Clicks per 1,000 generations")
     ax_b.set_title("Asexual click rate, s = 0.02")
     ax_b.legend(frameon=False, loc="upper left")
 
     ax_c.plot(R_GRID, rec_irr, color=bs.BLUE, lw=1.3, marker="o", ms=4.0)
-    ax_c.set_xlim(-0.008, 0.208)
+    ax_c.set_xlim(-0.015, 0.220)
     ax_c.set_xticks([0.00, 0.05, 0.10, 0.15, 0.20])
-    ax_c.set_ylim(0.0, max(rec_irr) * 1.22 if max(rec_irr) > 0 else 1.0)
+    ymax_c = max(rec_irr) * 1.22 if max(rec_irr) > 0 else 1.0
+    ax_c.set_ylim(-0.05 * ymax_c, ymax_c)
+    ax_c.set_yticks([0.0, 2.5, 5.0, 7.5, 10.0, 12.5, 15.0, 17.5, 20.0])
     ax_c.set_xlabel("Recombination probability r")
     ax_c.set_ylabel("Irreversible clicks / 1,000 gen.")
     ax_c.set_title("Weak recombination, N = 1,200")
