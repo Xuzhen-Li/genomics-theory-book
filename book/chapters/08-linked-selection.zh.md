@@ -14,13 +14,19 @@
 
 Hudson 和 Kaplan 推导了在有害突变和重组下期望中性多样性的解析表达式；在 *Drosophila melanogaster* 的第三染色体上，该表达式与着丝粒附近的低变异相吻合，而要吻合染色体末端的低变异，则需要假定远小于当时可用估计值的选择系数 [28]。通常称为 B 的量，是 BGS 下期望中性多样性与无连锁选择时期望多样性之比。图 8.2a 绘制了这一比值的一个常用近似。Charlesworth 推导了弱选择、完全连锁位点的公式：BGS 的大多数效应可通过将有效群体大小乘以无突变配子频率来预测，且 BGS 会提高轻微有害突变的固定速率并降低有利突变的固定速率 [29]。
 
+确定性计算可以写成几步。杂合子效应为 sh 的有害突变，在选择较强且随机交配时，频率接近 u/(sh)。连锁的中性谱系只有在仍位于不含有害突变的染色体上，或经重组进入这样的染色体之后，才会进入后来的样本。把这一过程沿遗传图谱积分，得到的期望中性多样性随连锁区域有害突变率升高而下降，并随重组下降而下降 [4, 28]。图 8.2 和图 8.5a 使用的工作近似是 B = exp(−U / (sh + R(1 − sh)))，其中 U 是窗口的有害突变率，R 是窗口的图谱长度。在这一近似中，B 不依赖于 Ne。图 8.5a 显示 B 随局部重组升高而趋向 1：当 sh = 0.01、u = 5 × 10^−9 每碱基时，B 在 0.1 cM/Mb 为 0.403，在 1 cM/Mb 为 0.605，在 10 cM/Mb 为 0.912。基因密集情形 u = 1 × 10^−8 每碱基在 1 cM/Mb 给出 B = 0.366。弱选择情形 sh = 0.001 在 0.1 cM/Mb 给出 B = 0.007；该值不现实，因为公式忽略了选择位点之间的干扰 [4, 7]。Nordborg、Charlesworth 和 Charlesworth 把同一过程写成对连锁位点的乘积，因此任意图谱和任意选择系数分布都进入预测 [4]。
+
+Nicolaisen 和 Desai 处理了强纯化选择的谱系后果。在强选择情形下，并在谱系可以独立处理的近似下，一个位点的谱系可以用随时间变化的有效群体大小 Ne(t) 描述；在无重组情形下，还可以用随时间变化的突变率描述 [124]。在有重组时，当选择和重组足够强，同一描述仍然成立，而重组会减弱谱系扭曲 [123]。该近似在弱选择时失效，此时谱系并不独立，谱系拓扑本身也会被扭曲 [124]。
+
 第三个连锁过程是 Hill–Robertson 干扰。Hill 和 Robertson 表明，在有限群体中，当第二个连锁位点也受选择时，一个位点上的选择效率下降，因此连锁限制了选择响应 [5]。受选择位点之间的干扰，无论这些位点携带有害等位基因还是有利等位基因，都会降低选择效率，并降低连锁中性变异水平 [7]。严格意义上的背景选择假定大多数有害突变的效应足够大，其动态实际上是确定性的；在重组很少或没有重组的区域，受选择位点之间的干扰会使结果大幅偏离这些确定性预测 [7, 90]。
 
 ### 8.1.2 历史与关键论文
 
-更早，Hill 和 Robertson 在小群体两连锁位点选择的模拟中表明，选择过程由 N·i·α、N·i·β 和 Nc 决定，因此连锁限制了选择响应 [5]。多样性–重组相关本身在 1990 年代的比较研究完成之前，就已在果蝇中得到记录。Hudson 综述了果蝇基因组低重组区低多态性的三种假说：中性突变率较低、有利替代引起的搭便车，以及背景选择 [89]。低重组区与基因组其他区域以相同速率分化，因此严格的中性突变率解释被排除；搭便车与数据的主要特征相容，背景选择可以产生一定降低，但单靠它不能解释当时观察到的一些极端情形，因此必须同时考虑搭便车和背景选择 [89]。Wiehe 和 Stephan 把反复搭便车当作两步稳态过程，其特征参数为 αv，即选择强度 α = 2Ns 与有利突变频率 v 的乘积，并根据中间到高重组区的 17 个 *D. melanogaster* 位点发现 αv 很可能大于 1.3 × 10^−8 [92]。
+更早，Hill 和 Robertson 在小群体两连锁位点选择的模拟中表明，选择过程由 N·i·α、N·i·β 和 Nc 决定，因此连锁限制了选择响应 [5]。多样性–重组相关本身在 1990 年代的比较研究完成之前，就已在果蝇中得到记录。Hudson 综述了果蝇基因组低重组区低多态性的三种假说：中性突变率较低、有利替代引起的搭便车，以及背景选择 [89]。低重组区与基因组其他区域以相同速率分化，因此严格的中性突变率解释被排除；搭便车与数据的主要特征相容，背景选择可以产生一定降低，但单靠它不能解释当时观察到的一些极端情形，因此必须同时考虑搭便车和背景选择 [89]。Stephan、Wiehe 和 Lenz 推导了强选择替代对中性多态性影响的扩散近似 [134]。Wiehe 和 Stephan 把反复搭便车当作两步稳态过程，其特征参数为 αv，即选择强度 α = 2Ns 与有利突变频率 v 的乘积，并根据中间到高重组区的 17 个 *D. melanogaster* 位点发现 αv 很可能大于 1.3 × 10^−8 [92]。Barton 综述了搭便车，并在等位基因以速率 λ 在极端频率之间清除、且重组 r 远小于选择时，把漂变速率的增加写成因子 1 + E[1/pq] λ / (2(2λ + r)) [126]。更早，Barton 分析了连锁对选择响应的限制 [127]，Birky 和 Walsh 处理了连锁对分子进化速率的影响 [133]。
 
-Gillespie 提出反复的清除对连锁位点的作用类似一种漂变（伪搭便车或遗传牵连），其溯祖带有多重合并，频率谱也不同 [6]。1995 年，Braverman 等的溯祖模拟表明，简单的反复搭便车预测出数值很大的负 Tajima’s D，而且它不足以解释分离位点减少但未向稀有变异偏斜的位点 [31]。Charlesworth 用背景选择模型预测 *D. melanogaster* 中染色体位置与 DNA 多样性的关系，发现观察到的许多特征，包括远端 X 染色体上的多样性梯度，以及第 4 染色体和主要染色体基部缺乏多样性，都可以由背景选择加以说明，尤其是在纳入转座元件的弱选择之后；部分位点上的差异则可能反映其他力量 [91]。Kim 和 Stephan 分析了一个三位点模型，其中搭便车发生在有害突变–选择平衡仍然存在的时候，并得出结论：在重组率很低的区域，平稳核苷酸多样性主要由搭便车决定，而在重组率高的区域，背景选择是主导力量 [93]。
+这些模型所要解释的经验格局，在全基因组图谱出现之前就已在果蝇中可见。Aguadé、Miyashita 和 Langley 在交换降低的 106 kb yellow-achaete-scute 区域发现杂合度 H = 0.0003，远低于交换正常的位点 [131]。Begun 和 Aquadro 把远端 X 染色体上变异降低解释为 yellow-achaete 区域搭便车的证据 [146]。Berry、Ajioka 和 Kreitman 发现果蝇第 4 染色体缺乏多态性，并将其归因于选择 [132]。
+
+Gillespie 提出反复的清除对连锁位点的作用类似一种漂变（伪搭便车或遗传牵连），其溯祖带有多重合并，频率谱也不同 [6]。2001 年，他认为遗传牵连仅微弱依赖于群体大小，并且弱选择有利突变的替代速率可以随群体大小增加而下降，这与漂变下预期的强烈依赖方向相反 [125]。1995 年，Braverman 等的溯祖模拟表明，简单的反复搭便车预测出数值很大的负 Tajima’s D，而且它不足以解释分离位点减少但未向稀有变异偏斜的位点 [31]。Charlesworth 用背景选择模型预测 *D. melanogaster* 中染色体位置与 DNA 多样性的关系，发现观察到的许多特征，包括远端 X 染色体上的多样性梯度，以及第 4 染色体和主要染色体基部缺乏多样性，都可以由背景选择加以说明，尤其是在纳入转座元件的弱选择之后；部分位点上的差异则可能反映其他力量 [91]。Kim 和 Stephan 分析了一个三位点模型，其中搭便车发生在有害突变–选择平衡仍然存在的时候，并得出结论：在重组率很低的区域，平稳核苷酸多样性主要由搭便车决定，而在重组率高的区域，背景选择是主导力量 [93]。
 
 2011 年，Neher 和 Shraiman 发现，在兼性异交群体中，如果异交和重组相对于适合度差异而言很罕见，遗传牵连的动态便无法用有效中性模型刻画，准中性等位基因的频率谱也会从 ν⁻¹ 变为 ν⁻² [35]。Charlesworth 后来的综述在背景选择提出二十年后回顾了这一理论，强调确定性 BGS 适用于重组频繁且选择较强的情形，而在重组很少或没有重组时，干扰占主导 [7, 90]。Cutter 和 Payseur 综述了连锁位点选择的基因组信号，以及这些信号在物种间的极端差异 [23]。Ellegren 和 Galtier 后来综述了遗传多样性的决定因素，把连锁选择视为对总体多样性以及基因组内多样性变化都有重要作用的因素，同时指出比较群体基因组学仍在寻求 Lewontin 悖论的解答 [87]。
 
@@ -32,17 +38,25 @@ Gillespie 提出反复的清除对连锁位点的作用类似一种漂变（伪�
 
 分化不受连锁选择影响这一经典陈述是有用的一阶近似，但并不完整。Phung、Huber 和 Lohmueller 发现，近缘物种之间的中性分化，例如人类与其他灵长类，与功能含量负相关、与人类重组率正相关；更远物种之间的中性分化，例如人类与啮齿类，与功能含量负相关、与灵长类背景选择估计正相关 [105]。在计入高突变 CpG 位点、GC 含量和偏向性基因转换之后，这些格局仍然存在；溯祖模型表明，即使祖先多态对分化的贡献很小，祖先群体中的背景选择仍能解释分化方差的很大一部分 [105]。因此，多样性–重组相关仍然需要分化对照，但分化与重组相关本身并不能说明重组具有致突变作用。
 
+人类记录说明了为什么需要这一对照。Nachman 报告，人类基因组上杂合度的变化超过一个数量级，而区域重组率解释了这一变异的很大一部分 [135]。Hellmann、Ebersberger、Ptak、Pääbo 和 Przeworski 发现人类多样性随重组增加，但与黑猩猩和狒狒的分化在低重组区也降低；在他们分析的数据集中，按分化校正后，多样性不再随重组显著增加，他们据此提出突变与重组之间存在中性关联 [128]。Hellmann 等后来发现，在控制人–黑猩猩分化之后，人类多样性与重组的相关仍然显著，并把人–黑猩猩分裂之后重组率发生变化作为其中一种解释 [129]。Hellmann 等随后根据鸟枪法组装表明，多样性与分化之比在低重组区降低，而端粒区多样性升高主要来自突变率升高 [130]。Nachman 此前在 *Mus domesticus* 的四个 X 连锁位点上发现，两个端粒位点的多态性与分化之比高于两个重组较低的位点 [145]。图 8.5a 是这场争论所检验的背景选择预测：即使突变率固定，多样性也应随局部重组升高而回到中性值。
+
 ### 8.2.2 不同的足迹
 
 BGS 降低多样性，频率谱轻度偏斜；清除留下局部低谷、高频衍生等位基因过多和长单倍型（图 8.2b 和图 8.3）。在反复部分清除下，对于给定的多样性降低幅度，频率谱的扭曲主要取决于受选择等位基因快速达到的频率，因此频繁的低频清除可以大幅降低多样性，同时使频率谱相对不受扰动 [36]。Kim 和 Stephan 的联合模型意味着，主导足迹可以沿染色体改变：在重组很低处，搭便车可以决定平稳多样性水平；在重组高处，背景选择可以占主导 [93]。图 8.3b 把一个局部清除低谷放在较温和的背景选择基线上，因此一条染色体可以同时显示跟随重组的宽谷和围绕选择位点的窄谷。
 
 足迹还有两点复杂之处。第一，无重组位点上的强纯化选择本身就能以类似清除或群体扩张的方式扭曲频率谱 [75]。第二，在重组很低的区域，针对隐性有害变异的纯化选择可以产生关联超显性，即连锁中性位点上表观的杂合子优势，它对抗背景选择造成的多样性丢失 [106]。Gilbert、Pouyet、Excoffier 和 Peischl 建模了从背景选择到多位点关联超显性的转变，并在模拟中发现，这一过程提高低重组区多样性的幅度可以强于单位点模型先前的提示；他们鉴定出人类基因组中 22 个符合该模式的区域 [106]。因此，多样性格局既可以包含 BGS 低谷，也可以在关联超显性占主导处出现局部回升。
 
+有几项统计量是为区分这些足迹而建立的。Fay 和 Wu 认为，高频衍生变异过多是搭便车的独特格局，并在已发表的果蝇调查中发现了这种过多 [140]。Kim 和 Stephan 发展了复合似然方法，用于在有重组的染色体上检出新近固定的有利替代周围的局部多样性降低 [136]。Przeworski 询问正选择在随机选取的位点上留下什么信号，这正是扫描并不针对候选基因时的相关零假设 [139]。Innan 和 Stephan 提出用低重组区的平均多样性水平区分搭便车和背景选择，并把这一比较应用于 *D. melanogaster* 和两个高度自交的番茄物种 [138]。Andolfatto 和 Przeworski 发现，非洲 *D. melanogaster* 中交换较低的区域有更多稀有变异，如果连锁选择清除中等频率变异，这正是预期的偏斜 [137]。McVean 和 Charlesworth 表明，弱选择突变之间的 Hill–Robertson 干扰会降低多样性和选择效率，即使没有任何一个突变是强烈有害的 [142]。图 8.5b 显示图 8.3 所用近似下一次已完成硬清除的空间尺度：在 4Ns = 1000、重组率 1 cM/Mb 时，剩余多样性首次达到中性值的至少 0.99，对 s = 0.001 是在 34.0 kb，对 s = 0.01 是在 334.0 kb，对 s = 0.05 是在 1668.0 kb。
+
 ### 8.2.3 群体大小
 
 如果连锁选择在大群体中更有效，它应压缩物种间多样性的范围，这是 Lewontin 悖论的一种候选解释。在简单中性模型下，中性位点的成对多样性随群体大小与突变率的乘积而标度，因此普查群体大小相差许多个数量级的物种，其多样性也应有类似差别 [86, 88]。Leffler 等汇编了 167 个真核物种的沉默位点核苷酸多样性，发现常染色体 π 从 *Lynx lynx* 的每碱基 0.01% 到 *Ciona savignyi* 的 8.01%，跨度约 800 倍，他们认为这很可能比普查群体大小的范围小数个数量级 [86]。Buffalo 后来把跨类群的测序 π 估计概括为约 0.01–10% [18]。图 8.4a 示意这一对照：中性多样性会随普查群体大小成比例上升，而观察到的范围保持狭窄。
 
 搭便车解释所要求的不只是定性相关。Coop 对 Corbett-Detig 等结果的再分析认为，若要把连锁选择当作多样性范围狭窄的主要原因，它必须在大群体物种中以数量级的程度压过遗传漂变 [88]。在重组罕见的兼性异交群体中，Neher 和 Shraiman 发现中性固定时间随群体大小仅缓慢增加，并对 r/σ 比值高度敏感 [35]。遗传牵连模型同样预测，在快速适应的群体中，中性多样性仅微弱依赖于群体大小，却强烈依赖于适应速率 [73]。相比之下，背景选择模型在图谱长度和有害突变率固定时，一般仍使多样性与群体大小成比例，因此单靠它们不能把多样性与普查群体大小脱钩 [18]。图 8.4b 示意这一数量缺口：随普查群体大小仅适度上升的全基因组降低，包括已发表的一点——最大估计降低 70% 仍小于一个数量级——不足以在普查群体大小增长时把多样性维持在平坦水平 [88]。
+
+图 8.5c 和图 8.5d 分开了两个经典模型对群体大小的预测。在 μ = 1 × 10^−8 时，中性多样性和背景选择多样性在 N 从 10^4 升到 10^9 时都上升 100000.0 倍，因为确定性因子 B 不依赖于 N。在 B = 0.366 时，背景选择降低截距，斜率不变。一个危害率恒为 λ = 1 × 10^−5 的反复搭便车示意使用 π = 4 N μ / (1 + 2 N λ)。在 N = 10^4 时给出 π = 3.333 × 10^−4；在 N = 10^9 时给出 π = 2.000 × 10^−3，等于渐近值 2μ/λ。对 λ = 10^−6、10^−5 和 10^−4，同样的饱和出现，渐近值分别为 2.000 × 10^−2、2.000 × 10^−3 和 2.000 × 10^−4。这些危害率是示意值，不是拟合估计。它们显示多样性不再跟随群体大小的牵连情形 [6, 73, 125]。相比之下，背景选择本身并不产生这种饱和 [18]。
+
+图 8.6 把已发表范围放在同一尺度上。在 μ = 1 × 10^−8 时，中性 π = 4 Nc μ 从 Nc = 10^4 时的 4.000 × 10^−4 升到 Nc = 10^9 时的 4.000 × 10^1，跨度为 5.00 个数量级。Leffler 的端点 0.01% 和 8.01% 跨越 801.0 倍，即 2.90 个数量级 [86]。降低 70% 后留下 0.30 的多样性，即 0.523 个数量级；而要在 Nc 从 10^4 升到 10^5 时把多样性维持平坦，已经需要降低 0.900 [88]。在一半世代 Nc = 10^4、一半世代 Nc = 10^7 的盛衰示意中，算术平均普查大小为 5.005 × 10^6，调和平均为 1.998 × 10^4。对应的中性多样性分别为 2.002 × 10^−1 和 7.992 × 10^−4，因此调和值是算术值的 0.0040。多样性跟随群体大小的调和平均。这一计算是对波动普查大小的示意，不是对某一物种的估计。它说明，即使连锁选择去掉的多样性不到一个数量级，群体历史解释仍可以把多样性压缩下来 [19]。
 
 ### 8.2.4 选择效率
 
@@ -68,6 +82,8 @@ BGS 模型解释了兆碱基尺度上约 60% 的多样性方差；加入清除�
 
 Leffler 等此前已经表明，跨类群的沉默多样性相对于普查群体大小的可能范围而言处于狭窄区间，并讨论了连锁选择、突变率标度和近中性演化等候选解释，但没有把其中任何一种当作已经确立 [86]。Ellegren 和 Galtier 综述了比较群体基因组学证据：连锁选择既贡献于物种范围的多样性，也贡献于基因组内变异，而生活史有助于预测多样性 [87]。然而，在 76 个非模式动物转录组中，Romiguier 等未发现地理分布范围或入侵状态有可检出的效应，而亲代投资性状能预测多样性 [46]。因此，比较记录支持广泛存在的多样性–重组关系，以及估计的连锁选择效应在普查群体较大时往往更大，而这一关系能否在数量上解决 Lewontin 悖论仍然有争议 [15, 18, 88]。
 
+同一基因组内信号也已在果蝇、人类和鸟类之外测到。Gossmann、Woolfit 和 Eyre-Walker 在计入分化之后，发现 10 个真核物种中的大多数在基因间存在显著的多样性变异；Ne 的变异不大，大多数基因彼此相差不过数倍，并且 Ne 在 *D. melanogaster* 中与重组正相关，在人类和 *Arabidopsis thaliana* 中与选择位点密度的一种度量负相关 [141]。Cutter 和 Choi 发现自然选择塑造了 *Caenorhabditis briggsae* 全基因组的核苷酸多态性 [143]。Roselius、Stephan 和 Städler 在两个自交不亲和的野生番茄物种中发现沉默多样性与重组正相关，弱于果蝇中的相关，并认为突变率差异、群体历史和背景选择都有贡献 [144]。Rousselle 等估计了 50 个动物物种的适应性氨基酸替代速率，发现在亲缘较近、多样性较低的类群中它与遗传多样性正相关，而在更大的分类尺度上没有显著相关 [147]。这一结果涉及适应性替代的供给，并不是对中性多样性全基因组降低的直接测量。
+
 ### 8.3.4 鸟类
 
 在四种姬鹟的 200 个基因组中，种内就出现了异质的分化景观，它由连锁选择和重组率变异塑造 [16]。Burri 认为长期连锁选择可在基因组扫描中模仿正选择的足迹 [17]。在跨越 5,000 万年的三个鸟类支系的 444 个基因组中，ρ、π、FST、PBS 和 dxy 在支系间彼此相关，这支持连锁选择具有不一定与适应和物种形成相关的作用 [51]。这些鸟类研究把 8.2.1 节的基因组内预测扩展到果蝇和人类之外：即使受选择位点本身不是物种形成扫描的目标，重组率变异和连锁选择也会组织多样性和分化景观 [16, 17, 51]。它们本身并不能把 Lewontin 悖论的某一数值份额划给连锁选择。
@@ -78,7 +94,7 @@ Leffler 等此前已经表明，跨类群的沉默多样性相对于普查群体
 
 Buffalo 用 172 个后生动物类群的多样性和新估计的普查群体大小，发现多样性与普查大小显著相关，图谱长度与普查大小负相关，但表明即使连锁选择很强、很普遍，也不太可能解释多样性范围之窄 [18]。Buffalo 把 Lewontin 悖论当作这样一种观察：它已由等位酶数据提出，并用测序估计重述，即多样性只在狭窄范围内变化，而群体大小跨越数个数量级 [18, 86]。Charlesworth 和 Jensen 认为直接选择和搭便车不太可能足够，并强调群体大小变化：许多物种可能远未达到其普查大小所对应的高平衡多样性 [19]。Coop 的再分析从另一条路径得到相近的数量结论：即使 Corbett-Detig 等估计的最大全基因组降低 70%，也小于一个数量级，而要用连锁选择解决这一悖论，降低幅度需要跨越数个数量级 [88]。图 8.4 示意性地概括了这一论证。
 
-群体大到天文数字的海洋藻类赫氏颗石藻是这一悖论的极端例子 [20]。在 44 对非模式动物物种中，适应性氨基酸替代比例与有效群体大小呈正相关，这看来归因于大群体中更高效的纯化选择，而非更快的适应性积累 [49]。Ellegren 和 Galtier 指出生活史可以预测多样性，这是关于有效群体大小相关因素的线索，还不是把多样性压缩到少数几个数量级的机制 [87]。合起来看，这些研究支持连锁选择在这一悖论中有真实但有限的作用：该过程降低多样性，并且在较大群体中降低可以更大，而普查群体大小与多样性之间数个数量级的缺口仍然存在 [18, 19, 88]。
+群体大到天文数字的海洋藻类赫氏颗石藻是这一悖论的极端例子 [20]。在 44 对非模式动物物种中，适应性氨基酸替代比例与有效群体大小呈正相关，这看来归因于大群体中更高效的纯化选择，而非更快的适应性积累 [49]。Ellegren 和 Galtier 指出生活史可以预测多样性，这是关于有效群体大小相关因素的线索，还不是把多样性压缩到少数几个数量级的机制 [87]。合起来看，这些研究支持连锁选择在这一悖论中有真实但有限的作用：该过程降低多样性，并且在较大群体中降低可以更大，而普查群体大小与多样性之间数个数量级的缺口仍然存在 [18, 19, 88]。图 8.6d 概括这一预算：这里画出的中性普查跨度是 5.00 个数量级，Leffler 的多样性跨度是 2.90 个数量级，Buffalo 对后生动物的概括约为两个数量级，而降低 70% 是 0.523 个数量级。
 
 ### 8.4.2 区分不同模式
 
@@ -136,7 +152,7 @@ Stephan 指出，区分 BGS 与搭便车的工作产生了寻找适应和驯化�
 
 ### 8.7.3 分析
 
-分析分四步进行。(1) 在 100 kb 到 1 Mb 的窗口中计算 π、分化和基因密度。(2) 把 π 与重组率和基因密度做相关，并以分化作为突变率的代理加以控制 [8]。在植物中，除重组相关外还要检查基因密度相关，因为这两个基因组特征常常共变 [24, 107]。(3) 分别拟合只有 BGS 和 BGS 加清除的模型并比较拟合 [13, 15]。(4) 推断群体历史时使用远离基因的高重组区 [14]。脚本 [`scripts/ch08_linked_selection_figures.py`](../scripts/ch08_linked_selection_figures.py) 计算 BGS 的期望降低（图 8.2）。图 8.3 显示示意染色体上硬清除与背景选择的不同空间足迹，图 8.4 显示为什么基因组内图谱与解决 Lewontin 悖论是不同的主张。
+分析分四步进行。(1) 在 100 kb 到 1 Mb 的窗口中计算 π、分化和基因密度。(2) 把 π 与重组率和基因密度做相关，并以分化作为突变率的代理加以控制 [8]。在植物中，除重组相关外还要检查基因密度相关，因为这两个基因组特征常常共变 [24, 107]。(3) 分别拟合只有 BGS 和 BGS 加清除的模型并比较拟合 [13, 15]。(4) 推断群体历史时使用远离基因的高重组区 [14]。脚本 [`scripts/ch08_linked_selection_figures.py`](../scripts/ch08_linked_selection_figures.py) 计算 BGS 的期望降低（图 8.2）。图 8.3 显示示意染色体上硬清除与背景选择的不同空间足迹，图 8.4 显示为什么基因组内图谱与解决 Lewontin 悖论是不同的主张。图 8.5 比较背景选择因子 B 与反复搭便车随重组率和群体大小的变化，图 8.6 比较已发表的多样性范围、全基因组降低 70% 的理论上限，以及波动普查大小的示意。
 
 ### 8.7.4 什么结果会推翻这一理论
 
@@ -152,7 +168,7 @@ Stephan 指出，区分 BGS 与搭便车的工作产生了寻找适应和驯化�
 
 ### 8.8.2 大群体中的选择干涉与遗传牵连
 
-2007 年，Desai 和 Fisher 分析了存在多个同时发生的有利突变的无性群体，发现选择干涉产生的稳态适合度变异和适应速率仅随群体大小和突变率呈对数增长 [72]；2013 年，Neher 综述了遗传牵连下的快速适应，在此情形下中性多样性仅微弱依赖于群体大小，却强烈依赖于适应速率，且多重合并溯祖而非 Kingman 溯祖才是恰当的谱系模型 [73]。利用对无重组位点的正向时间分析，Cvijović、Good 和 Desai 推导了强纯化选择下完整频率谱的解析表达式，并发现中性突变可以表现出类似清除的行为，而有害突变在灭绝前可能达到相当高的频率 [75]。在该分析中，只要 BGS 强到足以降低遗传多样性，它就会同时大幅扭曲频率谱的低频端和高频端，这可能模仿群体扩张或正选择；这些扭曲在较大样本中尤为重要，但在较小样本中可能效应较小 [75]。在放宽清除持续时间可忽略这一假设后，Campos 和 Charlesworth 将新推导的表达式与按 *Drosophila melanogaster* 参数化的多位点模拟进行对照检验，提示 *Drosophila* 中交换与同义多样性及适应性演化速率的相关性可能主要由 BGS 引起，而频率谱扭曲则需要清除和群体大小变化 [76]。在短时间尺度上，Buffalo 和 Coop 建立了多基因选择所产生的中性等位基因频率变化的时间自协方差表达式 [78]，并在三项演化重测序研究中报道了选择在全基因组范围内的可观影响 [79]。
+2007 年，Desai 和 Fisher 分析了存在多个同时发生的有利突变的无性群体，发现选择干涉产生的稳态适合度变异和适应速率仅随群体大小和突变率呈对数增长 [72]；2013 年，Neher 综述了遗传牵连下的快速适应，在此情形下中性多样性仅微弱依赖于群体大小，却强烈依赖于适应速率，且多重合并溯祖而非 Kingman 溯祖才是恰当的谱系模型 [73]。利用对无重组位点的正向时间分析，Cvijović、Good 和 Desai 推导了强纯化选择下完整频率谱的解析表达式，并发现中性突变可以表现出类似清除的行为，而有害突变在灭绝前可能达到相当高的频率 [75]。在该分析中，只要 BGS 强到足以降低遗传多样性，它就会同时大幅扭曲频率谱的低频端和高频端，这可能模仿群体扩张或正选择；这些扭曲在较大样本中尤为重要，但在较小样本中可能效应较小 [75]。在放宽清除持续时间可忽略这一假设后，Campos 和 Charlesworth 将新推导的表达式与按 *Drosophila melanogaster* 参数化的多位点模拟进行对照检验，提示 *Drosophila* 中交换与同义多样性及适应性演化速率的相关性可能主要由 BGS 引起，而频率谱扭曲则需要清除和群体大小变化 [76]。在短时间尺度上，Buffalo 和 Coop 建立了多基因选择所产生的中性等位基因频率变化的时间自协方差表达式 [78]，并在三项演化重测序研究中报道了选择在全基因组范围内的可观影响 [79]。在这三项实验中，他们估计至少 17% 到 37% 的等位基因频率变化由选择驱动 [79]。Weissman 和 Hallatschek 表明，当有性群体中有利突变之间的干涉很强时，基因组表现得像许多实际上无性的片段，有利等位基因的固定速率大致与重组率成比例，并且仅以对数方式依赖于突变供给和选择强度 [148]。
 
 干涉也会限制有重组基因组中的适应。Kim 和 Stephan 已经表明搭便车和背景选择共同起作用，并且在重组很低处搭便车更重要 [93]。Castellano 等估计 Hill–Robertson 干扰使 *D. melanogaster* 中约 27% 的适应性氨基酸替代未能发生 [100]。Haddrill 以及 Campos 等发现，在没有交换处选择效率急剧下降 [96, 99]。因此，在大群体中，遗传牵连和干涉提供了选择可以在连锁位点上压过漂变的机制，而物种间多样性范围仍然需要单独的数量检验 [18, 73, 88]。
 
@@ -214,6 +230,14 @@ Stephan 指出，区分 BGS 与搭便车的工作产生了寻找适应和驯化�
 ![图 8.4](../figures/ch08/fig08_4_lewontin_paradox.png)
 
 **图 8.4.** Lewontin 悖论以及连锁选择全基因组作用范围有限的示意图。(a) 成对多样性 π 对普查群体大小 Nc 的对数–对数示意图。红线为中性标度，π 与 Nc 成比例。蓝色条带为浅的观察范围，π 跨越约两个数量级，而 Nc 跨越五个数量级。灰色水平条带标出跨类群 π 约 0.01–10% 的测序范围。图中不绘制物种点。(b) 全基因组多样性降低对普查群体大小的示意图。实线是随 Nc 上升的适度连锁选择降低。虚线是在中性多样性随 Nc 标度时，为把多样性维持平坦所需的降低。点线标出已发表的一点：最大估计全基因组降低 70% 小于一个数量级。这是对已发表论证的示意，不是新数据，也不是对真实物种的比较分析。由 [`scripts/fig08_4_lewontin_paradox.py`](../scripts/fig08_4_lewontin_paradox.py) 生成。
+
+![图 8.5](../figures/ch08/fig08_5_bgs_vs_recurrent_hitchhiking.png)
+
+**图 8.5.** 背景选择与反复搭便车。(a) 背景选择多样性 B 随局部重组率的变化，对图 8.2 的三种情形使用 B = exp(−U / (sh + R(1 − sh)))。当 sh = 0.01、u = 5 × 10^−9 每碱基时，B 在 0.1 cM/Mb 为 0.403，在 1 cM/Mb 为 0.605，在 10 cM/Mb 为 0.912。弱选择曲线 sh = 0.001 在 0.1 cM/Mb 达到 B = 0.007；该值不现实，因为公式忽略干扰。(b) 一次已完成硬清除之后的剩余多样性，4Ns = 1000，重组率 1 cM/Mb。多样性首次达到中性值的至少 0.99，对 s = 0.001 是在 34.0 kb，对 s = 0.01 是在 334.0 kb，对 s = 0.05 是在 1668.0 kb。(c) 在 μ = 1 × 10^−8 时成对多样性随群体大小的变化。中性多样性和背景选择多样性从 N = 10^4 到 N = 10^9 都上升 100000.0 倍。搭便车曲线使用恒定危害率 λ = 1 × 10^−5，并饱和于 2.000 × 10^−3。(d) 对 λ = 10^−6、10^−5 和 10^−4 的同一搭便车饱和，渐近值分别为 2.000 × 10^−2、2.000 × 10^−3 和 2.000 × 10^−4。计算近似，不是基因组扫描，也不是拟合的危害率。由 [`scripts/fig08_5_bgs_vs_recurrent_hitchhiking.py`](../scripts/fig08_5_bgs_vs_recurrent_hitchhiking.py) 生成。
+
+![图 8.6](../figures/ch08/fig08_6_lewontin_ceiling.png)
+
+**图 8.6.** Lewontin 悖论与连锁选择的上限。(a) 在 μ = 1 × 10^−8 时，中性 π = 4 Nc μ 从 Nc = 10^4 时的 4.000 × 10^−4 到 Nc = 10^9 时的 4.000 × 10^1，跨度为 5.00 个数量级。蓝色条带是 Leffler 等（2012）的常染色体范围 0.01–8.01%。图中不绘制物种点。(b) 若中性多样性随 Nc 标度，为把多样性维持平坦所需的降低。所需降低在 Nc = 10^5 时为 0.900，在 Nc = 10^6 时为 0.990。点线标出 Coop（2016）的最大值 70%；点划线标出一个数量级，即降低 90%。(c) 一半世代 Nc = 10^4、一半世代 Nc = 10^7 的盛衰示意。中性多样性在低普查时为 4.000 × 10^−4，在调和平均 1.998 × 10^4 时为 7.992 × 10^−4，在算术平均 5.005 × 10^6 时为 2.002 × 10^−1，在高普查时为 4.000 × 10^−1。调和多样性是算术多样性的 0.0040。(d) 数量级预算：中性跨度 5.00，Leffler 跨度 2.90，Buffalo（2021）约为 2，降低 70% 为 0.523。已发表范围和理论上限，不是对真实物种的比较分析。由 [`scripts/fig08_6_lewontin_ceiling.py`](../scripts/fig08_6_lewontin_ceiling.py) 生成。
 
 ## 参考文献
 
@@ -392,3 +416,55 @@ Stephan 指出，区分 BGS 与搭便车的工作产生了寻找适应和驯化�
 [121] Thornton KR (2019) Polygenic Adaptation to an Environmental Shift: Temporal Dynamics of Variation Under Gaussian Stabilizing Selection and Additive Effects on a Single Trait. *Genetics* 213:1513-1530. https://doi.org/10.1534/genetics.119.302662
 
 [122] Jain K, Stephan W (2017) Rapid Adaptation of a Polygenic Trait After a Sudden Environmental Shift. *Genetics* 206:389-406. https://doi.org/10.1534/genetics.116.196972
+
+[123] Nicolaisen LE, Desai MM (2013) Distortions in Genealogies due to Purifying Selection and Recombination. *Genetics* 195:221-230. https://doi.org/10.1534/genetics.113.152983
+
+[124] Nicolaisen LE, Desai MM (2012) Distortions in Genealogies Due to Purifying Selection. *Molecular Biology and Evolution* 29:3589-3600. https://doi.org/10.1093/molbev/mss170
+
+[125] Gillespie JH (2001) Is the Population Size of a Species Relevant to Its Evolution? *Evolution* 55:2161-2169. https://doi.org/10.1111/j.0014-3820.2001.tb00732.x
+
+[126] Barton NH (2000) Genetic hitchhiking. *Philosophical Transactions of the Royal Society B: Biological Sciences* 355:1553-1562. https://doi.org/10.1098/rstb.2000.0716
+
+[127] Barton NH (1995) Linkage and the limits to natural selection. *Genetics* 140:821-841. https://doi.org/10.1093/genetics/140.2.821
+
+[128] Hellmann I, Ebersberger I, Ptak SE, et al. (2003) A Neutral Explanation for the Correlation of Diversity with Recombination Rates in Humans. *American Journal of Human Genetics* 72:1527-1535. https://doi.org/10.1086/375657
+
+[129] Hellmann I, Prüfer K, Ji H, et al. (2005) Why do human diversity levels vary at a megabase scale? *Genome Research* 15:1222-1231. https://doi.org/10.1101/gr.3461105
+
+[130] Hellmann I, Mang Y, Gu Z, et al. (2008) Population genetic analysis of shotgun assemblies of genomic sequences from multiple individuals. *Genome Research* 18:1020-1029. https://doi.org/10.1101/gr.074187.107
+
+[131] Aguadé M, Miyashita N, Langley CH (1989) Reduced variation in the yellow-achaete-scute region in natural populations of Drosophila melanogaster. *Genetics* 122:607-615. https://doi.org/10.1093/genetics/122.3.607
+
+[132] Berry AJ, Ajioka JW, Kreitman M (1991) Lack of polymorphism on the Drosophila fourth chromosome resulting from selection. *Genetics* 129:1111-1117. https://doi.org/10.1093/genetics/129.4.1111
+
+[133] Birky CW, Walsh JB (1988) Effects of linkage on rates of molecular evolution. *Proceedings of the National Academy of Sciences* 85:6414-6418. https://doi.org/10.1073/pnas.85.17.6414
+
+[134] Stephan W, Wiehe THE, Lenz MW (1992) The effect of strongly selected substitutions on neutral polymorphism: Analytical results based on diffusion theory. *Theoretical Population Biology* 41:237-254. https://doi.org/10.1016/0040-5809(92)90045-U
+
+[135] Nachman MW (2001) Single nucleotide polymorphisms and recombination rate in humans. *Trends in Genetics* 17:481-485. https://doi.org/10.1016/S0168-9525(01)02409-X
+
+[136] Kim Y, Stephan W (2002) Detecting a Local Signature of Genetic Hitchhiking Along a Recombining Chromosome. *Genetics* 160:765-777. https://doi.org/10.1093/genetics/160.2.765
+
+[137] Andolfatto P, Przeworski M (2001) Regions of Lower Crossing Over Harbor More Rare Variants in African Populations of Drosophila melanogaster. *Genetics* 158:657-665. https://doi.org/10.1093/genetics/158.2.657
+
+[138] Innan H, Stephan W (2003) Distinguishing the Hitchhiking and Background Selection Models. *Genetics* 165:2307-2312. https://doi.org/10.1093/genetics/165.4.2307
+
+[139] Przeworski M (2002) The Signature of Positive Selection at Randomly Chosen Loci. *Genetics* 160:1179-1189. https://doi.org/10.1093/genetics/160.3.1179
+
+[140] Fay JC, Wu CI (2000) Hitchhiking Under Positive Darwinian Selection. *Genetics* 155:1405-1413. https://doi.org/10.1093/genetics/155.3.1405
+
+[141] Gossmann TI, Woolfit M, Eyre-Walker A (2011) Quantifying the Variation in the Effective Population Size Within a Genome. *Genetics* 189:1389-1402. https://doi.org/10.1534/genetics.111.132654
+
+[142] McVean GAT, Charlesworth B (2000) The Effects of Hill-Robertson Interference Between Weakly Selected Mutations on Patterns of Molecular Evolution and Variation. *Genetics* 155:929-944. https://doi.org/10.1093/genetics/155.2.929
+
+[143] Cutter AD, Choi JY (2010) Natural selection shapes nucleotide polymorphism across the genome of the nematode Caenorhabditis briggsae. *Genome Research* 20:1103-1111. https://doi.org/10.1101/gr.104331.109
+
+[144] Roselius K, Stephan W, Städler T (2005) The Relationship of Nucleotide Polymorphism, Recombination Rate and Selection in Wild Tomato Species. *Genetics* 171:753-763. https://doi.org/10.1534/genetics.105.043877
+
+[145] Nachman MW (1997) Patterns of DNA Variability at X-Linked Loci in Mus domesticus. *Genetics* 147:1303-1316. https://doi.org/10.1093/genetics/147.3.1303
+
+[146] Begun DJ, Aquadro CF (1991) Molecular population genetics of the distal portion of the X chromosome in Drosophila: evidence for genetic hitchhiking of the yellow-achaete region. *Genetics* 129:1147-1158. https://doi.org/10.1093/genetics/129.4.1147
+
+[147] Rousselle M, Simion P, Tilak MK, et al. (2020) Is adaptation limited by mutation? A timescale-dependent effect of genetic diversity on the adaptive substitution rate in animals. *PLOS Genetics* 16:e1008668. https://doi.org/10.1371/journal.pgen.1008668
+
+[148] Weissman DB, Hallatschek O (2014) The Rate of Adaptation in Large Sexual Populations with Linear Chromosomes. *Genetics* 196:1167-1183. https://doi.org/10.1534/genetics.113.160705

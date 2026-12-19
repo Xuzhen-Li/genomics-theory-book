@@ -91,6 +91,10 @@ The book has 30 reproduced figures, each published under CC BY 4.0 and credited 
 | [7](07-recombination-ld.md) | 7.2 | Drawn for the book | [fig07_2_ld_decay.png](../figures/ch07/fig07_2_ld_decay.png) |
 | [8](08-linked-selection.md) | 8.1 | Reproduced (Corbett-Detig 2015, Fig. 1) | [corbettdetig2015_fig1.png](../figures/ch08/published/corbettdetig2015_fig1.png) |
 | [8](08-linked-selection.md) | 8.2 | Drawn for the book | [fig08_2_background_selection.png](../figures/ch08/fig08_2_background_selection.png) |
+| [8](08-linked-selection.md) | 8.3 | Drawn for the book | [fig08_3_sweep_bgs_footprints.png](../figures/ch08/fig08_3_sweep_bgs_footprints.png) |
+| [8](08-linked-selection.md) | 8.4 | Drawn for the book | [fig08_4_lewontin_paradox.png](../figures/ch08/fig08_4_lewontin_paradox.png) |
+| [8](08-linked-selection.md) | 8.5 | Drawn for the book | [fig08_5_bgs_vs_recurrent_hitchhiking.png](../figures/ch08/fig08_5_bgs_vs_recurrent_hitchhiking.png) |
+| [8](08-linked-selection.md) | 8.6 | Drawn for the book | [fig08_6_lewontin_ceiling.png](../figures/ch08/fig08_6_lewontin_ceiling.png) |
 | [9](09-hard-soft-sweeps.md) | 9.1 | Reproduced (Garud 2015, Fig. 4) | [garud2015_fig4.png](../figures/ch09/published/garud2015_fig4.png) |
 | [9](09-hard-soft-sweeps.md) | 9.2 | Drawn for the book | [fig09_2_soft_sweep_probability.png](../figures/ch09/fig09_2_soft_sweep_probability.png) |
 | [10](10-genetic-load-domestication.md) | 10.1 | Reproduced (Kim 2021, Fig. 4) | [kim2021_fig4.png](../figures/ch10/published/kim2021_fig4.png) |
@@ -102,6 +106,8 @@ The book has 30 reproduced figures, each published under CC BY 4.0 and credited 
 | [12b](12b-clines-tension-zones-gene-flow-barriers.md) | 12b.1 | Redrawn from reported values (Mallet 1990) | [fig12b_1_heliconius_cline_widths.png](../figures/ch12b/fig12b_1_heliconius_cline_widths.png) |
 | [12b](12b-clines-tension-zones-gene-flow-barriers.md) | 12b.2 | Drawn for the book | [fig12b_2_simulated_clines.png](../figures/ch12b/fig12b_2_simulated_clines.png) |
 | [12b](12b-clines-tension-zones-gene-flow-barriers.md) | 12b.3 | Drawn for the book | [fig12b_3_tension_zone_schematic.png](../figures/ch12b/fig12b_3_tension_zone_schematic.png) |
+| [12b](12b-clines-tension-zones-gene-flow-barriers.md) | 12b.4 | Drawn for the book | [fig12b_4_cline_width_stepped_tails.png](../figures/ch12b/fig12b_4_cline_width_stepped_tails.png) |
+| [12b](12b-clines-tension-zones-gene-flow-barriers.md) | 12b.5 | Drawn for the book | [fig12b_5_barrier_coupling_ld.png](../figures/ch12b/fig12b_5_barrier_coupling_ld.png) |
 | [13](13-fisher-fundamental-theorem-geometric-model.md) | 13.1 | Reproduced (Simon 2018, Fig. 2) | [simon2018_fig2.jpg](../figures/ch13/published/simon2018_fig2.jpg) |
 | [13](13-fisher-fundamental-theorem-geometric-model.md) | 13.2 | Drawn for the book | [fig13_2_fisher_geometric_model.png](../figures/ch13/fig13_2_fisher_geometric_model.png) |
 | [14](14-population-structure.md) | 14.1 | Reproduced (1001 Genomes Consortium 2016, Fig. 3) | [genomes2016_fig3.jpg](../figures/ch14/published/genomes2016_fig3.jpg) |
