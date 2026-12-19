@@ -54,6 +54,8 @@ python -B ch19_duplication_figures.py ../figures/ch19
 python -B fig19_3_duplicate_fate_routes.py ../figures/ch19
 python -B fig19_4_plant_retention_asymmetry.py ../figures/ch19
 python -B ch20_gene_balance_figures.py ../figures/ch20
+python -B fig20_3_complex_assembly.py ../figures/ch20
+python -B fig20_4_ohnolog_cnv.py ../figures/ch20
 python -B ch21_polyploidy_figures.py ../figures/ch21
 python -B ch22_fractionation_figures.py ../figures/ch22
 python -B fig22_3_te_methylation_dosage.py ../figures/ch22
