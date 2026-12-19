@@ -22,17 +22,32 @@ Polymer simulations propose that cis-acting extruding factors, likely cohesins, 
 
 Integrating loop extrusion with microphase separation models an interplay with compartmental segregation [25], where cohesin suppresses [31] or limits [32] compartments. Loop-domain formation requires cohesin ATPases and produces architectural stripes [30]; mammalian 3D architecture facilitates and constrains enhancer–promoter contacts [3], modelled by activity-by-contact in human cells [24]. Conversely, transcriptional state predicts compartmental domains in *Drosophila*, *C. elegans* and *Arabidopsis thaliana* without distinct CTCF loops in *Drosophila* [26], while plants may lack canonical insulators [29].
 
+![Figure 48.1](../figures/ch48/fig48_1_loop_extrusion_domains.png)
+
+**Figure 48.1. Chromatin domains, loops and loop extrusion.** Panel (a) shows a Hi-C contact map partitioned into topologically associating domains (TADs) and loops anchored at convergent CTCF motifs, alongside active and inactive compartments. Panel (b) depicts cohesin extruding DNA loops until stalled by CTCF or released by WAPL, contrasting wild-type folding with loop-domain loss and preserved compartments after cohesin depletion. Schematic drawn for this book with illustrative values, not an empirical dataset; made with [`scripts/fig48_1_loop_extrusion_domains.py`](../scripts/fig48_1_loop_extrusion_domains.py).
+Data source: [7, 8, 9, 23, 27, 28, 31, 32, 67, 127].
+
 ### 48.2.2 Condensates concentrate regulators
 
 Biomolecular condensates are proposed to concentrate proteins and nucleic acids without membranes via multivalent liquid–liquid phase separation [1] and protein–protein and protein–RNA interactions [43]. Transcription factors, BRD4, Mediator and RNA polymerase II carry intrinsically disordered low-complexity domains [36], while intrinsically disordered regions (IDRs) combine with folded domains in ribonucleoprotein granules [42]. Diverse activation domains phase-separate with Mediator [35], BRD4 and Mediator form liquid-like super-enhancer condensates [36], and enhancer DNA exceeding binding-site number, density and affinity thresholds scaffolds TF–coactivator condensates [39].
 
 *Drosophila* heterochromatin protein 1 (HP1a) is proposed to mediate heterochromatin domains via phase separation [37], while human HP1α droplets partition nucleosomes and DNA without favouring TFIIB [38]. Reconstituted chromatin undergoes histone tail-driven phase separation tuned by H1, linker length and acetylation, with BRD4 forming immiscible droplets on acetylated chromatin [40]. Condensates are also proposed to show RNA-mediated assembly–dissolution feedback [34], mature towards gel-like states under chronic stimulation in human breast cancer cells [41] and act across molecular to cellular scales [33].
 
+![Figure 48.2](../figures/ch48/fig48_2_enhancer_condensates.png)
+
+**Figure 48.2. Biomolecular condensates at enhancers and tests of intracellular phase separation.** Panel (a) depicts transcription factors, Mediator, BRD4 and RNA polymerase II assembling at enhancer binding-site clusters, with RNA-mediated feedback between initiation and elongation. Panel (b) contrasts liquid–liquid phase separation with specific-binding and collapsed-polymer-globule models, highlighting quantitative endogenous-level criteria. Schematic drawn for this book with illustrative values, not an empirical dataset; made with [`scripts/fig48_2_enhancer_condensates.py`](../scripts/fig48_2_enhancer_condensates.py).
+Data source: [1, 34, 35, 36, 39, 84, 85, 86, 87]; [NEEDS SOURCE: public live-cell imaging dataset for endogenous transcriptional condensates].
+
 ### 48.2.3 Long non-coding RNAs act as scaffolds, guides or decoys
 
 Pervasive transcription generates numerous lncRNAs across species [2], including thousands of mammalian lincRNA loci [46], which cannot all be dismissed as transcriptional noise [47]. Conceptual frameworks divide lncRNA loci into those regulating neighbouring genes in cis and those acting in trans [2], with functions linked to biogenesis and subcellular localisation [45]. As scaffolds, lncRNAs can regulate the assembly of membraneless nuclear bodies [45] and organise modular ribonucleoprotein complexes: human *XIST* localises to the inactive X chromosome [14], and *Xist* interacts with 81 proteins from chromatin-modification, nuclear-matrix and RNA-remodelling pathways in a modular two-step assembly [51].
 
 As guides, lncRNAs modulate chromatin at target loci [45, 48]: human *HOTAIR* binds Polycomb Repressive Complex 2 (PRC2) and is required for PRC2 occupancy and H3K27me3 across *HOXD* [12], whereas *Arabidopsis* *COLDAIR* and *COLDWRAP* bind Polycomb and are required to form a repressive intragenic chromatin loop at *FLC* during vernalisation [49]. As decoys or competing endogenous RNAs (ceRNAs), transcripts carrying shared microRNA binding sites are proposed to act as natural microRNA sponges [50, 52]. However, cis effects at lncRNA loci can arise from promoter enhancer-like activity, transcription or splicing rather than the RNA transcript itself [44], and some annotated lincRNAs contain small open reading frames encoding functional peptides [48].
+
+![Figure 48.3](../figures/ch48/fig48_3_lncrna_modes.png)
+
+**Figure 48.3. Modes of action and functional dissection of long non-coding RNAs.** Panel (a) summarises three proposed RNA-mediated modes: scaffolding ribonucleoprotein complexes such as *Xist*, guiding Polycomb complexes to target loci such as *HOXD* or *FLC*, and acting as competing endogenous RNA decoys. Panel (b) contrasts transcript-level activity with cis-regulatory effects arising from overlapping DNA elements, promoter activity, transcription or splicing. Schematic drawn for this book with illustrative values, not an empirical dataset; made with [`scripts/fig48_3_lncrna_modes.py`](../scripts/fig48_3_lncrna_modes.py).
+Data source: [2, 12, 44, 49, 50, 51, 93]; [NEEDS SOURCE: public dataset comparing transcript-specific versus locus-deletion perturbations].
 
 ## 48.3 Evidence for
 
@@ -98,6 +113,11 @@ For Statement C, deleting an entire genomic locus cannot separate RNA loss from 
 
 Plants may differ from animals mainly by lacking canonical insulators, and domain identification depends on genome size, gene density and gene–transposon distribution [29]. *Arabidopsis thaliana* lacks large animal-like topological domains, showing small scattered H3K27me3 or H3K9me2 interactive regions [108] and KNOT heterochromatic islands across all five chromosomes [109]. Rice contains thousands of TADs covering about a quarter of its genome with TCP-motif-enriched boundaries [106], while maize loops link distal cis-regulatory elements to genes [104]. *Arabidopsis* lncRNAs regulate local loops (*APOLO* [107]; *COLDAIR*, *COLDWRAP* [49]) or RNAPII collision (*SVALKA*) [105]; FLL2 promotes FCA bodies [102] and ELF3 forms temperature-responsive droplets [100].
 
+![Figure 48.4](../figures/ch48/fig48_4_plant_chromatin_architecture.png)
+
+**Figure 48.4. Chromatin architecture, non-coding RNAs and condensates in plant genomes.** Panel (a) contrasts 3D chromatin organisation across plants—which may lack canonical animal-like insulators, with domain patterns depending on genome size, gene density and gene–transposon distribution [29]: *Arabidopsis thaliana* lacks large animal-like topological domains and displays small scattered H3K27me3 or H3K9me2 interactive regions [108] alongside KNOT heterochromatic islands spanning all five chromosomes [109]; rice contains thousands of TADs covering about a quarter of its genome with TCP-motif-enriched boundaries [106]; and maize chromatin loops link distal cis-regulatory elements to genes [104]. Panel (b) summarises *Arabidopsis* lncRNAs regulating local chromatin loops (*APOLO* [107]; *COLDAIR* and *COLDWRAP* at *FLC* [49]) or RNAPII collision (*SVALKA* [105]), together with FLL2 promoting FCA bodies [102] and ELF3 forming temperature-responsive droplets [100]. Schematic drawn for this book with illustrative values, not an empirical dataset; made with [`scripts/fig48_4_plant_chromatin_architecture.py`](../scripts/fig48_4_plant_chromatin_architecture.py).
+Data source: [29, 49, 100, 102, 104, 105, 106, 107, 108, 109].
+
 ### 48.6.2 Chromatin marks in clonally propagated grapevine
 
 Grapevine (*Vitis vinifera*) assemblies include heterozygous Pinot Noir (estimated 504.6 Mb) [112] and gap-free PN_T2T (67% repetitive) [110]. Clones diverge via somatic mutations, often as periclinal chimeras [118], including elevated repetitive-intergenic CpG, CHG and CHH transitions in 15 Zinfandel clones [114] and a 313-gene chromothripsis-like deletion in Tempranillo Blanco [117]. DNA methylation associates with site and clone: 22 Barossa Shiraz vineyards grouped by provenance (3,598 differentially methylated leaf genes) [116], three Malbec clones showed clone-dependent vineyard differences (29 differentially methylated regions in one clone) [113], and field trials profiled methylation alongside genotype-by-environment berry transcriptomes [115]. Clone Hi-C and histone-mark maps remain lacking [NEEDS SOURCE: grapevine clone Hi-C and histone-mark datasets].
@@ -159,17 +179,6 @@ How many annotated lncRNAs function, and how to tell function from transcription
 ### 48.10.4 How does 3D genome organisation evolve?
 
 Whether 3D genome organisation is conserved or diverges rapidly remains unsettled [151]. Across 24 eukaryotes, chromosome territories versus centromere clustering correlate with condensin II [144]; compartmental domains span eukaryotes while mammals add CTCF loop domains [26], and rice has thousands of TADs absent as prominent features in *Arabidopsis* [106]. Syntenic domains are conserved across four mammals with CTCF binding [148], chicken fibroblasts have TADs absent from erythrocytes [152], breakpoints cluster at vertebrate [147] and gibbon boundaries [154], and cell-type-stable human boundaries show constraint and heritability enrichment [150]. Yet 14% of human boundaries are shared across eight primates and rodents (15% human-specific) [149], human and chimpanzee iPSCs show lower TAD than pairwise contact conservation [153], *Drosophila* species diverged ~15 million years ago reorganised the majority of TADs [151], and mole rearrangements altered regulatory landscapes associated with adaptive intersexuality [79]. Comparative Hi-C and boundary perturbations across clades could help clarify how fragility, drift and selection shape 3D evolution.
-
-## Figures
-
-**Figure 48.1. Chromatin domains, loops and loop extrusion.** Panel (a) shows a Hi-C contact map partitioned into topologically associating domains (TADs) and loops anchored at convergent CTCF motifs, alongside active and inactive compartments. Panel (b) depicts cohesin extruding DNA loops until stalled by CTCF or released by WAPL, contrasting wild-type folding with loop-domain loss and preserved compartments after cohesin depletion.
-Data source: [7, 8, 9, 23, 27, 28, 31, 32, 67, 127].
-
-**Figure 48.2. Biomolecular condensates at enhancers and tests of intracellular phase separation.** Panel (a) depicts transcription factors, Mediator, BRD4 and RNA polymerase II assembling at enhancer binding-site clusters, with RNA-mediated feedback between initiation and elongation. Panel (b) contrasts liquid–liquid phase separation with specific-binding and collapsed-polymer-globule models, highlighting quantitative endogenous-level criteria.
-Data source: [1, 34, 35, 36, 39, 84, 85, 86, 87]; [NEEDS SOURCE: public live-cell imaging dataset for endogenous transcriptional condensates].
-
-**Figure 48.3. Modes of action and functional dissection of long non-coding RNAs.** Panel (a) summarises three proposed RNA-mediated modes: scaffolding ribonucleoprotein complexes such as *Xist*, guiding Polycomb complexes to target loci such as *HOXD* or *FLC*, and acting as competing endogenous RNA decoys. Panel (b) contrasts transcript-level activity with cis-regulatory effects arising from overlapping DNA elements, promoter activity, transcription or splicing.
-Data source: [2, 12, 44, 49, 50, 51, 93]; [NEEDS SOURCE: public dataset comparing transcript-specific versus locus-deletion perturbations].
 
 ## References
 
