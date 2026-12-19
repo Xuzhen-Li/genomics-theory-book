@@ -24,6 +24,8 @@ cd book/scripts
 python -B ch01_mendel_figures.py ../figures/ch01
 python -B ch02_hwe_figures.py ../figures/ch02
 python -B ch03_neutral_figures.py ../figures/ch03
+python -B fig03_3_fixation_neutral_identities.py ../figures/ch03
+python -B fig03_4_dfe_spectrum_nearly_neutral.py ../figures/ch03
 python -B ch04_nearly_neutral_figures.py ../figures/ch04
 python -B fig04_3_kimura_substitution_vs_ne.py ../figures/ch04
 python -B fig04_4_dfe_weighted_rate_vs_ne.py ../figures/ch04
