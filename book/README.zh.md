@@ -40,6 +40,8 @@ python -B ch13_fisher_geometric_figures.py ../figures/ch13
 python -B ch14_population_structure_figures.py ../figures/ch14
 python -B ch15_c_value_figures.py ../figures/ch15
 python -B ch16_junk_dna_figures.py ../figures/ch16
+python -B fig16_3_functional_fraction_estimates.py ../figures/ch16
+python -B fig16_4_plant_genome_repeat_content.py ../figures/ch16
 python -B ch17_selfish_dna_figures.py ../figures/ch17
 python -B ch18_drift_barrier_figures.py ../figures/ch18
 python -B ch19_duplication_figures.py ../figures/ch19

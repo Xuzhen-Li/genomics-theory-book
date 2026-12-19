@@ -1,6 +1,6 @@
 # 第 16 章 垃圾 DNA 与 ENCODE 之争
 
-**地位：人类基因组中有很大的无功能部分已验证；把 ENCODE 的 80% 生化活性解读为功能已被否定。** 比较基因组学发现，人类基因组约 5–11% 处于纯化选择之下，具体数值取决于方法以及功能序列更替的快慢。突变负荷给出的上限约为四分之一。转录或蛋白结合之类的生化活性在基因组大部分区域都很常见，但其本身并不说明一段序列具有由选择维持的功能。在这些方法给出的范围内，功能部分的确切比例仍有争议。
+**地位：人类基因组中有很大的无功能部分已验证；把 ENCODE 的 80% 生化活性解读为功能已被否定。** 比较基因组学发现，人类基因组约 5–11% 处于纯化选择之下，具体数值取决于方法以及功能序列更替的快慢。经过校正的突变负荷计算给出 15% 的上限，而后来的分析认为，任何这类界限都强烈依赖于新突变的适合度效应。转录或蛋白结合之类的生化活性在基因组大部分区域都很常见，但其本身并不说明一段序列具有由选择维持的功能。在这些方法给出的范围内，功能部分的确切比例仍有争议。
 
 本仓库相关条目：[c-value-junk-dna](../../theories/c-value-junk-dna/THEORY.md)、[selfish-dna](../../theories/selfish-dna/THEORY.md)、[mutational-genetic-load](../../theories/mutational-genetic-load/THEORY.md)、[nearly-neutral-theory](../../theories/nearly-neutral-theory/THEORY.md)、[drift-barrier-hypothesis](../../theories/drift-barrier-hypothesis/THEORY.md)。
 
@@ -8,23 +8,23 @@
 
 ### 16.1.1 理论的陈述
 
-大多数真核生物基因组中有很大一部分不具有生物个体层面的功能，这一观点建立在早期观察和基本遗传学原理之上，其中包括 C 值悖论（第 15 章）和突变负荷 [1, 2]。1980 年，《自然》上的两篇论文认为，许多重复 DNA 之所以扩散，是因为它善于在基因组内复制自身，而不是因为它对生物体有益。Doolittle 和 Sapienza 写道，基因组内的选择会产生唯一“功能”就是在基因组内存续的 DNA，例如转座子，因此无须给它们赋予任何表型功能 [3]；Orgel 和 Crick 把这种 DNA 称为寄生者，并把它作为优势复制子的自然选择来分析 [4]。一段序列究竟具有由选择维持的功能，还是仅仅凭借自身复制而扩散，正是本章其余部分所要探讨的问题。
+大多数真核生物基因组中有很大一部分不具有生物个体层面的功能，这一观点建立在早期观察和基本遗传学原理之上，其中包括 C 值悖论（第 15 章）和突变负荷 [1, 2]。1972 年，Ohno 用“垃圾 DNA”指不编码有用产物的序列，并认为基因组中很大一部分是已经失去原有作用的基因残迹 [55]。1980 年，《自然》上的两篇论文认为，许多重复 DNA 之所以扩散，是因为它善于在基因组内复制自身，而不是因为它对生物体有益。Doolittle 和 Sapienza 写道，基因组内的选择会产生唯一“功能”就是在基因组内存续的 DNA，例如转座子，因此无须给它们赋予任何表型功能 [3]；Orgel 和 Crick 把这种 DNA 称为寄生者，并把它作为优势复制子的自然选择来分析 [4]。选择效应意义上的功能，是由选择维持的能力；因果作用意义上的活性，是一段序列所做的事情，不论选择是否维持它 [6, 56]。一段序列究竟具有由选择维持的功能，还是仅仅凭借自身复制而扩散，正是本章其余部分所要探讨的问题。
 
 ### 16.1.2 历史与关键论文
 
-2012 年，ENCODE 联盟在人类基因组范围内绘制了转录、转录因子结合、染色质结构和组蛋白修饰图谱，并写道这些数据“使我们能够为基因组的 80% 指定生化功能” [5]。这是众多“垃圾 DNA 已死”的宣告之一 [1]。Graur 等回应说，这与纯化选择保守的部分不到基因组 10% 的估计相矛盾，而且它依据的是因果作用定义的功能，应用前后不一致，并且偏重统计敏感性而不是特异性 [6]。Doolittle 问道，在比我们大得多的基因组中，ENCODE 式元件的数量会如何增长；他认为可能的答案是：ENCODE 的定义把许多在通常生物学意义上没有功能的位点计算在内，或者相同的功能在更大的基因组中分布得更分散 [7]。几位 ENCODE 研究者后来同意，生化活性区域覆盖的基因组比例远大于进化保守区域，必须把生化、进化和遗传证据结合起来 [8]。
+2012 年，ENCODE 联盟在人类基因组范围内绘制了转录、转录因子结合、染色质结构和组蛋白修饰图谱，并写道这些数据“使我们能够为基因组的 80% 指定生化功能” [5]。这是众多“垃圾 DNA 已死”的宣告之一 [1]。Graur 等回应说，这与纯化选择保守的部分不到基因组 10% 的估计相矛盾，而且它依据的是因果作用定义的功能，应用前后不一致，并且偏重统计敏感性而不是特异性 [6]。Doolittle 问道，在比我们大得多的基因组中，ENCODE 式元件的数量会如何增长；他认为可能的答案是：ENCODE 的定义把许多在通常生物学意义上没有功能的位点计算在内，或者相同的功能在更大的基因组中分布得更分散 [7]。几位 ENCODE 研究者后来同意，生化活性区域覆盖的基因组比例远大于进化保守区域，必须把生化、进化和遗传证据结合起来 [8]。Brunet 和 Doolittle 随后指出，Kellis 等没有区分因果作用活性与选择效应功能，并且更好的活性检测本身并不能解决关于“功能”含义的分歧 [56]。Kellis 等回应说，生化目录同时包含选择效应元件和因果作用元件，两类元件中的变异都可以影响人类生物学和疾病 [57]。
 
-2015 年，Palazzo 和 Lee 指出，各种推测主要集中在低水平转录为 RNA 的基因组区域，并主张在缺乏功能数据时，恰当的零假设是所讨论的 RNA 属于垃圾 [28]。2020 年，一篇 ENCODE 展望文章报道，该项目于 2003 年启动，旨在绘制人类基因组中的功能元件图谱，并在第三阶段生成了近 100 万个人类和超过 300,000 个小鼠候选顺式调控元件（cCRE）注释，这些元件可能在调控基因表达中发挥功能作用 [29]。
+2015 年，Palazzo 和 Lee 指出，各种推测主要集中在低水平转录为 RNA 的基因组区域，并主张在缺乏功能数据时，恰当的零假设是所讨论的 RNA 属于垃圾 [28]。2017 年，Graur 用突变负荷论证人类基因组的功能部分不能超过 25%。2019 年的更正补回了平均适合度公式中漏掉的因子 2，并把数值上限定为 15% [11, 58]。2020 年，Galeota-Sprung、Sniegowski 和 Ewens 认为，以理想的无突变基因型为参照的负荷界限在经验上并不相关，因为在有限群体中这种基因型几乎不可能出现，而且任何负荷上限都强烈依赖于新有害突变的选择系数 [59]。2020 年，一篇 ENCODE 展望文章报道，该项目于 2003 年启动，旨在绘制人类基因组中的功能元件图谱，并在第三阶段生成了近 100 万个人类和超过 300,000 个小鼠候选顺式调控元件（cCRE）注释，这些元件可能在调控基因表达中发挥功能作用 [29]。2024 年，Kuderna 等比对了 239 个灵长类基因组，识别出在灵长类中受约束、但在其他胎盘哺乳动物中不受约束的调控元件 [60]。
 
 ## 16.2 预测
 
 ### 16.2.1 功能意味着约束
 
-具有由选择维持的功能的 DNA，积累的替换和插入缺失应少于中性 DNA，所以受约束的部分可以估计选择效应意义上的功能部分 [9, 10]。
+具有由选择维持的功能的 DNA，积累的替换和插入缺失应少于中性 DNA，所以受约束的部分可以估计选择效应意义上的功能部分 [9, 10]。在近缘物种的深度比对上测得的约束，可以找回更宽的哺乳动物比对所漏掉的谱系特异受选择序列 [10, 60]。
 
 ### 16.2.2 负荷限制功能
 
-突变率固定时，每代新出现的有害突变数随功能部分增加；可承受的最大生育力给出一个上限（图 16.2） [11]。
+突变率固定时，每代新出现的有害突变数随功能部分增加；可承受的最大生育力给出一个上限（图 16.2） [11]。在 Graur 的模型中，平均适合度为 w = (1 − 2 μ_del)^n，其中 μ_del 是每个功能位点的有害突变率，n 是功能位点数；替换生育力 1/w 不能无限升高 [11, 58]。2019 年更正之后，这一论证把上限定在 15% [58]。Galeota-Sprung 等则把平均适合度与有限群体中可能存在的最适基因型相比较，并得出结论：除非有害突变效应很大，突变负荷不大可能给出很紧的上限 [59]。
 
 ### 16.2.3 基因组大部分可有可无
 
@@ -32,17 +32,17 @@
 
 ### 16.2.4 垃圾大多来自重复序列
 
-无功能部分应主要由转座子及其残迹组成，其中一些被征用 [13, 14]。
+无功能部分应主要由转座子及其残迹组成，其中一些被征用 [13, 14]。紧凑的植物基因组应含很少重复序列，而大型作物基因组应主要由转座子 DNA 构成（图 16.4） [61, 62, 63]。
 
 ## 16.3 支持证据
 
 ### 16.3.1 受约束的只是一小部分
 
-PhastCons 保守元件覆盖人类基因组约 3–8%，但在果蝇（37–53%）、秀丽隐杆线虫（18–37%）和酵母（47–68%）的紧凑基因组中比例大得多 [9]。用 29 种哺乳动物，人类基因组至少有 5.5% 处于纯化选择之下 [15]。考虑更替后，Rands 等估计为 8.2%（7.1–9.2%），而自人和小鼠分化以来在两者中都保持约束的只有 2.2%（图 16.1） [10]。用 240 种哺乳动物基因组，至少 3.32 亿个碱基（约 10.7%）受约束；在 1.01 亿个显著受约束的单碱基中，80% 位于蛋白编码外显子之外，一半没有 ENCODE 注释 [16]。采用不同定义时，fitCons 评分表明自人类与黑猩猩分化以来有 4.2–7.5% 的人类核苷酸影响了适合度 [30]，240 种哺乳动物的单碱基 phyloP 评分识别出 3.3% 显著受约束 [35]，而 ExtRaINSIGHT 估计约 0.4–0.7% 是超选择的 [33]。
+PhastCons 保守元件覆盖人类基因组约 3–8%，但在果蝇（37–53%）、秀丽隐杆线虫（18–37%）和酵母（47–68%）的紧凑基因组中比例大得多 [9]。用 29 种哺乳动物，人类基因组至少有 5.5% 处于纯化选择之下 [15]。考虑更替后，Rands 等估计为 8.2%（7.1–9.2%），而自人和小鼠分化以来在两者中都保持约束的只有 2.2%（图 16.1） [10]。用 240 种哺乳动物基因组，至少 3.32 亿个碱基（约 10.7%）受约束；在 1.01 亿个显著受约束的单碱基中，80% 位于蛋白编码外显子之外，一半没有 ENCODE 注释 [16]。采用不同定义时，fitCons 评分表明自人类与黑猩猩分化以来有 4.2–7.5% 的人类核苷酸影响了适合度 [30]，240 种哺乳动物的单碱基 phyloP 评分识别出 3.3% 显著受约束 [35]，而 ExtRaINSIGHT 估计约 0.4–0.7% 是超选择的 [33]。Kuderna 等发现，在同一 phyloP 阈值下，239 种灵长类中有 3.1% 的人类碱基名义上受约束，而 240 种哺乳动物中为 7.1%；灵长类 phastCons 元件覆盖人类基因组的 5.1%（图 16.3） [60]。这些百分数不能互换：它们计数的单位不同，所用比对不同，错误发现阈值也不同。
 
 ### 16.3.2 来自负荷的上限
 
-在群体大小恒定的情况下，抵消突变负荷所需的额外生育力取决于功能位点数、突变率和有害突变所占比例；Graur 得出结论，功能部分不能超过 25%，很可能低得多（图 16.2） [11]。
+在群体大小恒定的情况下，抵消突变负荷所需的额外生育力取决于功能位点数、突变率和有害突变所占比例。在补回漏掉的因子 2 之后，Graur 得出结论：功能部分不能超过 15%，并且若有害突变之间常见正上位效应，则很可能更低（图 16.2） [11, 58]。2017 年发表的摘要曾给出 25%；这里采用的是更正后的数字 [58]。
 
 ### 16.3.3 缺失实验
 
@@ -54,13 +54,13 @@ PhastCons 保守元件覆盖人类基因组约 3–8%，但在果蝇（37–53%�
 
 ### 16.3.5 ENCODE 自己的数据
 
-2020 年的候选顺式调控元件登记库由与基因调控相关的特定数据类型建成，包含 926,535 个人类元件，覆盖基因组的 7.9%，以及 339,815 个小鼠元件，覆盖 3.4% [17]。
+2020 年的候选顺式调控元件登记库由与基因调控相关的特定数据类型建成，包含 926,535 个人类元件，覆盖基因组的 7.9%，以及 339,815 个小鼠元件，覆盖 3.4% [17]。这一登记库接近图 16.3 中的约束估计，并且远低于 2012 年 80% 的生化活性数字 [5, 17]。
 
 ## 16.4 反面证据与难点
 
 ### 16.4.1 更替掩盖功能
 
-寿命短或谱系特异的功能元件留下的长期约束很少，所以全哺乳动物范围的保守性会低估功能；预测小鼠受约束的非编码序列约一半不与大鼠共有 [10, 18]。
+寿命短或谱系特异的功能元件留下的长期约束很少，所以全哺乳动物范围的保守性会低估功能；预测小鼠受约束的非编码序列约一半不与大鼠共有 [10, 18]。Kuderna 等检出 111,318 个 DNase I 超敏位点和 267,410 个转录因子结合位点，它们在灵长类中受约束，但在其他胎盘哺乳动物中不受约束，这直接表明有一部分受选择的调控序列是谱系特异的 [60]。
 
 ### 16.4.2 中性参照
 
@@ -72,37 +72,41 @@ PhastCons 保守元件覆盖人类基因组约 3–8%，但在果蝇（37–53%�
 
 ### 16.4.4 什么算功能
 
-Kellis 等认为生化、进化和遗传方法提供互补的信息 [8]。选择效应定义与因果作用定义回答的是不同问题，这场争论部分是关于用词的 [6, 7]。由于增强子和启动子经常起始双向转录，从广泛转录中区分出有功能的非编码转录本仍然是一项挑战 [37]，而 Palazzo 和 Lee 主张将把未经表征的非编码 RNA 视为垃圾作为零假设 [28]。
+Kellis 等认为生化、进化和遗传方法提供互补的信息 [8]。选择效应定义与因果作用定义回答的是不同问题，这场争论部分是关于用词的 [6, 7, 56]。Kellis 等接受这一区分，并认为两类元件都可以关系到人类性状和疾病 [57]。由于增强子和启动子经常起始双向转录，从广泛转录中区分出有功能的非编码转录本仍然是一项挑战 [37]，而 Palazzo 和 Lee 主张将把未经表征的非编码 RNA 视为垃圾作为零假设 [28]。
+
+### 16.4.5 负荷上限取决于适合度模型
+
+Galeota-Sprung 等表明，在有限的人类群体中，不含有害突变的基因型并不是现实的参照点，而可能存在的最适基因型的适合度强烈依赖于选择系数 s [59]。在 s = 10^−2 时，他们没有找到支持很紧负荷上限的依据；当 s 小得多时，适合度分布变得很窄。因此，单靠负荷论证并不能结束功能部分的问题 [59]。
 
 ## 16.5 地位与理由
 
 ### 16.5.1 地位标签及其理由
 
-**很大的无功能部分：已验证。ENCODE 80% 即功能：已否定。** 独立的比较方法把人类基因组受约束部分定在约 5–11% [9, 10, 15, 16]，突变负荷把上限定在约 25% [11]，而大段非编码缺失可以无害 [12]。80% 这个数字度量的是生化活性，而不是由选择维持的功能；ENCODE 自己后来的登记库覆盖 7.9% [8, 17]。功能部分在 5–25% 范围内的位置，以及其中多少是谱系特异的，仍未解决 [10, 18]。
+**很大的无功能部分：已验证。ENCODE 80% 即功能：已否定。** 独立的比较方法把人类基因组受约束部分定在约 5–11% [9, 10, 15, 16]，经过校正的突变负荷计算把上限定在 15% [11, 58]，而大段非编码缺失可以无害 [12]。80% 这个数字度量的是生化活性，而不是由选择维持的功能；ENCODE 自己后来的登记库覆盖 7.9% [8, 17]。功能部分在约束和负荷所给出的范围内的位置，以及其中多少是谱系特异的，仍未解决 [10, 18, 59, 60]。图 16.3 表明，已发表的估计都远低于 80%，而且它们并不是同一个数字。
 
 ### 16.5.2 什么结果会改变判断
 
-推翻人类基因组大部分无功能这一判断，将取决于大部分非编码 DNA 处于纯化选择之下的证据，或删除大段非保守区域后出现一致适合度效应的证据。Pheasant 和 Mattick 认为中性参照假设可能是错的 [19]，而寿命短或谱系特异的功能元件留下的长期约束很少 [10, 18]。来自 240 种哺乳动物的单碱基 phyloP 评分识别出人类基因组中有 3.3% 显著受约束 [35]。ExtRaINSIGHT 根据 71,702 个基因组中罕见变异的缺失估计，人类基因组约 0.4–0.7% 是超选择的 [33]。一张来自 76,156 个人类基因组的约束图报道，蛋白编码序列的平均约束强于非编码序列 [36]。在斑马鱼中，删除 25 个选定的长非编码 RNA 表明，没有一个是胚胎发育、存活或生育所必需的 [43]。如果中性参照假设不成立，或更替掩盖了谱系特异的功能，那么有功能的比例可能会更大。
+推翻人类基因组大部分无功能这一判断，将取决于大部分非编码 DNA 处于纯化选择之下的证据，或删除大段非保守区域后出现一致适合度效应的证据。Pheasant 和 Mattick 认为中性参照假设可能是错的 [19]，而寿命短或谱系特异的功能元件留下的长期约束很少 [10, 18]。来自 240 种哺乳动物的单碱基 phyloP 评分识别出人类基因组中有 3.3% 显著受约束 [35]。ExtRaINSIGHT 根据 71,702 个基因组中罕见变异的缺失估计，人类基因组约 0.4–0.7% 是超选择的 [33]。一张来自 76,156 个人类基因组的约束图报道，蛋白编码序列的平均约束强于非编码序列 [36]。在斑马鱼中，删除 25 个选定的长非编码 RNA 表明，没有一个是胚胎发育、存活或生育所必需的 [43]。如果中性参照假设不成立，或更替掩盖了谱系特异的功能，那么有功能的比例可能会更大。若负荷上限如 Galeota-Sprung 等所论证的那样更宽，人口学仍允许的范围会扩大，但这本身并不会抬高约束估计 [59]。
 
 ## 16.6 植物、作物与葡萄
 
 ### 16.6.1 十字花科
 
-在九个十字花科基因组中，拟南芥基因组至少有 17% 似乎处于选择之下，其中近四分之一在编码区之外，大部分位于约 9 万个保守非编码序列中，群体基因组学表明它们处于纯化选择之下 [20]。和动物一样，紧凑基因组中受约束的比例大于人类基因组 [9]。
+在九个十字花科基因组中，拟南芥基因组至少有 17% 似乎处于选择之下，其中近四分之一在编码区之外，大部分位于约 9 万个保守非编码序列中，群体基因组学表明它们处于纯化选择之下 [20]。和动物一样，紧凑基因组中受约束的比例大于人类基因组 [9]。已测序的拟南芥基因组约为 125 Mb，转座子至少占其中的 10% [61]。狸藻 *Utricularia gibba* 的基因组为 82 Mb，约有 28,500 个基因，属于植物中常见的基因数目，重复 DNA 只占 3%，其中反转录转座子约占基因组的 2.5% [62]。因此，复杂植物可以在很少基因间 DNA 的情况下完成发育。这一观察支持较大基因组中大部分额外 DNA 可有可无的说法，同时仍未解决剩余非编码序列中有多少处于选择之下 [1, 62]。
 
 ### 16.6.2 玉米
 
-开放染色质（MNase 超敏区域）覆盖玉米基因组不到 1%，却解释了多种性状中约 40% 的遗传方差，所以不到 3% 的基因组可能解释了大部分表型变异 [21]。远端顺式调控元件可远距离起作用 [22]。在 13 个植物物种中，远端调控元件很常见，在大基因组中尤其如此，其中大多数是因转座子增殖而被推离其基因，也有一些是由转座子产生的 [23]。插入 tb1 调控区的 Hopscotch 转座子起增强子作用，并促成了玉米驯化 [24]。玉米基因组超过 85% 归因于过去的转座活动，不同元件家族表现出多样的存续策略 [50]，而稳定的未甲基化 DNA 可以揭示作物基因组中潜在表达的基因和顺式调控元件 [52]。
+B73 玉米基因组约为 2.3 Gb，其中将近 85% 是转座子 [63]。开放染色质（MNase 超敏区域）覆盖玉米基因组不到 1%，却解释了多种性状中约 40% 的遗传方差，所以不到 3% 的基因组可能解释了大部分表型变异 [21]。远端顺式调控元件可远距离起作用 [22]。在 13 个植物物种中，远端调控元件很常见，在大基因组中尤其如此，其中大多数是因转座子增殖而被推离其基因，也有一些是由转座子产生的 [23]。插入 tb1 调控区的 Hopscotch 转座子起增强子作用，并促成了玉米驯化 [24]。玉米基因组超过 85% 归因于过去的转座活动，不同元件家族表现出多样的存续策略 [50]，而稳定的未甲基化 DNA 可以揭示作物基因组中潜在表达的基因和顺式调控元件 [52]。已注释的普通小麦组装把 14.066 Gb 分配到染色体上，转座子占该序列的 84.7%，A、B、D 三个亚基因组中的比例相近 [64]。这样大小的基因组仍可携带受选择的调控部分，但重复序列所占比例表明，大部分 DNA 并不是基因序列。图 16.4 把小麦和玉米放在高重复含量一侧，把狸藻和拟南芥放在低重复含量一侧。
 
 ### 16.6.3 葡萄
 
-无缺口葡萄参考基因组约三分之二是重复序列 [25]。在葡萄品种及其野生祖先中，强烈的纯化选择针对结构变异起作用，但果色位点上独立发生的大倒位驱动了趋同的表型进化 [53]。一次删除 313 个基因的灾难性重排导致了 Tempranillo Blanco 中果色的体细胞丧失 [54]。白葡萄说明了重复 DNA 可以多么重要：*VvmybA1* 中的一个反转录转座子插入与果皮失色相关 [26]，它与相邻 *VvMYBA2* 中的突变一起，构成了白色品种的共同起源 [27]。这类案例说明的是转座子的征用或破坏，而不是大多数重复序列有功能。
+2007 年 PN40024 的草图组装总计 487 Mb，重复或转座子序列平均占该组装的 41.4% [65]。后来的无缺口参考基因组为 494.87 Mb，其中 66.47% 被注释为重复序列，转座子占 63.90% [25]。注释重复比例的上升，主要反映对着丝粒和其他富含重复区域的更好回收，而不是基因组发生了生物学意义上的扩张。在葡萄品种及其野生祖先中，强烈的纯化选择针对结构变异起作用，但果色位点上独立发生的大倒位驱动了趋同的表型进化 [53]。一次删除 313 个基因的灾难性重排导致了 Tempranillo Blanco 中果色的体细胞丧失 [54]。白葡萄说明了重复 DNA 可以多么重要：*VvmybA1* 中的一个反转录转座子插入与果皮失色相关 [26]，它与相邻 *VvMYBA2* 中的突变一起，构成了白色品种的共同起源 [27]。这类案例说明的是转座子的征用或破坏，而不是大多数重复序列有功能。
 
 ## 16.7 用公开数据检验
 
 ### 16.7.1 数据
 
-相关数据集包括多物种比对（人类用 Zoonomia 的 240 种哺乳动物 [16]；拟南芥用十字花科比对 [20]）、ENCODE 和植物染色质可及性图谱 [17, 23]，以及用于种内约束的群体变异数据。
+相关数据集包括多物种比对（人类用 Zoonomia 的 240 种哺乳动物 [16]；Kuderna 等的 239 种灵长类比对 [60]；拟南芥用十字花科比对 [20]）、ENCODE 和植物染色质可及性图谱 [17, 23]、带有重复注释的植物基因组组装 [25, 61, 62, 63, 64]，以及用于种内约束的群体变异数据。
 
 ### 16.7.2 工具
 
@@ -110,7 +114,7 @@ Kellis 等认为生化、进化和遗传方法提供互补的信息 [8]。选择
 
 ### 16.7.3 分析
 
-(1) 从比对估计受约束部分，以及它如何随所用物种的分化程度变化 [10]。(2) 比较生化注释与约束的重叠 [8, 16]。(3) 计算给定功能部分所隐含的突变负荷 [11]。脚本 [`scripts/ch16_junk_dna_figures.py`](../scripts/ch16_junk_dna_figures.py) 对人类基因组做了这一计算（图 16.2）。
+(1) 从比对估计受约束部分，以及它如何随所用物种的分化程度变化 [10, 60]。(2) 比较生化注释与约束的重叠 [8, 16]。(3) 计算给定功能部分所隐含的突变负荷，使用校正后的 Graur 公式，并写明所假定的有害突变率 [11, 58]。(4) 对植物基因组，报告同一篇论文中的组装大小和注释的重复或转座子比例 [25, 62, 63, 64]。脚本 [`scripts/ch16_junk_dna_figures.py`](../scripts/ch16_junk_dna_figures.py) 做人类负荷计算（图 16.2）。脚本 [`scripts/fig16_3_functional_fraction_estimates.py`](../scripts/fig16_3_functional_fraction_estimates.py) 绘制已发表的人类估计（图 16.3）。脚本 [`scripts/fig16_4_plant_genome_repeat_content.py`](../scripts/fig16_4_plant_genome_repeat_content.py) 绘制五个植物的基因组大小与重复含量（图 16.4）。
 
 ### 16.7.4 什么结果会推翻这一理论
 
@@ -120,7 +124,7 @@ Kellis 等认为生化、进化和遗传方法提供互补的信息 [8]。选择
 
 ### 16.8.1 进化约束图与生化活性的对照
 
-在第三阶段，ENCODE 根据开放染色质、组蛋白修饰和转录因子结合位点等标记，生成了近 100 万个人类和超过 300,000 个小鼠候选顺式调控元件注释，这些元件可能在调控基因表达中发挥功能作用 [29]。Zoonomia 项目组装了 131 个真兽类哺乳动物基因组（其中除 9 种外此前均未经表征），并比对了代表超过 80% 哺乳动物科的 240 个物种 [34]。来自 240 种哺乳动物的单碱基 phyloP 评分识别出人类基因组中有 3.3% 显著受约束且很可能有功能，并且相比其他功能注释，对解释常见疾病遗传力的变异表现出更强的富集 [35]。
+在第三阶段，ENCODE 根据开放染色质、组蛋白修饰和转录因子结合位点等标记，生成了近 100 万个人类和超过 300,000 个小鼠候选顺式调控元件注释，这些元件可能在调控基因表达中发挥功能作用 [29]。Zoonomia 项目组装了 131 个真兽类哺乳动物基因组（其中除 9 种外此前均未经表征），并比对了代表超过 80% 哺乳动物科的 240 个物种 [34]。来自 240 种哺乳动物的单碱基 phyloP 评分识别出人类基因组中有 3.3% 显著受约束且很可能有功能，并且相比其他功能注释，对解释常见疾病遗传力的变异表现出更强的富集 [35]。Kuderna 等随后建立了 239 个物种的灵长类比对，在同一 phyloP 阈值下发现 3.1% 的人类碱基在灵长类中名义上受约束、7.1% 在 240 种哺乳动物中受约束，并识别出 111,318 个 DNase I 超敏位点和 267,410 个具有灵长类特异约束的转录因子结合位点 [60]。这些灵长类特异元件富集了影响基因表达和复杂性状的人类变异 [60]。
 
 其他基于选择的方法定义了不同的量。Gulko 等根据三种人类细胞类型中的 ENCODE 指纹对位点进行聚类，并从多态性和分化中估计了适合度后果（fitCons）概率，表明自人类与黑猩猩分化以来有 4.2–7.5% 的人类核苷酸影响了适合度，并提示近期更替对功能含量的影响有限 [30]。在人类群体内，gnomAD 汇总了 125,748 个外显子组和 15,708 个基因组，利用 443,769 个高置信度预测功能丧失变异，按对失活的耐受性对蛋白编码基因进行了分类 [32]。对于非编码 DNA，一张基于 11,257 个人类全基因组和 16,384 个七聚体的序列约束图与种间保守性存在很大差异，将调控元件置于受约束最强的区域之列，并且对已知致病变异的富集相对于不受约束区域高达 52 倍（相对于全基因组平均水平为 21 倍） [31]。一张基于 76,156 个 gnomAD 基因组的约束图（Gnocchi）报道，编码序列的平均约束强于非编码序列，而受约束的非编码区域富集了已知的调控元件和复杂性状疾病变异 [36]。ExtRaINSIGHT 在 71,702 个 gnomAD 基因组中度量罕见变异的缺失（“超选择”），估计人类基因组约 0.4–0.7% 是超选择的，这意味着每代约有 0.26–0.51 个强有害突变 [33]。这些量的定义各不相同，将它们逐一与生化注释加以比较，可能有助于阐明由选择维持的功能与活性染色质之间的关系。
 
@@ -138,32 +142,34 @@ Kellis 等认为生化、进化和遗传方法提供互补的信息 [8]。选择
 
 ## 16.9 常见错误
 
-- 把生化活性等同于功能 [6, 8]。
-- 把“垃圾”理解为没有任何非编码 DNA 重要；这一论断针对的是大部分，而不是全部 [1]。
-- 把远缘物种间的保守性当作全部功能部分，忽略更替 [18]。
+- 把生化活性等同于功能 [6, 8, 56]。
+- 把“垃圾”理解为没有任何非编码 DNA 重要；这一论断针对的是大部分，而不是全部 [1, 55]。
+- 把远缘物种间的保守性当作全部功能部分，忽略更替 [18, 60]。
 - 把 tb1 或葡萄颜色位点上那类大效应转座子插入，当作大多数重复序列有功能的证据 [24, 26]。
+- 在 2019 年更正为 15% 之后，仍引用 Graur 未经校正的 25% 上限 [11, 58]。
+- 把图 16.3 中每一个已发表的百分数都当成同一个量 [10, 16, 30, 33, 35, 60]。
 
 ## 16.10 未解决的问题
 
 ### 16.10.1 有多少功能 DNA 是谱系特异的、被保守性分析漏掉？
 
-全哺乳动物范围的保守性会漏掉寿命短的元件：人类基因组中只有 2.2% 在人和小鼠中都保持约束 [10]，且更替掩盖了谱系特异的功能 [10, 18]。然而，fitCons 评分提示近期更替对人类功能含量的影响有限 [30]，而来自 11,257 个人类基因组的约束图与种间保守性存在很大差异 [31]，一张 76,156 个基因组的约束图则报道受约束的非编码区域富集了已知的调控元件 [36]。将种内约束图与多物种比对加以比较，可能有助于阐明有多少谱系特异的 DNA 处于选择之下。
+全哺乳动物范围的保守性会漏掉寿命短的元件：人类基因组中只有 2.2% 在人和小鼠中都保持约束 [10]，且更替掩盖了谱系特异的功能 [10, 18]。然而，fitCons 评分提示近期更替对人类功能含量的影响有限 [30]，而来自 11,257 个人类基因组的约束图与种间保守性存在很大差异 [31]，一张 76,156 个基因组的约束图则报道受约束的非编码区域富集了已知的调控元件 [36]。Kuderna 等发现了数千个在灵长类中受约束、但在其他胎盘哺乳动物中不受约束的调控元件 [60]。将种内约束图与多物种比对加以比较，可能有助于阐明有多少谱系特异的 DNA 处于选择之下。
 
 ### 16.10.2 应如何定义功能，才能比较生化数据与进化数据？
 
-活性与约束不同：统计活性位点可能会把不具有由选择维持的功能的区域计算在内 [7]，而结合生化、进化和遗传证据则受到主张 [8]。ENCODE 第三阶段注释了近 100 万个人类候选顺式调控元件，这些元件可能在调控基因表达中发挥功能作用 [29]；广泛转录使得难以区分出有功能的非编码转录本 [37]，而 Palazzo 和 Lee 主张在缺乏功能数据时把未经表征的非编码 RNA 视为垃圾 [28]。将生化标记与选择效应联系起来的明确框架将有助于阐明应如何比较此类数据集。
+活性与约束不同：统计活性位点可能会把不具有由选择维持的功能的区域计算在内 [7]，而结合生化、进化和遗传证据则受到主张 [8]。Brunet 和 Doolittle 认为因果作用活性与选择效应功能回答的是不同问题 [56]，Kellis 等接受这一区分，同时为两类元件的生物医学用途辩护 [57]。ENCODE 第三阶段注释了近 100 万个人类候选顺式调控元件，这些元件可能在调控基因表达中发挥功能作用 [29]；广泛转录使得难以区分出有功能的非编码转录本 [37]，而 Palazzo 和 Lee 主张在缺乏功能数据时把未经表征的非编码 RNA 视为垃圾 [28]。将生化标记与选择效应联系起来的明确框架将有助于阐明应如何比较此类数据集。
 
 ### 16.10.3 在玉米这类大型作物基因组中，非编码 DNA 有多大比例处于选择之下？
 
-在玉米中，开放染色质覆盖基因组不到 1%，却解释了约 40% 的性状遗传方差 [21]，而转座子将大多数植物远端调控元件推离了其基因，并产生了一些新的元件 [23]。玉米基因组超过 85% 源自过去的转座活动 [50]，而 26 个玉米品系在泛基因组中表现出很高的基因含量变异 [51]。单组织的未甲基化 DNA 可以揭示作物基因组中潜在表达的基因和顺式调控元件 [52]。将此类图谱与群体约束数据配对，可能有助于阐明玉米非编码 DNA 中有多大比例处于选择之下。
+在玉米中，开放染色质覆盖基因组不到 1%，却解释了约 40% 的性状遗传方差 [21]，而转座子将大多数植物远端调控元件推离了其基因，并产生了一些新的元件 [23]。B73 玉米基因组将近 85% 是转座子 [63]，已组装的普通小麦基因组有 84.7% 是转座子 [64]。26 个玉米品系在泛基因组中表现出很高的基因含量变异 [51]。单组织的未甲基化 DNA 可以揭示作物基因组中潜在表达的基因和顺式调控元件 [52]。将此类图谱与群体约束数据配对，可能有助于阐明玉米或小麦非编码 DNA 中有多大比例处于选择之下。
 
 ### 16.10.4 在无性繁殖的葡萄中，新的转座子插入是否是克隆间变异的重要来源？
 
-无缺口葡萄参考基因组约三分之二是重复序列 [25]，而 *VvmybA1* 中的一个反转录转座子插入与果皮失色相关 [26]。在无性繁殖的葡萄中，尽管存在针对结构变异的强烈纯化选择，它们仍会以隐性杂合子的形式积累 [53]，而 Tempranillo Blanco 中果色的体细胞丧失则源自一次删除 313 个基因的灾难性重排 [54]。在克隆群体中比较体细胞转座子插入与其他结构重排，可能有助于阐明新的插入产生了多少克隆变异。
+无缺口葡萄参考基因组为 494.87 Mb，其中 66.47% 是重复序列 [25]，而 *VvmybA1* 中的一个反转录转座子插入与果皮失色相关 [26]。在无性繁殖的葡萄中，尽管存在针对结构变异的强烈纯化选择，它们仍会以隐性杂合子的形式积累 [53]，而 Tempranillo Blanco 中果色的体细胞丧失则源自一次删除 313 个基因的灾难性重排 [54]。在克隆群体中比较体细胞转座子插入与其他结构重排，可能有助于阐明新的插入产生了多少克隆变异。
 
 ### 16.10.5 按基于选择的定义，基因组有多大比例有功能？
 
-下列估计各自采用了不同的定义。多物种比对发现，人类基因组中用 phastCons 判定的保守部分约占 3–8% [9]，在 29 种哺乳动物中至少 5.5% 受约束 [15]，考虑更替后为 8.2% [10]，在 240 种哺乳动物中至少 10.7% 受约束 [16]。来自 240 种哺乳动物的单碱基 phyloP 评分识别出 3.3% 显著受约束 [35]。fitCons 评分表明自人类与黑猩猩分化以来有 4.2–7.5% 的人类核苷酸影响了适合度 [30]，而 ExtRaINSIGHT 估计约 0.4–0.7% 是超选择的 [33]。突变负荷将功能部分的上限设定在约 25% [11]。一张来自 76,156 个人类基因组的约束图报道，编码序列的平均约束强于非编码序列 [36]。将此类全基因组图谱与更替模型结合起来，可能有助于解决受选择比例究竟落在何处的问题。
+下列估计各自采用了不同的定义（图 16.3）。多物种比对发现，人类基因组中用 phastCons 判定的保守部分约占 3–8% [9]，在 29 种哺乳动物中至少 5.5% 受约束 [15]，考虑更替后为 8.2% [10]，在 240 种哺乳动物中至少 10.7% 受约束 [16]。来自 240 种哺乳动物的单碱基 phyloP 评分识别出 3.3% 显著受约束 [35]。在 239 种灵长类中，3.1% 的碱基名义上受约束，灵长类 phastCons 元件覆盖 5.1% [60]。fitCons 评分表明自人类与黑猩猩分化以来有 4.2–7.5% 的人类核苷酸影响了适合度 [30]，而 ExtRaINSIGHT 估计约 0.4–0.7% 是超选择的 [33]。经过校正的突变负荷计算将功能部分的上限定在 15% [11, 58]，而 Galeota-Sprung 等认为负荷上限取决于新突变的适合度效应 [59]。一张来自 76,156 个人类基因组的约束图报道，编码序列的平均约束强于非编码序列 [36]。将此类全基因组图谱与更替模型结合起来，可能有助于解决受选择比例究竟落在何处的问题。
 
 ### 16.10.6 多少长非编码 RNA 有功能？
 
@@ -181,7 +187,15 @@ Kellis 等认为生化、进化和遗传方法提供互补的信息 [8]。选择
 
 ![图 16.2](../figures/ch16/fig16_2_mutational_load_limit.png)
 
-**图 16.2.** (a) 每个合子获得 U = 2Gufp 个新有害突变（G = 3.1 × 10⁹ bp，u = 1.2 × 10⁻⁸ 每 bp 每代，p 为功能 DNA 中突变有害的比例）、平均适合度为 exp(−U) 时，维持群体大小恒定所需的每名妇女生育数与人类基因组功能部分的关系。虚线标出受约束的 8.2% [10] 和 ENCODE 的 80% [5]。(b) 如何解读曲线及其假设。按 Graur（2017）的思路计算；用 [`scripts/ch16_junk_dna_figures.py`](../scripts/ch16_junk_dna_figures.py) 生成；计算是确定性的。
+**图 16.2.** (a) 每个合子获得 U = 2Gufp 个新有害突变（G = 3.1 × 10⁹ bp，u = 1.2 × 10⁻⁸ 每 bp 每代，p 为功能 DNA 中突变有害的比例）、平均适合度为 exp(−U) 时，维持群体大小恒定所需的每名妇女生育数与人类基因组功能部分的关系。虚线标出受约束的 8.2% [10] 和 ENCODE 的 80% [5]。(b) 如何解读曲线及其假设。按 Graur（2017）的思路计算；用 [`scripts/ch16_junk_dna_figures.py`](../scripts/ch16_junk_dna_figures.py) 生成；计算是确定性的。正文采用的 15% 上限是 Graur 2019 年更正之后的数值 [58]。
+
+![图 16.3](../figures/ch16/fig16_3_functional_fraction_estimates.png)
+
+**图 16.3.** 关于人类基因组功能或受约束比例的已发表估计和界限。圆点是单一发表值；菱形是 Rands 等的 8.2% 估计及其 7.1–9.2% 区间；横杠是未给出中点的发表区间；带箭头的空心圆是下限。虚线标出 ENCODE 2012 年 80% 的生化活性数字 [5]。根据 [5, 9, 10, 11, 15, 16, 17, 30, 33, 35, 58, 60] 中的估计为本书绘制；用 [`scripts/fig16_3_functional_fraction_estimates.py`](../scripts/fig16_3_functional_fraction_estimates.py) 生成。
+
+![图 16.4](../figures/ch16/fig16_4_plant_genome_repeat_content.png)
+
+**图 16.4.** 五个植物的基因组大小与注释的重复或转座子含量。*Utricularia gibba*，82 Mb，重复序列 3% [62]；*Arabidopsis thaliana*，125 Mb，转座子至少 10%，按该下限作图 [61]；*Vitis vinifera*，494.87 Mb，重复序列 66.47% [25]；*Zea mays*，2.3 Gb，将近 85% 为转座子，按 85% 作图 [63]；*Triticum aestivum*，分配到染色体的 14.066 Gb，转座子 84.7% [64]。为本书绘制；用 [`scripts/fig16_4_plant_genome_repeat_content.py`](../scripts/fig16_4_plant_genome_repeat_content.py) 生成。
 
 ## 参考文献
 
@@ -212,30 +226,41 @@ Kellis 等认为生化、进化和遗传方法提供互补的信息 [8]。选择
 25. Shi X, Cao S, Wang X, et al. (2023) The complete reference genome for grapevine (Vitis vinifera L.) genetics and breeding. *Horticulture Research* 10:uhad061. https://doi.org/10.1093/hr/uhad061
 26. Kobayashi S, Goto-Yamamoto N, Hirochika H (2004) Retrotransposon-Induced Mutations in Grape Skin Color. *Science* 304:982-982. https://doi.org/10.1126/science.1095011
 27. Walker AR, Lee E, Bogs J, et al. (2007) White grapes arose through the mutation of two similar and adjacent regulatory genes. *The Plant Journal* 49:772-785. https://doi.org/10.1111/j.1365-313X.2006.02997.x
-[28] Palazzo AF, Lee ES (2015) Non-coding RNA: what is functional and what is junk? *Frontiers in Genetics* 6. https://doi.org/10.3389/fgene.2015.00002
-[29] The ENCODE Project Consortium, Abascal F, Acosta R, et al. (2020) Perspectives on ENCODE. *Nature* 583:693-698. https://doi.org/10.1038/s41586-020-2449-8
-[30] Gulko B, Hubisz MJ, Gronau I, et al. (2015) A method for calculating probabilities of fitness consequences for point mutations across the human genome. *Nature Genetics* 47:276-283. https://doi.org/10.1038/ng.3196
-[31] di Iulio J, Bartha I, Wong EHM, et al. (2018) The human noncoding genome defined by genetic diversity. *Nature Genetics* 50:333-337. https://doi.org/10.1038/s41588-018-0062-7
-[32] Karczewski KJ, Francioli LC, Tiao G, et al. (2020) The mutational constraint spectrum quantified from variation in 141,456 humans. *Nature* 581:434-443. https://doi.org/10.1038/s41586-020-2308-7
-[33] Dukler N, Mughal MR, Ramani R, et al. (2022) Extreme purifying selection against point mutations in the human genome. *Nature Communications* 13. https://doi.org/10.1038/s41467-022-31872-6
-[34] Zoonomia Consortium, Genereux DP, Serres A, et al. (2020) A comparative genomics multitool for scientific discovery and conservation. *Nature* 587:240-245. https://doi.org/10.1038/s41586-020-2876-6
-[35] Sullivan PF, Meadows JRS, Gazal S, et al. (2023) Leveraging base-pair mammalian constraint to understand genetic variation and human disease. *Science* 380. https://doi.org/10.1126/science.abn2937
-[36] Chen S, Francioli LC, Goodrich JK, et al. (2024) A genomic mutational constraint map using variation in 76,156 human genomes. *Nature* 625:92-100. https://doi.org/10.1038/s41586-023-06045-0
-[37] Kopp F, Mendell JT (2018) Functional Classification and Experimental Dissection of Long Noncoding RNAs. *Cell* 172:393-407. https://doi.org/10.1016/j.cell.2018.01.011
-[38] Hon CC, Ramilowski JA, Harshbarger J, et al. (2017) An atlas of human long non-coding RNAs with accurate 5′ ends. *Nature* 543:199-204. https://doi.org/10.1038/nature21374
-[39] Uszczynska-Ratajczak B, Lagarde J, Frankish A, et al. (2018) Towards a complete map of the human long non-coding RNA transcriptome. *Nature Reviews Genetics* 19:535-548. https://doi.org/10.1038/s41576-018-0017-y
-[40] Sarropoulos I, Marin R, Cardoso-Moreira M, et al. (2019) Developmental dynamics of lncRNAs across mammalian organs and species. *Nature* 571:510-514. https://doi.org/10.1038/s41586-019-1341-x
-[41] Liu SJ, Horlbeck MA, Cho SW, et al. (2017) CRISPRi-based genome-scale identification of functional long noncoding RNA loci in human cells. *Science* 355. https://doi.org/10.1126/science.aah7111
-[42] Ramilowski JA, Yip CW, Agrawal S, et al. (2020) Functional annotation of human long noncoding RNAs via molecular phenotyping. *Genome Research* 30:1060-1072. https://doi.org/10.1101/gr.254219.119
-[43] Goudarzi M, Berg K, Pieper LM, et al. (2019) Individual long non-coding RNAs have no overt functions in zebrafish embryogenesis, viability and fertility. *eLife* 8. https://doi.org/10.7554/elife.40815
-[44] Statello L, Guo CJ, Chen LL, et al. (2021) Gene regulation by long non-coding RNAs and its biological functions. *Nature Reviews Molecular Cell Biology* 22:96-118. https://doi.org/10.1038/s41580-020-00315-9
-[45] Chuong EB, Elde NC, Feschotte C (2017) Regulatory activities of transposable elements: from conflicts to benefits. *Nature Reviews Genetics* 18:71-86. https://doi.org/10.1038/nrg.2016.139
-[46] Bourque G, Burns KH, Gehring M, et al. (2018) Ten things you should know about transposable elements. *Genome Biology* 19. https://doi.org/10.1186/s13059-018-1577-z
-[47] Fueyo R, Judd J, Feschotte C, et al. (2022) Roles of transposable elements in the regulation of mammalian transcription. *Nature Reviews Molecular Cell Biology* 23:481-497. https://doi.org/10.1038/s41580-022-00457-y
-[48] Trizzino M, Park Y, Holsbach-Beltrame M, et al. (2017) Transposable elements are the primary source of novelty in primate gene regulation. *Genome Research* 27:1623-1633. https://doi.org/10.1101/gr.218149.116
-[49] Cosby RL, Judd J, Zhang R, et al. (2021) Recurrent evolution of vertebrate transcription factors by transposase capture. *Science* 371. https://doi.org/10.1126/science.abc6405
-[50] Stitzer MC, Anderson SN, Springer NM, et al. (2021) The genomic ecosystem of transposable elements in maize. *PLOS Genetics* 17:e1009768. https://doi.org/10.1371/journal.pgen.1009768
-[51] Hufford MB, Seetharam AS, Woodhouse MR, et al. (2021) De novo assembly, annotation, and comparative analysis of 26 diverse maize genomes. *Science* 373:655-662. https://doi.org/10.1126/science.abg5289
-[52] Crisp PA, Marand AP, Noshay JM, et al. (2020) Stable unmethylated DNA demarcates expressed genes and their cis-regulatory space in plant genomes. *Proceedings of the National Academy of Sciences* 117:23991-24000. https://doi.org/10.1073/pnas.2010250117
-[53] Zhou Y, Minio A, Massonnet M, et al. (2019) The population genetics of structural variants in grapevine domestication. *Nature Plants* 5:965-979. https://doi.org/10.1038/s41477-019-0507-8
-[54] Carbonell-Bejerano P, Royo C, Torres-Pérez R, et al. (2017) Catastrophic Unbalanced Genome Rearrangements Cause Somatic Loss of Berry Color in Grapevine. *Plant Physiology* 175:786-801. https://doi.org/10.1104/pp.17.00715
+28. Palazzo AF, Lee ES (2015) Non-coding RNA: what is functional and what is junk? *Frontiers in Genetics* 6. https://doi.org/10.3389/fgene.2015.00002
+29. The ENCODE Project Consortium, Abascal F, Acosta R, et al. (2020) Perspectives on ENCODE. *Nature* 583:693-698. https://doi.org/10.1038/s41586-020-2449-8
+30. Gulko B, Hubisz MJ, Gronau I, et al. (2015) A method for calculating probabilities of fitness consequences for point mutations across the human genome. *Nature Genetics* 47:276-283. https://doi.org/10.1038/ng.3196
+31. di Iulio J, Bartha I, Wong EHM, et al. (2018) The human noncoding genome defined by genetic diversity. *Nature Genetics* 50:333-337. https://doi.org/10.1038/s41588-018-0062-7
+32. Karczewski KJ, Francioli LC, Tiao G, et al. (2020) The mutational constraint spectrum quantified from variation in 141,456 humans. *Nature* 581:434-443. https://doi.org/10.1038/s41586-020-2308-7
+33. Dukler N, Mughal MR, Ramani R, et al. (2022) Extreme purifying selection against point mutations in the human genome. *Nature Communications* 13. https://doi.org/10.1038/s41467-022-31872-6
+34. Zoonomia Consortium, Genereux DP, Serres A, et al. (2020) A comparative genomics multitool for scientific discovery and conservation. *Nature* 587:240-245. https://doi.org/10.1038/s41586-020-2876-6
+35. Sullivan PF, Meadows JRS, Gazal S, et al. (2023) Leveraging base-pair mammalian constraint to understand genetic variation and human disease. *Science* 380. https://doi.org/10.1126/science.abn2937
+36. Chen S, Francioli LC, Goodrich JK, et al. (2024) A genomic mutational constraint map using variation in 76,156 human genomes. *Nature* 625:92-100. https://doi.org/10.1038/s41586-023-06045-0
+37. Kopp F, Mendell JT (2018) Functional Classification and Experimental Dissection of Long Noncoding RNAs. *Cell* 172:393-407. https://doi.org/10.1016/j.cell.2018.01.011
+38. Hon CC, Ramilowski JA, Harshbarger J, et al. (2017) An atlas of human long non-coding RNAs with accurate 5′ ends. *Nature* 543:199-204. https://doi.org/10.1038/nature21374
+39. Uszczynska-Ratajczak B, Lagarde J, Frankish A, et al. (2018) Towards a complete map of the human long non-coding RNA transcriptome. *Nature Reviews Genetics* 19:535-548. https://doi.org/10.1038/s41576-018-0017-y
+40. Sarropoulos I, Marin R, Cardoso-Moreira M, et al. (2019) Developmental dynamics of lncRNAs across mammalian organs and species. *Nature* 571:510-514. https://doi.org/10.1038/s41586-019-1341-x
+41. Liu SJ, Horlbeck MA, Cho SW, et al. (2017) CRISPRi-based genome-scale identification of functional long noncoding RNA loci in human cells. *Science* 355. https://doi.org/10.1126/science.aah7111
+42. Ramilowski JA, Yip CW, Agrawal S, et al. (2020) Functional annotation of human long noncoding RNAs via molecular phenotyping. *Genome Research* 30:1060-1072. https://doi.org/10.1101/gr.254219.119
+43. Goudarzi M, Berg K, Pieper LM, et al. (2019) Individual long non-coding RNAs have no overt functions in zebrafish embryogenesis, viability and fertility. *eLife* 8. https://doi.org/10.7554/elife.40815
+44. Statello L, Guo CJ, Chen LL, et al. (2021) Gene regulation by long non-coding RNAs and its biological functions. *Nature Reviews Molecular Cell Biology* 22:96-118. https://doi.org/10.1038/s41580-020-00315-9
+45. Chuong EB, Elde NC, Feschotte C (2017) Regulatory activities of transposable elements: from conflicts to benefits. *Nature Reviews Genetics* 18:71-86. https://doi.org/10.1038/nrg.2016.139
+46. Bourque G, Burns KH, Gehring M, et al. (2018) Ten things you should know about transposable elements. *Genome Biology* 19. https://doi.org/10.1186/s13059-018-1577-z
+47. Fueyo R, Judd J, Feschotte C, et al. (2022) Roles of transposable elements in the regulation of mammalian transcription. *Nature Reviews Molecular Cell Biology* 23:481-497. https://doi.org/10.1038/s41580-022-00457-y
+48. Trizzino M, Park Y, Holsbach-Beltrame M, et al. (2017) Transposable elements are the primary source of novelty in primate gene regulation. *Genome Research* 27:1623-1633. https://doi.org/10.1101/gr.218149.116
+49. Cosby RL, Judd J, Zhang R, et al. (2021) Recurrent evolution of vertebrate transcription factors by transposase capture. *Science* 371. https://doi.org/10.1126/science.abc6405
+50. Stitzer MC, Anderson SN, Springer NM, et al. (2021) The genomic ecosystem of transposable elements in maize. *PLOS Genetics* 17:e1009768. https://doi.org/10.1371/journal.pgen.1009768
+51. Hufford MB, Seetharam AS, Woodhouse MR, et al. (2021) De novo assembly, annotation, and comparative analysis of 26 diverse maize genomes. *Science* 373:655-662. https://doi.org/10.1126/science.abg5289
+52. Crisp PA, Marand AP, Noshay JM, et al. (2020) Stable unmethylated DNA demarcates expressed genes and their cis-regulatory space in plant genomes. *Proceedings of the National Academy of Sciences* 117:23991-24000. https://doi.org/10.1073/pnas.2010250117
+53. Zhou Y, Minio A, Massonnet M, et al. (2019) The population genetics of structural variants in grapevine domestication. *Nature Plants* 5:965-979. https://doi.org/10.1038/s41477-019-0507-8
+54. Carbonell-Bejerano P, Royo C, Torres-Pérez R, et al. (2017) Catastrophic Unbalanced Genome Rearrangements Cause Somatic Loss of Berry Color in Grapevine. *Plant Physiology* 175:786-801. https://doi.org/10.1104/pp.17.00715
+55. Ohno S (1972) So much "junk" DNA in our genome. *Brookhaven Symposia in Biology* 23:366-370. No DOI. Bibliographic details checked against PubMed PMID 5065367.
+56. Brunet TDP, Doolittle WF (2014) Getting “function” right. *Proceedings of the National Academy of Sciences* 111:E3365. https://doi.org/10.1073/pnas.1409762111
+57. Kellis M, Wold B, Snyder MP, et al. (2014) Reply to Brunet and Doolittle: Both selected effect and causal role elements can influence human biology and disease. *Proceedings of the National Academy of Sciences* 111:E3366. https://doi.org/10.1073/pnas.1410434111
+58. Graur D (2019) Corrigendum to: “An Upper Limit on the Functional Fraction of the Human Genome”. *Genome Biology and Evolution* 11:3158. https://doi.org/10.1093/gbe/evz231
+59. Galeota-Sprung B, Sniegowski P, Ewens W (2020) Mutational Load and the Functional Fraction of the Human Genome. *Genome Biology and Evolution* 12:273-281. https://doi.org/10.1093/gbe/evaa040
+60. Kuderna LFK, Ulirsch JC, Rashid S, et al. (2024) Identification of constrained sequence elements across 239 primate genomes. *Nature* 625:735-742. https://doi.org/10.1038/s41586-023-06798-8
+61. The Arabidopsis Genome Initiative (2000) Analysis of the genome sequence of the flowering plant Arabidopsis thaliana. *Nature* 408:796-815. https://doi.org/10.1038/35048692
+62. Ibarra-Laclette E, Lyons E, Hernández-Guzmán G, et al. (2013) Architecture and evolution of a minute plant genome. *Nature* 498:94-98. https://doi.org/10.1038/nature12132
+63. Schnable PS, Ware D, Fulton RS, et al. (2009) The B73 Maize Genome: Complexity, Diversity, and Dynamics. *Science* 326:1112-1115. https://doi.org/10.1126/science.1178534
+64. The International Wheat Genome Sequencing Consortium (IWGSC), Appels R, Eversole K, et al. (2018) Shifting the limits in wheat research and breeding using a fully annotated reference genome. *Science* 361:eaar7191. https://doi.org/10.1126/science.aar7191
+65. The French–Italian Public Consortium for Grapevine Genome Characterization (2007) The grapevine genome sequence suggests ancestral hexaploidization in major angiosperm phyla. *Nature* 449:463-467. https://doi.org/10.1038/nature06148
