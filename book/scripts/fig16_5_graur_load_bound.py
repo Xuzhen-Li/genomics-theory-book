@@ -65,7 +65,7 @@ MU_CURVES = (
     (1.5e-8, bs.ORANGE, "-.", "mu = 1.5e-8"),
 )
 LOG_YTICKS = [1.0e1, 1.0e2, 1.0e4, 1.0e6, 1.0e8, 1.0e10]
-LOG_YLABELS = ["10", "100", "1e4", "1e6", "1e8", "1e10"]
+LOG_YLABELS = ["1e1", "1e2", "1e4", "1e6", "1e8", "1e10"]
 T_CURVES = (
     (5, bs.ORANGE, "--", "truncation, T = 5"),
     (10, bs.BLUE, "-.", "truncation, T = 10"),
@@ -192,17 +192,17 @@ def main():
                 "    T=%d  W_trunc=%.6e  F_trunc=%.6e" % (threshold, w_t, f_t)
             )
 
-    fig = plt.figure(figsize=(183 * bs.MM, 148 * bs.MM))
-    ax_a = fig.add_axes([0.09, 0.60, 0.40, 0.31])
-    ax_b = fig.add_axes([0.59, 0.60, 0.38, 0.31])
-    ax_c = fig.add_axes([0.09, 0.11, 0.40, 0.30])
-    ax_d = fig.add_axes([0.59, 0.11, 0.38, 0.30])
+    fig = plt.figure(figsize=(183 * bs.MM, 156 * bs.MM))
+    ax_a = fig.add_axes([0.09, 0.58, 0.40, 0.28])
+    ax_b = fig.add_axes([0.59, 0.58, 0.38, 0.28])
+    ax_c = fig.add_axes([0.09, 0.10, 0.40, 0.28])
+    ax_d = fig.add_axes([0.59, 0.10, 0.38, 0.28])
 
     for p, col, ls, lab in P_CURVES:
         ax_a.plot(
             F_GRID * 100.0,
             f_min_multiplicative(F_GRID, MU, p),
-            color=col, lw=1.3, ls=ls, label=lab, zorder=3,
+            color=col, lw=1.3, ls=ls, label=lab, zorder=3, clip_on=True,
         )
     mark_constraint_band(ax_a)
     ax_a.set_yscale("log")
@@ -214,18 +214,21 @@ def main():
     ax_a.set_ylabel("Required mean fertility, F_min")
     ax_a.set_yticks(LOG_YTICKS)
     ax_a.set_yticklabels(LOG_YLABELS)
-    ax_a.legend(frameon=False, loc="upper left", fontsize=7, handlelength=2.2)
+    ax_a.legend(
+        frameon=False, loc="lower left", bbox_to_anchor=(0.00, 1.08),
+        ncol=4, fontsize=7, handlelength=1.6, columnspacing=0.9, borderaxespad=0.0,
+    )
     # Place labels in whitespace beside the markers, not on the band or curves.
     ax_a.text(7.6, 2.0e5, "8.2-10.7%", color=bs.BLUE, fontsize=7, ha="right", va="center")
     ax_a.text(15.5, 4.0e8, "15% 2019", color=bs.RED, fontsize=7, ha="left", va="center")
     ax_a.text(24.2, 4.0e9, "25% 2017", color=bs.PURPLE, fontsize=7, ha="right", va="center")
-    ax_a.text(-0.16, 1.04, "a", transform=ax_a.transAxes, fontsize=10, fontweight="bold", va="bottom")
+    ax_a.text(-0.16, 1.22, "a", transform=ax_a.transAxes, fontsize=10, fontweight="bold", va="bottom")
 
     for mu, col, ls, lab in MU_CURVES:
         ax_b.plot(
             F_GRID * 100.0,
             f_min_multiplicative(F_GRID, mu, 1.0),
-            color=col, lw=1.3, ls=ls, label=lab, zorder=3,
+            color=col, lw=1.3, ls=ls, label=lab, zorder=3, clip_on=True,
         )
     mark_constraint_band(ax_b)
     ax_b.set_yscale("log")
@@ -237,8 +240,11 @@ def main():
     ax_b.set_ylabel("Required mean fertility, F_min")
     ax_b.set_yticks(LOG_YTICKS)
     ax_b.set_yticklabels(LOG_YLABELS)
-    ax_b.legend(frameon=False, loc="upper left", fontsize=7, handlelength=2.2)
-    ax_b.text(-0.18, 1.04, "b", transform=ax_b.transAxes, fontsize=10, fontweight="bold", va="bottom")
+    ax_b.legend(
+        frameon=False, loc="lower left", bbox_to_anchor=(0.00, 1.08),
+        ncol=3, fontsize=7, handlelength=1.6, columnspacing=0.9, borderaxespad=0.0,
+    )
+    ax_b.text(-0.18, 1.22, "b", transform=ax_b.transAxes, fontsize=10, fontweight="bold", va="bottom")
 
     u_grid = deleterious_count(F_GRID, MU, 1.0)
     ax_c.plot(F_GRID * 100.0, np.exp(-u_grid), color=bs.RED, lw=1.4, label="multiplicative, W = exp(-U)", zorder=3)
@@ -283,7 +289,7 @@ def main():
     ax_d.text(-0.18, 1.04, "d", transform=ax_d.transAxes, fontsize=10, fontweight="bold", va="bottom")
 
     fig.text(
-        0.09, 0.975,
+        0.09, 0.985,
         "Haploid G = 3.1e9 bp; primary mu = 1.2e-8;  F_min = 2 exp(2 G f mu) when p = 1",
         fontsize=7, ha="left", va="top",
     )

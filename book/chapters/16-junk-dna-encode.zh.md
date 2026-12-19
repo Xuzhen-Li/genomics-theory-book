@@ -108,7 +108,7 @@ Galeota-Sprung 等表明，在有限的人类群体中，不含有害突变的�
 
 在九个十字花科基因组中，拟南芥基因组至少有 17% 似乎处于选择之下，其中近四分之一在编码区之外，大部分位于约 9 万个保守非编码序列中，群体基因组学表明它们处于纯化选择之下 [20]。和动物一样，紧凑基因组中受约束的比例大于人类基因组 [9]。已测序的拟南芥基因组约为 125 Mb，转座子至少占其中的 10% [61]。狸藻 *Utricularia gibba* 的组装为 82 Mb，与流式细胞术估计的 77.38 Mb 接近，约有 28,500 个基因，属于植物中常见的基因数目，重复 DNA 只占 3%，其中反转录转座子约占基因组的 2.5% [62]。因此，复杂植物可以在很少基因间 DNA 的情况下完成发育。这一观察支持较大基因组中大部分额外 DNA 可有可无的说法，同时仍未解决剩余非编码序列中有多少处于选择之下 [1, 62]。
 
-植物基因组大小的跨度远大于基因数目。Pellicer、Fay 和 Leitch 报道 *Paris japonica* 的 1C = 152.23 pg [78]。Fernández 等后来把 *Paris japonica* 定为 148.89 Gb/1C，并报道 *Tmesipteris oblanceolata* 为 160.45 Gb/1C [79]。图 16.6a 把 *Utricularia gibba* 画在 82 Mb，*Arabidopsis thaliana* 画在 125 Mb，*Homo sapiens* 画在 3100 Mb，*Paris japonica* 画在 148.89 Gb，*Tmesipteris oblanceolata* 画在 160.45 Gb。*Homo sapiens* 按 3100 Mb 作图，这是负荷计算中用作 G = 3.1e9 的惯用单倍体大小；Nurk 等 2022 年报道 T2T-CHM13 组装为 3.055 billion bp [121]。按这些作图数值，Tmesipteris / Utricularia 的倍数为 1956.7。植物 DNA C 值数据库及相关植物基因组大小汇编记录了这类范围背后的比较测量 [76, 77]。Bennetzen 和 Wang 综述了转座子对植物基因组结构、功能和进化的贡献 [125]。Wendel 等综述了植物基因组结构的进化 [126]。Hidalgo 等询问基因组大小是否存在上限 [127]。这些植物极端表明，大基因组可以在基因数目没有相应增加的情况下建成。它们本身并不能测量任何一个植物基因组的受选择比例。
+植物基因组大小的跨度远大于基因数目。Pellicer、Fay 和 Leitch 报道 *Paris japonica* 的 1C = 152.23 pg [78]。Fernández 等后来把 *Paris japonica* 定为 148.89 Gb/1C，并报道 *Tmesipteris oblanceolata* 为 160.45 Gb/1C [79]。图 16.6a 把 *Utricularia gibba* 画在 82 Mb，*Arabidopsis thaliana* 画在 125 Mb，*Homo sapiens* 画在 3100 Mb，*Paris japonica* 画在 148.89 Gb，*Tmesipteris oblanceolata* 画在 160.45 Gb。*Homo sapiens* 按 3100 Mb 作图，这是负荷计算中用作 G = 3.1e9 的惯用单倍体大小；Nurk 等 2022 年报道 T2T-CHM13 组装为 3.055 Gb [121]。按这些作图数值，Tmesipteris / Utricularia 的倍数为 1956.7。植物 DNA C 值数据库及相关植物基因组大小汇编记录了这类范围背后的比较测量 [76, 77]。Bennetzen 和 Wang 综述了转座子对植物基因组结构、功能和进化的贡献 [125]。Wendel 等综述了植物基因组结构的进化 [126]。Hidalgo 等询问基因组大小是否存在上限 [127]。这些植物极端表明，大基因组可以在基因数目没有相应增加的情况下建成。它们本身并不能测量任何一个植物基因组的受选择比例。
 
 ### 16.6.2 玉米
 
@@ -222,7 +222,7 @@ B73 玉米基因组约为 2.3 Gb，其中将近 85% 是转座子 [63]。开放�
 
 ![图 16.6](../figures/ch16/fig16_6_cvalue_genome_partition.png)
 
-**图 16.6.** C 值跨度、相互重叠的人类基因组比例，以及 ENCODE 与约束的对照。(a) 作图所用的单倍体大小：*Utricularia gibba* 82 Mb [62]；*Arabidopsis thaliana* 125 Mb [61]；*Homo sapiens* 按 3100 Mb 作图，这是负荷计算中用作 G = 3.1e9 的惯用单倍体大小；Nurk 等 2022 年报道 T2T-CHM13 组装为 3.055 billion bp [121]；*Paris japonica* 148.89 Gb [79]；*Tmesipteris oblanceolata* 160.45 Gb [79]。Tmesipteris / Utricularia 的倍数为 1956.7。(b) 各自独立发表、相互重叠且不相加的人类比例：编码外显子 1.22%；Lander 编码 1.50%；受约束 8.2% 和 10.7%；基因跨度 33.45%；散在重复 44.83%；T2T RepeatMasker 53.94%；源自重复 66–69% [5, 10, 13, 16, 119, 120, 122]。不受约束的内含子和基因间 DNA 并不是一个已发表的互斥类别。(c) ENCODE 2020 年 cCRE 7.9%；Rands 8.2%；Zoonomia 10.7%；ENCODE 2012 年生化 80.4% [5, 10, 16, 17]。用 [`scripts/fig16_6_cvalue_genome_partition.py`](../scripts/fig16_6_cvalue_genome_partition.py) 生成。
+**图 16.6.** C 值跨度、相互重叠的人类基因组比例，以及 ENCODE 与约束的对照。(a) 作图所用的单倍体大小：*Utricularia gibba* 82 Mb [62]；*Arabidopsis thaliana* 125 Mb [61]；*Homo sapiens* 按 3100 Mb 作图，这是负荷计算中用作 G = 3.1e9 的惯用单倍体大小；Nurk 等 2022 年报道 T2T-CHM13 组装为 3.055 Gb [121]；*Paris japonica* 148.89 Gb [79]；*Tmesipteris oblanceolata* 160.45 Gb [79]。Tmesipteris / Utricularia 的倍数为 1956.7。(b) 各自独立发表、相互重叠且不相加的人类比例：编码外显子 1.22%；Lander 编码 1.50%；受约束 8.2% 和 10.7%；基因跨度 33.45%；散在重复 44.83%；T2T RepeatMasker 53.94%；源自重复 66–69% [5, 10, 13, 16, 119, 120, 122]。不受约束的内含子和基因间 DNA 并不是一个已发表的互斥类别。(c) ENCODE 2020 年 cCRE 7.9%；Rands 8.2%；Zoonomia 10.7%；ENCODE 2012 年生化 80.4% [5, 10, 16, 17]。用 [`scripts/fig16_6_cvalue_genome_partition.py`](../scripts/fig16_6_cvalue_genome_partition.py) 生成。
 
 ## 参考文献
 
