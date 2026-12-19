@@ -57,6 +57,8 @@ python -B fig22_4_class_bias_ratios.py ../figures/ch22
 python -B ch23_gbgc_figures.py ../figures/ch23
 python -B ch24_codon_usage_figures.py ../figures/ch24
 python -B ch25_centromere_drive_figures.py ../figures/ch25
+python -B fig25_3_female_meiosis_drive.py ../figures/ch25
+python -B fig25_4_satellite_turnover_routes.py ../figures/ch25
 python -B ch26_sex_chromosome_figures.py ../figures/ch26
 python -B ch27_dmi_figures.py ../figures/ch27
 python -B ch28_epigenetic_inheritance_figures.py ../figures/ch28
