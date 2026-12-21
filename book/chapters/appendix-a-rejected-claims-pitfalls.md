@@ -35,6 +35,7 @@ Several famous claims survive, but only after their scope was reduced. The neutr
 - **Heritability depends on the estimator.** Family designs can be inflated by shared environment or interactions [18, 19], and variance explained by significant hits is not the whole genetic contribution ([Chapter 30](30-missing-heritability-omnigenic.md)).
 - **Clonal crops are special.** Clone-to-clone differences are not segregation ([Chapter 1](01-mendelian-inheritance.md)); somatic variants among clones are not population polymorphisms ([Chapter 6](06-molecular-clock.md)); clonal crops are not frozen genomes ([Chapter 11](11-muller-ratchet-sex.md)); in Chardonnay one gene in seven is hemizygous because of structural variants [20] ([Chapter 29](29-pangenomes-organelle-transfer-hgt.md)); and methylation contexts differ in how well they track clonal lineage ([Chapter 28](28-transgenerational-epigenetic-inheritance.md)).
 - **Satellite turnover is not a drive assay.** Homogenisation, unequal crossover, molecular drive and transposon invasion also change centromeric arrays, and a complete assembly maps sequence without counting eggs ([Chapter 25](25-centromere-drive.md)). One holocentric result is not the holocentric result: *Luzula* and Cyperaceae disagree on CenH3 positive selection ([Chapter 25](25-centromere-drive.md)).
+- **A hybrid incompatibility does not start in a fitness valley.** The Bateson–Dobzhansky–Muller model lets each lineage stay fit while the unfit combination appears only in hybrids ([Chapter 27](27-dobzhansky-muller-incompatibilities.md)). A quadratic decline of hybrid fitness is also not by itself a snowball, because heterosis among young species pairs can produce a lag. Illustrative snowball probabilities in the chapter figures are not the Orr and Turelli estimate of about 10⁻⁶ per pair.
 
 ## A.5 Glossary of terms and symbols
 
@@ -131,6 +132,10 @@ The book has 30 reproduced figures, each published under CC BY 4.0 and credited 
 | [18](18-drift-barrier-mutational-hazard.md) | 18.2 | Drawn for the book | [fig18_2_drift_barrier.png](../figures/ch18/fig18_2_drift_barrier.png) |
 | [19](19-gene-duplication-ohno-subfunctionalization.md) | 19.1 | Reproduced (Qiao 2019, Fig. 3) | [qiao2019_fig3.png](../figures/ch19/published/qiao2019_fig3.png) |
 | [19](19-gene-duplication-ohno-subfunctionalization.md) | 19.2 | Drawn for the book | [fig19_2_subfunctionalization.png](../figures/ch19/fig19_2_subfunctionalization.png) |
+| [19](19-gene-duplication-ohno-subfunctionalization.md) | 19.3 | Drawn for the book | [fig19_3_duplicate_fate_routes.png](../figures/ch19/fig19_3_duplicate_fate_routes.png) |
+| [19](19-gene-duplication-ohno-subfunctionalization.md) | 19.4 | Drawn for the book | [fig19_4_plant_retention_asymmetry.png](../figures/ch19/fig19_4_plant_retention_asymmetry.png) |
+| [19](19-gene-duplication-ohno-subfunctionalization.md) | 19.5 | Drawn for the book | [fig19_5_duplicate_halflife_survival.png](../figures/ch19/fig19_5_duplicate_halflife_survival.png) |
+| [19](19-gene-duplication-ohno-subfunctionalization.md) | 19.6 | Drawn for the book | [fig19_6_walsh_neo_versus_pseudo.png](../figures/ch19/fig19_6_walsh_neo_versus_pseudo.png) |
 | [20](20-gene-balance-dosage.md) | 20.1 | Reproduced (Cheng 2012, Fig. 3) | [cheng2012_fig3.png](../figures/ch20/published/cheng2012_fig3.png) |
 | [20](20-gene-balance-dosage.md) | 20.2 | Drawn for the book | [fig20_2_reciprocal_retention.png](../figures/ch20/fig20_2_reciprocal_retention.png) |
 | [21](21-polyploidy-dead-end.md) | 21.1 | Reproduced (One Thousand Plant Transcriptomes Initiative 2019, Fig. 4) | [onekp2019_fig4.png](../figures/ch21/published/onekp2019_fig4.png) |
@@ -151,6 +156,8 @@ The book has 30 reproduced figures, each published under CC BY 4.0 and credited 
 | [26](26-sex-chromosomes-y-degeneration-haldane.md) | 26.2 | Drawn for the book | [fig26_2_haldane_dominance.png](../figures/ch26/fig26_2_haldane_dominance.png) |
 | [27](27-dobzhansky-muller-incompatibilities.md) | 27.1 | Reproduced (Zuellig 2018, Fig. 7) | [zuellig2018_fig7.png](../figures/ch27/published/zuellig2018_fig7.png) |
 | [27](27-dobzhansky-muller-incompatibilities.md) | 27.2 | Drawn for the book | [fig27_2_dmi_snowball.png](../figures/ch27/fig27_2_dmi_snowball.png) |
+| [27](27-dobzhansky-muller-incompatibilities.md) | 27.3 | Drawn for the book | [fig27_3_bdmi_fitness_ridge.png](../figures/ch27/fig27_3_bdmi_fitness_ridge.png) |
+| [27](27-dobzhansky-muller-incompatibilities.md) | 27.4 | Drawn for the book | [fig27_4_higher_order_snowball.png](../figures/ch27/fig27_4_higher_order_snowball.png) |
 | [28](28-transgenerational-epigenetic-inheritance.md) | 28.1 | Reproduced (Hagmann 2015, Fig. 2) | [hagmann2015_fig2.png](../figures/ch28/published/hagmann2015_fig2.png) |
 | [28](28-transgenerational-epigenetic-inheritance.md) | 28.2 | Drawn for the book | [fig28_2_epiallele_decay.png](../figures/ch28/fig28_2_epiallele_decay.png) |
 | [29](29-pangenomes-organelle-transfer-hgt.md) | 29.1 | Reproduced (Golicz 2016, Fig. 2) | [golicz2016_fig2.png](../figures/ch29/published/golicz2016_fig2.png) |
