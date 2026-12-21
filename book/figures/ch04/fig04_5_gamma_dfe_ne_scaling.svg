@@ -704,49 +704,49 @@ L 478.941732 34.469291
    </g>
    <g id="legend_2">
     <g id="line2d_39">
-     <path d="M 406.60153 42.015483 
-L 410.80153 42.015483 
-L 415.00153 42.015483 
+     <path d="M 406.453357 42.015483 
+L 410.653357 42.015483 
+L 414.853357 42.015483 
 " style="fill: none; stroke: #1f72ae; stroke-width: 1.4; stroke-linecap: square"/>
     </g>
     <g id="text_33">
-     <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: start" x="418.50153" y="44.465483" transform="rotate(-0 418.50153 44.465483)">shape 0.15</text>
+     <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: start" x="418.353357" y="44.465483" transform="rotate(-0 418.353357 44.465483)">shape 0.15</text>
     </g>
     <g id="line2d_40">
-     <path d="M 406.60153 52.084819 
-L 410.80153 52.084819 
-L 415.00153 52.084819 
+     <path d="M 406.453357 52.084819 
+L 410.653357 52.084819 
+L 414.853357 52.084819 
 " style="fill: none; stroke: #f77e12; stroke-width: 1.4; stroke-linecap: square"/>
     </g>
     <g id="text_34">
-     <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: start" x="418.50153" y="54.534819" transform="rotate(-0 418.50153 54.534819)">shape 0.25</text>
+     <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: start" x="418.353357" y="54.534819" transform="rotate(-0 418.353357 54.534819)">shape 0.25</text>
     </g>
     <g id="line2d_41">
-     <path d="M 406.60153 62.154155 
-L 410.80153 62.154155 
-L 415.00153 62.154155 
+     <path d="M 406.453357 62.154155 
+L 410.653357 62.154155 
+L 414.853357 62.154155 
 " style="fill: none; stroke: #595594; stroke-width: 1.4; stroke-linecap: square"/>
     </g>
     <g id="text_35">
-     <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: start" x="418.50153" y="64.604155" transform="rotate(-0 418.50153 64.604155)">shape 0.40</text>
+     <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: start" x="418.353357" y="64.604155" transform="rotate(-0 418.353357 64.604155)">shape 0.40</text>
     </g>
     <g id="line2d_42">
-     <path d="M 406.60153 72.223491 
-L 410.80153 72.223491 
-L 415.00153 72.223491 
+     <path d="M 406.453357 72.223491 
+L 410.653357 72.223491 
+L 414.853357 72.223491 
 " style="fill: none; stroke-dasharray: 2.96,1.28; stroke-dashoffset: 0; stroke: #333333; stroke-width: 0.8"/>
     </g>
     <g id="text_36">
-     <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: start" x="418.50153" y="74.673491" transform="rotate(-0 418.50153 74.673491)">Ne = 10,000 window</text>
+     <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: start" x="418.353357" y="74.673491" transform="rotate(-0 418.353357 74.673491)">Ne = 1e4 window</text>
     </g>
     <g id="line2d_43">
-     <path d="M 406.60153 82.292826 
-L 410.80153 82.292826 
-L 415.00153 82.292826 
+     <path d="M 406.453357 82.292826 
+L 410.653357 82.292826 
+L 414.853357 82.292826 
 " style="fill: none; stroke-dasharray: 0.8,1.32; stroke-dashoffset: 0; stroke: #333333; stroke-width: 0.8"/>
     </g>
     <g id="text_37">
-     <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: start" x="418.50153" y="84.742826" transform="rotate(-0 418.50153 84.742826)">Ne = 1e6 window</text>
+     <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: start" x="418.353357" y="84.742826" transform="rotate(-0 418.353357 84.742826)">Ne = 1e6 window</text>
     </g>
    </g>
   </g>

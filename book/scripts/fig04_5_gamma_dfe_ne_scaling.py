@@ -320,7 +320,7 @@ def main():
         boundary = 1.0 / (4.0 * n_e)
         ax_b.axvline(boundary, color="#333333", lw=0.8, ls=ls)
         print("  boundary |s|=1/(4Ne) at Ne=%.0e: %.6e" % (n_e, boundary))
-    ax_b.plot([], [], color="#333333", lw=0.8, ls="--", label="Ne = 10,000 window")
+    ax_b.plot([], [], color="#333333", lw=0.8, ls="--", label="Ne = 1e4 window")
     ax_b.plot([], [], color="#333333", lw=0.8, ls=":", label="Ne = 1e6 window")
     ax_b.set_xscale("log")
     ax_b.set_xlim(1.0e-8, 1.0e-2)
@@ -332,7 +332,7 @@ def main():
     ax_b.set_xlabel("Deleterious effect |s|")
     ax_b.set_ylabel("Density on log10 |s|")
     # Upper right, with the handles starting right of the dashed Ne = 10,000 line.
-    ax_b.legend(loc="upper right", bbox_to_anchor=(1.045, 1.0), frameon=False,
+    ax_b.legend(loc="upper right", bbox_to_anchor=(0.99, 1.0), frameon=False,
                 fontsize=7, handlelength=1.2, handletextpad=0.5, borderaxespad=0.3)
 
     ne_curve = np.logspace(3, 7, 81)
