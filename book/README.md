@@ -217,6 +217,9 @@ python -B fig61_1_tree_sequence_arg.py ../figures/ch61
 python -B fig61_2_supervised_ml_workflow.py ../figures/ch61
 python -B fig61_3_protein_structure_scale.py ../figures/ch61
 python -B fig61_4_sequence_to_function.py ../figures/ch61
+python -B fig62_1_crispr_dsb_repair_vs_prime_editing.py ../figures/ch62
+python -B fig62_2_anopheles_gene_drive_dynamics.py ../figures/ch62
+python -B fig62_3_minimal_bacterial_genome_reduction.py ../figures/ch62
 python -B appA_status_figures.py ../figures/appA
 ```
 
