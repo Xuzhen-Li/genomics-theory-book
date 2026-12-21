@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="453.543307pt" height="238.110236pt" viewBox="0 0 453.543307 238.110236" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-21T20:02:16.396011</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 238.110236 
+L 453.543307 238.110236 
+L 453.543307 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 26.804409 90.600945 
+L 199.967244 90.600945 
+Q 205.182992 90.600945 205.182992 85.541102 
+L 205.182992 53.15811 
+Q 205.182992 48.098268 199.967244 48.098268 
+L 26.804409 48.098268 
+Q 21.588661 48.098268 21.588661 53.15811 
+L 21.588661 85.541102 
+Q 21.588661 90.600945 26.804409 90.600945 
+z
+" clip-path="url(#pd2b3994e47)" style="fill: #fdf3e7; stroke: #f77e12; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 26.804409 147.271181 
+L 199.967244 147.271181 
+Q 205.182992 147.271181 205.182992 142.211339 
+L 205.182992 113.87622 
+Q 205.182992 108.816378 199.967244 108.816378 
+L 26.804409 108.816378 
+Q 21.588661 108.816378 21.588661 113.87622 
+L 21.588661 142.211339 
+Q 21.588661 147.271181 26.804409 147.271181 
+z
+" clip-path="url(#pd2b3994e47)" style="fill: #f0f0f0; stroke: #bfbfbf; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 26.804409 205.965354 
+L 199.967244 205.965354 
+Q 205.182992 205.965354 205.182992 200.905512 
+L 205.182992 170.546457 
+Q 205.182992 165.486614 199.967244 165.486614 
+L 26.804409 165.486614 
+Q 21.588661 165.486614 21.588661 170.546457 
+L 21.588661 200.905512 
+Q 21.588661 205.965354 26.804409 205.965354 
+z
+" clip-path="url(#pd2b3994e47)" style="fill: #dee4f0; stroke: #1f72ae; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 7.8px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle" x="113.385827" y="35.561448" transform="rotate(-0 113.385827 35.561448)">Engram tagging and optogenetic recall</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #a34f00" x="113.385827" y="58.960902" transform="rotate(-0 113.385827 58.960902)">1. Fear conditioning (Context A)</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 6.3px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #222222" transform="translate(54.385835 74.635363)">Sparse active dentate gyrus (DG) neurons</text>
+    <text style="font-size: 6.3px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #222222" transform="translate(56.482061 81.49215)">labelled with channelrhodopsin-2 (ChR2)</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #333333" x="113.385827" y="119.679012" transform="rotate(-0 113.385827 119.679012)">2. Neutral Context B (light OFF)</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 6.3px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #222222" transform="translate(41.425061 133.329537)">Tagged DG engram inactive → baseline exploration</text>
+    <text style="font-size: 6.3px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #222222" transform="translate(85.374944 140.186324)">(no fear expression)</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #1f72ae" x="113.385827" y="176.349249" transform="rotate(-0 113.385827 176.349249)">3. Neutral Context B (blue light ON)</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 6.3px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #222222" transform="translate(52.630694 191.011741)">Optogenetic reactivation of tagged DG cells</text>
+    <text style="font-size: 6.3px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #222222" transform="translate(62.1496 197.868528)">induces freezing (sufficient for recall)</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #6b6b6b" x="209.355591" y="222.918092" transform="rotate(-0 209.355591 222.918092)">Mouse DG engram schematic [2, 63]</text>
+   </g>
+   <g id="patch_5">
+    <path d="M 113.385827 92.597211 
+Q 113.385827 98.694991 113.385827 103.693381 
+" clip-path="url(#pd2b3994e47)" style="fill: none; stroke: #444444; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 115.985827 99.193381 
+L 113.385827 103.693381 
+L 110.785827 99.193381 
+z
+" clip-path="url(#pd2b3994e47)" style="fill: #444444; stroke: #444444; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 113.385827 149.267447 
+Q 113.385827 155.365227 113.385827 160.263673 
+" clip-path="url(#pd2b3994e47)" style="fill: none; stroke: #1f72ae; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 115.985827 155.763673 
+L 113.385827 160.263673 
+L 110.785827 155.763673 
+z
+" clip-path="url(#pd2b3994e47)" style="fill: #1f72ae; stroke: #1f72ae; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_7">
+    <path d="M 249.403465 100.72063 
+L 322.423937 100.72063 
+Q 327.639685 100.72063 327.639685 95.660787 
+L 327.639685 71.373543 
+Q 327.639685 66.313701 322.423937 66.313701 
+L 249.403465 66.313701 
+Q 244.187717 66.313701 244.187717 71.373543 
+L 244.187717 95.660787 
+Q 244.187717 100.72063 249.403465 100.72063 
+z
+" clip-path="url(#pc0f00188f3)" style="fill: #f0f0f0; stroke: #bfbfbf; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 357.891024 100.72063 
+L 430.911496 100.72063 
+Q 436.127244 100.72063 436.127244 95.660787 
+L 436.127244 71.373543 
+Q 436.127244 66.313701 430.911496 66.313701 
+L 357.891024 66.313701 
+Q 352.675276 66.313701 352.675276 71.373543 
+L 352.675276 95.660787 
+Q 352.675276 100.72063 357.891024 100.72063 
+z
+" clip-path="url(#pc0f00188f3)" style="fill: #edf8f4; stroke: #119b76; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 249.403465 151.319055 
+L 322.423937 151.319055 
+Q 327.639685 151.319055 327.639685 146.259213 
+L 327.639685 121.971969 
+Q 327.639685 116.912126 322.423937 116.912126 
+L 249.403465 116.912126 
+Q 244.187717 116.912126 244.187717 121.971969 
+L 244.187717 146.259213 
+Q 244.187717 151.319055 249.403465 151.319055 
+z
+" clip-path="url(#pc0f00188f3)" style="fill: #dee4f0; stroke: #1f72ae; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 357.891024 151.319055 
+L 430.911496 151.319055 
+Q 436.127244 151.319055 436.127244 146.259213 
+L 436.127244 121.971969 
+Q 436.127244 116.912126 430.911496 116.912126 
+L 357.891024 116.912126 
+Q 352.675276 116.912126 352.675276 121.971969 
+L 352.675276 146.259213 
+Q 352.675276 151.319055 357.891024 151.319055 
+z
+" clip-path="url(#pc0f00188f3)" style="fill: #f0f0f0; stroke: #bfbfbf; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 249.403465 201.91748 
+L 322.423937 201.91748 
+Q 327.639685 201.91748 327.639685 196.857638 
+L 327.639685 172.570394 
+Q 327.639685 167.510551 322.423937 167.510551 
+L 249.403465 167.510551 
+Q 244.187717 167.510551 244.187717 172.570394 
+L 244.187717 196.857638 
+Q 244.187717 201.91748 249.403465 201.91748 
+z
+" clip-path="url(#pc0f00188f3)" style="fill: #f6dede; stroke: #cc312c; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 357.891024 201.91748 
+L 430.911496 201.91748 
+Q 436.127244 201.91748 436.127244 196.857638 
+L 436.127244 172.570394 
+Q 436.127244 167.510551 430.911496 167.510551 
+L 357.891024 167.510551 
+Q 352.675276 167.510551 352.675276 172.570394 
+L 352.675276 196.857638 
+Q 352.675276 201.91748 357.891024 201.91748 
+z
+" clip-path="url(#pc0f00188f3)" style="fill: #f6dede; stroke: #cc312c; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 7.8px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle" x="340.15748" y="35.561448" transform="rotate(-0 340.15748 35.561448)">Systems consolidation over time</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 6.7px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #222222" transform="translate(263.206459 46.181309)">Initial learning</text>
+    <text style="font-weight: 700; font-size: 6.7px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #222222" transform="translate(273.628623 53.483)">(recent)</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 6.7px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #222222" transform="translate(368.151393 46.186085)">Remote memory</text>
+    <text style="font-weight: 700; font-size: 6.7px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #222222" transform="translate(371.511338 53.478224)">(consolidated)</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #333333" x="285.913701" y="77.077667" transform="rotate(-0 285.913701 77.077667)">Prefrontal cortex (PFC)</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 6.1px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #444444" transform="translate(263.032505 89.871971)">Silent / immature</text>
+    <text style="font-size: 6.1px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #444444" transform="translate(260.990435 96.511082)">engram generated</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #0b6e52" x="394.40126" y="77.077667" transform="rotate(-0 394.40126 77.077667)">Prefrontal cortex (PFC)</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 6.1px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #222222" transform="translate(364.907283 89.871971)">Mature active engram</text>
+    <text style="font-size: 6.1px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #222222" transform="translate(374.743057 96.511082)">(remote recall)</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #1f72ae" x="285.913701" y="127.676093" transform="rotate(-0 285.913701 127.676093)">Hippocampus (HPC)</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 6.1px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #222222" transform="translate(266.420388 140.470396)">Active engram</text>
+    <text style="font-size: 6.1px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #222222" transform="translate(249.981841 147.109508)">(supports PFC maturation)</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #555555" x="394.40126" y="127.676093" transform="rotate(-0 394.40126 127.676093)">Hippocampus (HPC)</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 6.1px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #444444" transform="translate(375.58419 140.470396)">Silent engram</text>
+    <text style="font-size: 6.1px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #444444" transform="translate(367.616541 147.109508)">(no longer required)</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #b0201c" x="285.913701" y="178.269955" transform="rotate(-0 285.913701 178.269955)">Basolateral amygdala</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 6.1px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="285.913701" y="194.388377" transform="rotate(-0 285.913701 194.388377)">Active fear engram</text>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #b0201c" x="394.40126" y="178.269955" transform="rotate(-0 394.40126 178.269955)">Basolateral amygdala</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 6.1px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #222222" transform="translate(374.907947 191.068821)">Active engram</text>
+    <text style="font-size: 6.1px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #222222" transform="translate(379.481518 197.707933)">maintained</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #6b6b6b" x="436.127244" y="222.918092" transform="rotate(-0 436.127244 222.918092)">Systems consolidation schematic [2, 59]</text>
+   </g>
+   <g id="patch_13">
+    <path d="M 329.641432 83.517165 
+Q 340.158777 83.517165 349.476788 83.517165 
+" clip-path="url(#pc0f00188f3)" style="fill: none; stroke: #119b76; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 344.976788 80.917165 
+L 349.476788 83.517165 
+L 344.976788 86.117165 
+z
+" clip-path="url(#pc0f00188f3)" style="fill: #119b76; stroke: #119b76; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 329.641432 134.115591 
+Q 340.158777 134.115591 349.576733 134.115591 
+" clip-path="url(#pc0f00188f3)" style="fill: none; stroke-dasharray: 4.07,1.76; stroke-dashoffset: 0; stroke: #6b6b6b; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 345.076733 131.515591 
+L 349.576733 134.115591 
+L 345.076733 136.715591 
+z
+" clip-path="url(#pc0f00188f3)" style="fill: #6b6b6b; stroke-dasharray: 4.07,1.76; stroke-dashoffset: 0; stroke: #6b6b6b; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 317.025842 116.296446 
+Q 340.1584 108.81608 362.339998 101.643227 
+" clip-path="url(#pc0f00188f3)" style="fill: none; stroke-dasharray: 1,1.65; stroke-dashoffset: 0; stroke: #1f72ae; stroke-linecap: round"/>
+    <path d="M 357.258323 100.553927 
+L 362.339998 101.643227 
+L 358.858272 105.50167 
+z
+" clip-path="url(#pc0f00188f3)" style="fill: #1f72ae; stroke-dasharray: 1,1.65; stroke-dashoffset: 0; stroke: #1f72ae; stroke-linecap: round"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 329.641432 184.714016 
+Q 340.158777 184.714016 349.476788 184.714016 
+" clip-path="url(#pc0f00188f3)" style="fill: none; stroke: #cc312c; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 344.976788 182.114016 
+L 349.476788 184.714016 
+L 344.976788 187.314016 
+z
+" clip-path="url(#pc0f00188f3)" style="fill: #cc312c; stroke: #cc312c; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+  </g>
+  <g id="text_25">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: start" x="6.80315" y="16.944327" transform="rotate(-0 6.80315 16.944327)">a</text>
+  </g>
+  <g id="text_26">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: start" x="231.307087" y="16.944327" transform="rotate(-0 231.307087 16.944327)">b</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pd2b3994e47">
+   <rect x="9.070866" y="23.811024" width="208.629921" height="202.393701"/>
+  </clipPath>
+  <clipPath id="pc0f00188f3">
+   <rect x="235.84252" y="23.811024" width="208.629921" height="202.393701"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -203,6 +203,9 @@ python -B fig57_1_selection_force_evolutionary_theories.py ../figures/ch57
 python -B fig57_2_mortality_diversity_extrinsic_scaling.py ../figures/ch57
 python -B fig57_3_epigenetic_clocks_noise_mortality.py ../figures/ch57
 python -B fig57_4_hallmarks_interventions_plant_ageing.py ../figures/ch57
+python -B fig58_1_predictive_processing_visuomotor_mismatch.py ../figures/ch58
+python -B fig58_2_engram_labelling_systems_consolidation.py ../figures/ch58
+python -B fig58_3_drosophila_connectome_constrained_models.py ../figures/ch58
 python -B fig60_1_variation_graph_sv.py ../figures/ch60
 python -B fig60_2_complete_chromosome.py ../figures/ch60
 python -B fig60_3_sv_counts_technologies.py ../figures/ch60
