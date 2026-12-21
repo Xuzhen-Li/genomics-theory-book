@@ -22,6 +22,9 @@
 ```bash
 cd book/scripts
 python -B ch01_mendel_figures.py ../figures/ch01
+python -B fig01_4_polygenic_convergence.py ../figures/ch01
+python -B fig01_5_mendel_f2_counts.py ../figures/ch01
+python -B fig01_6_haldane_tetrasomic.py ../figures/ch01
 python -B ch02_hwe_figures.py ../figures/ch02
 python -B ch03_neutral_figures.py ../figures/ch03
 python -B fig03_3_fixation_neutral_identities.py ../figures/ch03
