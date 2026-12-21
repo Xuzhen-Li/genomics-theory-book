@@ -35,6 +35,7 @@
 - **遗传力取决于估计方法。** 家系设计可能因共享环境或互作而偏高 [18, 19]，显著位点解释的方差也不是全部遗传贡献（[第 30 章](30-missing-heritability-omnigenic.zh.md)）。
 - **无性繁殖作物有其特殊性。** 克隆之间的差异不是分离（[第 1 章](01-mendelian-inheritance.zh.md)）；克隆之间的体细胞变异不是群体多态（[第 6 章](06-molecular-clock.zh.md)）；无性繁殖作物不是冻结的基因组（[第 11 章](11-muller-ratchet-sex.zh.md)）；在霞多丽中，每七个基因就有一个因结构变异而处于半合子状态 [20]（[第 29 章](29-pangenomes-organelle-transfer-hgt.zh.md)）；不同的甲基化序列背景追踪克隆谱系的能力也不同（[第 28 章](28-transgenerational-epigenetic-inheritance.zh.md)）。
 - **孟德尔比例是基线，不是普遍计数。** 孟德尔的七组 F2 计数接近 3:1，但仅凭接近并不能证明数据是伪造的（[第 1 章](01-mendelian-inheritance.zh.md)）。原始重组率不是图距，四倍体双显性杂合子不会给出二倍体的 3:1 比例，细胞器基因组也并不总由母本传递（[第 1 章](01-mendelian-inheritance.zh.md)）。
+- **杂种不亲和并不从适合度低谷开始。** Bateson–Dobzhansky–Muller 模型允许每个谱系保持适合，不适合的组合只在杂种中出现（[第 27 章](27-dobzhansky-muller-incompatibilities.zh.md)）。杂种适合度的二次方下降本身也不是雪球效应，因为年轻物种对之间的杂种优势可以造成滞后。章内图中的示意性雪球概率也不是 Orr 和 Turelli 估计的每对约 10⁻⁶。
 
 ## A.5 术语与符号表
 
@@ -66,7 +67,7 @@
 
 ## A.6 图索引
 
-全书有 30 幅转载图，每幅都以 CC BY 4.0 发表并在图注中注明出处；另有 55 幅为本书绘制的图，脚本在 `book/scripts/` 中；还有 1 幅根据已发表数值重绘；此外还有下面的图 A.1。
+全书有 30 幅转载图，每幅都以 CC BY 4.0 发表并在图注中注明出处；另有 61 幅为本书绘制的图，脚本在 `book/scripts/` 中；还有 1 幅根据已发表数值重绘；此外还有下面的图 A.1。
 
 | 章 | 图 | 类型 | 文件 |
 |---|---|---|---|
@@ -134,6 +135,10 @@
 | [18](18-drift-barrier-mutational-hazard.zh.md) | 18.2 | 本书绘制 | [fig18_2_drift_barrier.png](../figures/ch18/fig18_2_drift_barrier.png) |
 | [19](19-gene-duplication-ohno-subfunctionalization.zh.md) | 19.1 | 转载（Qiao 2019, Fig. 3） | [qiao2019_fig3.png](../figures/ch19/published/qiao2019_fig3.png) |
 | [19](19-gene-duplication-ohno-subfunctionalization.zh.md) | 19.2 | 本书绘制 | [fig19_2_subfunctionalization.png](../figures/ch19/fig19_2_subfunctionalization.png) |
+| [19](19-gene-duplication-ohno-subfunctionalization.zh.md) | 19.3 | 本书绘制 | [fig19_3_duplicate_fate_routes.png](../figures/ch19/fig19_3_duplicate_fate_routes.png) |
+| [19](19-gene-duplication-ohno-subfunctionalization.zh.md) | 19.4 | 本书绘制 | [fig19_4_plant_retention_asymmetry.png](../figures/ch19/fig19_4_plant_retention_asymmetry.png) |
+| [19](19-gene-duplication-ohno-subfunctionalization.zh.md) | 19.5 | 本书绘制 | [fig19_5_duplicate_halflife_survival.png](../figures/ch19/fig19_5_duplicate_halflife_survival.png) |
+| [19](19-gene-duplication-ohno-subfunctionalization.zh.md) | 19.6 | 本书绘制 | [fig19_6_walsh_neo_versus_pseudo.png](../figures/ch19/fig19_6_walsh_neo_versus_pseudo.png) |
 | [20](20-gene-balance-dosage.zh.md) | 20.1 | 转载（Cheng 2012, Fig. 3） | [cheng2012_fig3.png](../figures/ch20/published/cheng2012_fig3.png) |
 | [20](20-gene-balance-dosage.zh.md) | 20.2 | 本书绘制 | [fig20_2_reciprocal_retention.png](../figures/ch20/fig20_2_reciprocal_retention.png) |
 | [21](21-polyploidy-dead-end.zh.md) | 21.1 | 转载（One Thousand Plant Transcriptomes Initiative 2019, Fig. 4） | [onekp2019_fig4.png](../figures/ch21/published/onekp2019_fig4.png) |
@@ -150,6 +155,8 @@
 | [26](26-sex-chromosomes-y-degeneration-haldane.zh.md) | 26.2 | 本书绘制 | [fig26_2_haldane_dominance.png](../figures/ch26/fig26_2_haldane_dominance.png) |
 | [27](27-dobzhansky-muller-incompatibilities.zh.md) | 27.1 | 转载（Zuellig 2018, Fig. 7） | [zuellig2018_fig7.png](../figures/ch27/published/zuellig2018_fig7.png) |
 | [27](27-dobzhansky-muller-incompatibilities.zh.md) | 27.2 | 本书绘制 | [fig27_2_dmi_snowball.png](../figures/ch27/fig27_2_dmi_snowball.png) |
+| [27](27-dobzhansky-muller-incompatibilities.zh.md) | 27.3 | 本书绘制 | [fig27_3_bdmi_fitness_ridge.png](../figures/ch27/fig27_3_bdmi_fitness_ridge.png) |
+| [27](27-dobzhansky-muller-incompatibilities.zh.md) | 27.4 | 本书绘制 | [fig27_4_higher_order_snowball.png](../figures/ch27/fig27_4_higher_order_snowball.png) |
 | [28](28-transgenerational-epigenetic-inheritance.zh.md) | 28.1 | 转载（Hagmann 2015, Fig. 2） | [hagmann2015_fig2.png](../figures/ch28/published/hagmann2015_fig2.png) |
 | [28](28-transgenerational-epigenetic-inheritance.zh.md) | 28.2 | 本书绘制 | [fig28_2_epiallele_decay.png](../figures/ch28/fig28_2_epiallele_decay.png) |
 | [29](29-pangenomes-organelle-transfer-hgt.zh.md) | 29.1 | 转载（Golicz 2016, Fig. 2） | [golicz2016_fig2.png](../figures/ch29/published/golicz2016_fig2.png) |

@@ -55,6 +55,10 @@ python -B ch10_genetic_load_figures.py ../figures/ch10
 python -B fig10_3_haldane_muller_dominance.py ../figures/ch10
 python -B fig10_4_inbreeding_masked_load.py ../figures/ch10
 python -B ch11_muller_ratchet_figures.py ../figures/ch11
+python -B fig11_3_haigh_click_rate_phase.py ../figures/ch11
+python -B fig11_4_hill_robertson_cost_of_sex.py ../figures/ch11
+python -B fig11_5_haigh_recombination_transition.py ../figures/ch11
+python -B fig11_6_epistasis_fisher_muller.py ../figures/ch11
 python -B ch12_introgression_figures.py ../figures/ch12
 python -B fig12_3_abba_baba_fd.py ../figures/ch12
 python -B fig12_4_recombination_barrier.py ../figures/ch12
@@ -86,6 +90,8 @@ python -B fig18_4_error_rate_barriers.py ../figures/ch18
 python -B ch19_duplication_figures.py ../figures/ch19
 python -B fig19_3_duplicate_fate_routes.py ../figures/ch19
 python -B fig19_4_plant_retention_asymmetry.py ../figures/ch19
+python -B fig19_5_duplicate_halflife_survival.py ../figures/ch19
+python -B fig19_6_walsh_neo_versus_pseudo.py ../figures/ch19
 python -B ch20_gene_balance_figures.py ../figures/ch20
 python -B fig20_3_complex_assembly.py ../figures/ch20
 python -B fig20_4_ohnolog_cnv.py ../figures/ch20
@@ -110,6 +116,8 @@ python -B ch26_sex_chromosome_figures.py ../figures/ch26
 python -B fig26_3_faster_x_ne_scaling.py ../figures/ch26
 python -B fig26_4_strata_degeneration.py ../figures/ch26
 python -B ch27_dmi_figures.py ../figures/ch27
+python -B fig27_3_bdmi_fitness_ridge.py ../figures/ch27
+python -B fig27_4_higher_order_snowball.py ../figures/ch27
 python -B ch28_epigenetic_inheritance_figures.py ../figures/ch28
 python -B fig28_3_inter_vs_transgenerational.py ../figures/ch28
 python -B fig28_4_sequence_vs_epiallele.py ../figures/ch28
