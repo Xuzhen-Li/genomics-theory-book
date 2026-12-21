@@ -8,17 +8,21 @@
 
 ### 11.1.1 理论的陈述
 
-Muller 在 1964 年提出，没有重组的群体会不可逆地积累有害突变：一旦每个基因组都至少带有一个突变，无突变类只能靠回复突变恢复 [1]。Haigh 定量分析了棘轮；关键量是负荷最少类的大小 n0 = N exp(−U/s)，其中 N 为群体大小，U 为基因组有害突变率，s 为选择系数 [3]。Felsenstein 表明，关于重组是否有利的长期争论取决于群体大小：有限群体模型发现了优势，无限群体模型则没有，因为优势来自打破由漂变产生的随机连锁不平衡，即 Hill–Robertson 效应 [2]。Hill 和 Robertson 早在 1966 年就表明，在有限群体中，当一个连锁位点也处于选择之下时，另一位点上的选择效率会下降 [65]。Barton 随后计算，连锁的有害突变会使一个弱有利等位基因的固定概率大约降至原来的 exp(−2U/R)，其中 R 是以摩尔根计的图谱长度（图 11.4） [66]。然而，解释有性生殖的持续存在面临沉重的群体统计学代价：在雌雄异体且性比相等的异交群体中，Maynard Smith 推论，无性雌性避免了在雄性后代上的投入，若其他条件相同，这会产生预期的两倍“雄性代价” [72, 73]。在一项实验中，天然混合群体里无性螺类频率的上升与两倍代价的预测值高度吻合 [50]。如果存在这种量级的代价，有性生殖的益处就必须足够大，它才能演化出来并得以维持 [45, 67]。
+Muller 在 1932 年提出，有性生殖可以把出现在不同谱系中的有利突变组合起来；他又在 1964 年提出，没有重组的群体会不可逆地积累有害突变：一旦每个基因组都至少带有一个突变，无突变类只能靠回复突变恢复 [1, 104]。Haigh 定量分析了棘轮。在适合度相乘时，大型单倍体群体的突变–选择平衡使突变数呈均值为 U/s 的泊松分布，因此负荷最少类的期望大小是 n0 = N exp(−U/s)，其中 N 为群体大小，U 为基因组有害突变率，s 为选择系数 [3]。一次转动就是这一类的随机丢失。Gessler 表明，当 n0 < 1 时，离散的负荷最少类甚至不能作为确定性平衡被维持，突变压力本身就会去掉最优类 [117]。Felsenstein 表明，关于重组是否有利的长期争论取决于群体大小：有限群体模型发现了优势，无限群体模型则没有，因为优势来自打破由漂变产生的随机连锁不平衡，即 Hill–Robertson 效应 [2]。Hill 和 Robertson 早在 1966 年就表明，在有限群体中，当一个连锁位点也处于选择之下时，另一位点上的选择效率会下降 [65]。Barton 随后计算，连锁的有害突变会使一个弱有利等位基因的固定概率大约降至原来的 exp(−2U/R)，其中 R 是以摩尔根计的图谱长度（图 11.4） [66]。
+
+Fisher–Muller 论证是关于有利突变的对应主张。在无性群体中，两个有利突变只有当其中一个出现在携带另一个突变的个体的后代中时才能都被纳入；重组可以把出现在不同背景上的突变组合起来 [104, 108]。Crow 和 Kimura 把这一优势写成公式，并发现当双突变体比任一单突变体更有利、效应较小、突变较频繁且群体较大时，这一优势最大 [108]。Maynard Smith 表明，这一优势取决于变异如何产生：如果在均匀环境中仅由突变提供变异，有性生殖不一定加快适应；而由不同环境中不同选择维持的变异，可以使有性生殖变得有利 [109]。
+
+然而，解释有性生殖的持续存在面临沉重的群体统计学代价：在雌雄异体且性比相等的异交群体中，Maynard Smith 推论，无性雌性避免了在雄性后代上的投入，若其他条件相同，这会产生预期的两倍“雄性代价” [72, 73]。在一项实验中，天然混合群体里无性螺类频率的上升与两倍代价的预测值高度吻合 [50]。如果存在这种量级的代价，有性生殖的益处就必须足够大，它才能演化出来并得以维持 [45, 67]。
 
 ### 11.1.2 历史与关键论文
 
-此后出现了关于有性生殖优势的其他理论以及对连锁选择的细化。Kondrashov 在 1982 年和 1984 年提出，协同上位——即每增加一个有害突变，适合度下降得比上一个更多——使有性群体比无性群体更有效地清除突变，并且当基因组有害突变率很高时，这一优势可以抵消两倍代价 [69, 70]。他 1988 年发表于 Nature 的论文重述了确定性突变假说：如果每个基因组每代的有害突变率超过 1，有性群体中对这些突变更高效的选择就可能维持有性生殖 [6]。Charlesworth 在 1990 年表明，仅有突变–选择平衡并不会自动有利于有性生殖，除非存在上位或其他相互作用 [88]。Lynch 等在 1993 年描述了突变熔毁：适合度下降使群体变小，进而使棘轮加速 [5]。Stephan、Chao 和 Smale 推导了转动速率的扩散近似，并区分了等待时间随 n0 线性增长的区间与更接近指数增长的区间 [68]。Peck 在 1994 年表明，在很大的无性群体中，频繁的有害突变使新的有利突变更容易丢失，因此有性群体能够适应得更快，即“垃圾中的红宝石”效应 [7]。Otto 和 Barton 分析了重组如何解除由连锁选择位点造成的自然选择限制 [87]。West、Lively 和 Read 在 1999 年认为，突变机制和环境机制可能共同起作用 [9]。Gordo 和 Charlesworth 在 2000 年推导了 n0 较大时棘轮速度的近似，并表明 n0 远大于 100 时棘轮仍能以显著的速度转动 [4, 76]；来自强有害突变的背景选择还会进一步加快轻度有害突变的积累 [77]。Otto 和 Lenormand 在 2002 年综述了这些突变理论和生态理论如何竞相解释有性生殖的悖论 [67]。2007 年，Desai 和 Fisher 分析了无性群体中同时出现的有利突变，发现克隆干扰使稳态适合度变异和适应速率仅随群体大小和突变率呈对数增长 [41]。Otto 在 2009 年总结了包含漂变、空间结构和波动选择的模型如何阐明有性生殖受青睐的条件 [10]。Van Valen 的红皇后假说把协同进化的敌害看作不断恶化的环境 [75]；Hamilton 把寄生压力建模为频率依赖选择，这种选择即使面对两倍代价也可以有利于有性生殖 [95]，后来的综述则把有性生殖视为抵抗寄生者的适应 [100]。Bell 的纠缠河岸假说则强调拥挤生态位中遗传相似同胞之间的竞争 [74]。Lively 对有性与孤雌生殖螺类的野外比较与寄生压力相符，而与多变的物理环境不符 [92]。Morran 等后来用实验表明，宿主–寄生者协同进化会选择双亲本有性生殖 [8]。2011 年，Neher 和 Shraiman 对存在罕见重组的大型兼性异交群体进行了建模，表明遗传牵连会降低选择效率 [43]。2012 年，Weissman 和 Barton 对单倍体有性群体中干扰对适应性替代的限制进行了建模 [44]，而 Lehtonen、Jennions 和 Kokko 综述了有性生殖的代价如何产生以及如何随情境变化 [45]。2013 年，Neher 综述了快速多位点适应，在这种情形下遗传牵连压过漂变，多重合并溯祖过程取代了 Kingman 溯祖过程 [42]。Kondrashov 把两性生殖优势的假说分为突变类和生态类，这一划分至今仍组织着这场争论 [71]。
+此后出现了关于有性生殖优势的其他理论以及对连锁选择的细化。Pamilo、Nei 和 Li 在 1987 年表明，有性和无性群体积累有利和有害突变的速率取决于突变数的方差，而重组能部分恢复被选择降低的方差 [115]。Kondrashov 在 1982 年和 1984 年提出，协同上位——即每增加一个有害突变，适合度下降得比上一个更多——使有性群体比无性群体更有效地清除突变，并且当基因组有害突变率很高时，这一优势可以抵消两倍代价 [69, 70]。他 1988 年发表于 Nature 的论文重述了确定性突变假说：如果每个基因组每代的有害突变率超过 1，有性群体中对这些突变更高效的选择就可能维持有性生殖 [6]。在适合度相乘的无限单倍体模型中，突变–选择平衡时的平均适合度是 exp(−U)，与群体是否重组无关；因此有性生殖的优势需要上位或有限群体 [6, 88]。Charlesworth 在 1990 年表明，仅有突变–选择平衡并不会自动有利于有性生殖，除非存在上位或其他相互作用 [88]。Lynch 和 Gabriel 在 1990 年描述了突变熔毁，Lynch 等在 1993 年再次陈述：适合度下降使群体变小，进而使棘轮加速 [5, 113]。Gabriel、Lynch 和 Bürger 随后把棘轮与灭绝时间连在一起，并发现中等大小的选择系数可以使这一时间最短 [114]。Stephan、Chao 和 Smale 推导了转动速率的扩散近似，并区分了等待时间随 n0 线性增长的区间与更接近指数增长的区间 [68]。Higgs 和 Woodcock 把棘轮速率与突变数分布的矩以及无性群体的谱系联系在一起 [116]。Peck 在 1994 年表明，在很大的无性群体中，频繁的有害突变使新的有利突变更容易丢失，因此有性群体能够适应得更快，即“垃圾中的红宝石”效应 [7]。Kondrashov 在 1994 年提出，足够强的协同上位可以使棘轮停下，因为随着突变积累，负荷最少类会增大 [129]；后来用效应分布做的工作发现，这种停顿并不普遍 [28]。Otto 和 Barton 分析了重组如何解除由连锁选择位点造成的自然选择限制 [87]。West、Lively 和 Read 在 1999 年认为，突变机制和环境机制可能共同起作用 [9]。Gordo 和 Charlesworth 在 2000 年推导了 n0 较大时棘轮速度的近似，并表明 n0 远大于 100 时棘轮仍能以显著的速度转动 [4, 76]；来自强有害突变的背景选择还会进一步加快轻度有害突变的积累 [77]。Charlesworth、Morgan 和 Charlesworth 此前已经表明，有害突变会通过背景选择降低连锁的中性多样性 [118]。Otto 和 Lenormand 在 2002 年综述了这些突变理论和生态理论如何竞相解释有性生殖的悖论 [67]。Rouzine、Wakeley 和 Coffin 把无性适应和棘轮处理为速度取决于群体大小的行波，或孤立波 [101]。2007 年，Desai 和 Fisher 分析了无性群体中同时出现的有利突变，发现克隆干扰使稳态适合度变异和适应速率仅随群体大小和突变率呈对数增长 [41]。Jain 推导了有无协同上位时两次转动之间时间的扩散表达式 [102]。Otto 在 2009 年总结了包含漂变、空间结构和波动选择的模型如何阐明有性生殖受青睐的条件 [10]。Van Valen 的红皇后假说把协同进化的敌害看作不断恶化的环境 [75]；Hamilton 把寄生压力建模为频率依赖选择，这种选择即使面对两倍代价也可以有利于有性生殖 [95]，后来的综述则把有性生殖视为抵抗寄生者的适应 [100, 119]。Bell 的纠缠河岸假说则强调拥挤生态位中遗传相似同胞之间的竞争 [74]。Lively 对有性与孤雌生殖螺类的野外比较与寄生压力相符，而与多变的物理环境不符 [92]。Dybdahl 和 Lively 随后在五年中追踪克隆和寄生者，发现先前常见的克隆受到滞后的感染 [128]。Morran 等后来用实验表明，宿主–寄生者协同进化会选择双亲本有性生殖 [8]。Barton 和 Otto 表明，即使没有上位，漂变产生的连锁不平衡也可以选择更高的重组 [112]。Roze 和 Barton 把 Hill–Robertson 带来的重组优势量化为更高的固定概率和更快的扫荡 [105]。2011 年，Neher 和 Shraiman 对存在罕见重组的大型兼性异交群体进行了建模，表明遗传牵连会降低选择效率 [43]。2012 年，Neher 和 Shraiman 推导了计入最适类波动之后选择恢复延迟的棘轮速率表达式 [103]；Weissman 和 Barton 对单倍体有性群体中干扰对适应性替代的限制进行了建模 [44]；而 Lehtonen、Jennions 和 Kokko 综述了有性生殖的代价如何产生以及如何随情境变化 [45]。2013 年，Neher 综述了快速多位点适应，在这种情形下遗传牵连压过漂变，多重合并溯祖过程取代了 Kingman 溯祖过程 [42]。Kondrashov 把两性生殖优势的假说分为突变类和生态类，这一划分至今仍组织着这场争论 [71]。
 
 ## 11.2 预测
 
 ### 11.2.1 转动
 
-在无性群体中，每个基因组的最少突变数阶梯式上升，n0 小时最快，因此小群体、高 U 和弱 s 会使棘轮加速（图 11.2 和图 11.3） [3, 4, 68]。当 n0 远小于 1 时，负荷最少类很少存在，转动频繁；当 n0 很大时棘轮减慢，但 Gordo 和 Charlesworth 发现，即使 n0 明显高于 100，棘轮仍能以具有生物学意义的速度转动 [4, 76]。如果平均适合度下降到使群体本身缩小，棘轮与群体动态会相互加强，形成突变熔毁 [5]。
+在无性群体中，每个基因组的最少突变数阶梯式上升，n0 小时最快，因此小群体、高 U 和弱 s 会使棘轮加速（图 11.2、图 11.3 和图 11.5） [3, 4, 68]。Haigh 公式在 N = 200、U/s = 5 时给出 n0 = 1.3476，在 N = 8,000、同一 U/s 时给出 n0 = 53.9036（图 11.5a）。在 s = 0.02 的本章模拟中，N = 200 时平均转动速率从 U/s = 2 的每 1,000 代 7.812 次升到 U/s = 10 的 75.625 次，而 N = 8,000 时同一范围给出每 1,000 代 0.000 次和 25.417 次（图 11.5b）。这一转变很陡：一旦 n0 降到 1 的量级，转动就变得频繁。当 n0 远小于 1 时，负荷最少类很少存在，转动频繁；当 n0 很大时棘轮减慢，但 Gordo 和 Charlesworth 发现，即使 n0 明显高于 100，棘轮仍能以具有生物学意义的速度转动 [4, 76]。Neher 和 Shraiman 表明，缩小最适类的一次波动要经过延迟才降低平均适合度，因此选择的恢复力也延迟，棘轮比朴素的扩散处理所预测的更快 [103]。如果平均适合度下降到使群体本身缩小，棘轮与群体动态会相互加强，形成突变熔毁 [5, 113, 114]。
 
 ### 11.2.2 分子特征
 
@@ -26,11 +30,13 @@ Muller 在 1964 年提出，没有重组的群体会不可逆地积累有害突�
 
 ### 11.2.3 挽救
 
-重组（即使是罕见的有性生殖）、基因转换、回复或补偿突变以及谱系间的选择应能减慢或停止棘轮 [13, 14]。
+重组（即使是罕见的有性生殖）、基因转换、回复或补偿突变以及谱系间的选择应能减慢或停止棘轮 [13, 14]。在 N = 1,200、U = 0.12、s = 0.02 因而 n0 = 2.97 的单倍体模拟中，不可逆转动速率从无重组时的每 1,000 代 18.203 次，降到重组概率 0.002 时的 3.906 次和概率 0.20 时的 0.078 次；同一范围内，运行结束时的平均适合度从 0.46633 升到 0.88934（图 11.5c）。因此，少量重组就足以恢复被漂变去掉的负荷最少类。
 
 ### 11.2.4 有性生殖的优势随群体增大
 
-许多选择位点之间的 Hill–Robertson 干扰给有性生殖和重组带来的优势随群体大小增加，这与棘轮本身不同 [15, 65]。Barton 的近似预测，当连锁有害突变增多或图谱长度缩短时，弱有利等位基因的固定概率下降（图 11.4） [66]。在罕见重组的模型中，遗传牵连会削弱选择 [43]，而单倍体有性模型中的干扰可能使适应性替代受重组限制 [44]；在户外大型围隔实验中，无性个体频率的上升与两倍雄性代价高度吻合 [50]。Kondrashov 的确定性模型还预测，当 U 大于 1 且上位为协同时会有进一步的优势，因为有性生殖能重新产生突变较少的基因组，而近乎截断的选择可以保留它们 [6, 69, 70]。
+许多选择位点之间的 Hill–Robertson 干扰给有性生殖和重组带来的优势随群体大小增加，这与棘轮本身不同 [15, 65]。Barton 的近似预测，当连锁有害突变增多或图谱长度缩短时，弱有利等位基因的固定概率下降（图 11.4） [66]。Hartfield 和 Otto 计算，有害等位基因可以随连锁的有利等位基因搭便车而固定，从而增加固定负荷，而重组会降低这一负荷 [130]。在罕见重组的模型中，遗传牵连会削弱选择 [43]，而单倍体有性模型中的干扰可能使适应性替代受重组限制 [44]；在户外大型围隔实验中，无性个体频率的上升与两倍雄性代价高度吻合 [50]。Kondrashov 的确定性模型还预测，当 U 大于 1 且上位为协同时会有进一步的优势，因为有性生殖能重新产生突变较少的基因组，而近乎截断的选择可以保留它们 [6, 69, 70]。
+
+图 11.6 在适合度为 exp(−s k^α)、s = 0.03 的无限单倍体模型中记录了这一对照。效应相乘、α = 1 时，有性和无性平衡重合：U = 1.00 时二者的平均适合度都是 0.36788，等于 exp(−U)，平均突变数都是 33.8358。协同上位、α = 1.25 时，U = 1.00 的无性平均适合度仍是 0.36788，而有性平均适合度是 0.43796，有性平均突变数是 14.5670，无性是 16.9371。拮抗上位、α = 0.80 时，次序反过来：U = 1.00 时有性平均适合度是 0.28785，有性平均突变数是 105.9663，而无性分别是 0.36788 和 80.7197（图 11.6a、b）。同一图还记录了重组在有限群体中的两项优势。在双位点 Fisher–Muller 模拟中，双有利突变体达到频率 0.50 的平均等待时间从重组概率 0 时的 994.30 代，降到概率 0.01 时的 84.00 代和概率 0.50 时的 25.25 代（图 11.6c） [104, 108]。当效应为 0.04 的有利等位基因以耦合方式与效应为 0.03 的有害等位基因一起出现时，其固定概率在无重组时为 0.01640，在重组概率 0.50 时为 0.06440，接近但仍低于单位点数值 2s = 0.08（图 11.6d） [65, 66, 130]。
 
 ## 11.3 支持证据
 
@@ -40,11 +46,11 @@ Chao 在 20 个 RNA 噬菌体 φ6 谱系中发现，棘轮导致适合度显著�
 
 ### 11.3.2 有性生殖加快适应
 
-在实验酵母群体中，有性生殖通过减轻克隆干扰改变了被固定的突变，并阻止明显有害的突变随有利突变搭便车而固定 [18]。与一种细菌病原体协同进化使秀丽隐杆线虫的异交增加，并使专性自交群体走向灭绝 [8]。
+在实验酵母群体中，有性生殖通过减轻克隆干扰改变了被固定的突变，并阻止明显有害的突变随有利突变搭便车而固定 [18]。Goddard、Godfray 和 Burt 发现，有性生殖提高了实验酵母群体中自然选择的效率 [127]。Colegrave 报道，有性生殖解除了衣藻中进化的速度限制 [126]。Cooper 发现，在突变率较高、有利突变相互竞争固定时，Escherichia coli 中由质粒介导的重组使适应速率的提高大约达到低突变率处理的三倍 [111]。与一种细菌病原体协同进化使秀丽隐杆线虫的异交增加，并使专性自交群体走向灭绝 [8]。
 
 ### 11.3.3 性染色体
 
-Charlesworth 在 1978 年提出，不重组 Y 染色体上的 Muller 棘轮会不断提高平均 Y 染色体所携带的突变位点数，并有利于剂量补偿的演化 [94]。Charlesworth 和 Charlesworth 随后综述了重组抑制、遗传搭车和棘轮如何共同推动 Y 染色体退化 [90]。米兰达果蝇（Drosophila miranda）的新 Y 染色体在约 175 万年内丢失了约一半基因，功能丧失突变的积累速度大部分可由棘轮解释 [19]。人类 Y 染色体的雄性特异区是由离散序列类别组成的镶嵌结构，其中包括巨大的回文序列，而不是一条均匀退化的残迹 [99]。在八种哺乳动物中，幸存的祖先 Y 基因富含广泛表达、剂量敏感的调控因子，因此基因丢失并不是随机的 [93]。人类 Y 染色体的完整序列解析了此前缺失的扩增子区和异染色质区，并获得了现存基因集（包括新增的扩增子基因拷贝）[91]。一项对人类、其他灵长类、果蝇属物种和植物的基因组学、转录组学及比较研究的综述报道，Y 染色体由常染色体演化而来，并经历了大规模的基因退化 [46]。
+Charlesworth 在 1978 年提出，不重组 Y 染色体上的 Muller 棘轮会不断提高平均 Y 染色体所携带的突变位点数，并有利于剂量补偿的演化 [94]。Charlesworth 和 Charlesworth 随后综述了重组抑制、遗传搭车和棘轮如何共同推动 Y 染色体退化 [90]。米兰达果蝇（Drosophila miranda）的新 Y 染色体在约 175 万年内丢失了约一半基因，功能丧失突变的积累速度大部分可由棘轮解释 [19]。Bachtrog 等测序了超过 2.5 Mb 的新性连锁 DNA，发现新 Y 染色体 DNA 的很大一部分由重复序列和转座元件来源的序列组成，这是退化的早期基因组特征 [123]。人类 Y 染色体的雄性特异区是由离散序列类别组成的镶嵌结构，其中包括巨大的回文序列，而不是一条均匀退化的残迹 [99]。在八种哺乳动物中，幸存的祖先 Y 基因富含广泛表达、剂量敏感的调控因子，因此基因丢失并不是随机的 [93]。人类 Y 染色体的完整序列解析了此前缺失的扩增子区和异染色质区，并获得了现存基因集（包括新增的扩增子基因拷贝）[91]。一项对人类、其他灵长类、果蝇属物种和植物的基因组学、转录组学及比较研究的综述报道，Y 染色体由常染色体演化而来，并经历了大规模的基因退化 [46]。
 
 ### 11.3.4 内共生菌和细胞器
 
@@ -52,7 +58,7 @@ Charlesworth 在 1978 年提出，不重组 Y 染色体上的 Muller 棘轮会�
 
 ### 11.3.5 无性动物和植物
 
-六个无性 Timema 竹节虫谱系积累编码突变的速度是有性近缘种的 3.6 到 13.4 倍 [21]。在月见草属（Oenothera）中，十次向功能性无性遗传系统的转变都伴随更多的有害突变 [22]。在八对同域分布的有性和无融合生殖 Boechera 中，无融合生殖个体携带更多衍生突变，在保守位点上保留祖先等位基因的比例更低（图 11.1） [23]。五个独立起源的专性无性竹节虫谱系的从头组装转录组同样表明，与有性姊妹种相比，它们的有害突变积累更高、多态性更低，且 GC 偏向性基因转换停滞 [55]；一个物种水平选择模型表明，多样化速率下降的老化无性谱系可以维持有性生殖 [54]。五个独立演化的孤雌生殖 Timema 物种及其有性近缘种的参考基因组显示杂合度极度下降、群体常常遗传均一，以及正选择效率较低；转座元件负荷并未增加，作者将其归因于该属转座元件活性较低 [81]。
+六个无性 Timema 竹节虫谱系积累编码突变的速度是有性近缘种的 3.6 到 13.4 倍 [21]。在月见草属（Oenothera）中，十次向功能性无性遗传系统的转变都伴随更多的有害突变 [22]。在八对同域分布的有性和无融合生殖 Boechera 中，无融合生殖个体携带更多衍生突变，在保守位点上保留祖先等位基因的比例更低（图 11.1） [23]。五个独立起源的专性无性竹节虫谱系的从头组装转录组同样表明，与有性姊妹种相比，它们的有害突变积累更高、多态性更低，且 GC 偏向性基因转换停滞 [55]；一个物种水平选择模型表明，多样化速率下降的老化无性谱系可以维持有性生殖 [54]。五个独立演化的孤雌生殖 Timema 物种及其有性近缘种的参考基因组显示杂合度极度下降、群体常常遗传均一，以及正选择效率较低；转座元件负荷并未增加，作者将其归因于该属转座元件活性较低 [81]。在 Daphnia pulex 中，Paland 和 Lynch 发现，专性无性谱系线粒体蛋白质编码基因积累有害氨基酸替代的速率是有性谱系的四倍 [106]。Tucker 等随后分析了 11 个有性和 11 个无性 D. pulex 基因型，发现当前无性谱系很年轻，没有显示针对正在积累的突变的纯化选择，并且基因转换和缺失速率很高；他们的结论是，杂合性丢失而不是单独的 Muller 棘轮，可能限制这些克隆的寿命 [107]。在淡水螺 Potamopyrgus antipodarum 中，无性谱系积累突变的速度快于有性谱系 [122]，对有性和无性混合群体的长期取样也与寄生压力和克隆更替相符 [121]。King、Delph、Jokela 和 Lively 发现，有性螺类的频率在地理镶嵌中跟随寄生压力 [120]。
 
 ## 11.4 反面证据与难点
 
@@ -66,11 +72,11 @@ Allen 等发现选择限制了初级内共生菌中的棘轮，这应能解释�
 
 ### 11.4.3 上位
 
-Kondrashov 的确定性突变假说同时需要较高的基因组有害突变率和协同上位，这样有性群体在平衡时携带的突变才会少于无性群体 [6, 69, 70]。曾经认为协同上位会让棘轮停下；用突变效应分布（而不是单一效应）做的模拟表明并非如此 [28]。Charlesworth 的突变–选择分析同样发现，只有在受限的上位条件下重组才受青睐，单凭突变负荷并不够 [88]。
+Kondrashov 的确定性突变假说同时需要较高的基因组有害突变率和协同上位，这样有性群体在平衡时携带的突变才会少于无性群体 [6, 69, 70]。图 11.6 直接显示了这一要求：适合度相乘时有性和无性平衡重合，协同上位时有性生殖提高平均适合度，拮抗上位时有性生殖降低平均适合度。曾经认为协同上位会让棘轮停下 [129]；用突变效应分布（而不是单一效应）做的模拟表明并非如此 [28]，而 Jain 的扩散计算发现，对于他所分析的适合度函数，协同相互作用可以使棘轮速度迅速趋向零 [102]。Elena 和 Lenski 检验了细菌中有害突变之间的协同相互作用，没有发现确定性假说所要求的强协同 [124]。de Visser、Hoekstra 和 van den Ende 把偏度检验用于衣藻杂交，同样把协同上位当作经验问题，而不是默认前提 [125]。Charlesworth 的突变–选择分析同样发现，只有在受限的上位条件下重组才受青睐，单凭突变负荷并不够 [88]。
 
 ### 11.4.4 哪种机制支付了两倍代价？
 
-棘轮只在小群体或不重组的基因组中起作用 [15]，确定性突变理论需要每个基因组的有害突变率大于 1 并且存在协同上位 [6, 69]，红皇后只在少数系统中获得实验支持 [8, 92]。纠缠河岸假说预测，当遗传相似的后代相互竞争时有性生殖具有优势；这种情形在饱和、空间结构化的群体中最强，而当扩散混合基因型时较弱 [74]。Hill–Robertson 干扰可以在大群体中有利于重组，但这一优势的大小取决于选择位点的数目、效应大小和图谱长度 [65, 66, 87]。表明任何单一机制在自然群体中足够强的证据都很有限 [9, 10, 67]（图 11.4）。
+棘轮只在小群体或不重组的基因组中起作用 [15]，确定性突变理论需要每个基因组的有害突变率大于 1 并且存在协同上位 [6, 69]，红皇后只在少数系统中获得实验支持 [8, 92]。Kim 和 Orr 发现，有些 Fisher–Muller 统计量在有性和无性群体中出乎意料地相似，因此重组优势的大小取决于替代模型 [110]。纠缠河岸假说预测，当遗传相似的后代相互竞争时有性生殖具有优势；这种情形在饱和、空间结构化的群体中最强，而当扩散混合基因型时较弱 [74]。Hill–Robertson 干扰可以在大群体中有利于重组，但这一优势的大小取决于选择位点的数目、效应大小和图谱长度 [65, 66, 87, 105]。表明任何单一机制在自然群体中足够强的证据都很有限 [9, 10, 67]（图 11.4 和图 11.6）。
 
 ### 11.4.5 细胞谱系间的选择
 
@@ -116,7 +122,7 @@ McClintock 在玉米（*Zea mays*）中表明，断裂的染色体末端在某�
 
 ### 11.7.3 分析
 
-(1) 用外类群确定突变方向。(2) 比较年龄相近的有性和无性谱系中受约束位点与中性位点的突变比 [23]。(3) 检查隐蔽的有性生殖或基因转换，它们会减慢棘轮 [26]。(4) 在合理的 N、U 和 s 下模拟预期的转动次数，看观察到的过量是需要棘轮，还是只需 Ne 降低即可解释。脚本 [`scripts/ch11_muller_ratchet_figures.py`](../scripts/ch11_muller_ratchet_figures.py) 模拟三种群体大小下的转动（图 11.2）。
+(1) 用外类群确定突变方向。(2) 比较年龄相近的有性和无性谱系中受约束位点与中性位点的突变比 [23]。(3) 检查隐蔽的有性生殖或基因转换，它们会减慢棘轮 [26]。(4) 在合理的 N、U 和 s 下模拟预期的转动次数，看观察到的过量是需要棘轮，还是只需 Ne 降低即可解释。脚本 [`scripts/ch11_muller_ratchet_figures.py`](../scripts/ch11_muller_ratchet_figures.py) 模拟三种群体大小下的转动（图 11.2）。脚本 [`scripts/fig11_5_haigh_recombination_transition.py`](../scripts/fig11_5_haigh_recombination_transition.py) 和 [`scripts/fig11_6_epistasis_fisher_muller.py`](../scripts/fig11_6_epistasis_fisher_muller.py) 给出本章所用的转动速率、重组、负荷和固定数值（图 11.5 和图 11.6）。
 
 ### 11.7.4 什么结果会推翻这一理论
 
@@ -188,6 +194,14 @@ Mark Welch 和 Meselson 在 2000 年报道，蛭形轮虫基因组表现出长�
 ![图 11.4](../figures/ch11/fig11_4_hill_robertson_cost_of_sex.png)
 
 **图 11.4.** (a) Barton 关于连锁有害突变降低弱有利等位基因固定概率的近似 exp(−2U/R)，对三种基因组有害突变率 U 随图谱长度 R 的变化。(b) 有性生殖的两倍代价，对照突变益处（协同上位和 Hill–Robertson 干扰）与生态益处（红皇后和纠缠河岸）。(a) 绘制已发表的近似；(b) 是定性预测的示意图，不是经验数据集。由 [`scripts/fig11_4_hill_robertson_cost_of_sex.py`](../scripts/fig11_4_hill_robertson_cost_of_sex.py) 生成。
+
+![图 11.5](../figures/ch11/fig11_5_haigh_recombination_transition.png)
+
+**图 11.5.** Haigh 的负荷最少类、转动速率转变与弱重组。(a) n0 = N exp(−U/s) 随标度负荷 U/s 的变化，N = 200、800、2,500 和 8,000。U/s = 5 时，N = 200 的 n0 = 1.3476，N = 8,000 的 n0 = 53.9036。(b) s = 0.02 的单倍体无性群体中的平均转动速率，6 次重复，种子 20261126。N = 200 时，速率从 U/s = 2 的每 1,000 代 7.812 次升到 U/s = 10 的 75.625 次；N = 8,000 时同一两端是 0.000 和 25.417。(c) N = 1,200、U = 0.12、s = 0.02 因而 n0 = 2.97 的群体中，不可逆转动速率随重组概率的变化。速率从 r = 0 时的每 1,000 代 18.203 次，降到 r = 0.002 时的 3.906 次和 r = 0.20 时的 0.078 次；运行结束时的平均适合度从 0.46633 升到 0.88934。由 [`scripts/fig11_5_haigh_recombination_transition.py`](../scripts/fig11_5_haigh_recombination_transition.py) 生成，随机种子 20261126。
+
+![图 11.6](../figures/ch11/fig11_6_epistasis_fisher_muller.png)
+
+**图 11.6.** 上位下的突变负荷、Fisher–Muller 组合与 Hill–Robertson 固定。(a, b) 适合度为 exp(−s k^α)、s = 0.03 的无限单倍体平衡。U = 1.00 时，相乘适合度（α = 1）在有性和无性群体中都给出平均适合度 0.36788 和平均突变数 33.8358。协同上位（α = 1.25）使无性平均适合度保持 0.36788，并把有性平均适合度提高到 0.43796，平均突变数分别为 16.9371 和 14.5670。拮抗上位（α = 0.80）把有性平均适合度降到 0.28785，并把有性平均突变数升到 105.9663，而无性分别是 0.36788 和 80.7197。(c) 群体大小为 800 的单倍体中，双有利突变体达到频率 0.50 的平均代数，40 次重复：r = 0 时为 994.30，r = 0.01 时为 84.00，r = 0.50 时为 25.25。(d) 效应为 0.04 的有利等位基因以耦合方式与效应为 0.03 的有害等位基因一起出现时的固定概率，N = 400，2,500 次重复：r = 0 时为 0.01640，r = 0.50 时为 0.06440，对照 2s = 0.08。由 [`scripts/fig11_6_epistasis_fisher_muller.py`](../scripts/fig11_6_epistasis_fisher_muller.py) 生成，随机种子 20261126。
 
 ## 参考文献
 
@@ -291,3 +305,33 @@ Mark Welch 和 Meselson 在 2000 年报道，蛭形轮虫基因组表现出长�
 98. Zhu M, Cheng Y, Wu S, et al. (2022) Deleterious mutations are characterized by higher genomic heterozygosity than other genic variants in plant genomes. *Genomics* 114:110290. https://doi.org/10.1016/j.ygeno.2022.110290
 99. Skaletsky H, Kuroda-Kawaguchi T, Minx PJ, et al. (2003) The male-specific region of the human Y chromosome is a mosaic of discrete sequence classes. *Nature* 423:825-837. https://doi.org/10.1038/nature01722
 100. Hamilton WD, Axelrod R, Tanese R (1990) Sexual reproduction as an adaptation to resist parasites (a review). *Proceedings of the National Academy of Sciences* 87:3566-3573. https://doi.org/10.1073/pnas.87.9.3566
+101. Rouzine IM, Wakeley J, Coffin JM (2003) The solitary wave of asexual evolution. *Proceedings of the National Academy of Sciences* 100:587-592. https://doi.org/10.1073/pnas.242719299
+102. Jain K (2008) Loss of least-loaded class in asexual populations due to drift and epistasis. *Genetics* 179:2125-2134. https://doi.org/10.1534/genetics.108.089136
+103. Neher RA, Shraiman BI (2012) Fluctuations of fitness distributions and the rate of Muller’s ratchet. *Genetics* 191:1283-1293. https://doi.org/10.1534/genetics.112.141325
+104. Muller HJ (1932) Some genetic aspects of sex. *The American Naturalist* 66:118-138. https://doi.org/10.1086/280418
+105. Roze D, Barton NH (2006) The Hill–Robertson effect and the evolution of recombination. *Genetics* 173:1793-1811. https://doi.org/10.1534/genetics.106.058586
+106. Paland S, Lynch M (2006) Transitions to asexuality result in excess amino acid substitutions. *Science* 311:990-992. https://doi.org/10.1126/science.1118152
+107. Tucker AE, Ackerman MS, Eads BD, et al. (2013) Population-genomic insights into the evolutionary origin and fate of obligately asexual *Daphnia pulex*. *Proceedings of the National Academy of Sciences* 110:15740-15745. https://doi.org/10.1073/pnas.1313388110
+108. Crow JF, Kimura M (1965) Evolution in sexual and asexual populations. *The American Naturalist* 99:439-450. https://doi.org/10.1086/282389
+109. Maynard Smith J (1968) Evolution in sexual and asexual populations. *The American Naturalist* 102:469-473. https://doi.org/10.1086/282559
+110. Kim Y, Orr HA (2005) Adaptation in sexuals vs. asexuals: clonal interference and the Fisher-Muller model. *Genetics* 171:1377-1386. https://doi.org/10.1534/genetics.105.045252
+111. Cooper TF (2007) Recombination speeds adaptation by reducing competition between beneficial mutations in populations of *Escherichia coli*. *PLoS Biology* 5:e225. https://doi.org/10.1371/journal.pbio.0050225
+112. Barton NH, Otto SP (2005) Evolution of recombination due to random drift. *Genetics* 169:2353-2370. https://doi.org/10.1534/genetics.104.032821
+113. Lynch M, Gabriel W (1990) Mutation load and the survival of small populations. *Evolution* 44:1725-1737. https://doi.org/10.1111/j.1558-5646.1990.tb05244.x
+114. Gabriel W, Lynch M, Bürger R (1993) Muller’s ratchet and mutational meltdowns. *Evolution* 47:1744-1757. https://doi.org/10.1111/j.1558-5646.1993.tb01266.x
+115. Pamilo P, Nei M, Li WH (1987) Accumulation of mutations in sexual and asexual populations. *Genetical Research* 49:135-146. https://doi.org/10.1017/S0016672300026938
+116. Higgs PG, Woodcock G (1995) The accumulation of mutations in asexual populations and the structure of genealogical trees in the presence of selection. *Journal of Mathematical Biology* 33:677-702. https://doi.org/10.1007/BF00184644
+117. Gessler DDG (1995) The constraints of finite size in asexual populations and the rate of the ratchet. *Genetical Research* 66:241-253. https://doi.org/10.1017/S0016672300034686
+118. Charlesworth B, Morgan MT, Charlesworth D (1993) The effect of deleterious mutations on neutral molecular variation. *Genetics* 134:1289-1303. https://doi.org/10.1093/genetics/134.4.1289
+119. Lively CM (2010) A review of Red Queen models for the persistence of obligate sexual reproduction. *Journal of Heredity* 101:S13-S20. https://doi.org/10.1093/jhered/esq010
+120. King KC, Delph LF, Jokela J, et al. (2009) The geographic mosaic of sex and the Red Queen. *Current Biology* 19:1438-1441. https://doi.org/10.1016/j.cub.2009.06.062
+121. Jokela J, Dybdahl MF, Lively CM (2009) The maintenance of sex, clonal dynamics, and host-parasite coevolution in a mixed population of sexual and asexual snails. *The American Naturalist* 174:S43-S53. https://doi.org/10.1086/599080
+122. Neiman M, Hehman G, Miller JT, et al. (2010) Accelerated mutation accumulation in asexual lineages of a freshwater snail. *Molecular Biology and Evolution* 27:954-963. https://doi.org/10.1093/molbev/msp300
+123. Bachtrog D, Hom E, Wong KM, et al. (2008) Genomic degradation of a young Y chromosome in *Drosophila miranda*. *Genome Biology* 9:R30. https://doi.org/10.1186/gb-2008-9-2-r30
+124. Elena SF, Lenski RE (1997) Test of synergistic interactions among deleterious mutations in bacteria. *Nature* 390:395-398. https://doi.org/10.1038/37108
+125. de Visser JAGM, Hoekstra RF, van den Ende H (1997) An experimental test for synergistic epistasis and its application in Chlamydomonas. *Genetics* 145:815-819. https://doi.org/10.1093/genetics/145.3.815
+126. Colegrave N (2002) Sex releases the speed limit on evolution. *Nature* 420:664-666. https://doi.org/10.1038/nature01191
+127. Goddard MR, Godfray HCJ, Burt A (2005) Sex increases the efficacy of natural selection in experimental yeast populations. *Nature* 434:636-640. https://doi.org/10.1038/nature03405
+128. Dybdahl MF, Lively CM (1998) Host-parasite coevolution: evidence for rare advantage and time-lagged selection in a natural population. *Evolution* 52:1057-1066. https://doi.org/10.1111/j.1558-5646.1998.tb01833.x
+129. Kondrashov AS (1994) Muller’s ratchet under epistatic selection. *Genetics* 136:1469-1473. https://doi.org/10.1093/genetics/136.4.1469
+130. Hartfield M, Otto SP (2011) Recombination and hitchhiking of deleterious alleles. *Evolution* 65:2421-2434. https://doi.org/10.1111/j.1558-5646.2011.01311.x

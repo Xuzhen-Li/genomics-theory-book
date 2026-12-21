@@ -52,6 +52,10 @@ python -B ch10_genetic_load_figures.py ../figures/ch10
 python -B fig10_3_haldane_muller_dominance.py ../figures/ch10
 python -B fig10_4_inbreeding_masked_load.py ../figures/ch10
 python -B ch11_muller_ratchet_figures.py ../figures/ch11
+python -B fig11_3_haigh_click_rate_phase.py ../figures/ch11
+python -B fig11_4_hill_robertson_cost_of_sex.py ../figures/ch11
+python -B fig11_5_haigh_recombination_transition.py ../figures/ch11
+python -B fig11_6_epistasis_fisher_muller.py ../figures/ch11
 python -B ch12_introgression_figures.py ../figures/ch12
 python -B fig12_3_abba_baba_fd.py ../figures/ch12
 python -B fig12_4_recombination_barrier.py ../figures/ch12
