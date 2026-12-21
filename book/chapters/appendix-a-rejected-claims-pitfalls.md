@@ -130,6 +130,10 @@ The book has 30 reproduced figures, each published under CC BY 4.0 and credited 
 | [18](18-drift-barrier-mutational-hazard.md) | 18.2 | Drawn for the book | [fig18_2_drift_barrier.png](../figures/ch18/fig18_2_drift_barrier.png) |
 | [19](19-gene-duplication-ohno-subfunctionalization.md) | 19.1 | Reproduced (Qiao 2019, Fig. 3) | [qiao2019_fig3.png](../figures/ch19/published/qiao2019_fig3.png) |
 | [19](19-gene-duplication-ohno-subfunctionalization.md) | 19.2 | Drawn for the book | [fig19_2_subfunctionalization.png](../figures/ch19/fig19_2_subfunctionalization.png) |
+| [19](19-gene-duplication-ohno-subfunctionalization.md) | 19.3 | Drawn for the book | [fig19_3_duplicate_fate_routes.png](../figures/ch19/fig19_3_duplicate_fate_routes.png) |
+| [19](19-gene-duplication-ohno-subfunctionalization.md) | 19.4 | Drawn for the book | [fig19_4_plant_retention_asymmetry.png](../figures/ch19/fig19_4_plant_retention_asymmetry.png) |
+| [19](19-gene-duplication-ohno-subfunctionalization.md) | 19.5 | Drawn for the book | [fig19_5_duplicate_halflife_survival.png](../figures/ch19/fig19_5_duplicate_halflife_survival.png) |
+| [19](19-gene-duplication-ohno-subfunctionalization.md) | 19.6 | Drawn for the book | [fig19_6_walsh_neo_versus_pseudo.png](../figures/ch19/fig19_6_walsh_neo_versus_pseudo.png) |
 | [20](20-gene-balance-dosage.md) | 20.1 | Reproduced (Cheng 2012, Fig. 3) | [cheng2012_fig3.png](../figures/ch20/published/cheng2012_fig3.png) |
 | [20](20-gene-balance-dosage.md) | 20.2 | Drawn for the book | [fig20_2_reciprocal_retention.png](../figures/ch20/fig20_2_reciprocal_retention.png) |
 | [21](21-polyploidy-dead-end.md) | 21.1 | Reproduced (One Thousand Plant Transcriptomes Initiative 2019, Fig. 4) | [onekp2019_fig4.png](../figures/ch21/published/onekp2019_fig4.png) |
