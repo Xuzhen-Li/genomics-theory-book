@@ -112,6 +112,8 @@ python -B fig24_4_separating_forces.py ../figures/ch24
 python -B ch25_centromere_drive_figures.py ../figures/ch25
 python -B fig25_3_female_meiosis_drive.py ../figures/ch25
 python -B fig25_4_satellite_turnover_routes.py ../figures/ch25
+python -B fig25_5_female_male_meiosis_cost.py ../figures/ch25
+python -B fig25_6_satellite_cenpa_suppressor.py ../figures/ch25
 python -B ch26_sex_chromosome_figures.py ../figures/ch26
 python -B fig26_3_faster_x_ne_scaling.py ../figures/ch26
 python -B fig26_4_strata_degeneration.py ../figures/ch26
