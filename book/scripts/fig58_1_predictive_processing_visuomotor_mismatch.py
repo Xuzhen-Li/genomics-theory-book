@@ -235,11 +235,11 @@ def build_figure():
         ha="center", va="center", fontsize=6.2, fontweight="bold", color=ORANGE_TXT
     )
     ax_b.text(
-        4.85, 2.3, "SST+ disinhibition\n(experience-dependent)",
+        4.85, 3.870, "SST+ disinhibition\n(experience-dependent)",
         ha="center", va="center", fontsize=6.0, color=GREEN_TXT
     )
     ax_b.annotate(
-        "", xy=(3.55, 2.8), xytext=(4.2, 2.4),
+        "", xy=(3.286, 3.936), xytext=(3.715, 3.673),
         arrowprops=dict(arrowstyle="-|>", color=GREEN, lw=0.9)
     )
 
