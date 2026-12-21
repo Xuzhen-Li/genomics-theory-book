@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-21T20:42:11.522101</dc:date>
+    <dc:date>2026-12-21T20:57:06.371312</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -41,27 +41,27 @@ z
     <g id="xtick_1">
      <g id="line2d_1">
       <defs>
-       <path id="medef828989" d="M 0 0 
+       <path id="mf9ad6feb40" d="M 0 0 
 L 0 3.5 
 " style="stroke: #222222; stroke-width: 0.8"/>
       </defs>
       <g>
-       <use xlink:href="#medef828989" x="88.508756" y="193.26823" style="fill: #222222; stroke: #222222; stroke-width: 0.8"/>
+       <use xlink:href="#mf9ad6feb40" x="88.508756" y="193.26823" style="fill: #222222; stroke: #222222; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_1">
-      <text style="font-size: 6.8px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #222222" transform="translate(71.124131 205.728484)">JCV-syn1.0</text>
+      <text style="font-size: 6.8px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #222222" transform="translate(69.992037 205.728484)">JCVI-syn1.0</text>
       <text style="font-size: 6.8px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #222222" transform="translate(79.05835 213.129461)">[5, 14]</text>
      </g>
     </g>
     <g id="xtick_2">
      <g id="line2d_2">
       <g>
-       <use xlink:href="#medef828989" x="169.498632" y="193.26823" style="fill: #222222; stroke: #222222; stroke-width: 0.8"/>
+       <use xlink:href="#mf9ad6feb40" x="169.498632" y="193.26823" style="fill: #222222; stroke: #222222; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_2">
-      <text style="font-size: 6.8px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #222222" transform="translate(152.114007 205.728484)">JCV-syn3.0</text>
+      <text style="font-size: 6.8px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #222222" transform="translate(150.981914 205.728484)">JCVI-syn3.0</text>
       <text style="font-size: 6.8px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #222222" transform="translate(165.718789 213.129461)">[5]</text>
      </g>
     </g>
@@ -70,12 +70,12 @@ L 0 3.5
     <g id="ytick_1">
      <g id="line2d_3">
       <defs>
-       <path id="m600624f4f2" d="M 0 0 
+       <path id="m47e0cc17e3" d="M 0 0 
 L -3.5 0 
 " style="stroke: #222222; stroke-width: 0.8"/>
       </defs>
       <g>
-       <use xlink:href="#m600624f4f2" x="43.964324" y="193.26823" style="fill: #222222; stroke: #222222; stroke-width: 0.8"/>
+       <use xlink:href="#m47e0cc17e3" x="43.964324" y="193.26823" style="fill: #222222; stroke: #222222; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_3">
@@ -85,7 +85,7 @@ L -3.5 0
     <g id="ytick_2">
      <g id="line2d_4">
       <g>
-       <use xlink:href="#m600624f4f2" x="43.964324" y="157.844018" style="fill: #222222; stroke: #222222; stroke-width: 0.8"/>
+       <use xlink:href="#m47e0cc17e3" x="43.964324" y="157.844018" style="fill: #222222; stroke: #222222; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_4">
@@ -95,7 +95,7 @@ L -3.5 0
     <g id="ytick_3">
      <g id="line2d_5">
       <g>
-       <use xlink:href="#m600624f4f2" x="43.964324" y="122.419805" style="fill: #222222; stroke: #222222; stroke-width: 0.8"/>
+       <use xlink:href="#m47e0cc17e3" x="43.964324" y="122.419805" style="fill: #222222; stroke: #222222; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_5">
@@ -105,7 +105,7 @@ L -3.5 0
     <g id="ytick_4">
      <g id="line2d_6">
       <g>
-       <use xlink:href="#m600624f4f2" x="43.964324" y="86.995592" style="fill: #222222; stroke: #222222; stroke-width: 0.8"/>
+       <use xlink:href="#m47e0cc17e3" x="43.964324" y="86.995592" style="fill: #222222; stroke: #222222; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_6">
@@ -115,7 +115,7 @@ L -3.5 0
     <g id="ytick_5">
      <g id="line2d_7">
       <g>
-       <use xlink:href="#m600624f4f2" x="43.964324" y="51.57138" style="fill: #222222; stroke: #222222; stroke-width: 0.8"/>
+       <use xlink:href="#m47e0cc17e3" x="43.964324" y="51.57138" style="fill: #222222; stroke: #222222; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_7">
@@ -132,7 +132,7 @@ L 109.566124 193.26823
 L 109.566124 65.859146 
 L 67.451388 65.859146 
 z
-" clip-path="url(#p604e60173e)" style="fill: #bfbfbf; stroke: #222222; stroke-width: 0.6; stroke-linejoin: miter"/>
+" clip-path="url(#p3012c96a27)" style="fill: #bfbfbf; stroke: #222222; stroke-width: 0.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
     <path d="M 148.441265 193.26823 
@@ -140,7 +140,7 @@ L 190.556 193.26823
 L 190.556 130.567374 
 L 148.441265 130.567374 
 z
-" clip-path="url(#p604e60173e)" style="fill: #1f72ae; stroke: #222222; stroke-width: 0.6; stroke-linejoin: miter"/>
+" clip-path="url(#p3012c96a27)" style="fill: #1f72ae; stroke: #222222; stroke-width: 0.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
     <path d="M 43.964324 193.26823 
@@ -165,7 +165,7 @@ L 190.556 193.26823
 L 190.556 173.516798 
 L 148.441265 173.516798 
 z
-" clip-path="url(#p604e60173e)" style="fill: #f77e12; stroke: #222222; stroke-width: 0.6; stroke-linejoin: miter"/>
+" clip-path="url(#p3012c96a27)" style="fill: #f77e12; stroke: #222222; stroke-width: 0.6; stroke-linejoin: miter"/>
    </g>
    <g id="text_11">
     <!-- $\it{M.\ mycoides}$ genome reduction [5, 14] -->
@@ -256,7 +256,7 @@ Q 242.362308 44.138542 242.362308 49.379802
 L 242.362308 80.40806 
 Q 242.362308 85.64932 247.634749 85.64932 
 z
-" clip-path="url(#p298ab12a87)" style="fill: #dee4f0; stroke: #1f72ae; stroke-width: 0.9; stroke-linejoin: miter"/>
+" clip-path="url(#p5afb8594fb)" style="fill: #dee4f0; stroke: #1f72ae; stroke-width: 0.9; stroke-linejoin: miter"/>
    </g>
    <g id="patch_11">
     <path d="M 247.634749 151.689194 
@@ -269,7 +269,7 @@ Q 242.362308 94.454636 242.362308 99.695896
 L 242.362308 146.447934 
 Q 242.362308 151.689194 247.634749 151.689194 
 z
-" clip-path="url(#p298ab12a87)" style="fill: #edf8f4; stroke: #119b76; stroke-width: 0.9; stroke-linejoin: miter"/>
+" clip-path="url(#p5afb8594fb)" style="fill: #edf8f4; stroke: #119b76; stroke-width: 0.9; stroke-linejoin: miter"/>
    </g>
    <g id="patch_12">
     <path d="M 247.634749 213.53606 
@@ -282,7 +282,7 @@ Q 242.362308 160.494511 242.362308 165.73577
 L 242.362308 208.2948 
 Q 242.362308 213.53606 247.634749 213.53606 
 z
-" clip-path="url(#p298ab12a87)" style="fill: #fdf3e7; stroke: #f77e12; stroke-width: 0.9; stroke-linejoin: miter"/>
+" clip-path="url(#p5afb8594fb)" style="fill: #fdf3e7; stroke: #f77e12; stroke-width: 0.9; stroke-linejoin: miter"/>
    </g>
    <g id="text_14">
     <text style="font-weight: 700; font-size: 7.8px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="344.436765" y="38.076733" transform="rotate(-0 344.436765 38.076733)">JCVI-syn3A derivative (543 kbp, 493 genes) [53, 55]</text>
@@ -291,7 +291,7 @@ z
     <text style="font-weight: 700; font-size: 6.8px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #1f72ae" x="252.696293" y="57.684794" transform="rotate(-0 252.696293 57.684794)">Restored 19 genes → normal morphology [53, 55]</text>
    </g>
    <g id="text_16">
-    <text style="font-size: 6.2px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #222222" transform="translate(252.696293 67.48531)">JCV-syn3.0 (473 genes, irregular shapes) + 19 genes</text>
+    <text style="font-size: 6.2px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #222222" transform="translate(252.696293 67.48531)">JCVI-syn3.0 (473 genes, irregular shapes) + 19 genes</text>
     <text style="font-size: 6.2px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #222222" transform="translate(252.696293 74.93306)">→ JCVI-syn3A (493 genes, 543 kbp).</text>
    </g>
    <g id="text_17">
@@ -363,10 +363,10 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="p604e60173e">
+  <clipPath id="p3012c96a27">
    <rect x="43.964324" y="42.124923" width="170.07874" height="151.143307"/>
   </clipPath>
-  <clipPath id="p298ab12a87">
+  <clipPath id="p5afb8594fb">
    <rect x="238.987946" y="25.060356" width="210.897638" height="209.650394"/>
   </clipPath>
  </defs>

@@ -113,7 +113,7 @@ def build_figure():
     fig.text(0.015, 0.93, "a", fontsize=10, fontweight="bold", va="bottom", color=GREY_DARK)
     fig.text(0.505, 0.93, "b", fontsize=10, fontweight="bold", va="bottom", color=GREY_DARK)
 
-    # Panel (a): Genome size reduction (JCV-syn1.0 -> JCV-syn3.0) & unknown genes
+    # Panel (a): Genome size reduction (JCVI-syn1.0 -> JCVI-syn3.0) & unknown genes
     ax_a = fig.add_axes((0.085, 0.22, 0.375, 0.62))
     ax_a.spines["top"].set_visible(False)
     ax_a.spines["right"].set_visible(False)
@@ -128,7 +128,7 @@ def build_figure():
     ax_a.text(0.0, 1110.0, "1,079 kb", ha="center", va="bottom", fontsize=6.8, fontweight="bold", color=GREY_DARK)
     ax_a.text(1.0, 562.0, "531 kb\n(473 genes)", ha="center", va="bottom", fontsize=6.6, fontweight="bold", color=BLUE, linespacing=1.2)
 
-    # Highlight 149 unknown-function genes inside JCV-syn3.0 bar proportionally
+    # Highlight 149 unknown-function genes inside JCVI-syn3.0 bar proportionally
     unk_frac = 149.0 / 473.0
     unk_h = 531.0 * unk_frac
     ax_a.bar((1.0,), (unk_h,), width=0.52, color=ORANGE, edgecolor=GREY_DARK, linewidth=0.6, zorder=3)
@@ -160,7 +160,7 @@ def build_figure():
     ax_a.set_ylim(0.0, 1280.0)
     ax_a.set_xticks(x_pos)
     ax_a.set_xticklabels(
-        (f"JCV-syn1.0\n{_cite(5, 14)}", f"JCV-syn3.0\n{_cite(5)}"),
+        (f"JCVI-syn1.0\n{_cite(5, 14)}", f"JCVI-syn3.0\n{_cite(5)}"),
         fontsize=6.8,
         color=GREY_DARK,
     )
@@ -218,7 +218,7 @@ def build_figure():
     ax_b.text(
         0.65,
         7.52,
-        "JCV-syn3.0 (473 genes, irregular shapes) + 19 genes\n→ JCVI-syn3A (493 genes, 543 kbp).",
+        "JCVI-syn3.0 (473 genes, irregular shapes) + 19 genes\n→ JCVI-syn3A (493 genes, 543 kbp).",
         ha="left",
         va="bottom",
         fontsize=6.2,

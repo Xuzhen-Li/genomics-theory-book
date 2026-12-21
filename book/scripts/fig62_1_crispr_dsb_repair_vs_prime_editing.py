@@ -193,11 +193,11 @@ def build_figure():
     # RuvC and HNH cleavage triangles
     tri_ruvc = Polygon(((5.65, 6.85), (5.45, 6.42), (5.85, 6.42)), closed=True, facecolor=RED, edgecolor=RED, zorder=5)
     ax_a.add_patch(tri_ruvc)
-    ax_a.text(6.0, 6.55, "RuvC", fontsize=6.5, fontweight="bold", color=RED_TXT, ha="left", va="center", zorder=5)
+    ax_a.text(5.30, 6.55, "RuvC", fontsize=6.5, fontweight="bold", color=RED_TXT, ha="right", va="center", zorder=5)
 
     tri_hnh = Polygon(((5.65, 3.98), (5.45, 4.38), (5.85, 4.38)), closed=True, facecolor=RED, edgecolor=RED, zorder=5)
     ax_a.add_patch(tri_hnh)
-    ax_a.text(6.0, 4.18, "HNH", fontsize=6.5, fontweight="bold", color=RED_TXT, ha="left", va="center", zorder=5)
+    ax_a.text(6.42, 5.25, "HNH", fontsize=6.5, fontweight="bold", color=RED_TXT, ha="left", va="center", zorder=5)
 
     # Bottom summary box
     dsb_box = FancyBboxPatch(
