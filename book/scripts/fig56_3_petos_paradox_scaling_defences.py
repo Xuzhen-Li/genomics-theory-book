@@ -134,9 +134,9 @@ def build_figure(outdir):
     ax_a.vlines(5.0, 3.14, 6.49, color=GREEN, linewidth=2.2, zorder=4)
     ax_a.plot(5.0, 4.81, "o", color=GREEN, markersize=4.8, markeredgecolor="white", markeredgewidth=0.6, zorder=5)
     ax_a.text(
-        4.85, 1.5,
+        4.8, 4.8,
         "Elephant: 4.81%\n(CI 3.14-6.49%) " + _cite(34),
-        fontsize=6.1, color=GREEN_TXT, ha="center", va="bottom", fontweight="bold",
+        fontsize=6.1, color=GREEN_TXT, ha="right", va="center", fontweight="bold",
     )
 
     ax_a.set_xlim(-0.2, 6.3)
@@ -151,8 +151,8 @@ def build_figure(outdir):
     ax_a.legend(loc="upper left", frameon=False, fontsize=6.0, handlelength=1.6, borderaxespad=0.2)
 
     fig.text(
-        0.285, 0.035,
-        "191 zoo species (carnivore peak " + _cite(35) + "); 37 necropsy species (litter size P = 0.005 " + _cite(36) + ")",
+        0.285, 0.012,
+        "191 zoo species (carnivore peak " + _cite(35) + ")\n37 necropsy species (litter size P = 0.005 " + _cite(36) + ")",
         fontsize=6.0, ha="center", va="bottom", color=GREY_TXT,
     )
 
@@ -201,7 +201,7 @@ def build_figure(outdir):
         (
             6.9, BLUE_BG, BLUE,
             "African elephant " + _cite(34, 37),
-            r">=20 $\mathit{TP53}$ copies (19 retrogenes); 14.64% vs 7.17% apoptosis",
+            r"≥20 $\mathit{TP53}$ copies (19 retrogenes); 14.64% vs 7.17% apoptosis",
         ),
         (
             3.65, GREEN_BG, GREEN,

@@ -187,33 +187,33 @@ def build_figure(outdir):
         arrowprops=dict(arrowstyle="->", color=BLUE, lw=0.7),
     )
 
-    ax_a.text(8.1, 6.72, "Subclone A", fontsize=6.3, ha="center", va="center", color=RED_TXT, fontweight="bold")
+    ax_a.text(9.3, 7.95, "Subclone A", fontsize=6.3, ha="center", va="center", color=RED_TXT, fontweight="bold")
     ax_a.text(7.0, 5.95, "Branch 1", fontsize=6.3, ha="center", va="center", color=ORANGE_TXT)
     ax_a.text(7.5, 4.25, "Branch 2", fontsize=6.3, ha="center", va="center", color=GREEN_TXT)
     ax_a.text(3.3, 5.30, "Clonal\ntrunk", fontsize=6.3, ha="center", va="center", color=BLUE)
 
     # Bottom summary boxes (grounded in chapter text)
     box_col = FancyBboxPatch(
-        (0.25, 0.65), 4.45, 1.95,
+        (0.25, 0.35), 4.45, 1.95,
         boxstyle="round,pad=0.15,rounding_size=0.2",
         facecolor=GREY_LIGHT, edgecolor=GREY_BAND, linewidth=0.6,
     )
     ax_a.add_patch(box_col)
     ax_a.text(
-        2.47, 1.62,
+        2.47, 1.32,
         "Colorectal progression " + _cite(14) + ":\n"
         r"$\mathit{ras}$ mut; chr 5, 17p, 18 del",
         fontsize=6.2, ha="center", va="center", color="black",
     )
 
     box_pan = FancyBboxPatch(
-        (5.05, 0.65), 4.70, 1.95,
+        (5.05, 0.35), 4.70, 1.95,
         boxstyle="round,pad=0.15,rounding_size=0.2",
         facecolor=GREY_LIGHT, edgecolor=GREY_BAND, linewidth=0.6,
     )
     ax_a.add_patch(box_pan)
     ax_a.text(
-        7.40, 1.62,
+        7.40, 1.32,
         "95.1% pan-cancer genomes\nshow subclonal branching " + _cite(83) + "\n(up to 30 drivers in ccRCC " + _cite(86) + ")",
         fontsize=6.1, ha="center", va="center", color="black",
     )
@@ -226,7 +226,7 @@ def build_figure(outdir):
             color=GREY_TXT, linewidth=0.8,
         )
     )
-    ax_a.text(5.0, 2.78, "Time / tumour progression", fontsize=6.3, ha="center", va="top", color=GREY_TXT)
+    ax_a.text(5.0, 2.97, "Time / tumour progression", fontsize=6.3, ha="center", va="top", color=GREY_TXT)
 
     # ------------------------------------------------------------------
     # Panel (b): Neutral power-law vs selected subclonal VAF distribution
@@ -261,14 +261,14 @@ def build_figure(outdir):
     # Annotations well inside axes frame
     ax_b.annotate(
         "Neutral $1/f^2$ tail\n(323/904 cancers " + _cite(74) + ")",
-        xy=(0.105, 0.36), xytext=(0.16, 0.98),
+        xy=(0.105, 0.36), xytext=(0.19, 0.98),
         fontsize=6.1, color=BLUE, ha="left", va="center",
         arrowprops=dict(arrowstyle="->", color=BLUE, lw=0.7),
     )
 
     ax_b.annotate(
         "Selected subclone\n(>20% fitness " + _cite(75) + ")",
-        xy=(0.25, 0.46), xytext=(0.24, 0.72),
+        xy=(0.265, 0.44), xytext=(0.335, 0.80),
         fontsize=6.1, color=RED_TXT, ha="center", va="center",
         arrowprops=dict(arrowstyle="->", color=RED, lw=0.7),
     )
@@ -287,8 +287,8 @@ def build_figure(outdir):
 
     # Bottom note under Panel (b) on multi-region sampling
     fig.text(
-        0.78, 0.035,
-        "Multi-region sampling exposes cryptic subclones missed by one biopsy " + _cite(120),
+        0.775, 0.02,
+        "Multi-region sampling exposes cryptic subclones\nmissed by one biopsy " + _cite(120),
         fontsize=6.1, ha="center", va="bottom", color=GREY_TXT,
     )
 

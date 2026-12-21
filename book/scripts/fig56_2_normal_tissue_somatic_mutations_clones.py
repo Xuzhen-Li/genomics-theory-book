@@ -179,7 +179,7 @@ def build_figure(outdir):
         "1-5% " + _cite(53),
         "10% " + _cite(48),
         "4-14% " + _cite(46),
-        ">=25% " + _cite(46),
+        "≥25% " + _cite(46),
         ">25% " + _cite(5),
         ">50% " + _cite(51, 123),
     )
@@ -201,8 +201,8 @@ def build_figure(outdir):
     ax_b.tick_params(axis="x", labelsize=6.6, colors="black")
 
     fig.text(
-        0.805, 0.035,
-        "Oesophageal clones approach total replacement in extreme old age " + _cite(51),
+        0.805, 0.012,
+        "Oesophageal clones approach total replacement\nin extreme old age " + _cite(51),
         fontsize=6.0, ha="center", va="bottom", color=GREY_TXT,
     )
 

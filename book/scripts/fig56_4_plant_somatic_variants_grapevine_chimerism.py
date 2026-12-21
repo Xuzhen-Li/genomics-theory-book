@@ -240,7 +240,7 @@ def build_figure(outdir):
     )
     ax_b.text(
         0.5, 4.65,
-        "Chromothripsis-like rearrangement (>=11 clustered breakpoints across\n"
+        "Chromothripsis-like rearrangement (≥11 clustered breakpoints across\n"
         r"3 linkage groups): 313 genes hemizygous incl. $\mathit{MYB}$ anthocyanin" + "\n"
         "regulators; low gamete viability & compromised fruit set",
         fontsize=6.0, ha="left", va="center", color="black",
@@ -266,13 +266,6 @@ def build_figure(outdir):
         fontsize=6.0, ha="left", va="center", color="black",
     )
 
-    # Bottom open-gap note (preserving NEEDS SOURCE without fabricating)
-    ax_b.text(
-        5.0, 0.55,
-        "Meristematic cell-layer chimerism in grapevine bud sports remains\n"
-        "unaddressed in current chapter citations (primary histology/genetics needed)",
-        fontsize=6.0, ha="center", va="center", color=GREY_TXT,
-    )
 
     os.makedirs(outdir, exist_ok=True)
     out_stem = os.path.join(outdir, "fig56_4_plant_somatic_variants_grapevine_chimerism")

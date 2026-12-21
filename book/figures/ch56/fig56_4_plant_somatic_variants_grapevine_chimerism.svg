@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-21T19:05:17.161499</dc:date>
+    <dc:date>2026-12-21T19:19:40.685084</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -40,7 +40,7 @@ Q 12.393071 35.591811 12.393071 42.027591
 L 12.393071 111.748535 
 Q 12.393071 118.184315 18.72 118.184315 
 z
-" clip-path="url(#p7fa0c56e90)" style="fill: #edf8f4; stroke: #119b76; stroke-width: 0.75; stroke-linejoin: miter"/>
+" clip-path="url(#p5e0cc37820)" style="fill: #edf8f4; stroke: #119b76; stroke-width: 0.75; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
     <path d="M 18.72 167.525291 
@@ -53,7 +53,7 @@ Q 12.393071 119.256945 12.393071 125.692724
 L 12.393071 161.089512 
 Q 12.393071 167.525291 18.72 167.525291 
 z
-" clip-path="url(#p7fa0c56e90)" style="fill: #dee4f0; stroke: #1f72ae; stroke-width: 0.7; stroke-linejoin: miter"/>
+" clip-path="url(#p5e0cc37820)" style="fill: #dee4f0; stroke: #1f72ae; stroke-width: 0.7; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
     <path d="M 18.72 227.592567 
@@ -66,42 +66,42 @@ Q 12.393071 168.597921 12.393071 175.033701
 L 12.393071 221.156787 
 Q 12.393071 227.592567 18.72 227.592567 
 z
-" clip-path="url(#p7fa0c56e90)" style="fill: #fdf3e7; stroke: #f77e12; stroke-width: 0.7; stroke-linejoin: miter"/>
+" clip-path="url(#p5e0cc37820)" style="fill: #fdf3e7; stroke: #f77e12; stroke-width: 0.7; stroke-linejoin: miter"/>
    </g>
    <g id="line2d_1">
     <path d="M 49.300157 108.530646 
 L 49.300157 79.569638 
-" clip-path="url(#p7fa0c56e90)" style="fill: none; stroke: #0b6e52; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#p5e0cc37820)" style="fill: none; stroke: #0b6e52; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_2">
     <path d="M 49.300157 79.569638 
 L 30.31937 53.82652 
-" clip-path="url(#p7fa0c56e90)" style="fill: none; stroke: #0b6e52; stroke-width: 1.4; stroke-linecap: square"/>
+" clip-path="url(#p5e0cc37820)" style="fill: none; stroke: #0b6e52; stroke-width: 1.4; stroke-linecap: square"/>
    </g>
    <g id="line2d_3">
     <path d="M 49.300157 79.569638 
 L 68.280945 53.82652 
-" clip-path="url(#p7fa0c56e90)" style="fill: none; stroke: #0b6e52; stroke-width: 1.4; stroke-linecap: square"/>
+" clip-path="url(#p5e0cc37820)" style="fill: none; stroke: #0b6e52; stroke-width: 1.4; stroke-linecap: square"/>
    </g>
    <g id="line2d_4">
     <path d="M 30.31937 53.82652 
 L 22.937953 44.17285 
-" clip-path="url(#p7fa0c56e90)" style="fill: none; stroke: #119b76; stroke-linecap: square"/>
+" clip-path="url(#p5e0cc37820)" style="fill: none; stroke: #119b76; stroke-linecap: square"/>
    </g>
    <g id="line2d_5">
     <path d="M 30.31937 53.82652 
 L 38.755276 44.17285 
-" clip-path="url(#p7fa0c56e90)" style="fill: none; stroke: #119b76; stroke-linecap: square"/>
+" clip-path="url(#p5e0cc37820)" style="fill: none; stroke: #119b76; stroke-linecap: square"/>
    </g>
    <g id="line2d_6">
     <path d="M 68.280945 53.82652 
 L 59.845039 44.17285 
-" clip-path="url(#p7fa0c56e90)" style="fill: none; stroke: #119b76; stroke-linecap: square"/>
+" clip-path="url(#p5e0cc37820)" style="fill: none; stroke: #119b76; stroke-linecap: square"/>
    </g>
    <g id="line2d_7">
     <path d="M 68.280945 53.82652 
 L 75.662362 44.17285 
-" clip-path="url(#p7fa0c56e90)" style="fill: none; stroke: #119b76; stroke-linecap: square"/>
+" clip-path="url(#p5e0cc37820)" style="fill: none; stroke: #119b76; stroke-linecap: square"/>
    </g>
    <g id="text_1">
     <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle" x="116.787402" y="30.689731" transform="rotate(-0 116.787402 30.689731)">Somatic mutation buffering in long-lived trees</text>
@@ -236,7 +236,7 @@ C 46.281339 77.786224 45.925795 78.65935 45.925795 79.569638
 C 45.925795 80.479925 46.281339 81.353052 46.914123 81.996722 
 C 47.546907 82.640393 48.405266 83.002054 49.300157 83.002054 
 z
-" clip-path="url(#p7fa0c56e90)" style="fill: #f77e12; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+" clip-path="url(#p5e0cc37820)" style="fill: #f77e12; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_6">
     <path d="M 30.31937 57.258935 
@@ -249,7 +249,7 @@ C 27.300552 52.043106 26.945008 52.916232 26.945008 53.82652
 C 26.945008 54.736807 27.300552 55.609934 27.933336 56.253604 
 C 28.566119 56.897274 29.424479 57.258935 30.31937 57.258935 
 z
-" clip-path="url(#p7fa0c56e90)" style="fill: #f77e12; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+" clip-path="url(#p5e0cc37820)" style="fill: #f77e12; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_7">
     <path d="M 68.280945 57.258935 
@@ -262,7 +262,7 @@ C 65.262127 52.043106 64.906583 52.916232 64.906583 53.82652
 C 64.906583 54.736807 65.262127 55.609934 65.89491 56.253604 
 C 66.527694 56.897274 67.386054 57.258935 68.280945 57.258935 
 z
-" clip-path="url(#p7fa0c56e90)" style="fill: #f77e12; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+" clip-path="url(#p5e0cc37820)" style="fill: #f77e12; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
    </g>
   </g>
   <g id="axes_2">
@@ -277,7 +277,7 @@ Q 236.897008 46.31811 236.897008 52.75389
 L 236.897008 88.150677 
 Q 236.897008 94.586457 243.223937 94.586457 
 z
-" clip-path="url(#pf47474dae6)" style="fill: #dee4f0; stroke: #1f72ae; stroke-width: 0.7; stroke-linejoin: miter"/>
+" clip-path="url(#pcb02fd70e5)" style="fill: #dee4f0; stroke: #1f72ae; stroke-width: 0.7; stroke-linejoin: miter"/>
    </g>
    <g id="patch_9">
     <path d="M 243.223937 154.653732 
@@ -290,7 +290,7 @@ Q 236.897008 96.731717 236.897008 103.167496
 L 236.897008 148.217953 
 Q 236.897008 154.653732 243.223937 154.653732 
 z
-" clip-path="url(#pf47474dae6)" style="fill: #f6dede; stroke: #cc312c; stroke-width: 0.75; stroke-linejoin: miter"/>
+" clip-path="url(#pcb02fd70e5)" style="fill: #f6dede; stroke: #cc312c; stroke-width: 0.75; stroke-linejoin: miter"/>
    </g>
    <g id="patch_10">
     <path d="M 243.223937 206.139969 
@@ -303,7 +303,7 @@ Q 236.897008 156.798992 236.897008 163.234772
 L 236.897008 199.704189 
 Q 236.897008 206.139969 243.223937 206.139969 
 z
-" clip-path="url(#pf47474dae6)" style="fill: #f0f0f0; stroke: #595594; stroke-width: 0.7; stroke-linejoin: miter"/>
+" clip-path="url(#pcb02fd70e5)" style="fill: #f0f0f0; stroke: #595594; stroke-width: 0.7; stroke-linejoin: miter"/>
    </g>
    <g id="text_6">
     <!-- Clonal variants in grapevine ($\mathit{Vitis\ vinifera}$) -->
@@ -370,7 +370,7 @@ z
     <text style="font-weight: 700; font-size: 6.3px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #b0201c" x="246.387402" y="112.949855" transform="rotate(-0 246.387402 112.949855)">Tempranillo Tinto (black) -&gt; Tempranillo Blanco (white) [105]</text>
    </g>
    <g id="text_11">
-    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'" transform="translate(246.387402 129.290307)">Chromothripsis-like rearrangement (&gt;=11 clustered breakpoints across</text>
+    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'" transform="translate(246.387402 129.290307)">Chromothripsis-like rearrangement (≥11 clustered breakpoints across</text>
     <!-- 3 linkage groups): 313 genes hemizygous incl. $\mathit{MYB}$ anthocyanin -->
     <g transform="translate(246.387402 135.832416)">
      <text>
@@ -446,23 +446,19 @@ z
     <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'" transform="translate(246.387402 188.338117)">1 in 7 Chardonnay genes hemizygous via SVs; purifying selection against</text>
     <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'" transform="translate(246.387402 194.868391)">inversions/translocations, yet recessive accrual in clonal lineages</text>
    </g>
-   <g id="text_14">
-    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #6b6b6b" transform="translate(253.433995 220.517015)">Meristematic cell-layer chimerism in grapevine bud sports remains</text>
-    <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #6b6b6b" transform="translate(239.577276 227.047288)">unaddressed in current chapter citations (primary histology/genetics needed)</text>
-   </g>
   </g>
-  <g id="text_15">
+  <g id="text_14">
    <text style="font-weight: 700; font-size: 10px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: start" x="5.44252" y="12.522279" transform="rotate(-0 5.44252 12.522279)">a</text>
   </g>
-  <g id="text_16">
+  <g id="text_15">
    <text style="font-weight: 700; font-size: 10px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: start" x="231.307087" y="12.522279" transform="rotate(-0 231.307087 12.522279)">b</text>
   </g>
  </g>
  <defs>
-  <clipPath id="p7fa0c56e90">
+  <clipPath id="p5e0cc37820">
    <rect x="11.338583" y="19.502362" width="210.897638" height="214.525984"/>
   </clipPath>
-  <clipPath id="pf47474dae6">
+  <clipPath id="pcb02fd70e5">
    <rect x="235.84252" y="19.502362" width="210.897638" height="214.525984"/>
   </clipPath>
  </defs>
