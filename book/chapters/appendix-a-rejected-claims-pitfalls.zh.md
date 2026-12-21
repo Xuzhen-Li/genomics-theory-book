@@ -34,6 +34,7 @@
 - **小型的首个研究会高估。** 首个关联研究报告的效应常常比后来的研究强 [14]（[第 30 章](30-missing-heritability-omnigenic.zh.md)）。
 - **遗传力取决于估计方法。** 家系设计可能因共享环境或互作而偏高 [18, 19]，显著位点解释的方差也不是全部遗传贡献（[第 30 章](30-missing-heritability-omnigenic.zh.md)）。
 - **无性繁殖作物有其特殊性。** 克隆之间的差异不是分离（[第 1 章](01-mendelian-inheritance.zh.md)）；克隆之间的体细胞变异不是群体多态（[第 6 章](06-molecular-clock.zh.md)）；无性繁殖作物不是冻结的基因组（[第 11 章](11-muller-ratchet-sex.zh.md)）；在霞多丽中，每七个基因就有一个因结构变异而处于半合子状态 [20]（[第 29 章](29-pangenomes-organelle-transfer-hgt.zh.md)）；不同的甲基化序列背景追踪克隆谱系的能力也不同（[第 28 章](28-transgenerational-epigenetic-inheritance.zh.md)）。
+- **孟德尔比例是基线，不是普遍计数。** 孟德尔的七组 F2 计数接近 3:1，但仅凭接近并不能证明数据是伪造的（[第 1 章](01-mendelian-inheritance.zh.md)）。原始重组率不是图距，四倍体双显性杂合子不会给出二倍体的 3:1 比例，细胞器基因组也并不总由母本传递（[第 1 章](01-mendelian-inheritance.zh.md)）。
 - **卫星更替不是驱动测定。** 同质化、不等交换、分子驱动和转座子入侵也会改变着丝粒阵列，完整组装绘制的是序列，并不清点卵细胞（[第 25 章](25-centromere-drive.zh.md)）。一次全着丝粒结果不能代表全部全着丝粒结果：*Luzula* 与莎草科在 CenH3 正选择上并不一致（[第 25 章](25-centromere-drive.zh.md)）。
 - **杂种不亲和并不从适合度低谷开始。** Bateson–Dobzhansky–Muller 模型允许每个谱系保持适合，不适合的组合只在杂种中出现（[第 27 章](27-dobzhansky-muller-incompatibilities.zh.md)）。杂种适合度的二次方下降本身也不是雪球效应，因为年轻物种对之间的杂种优势可以造成滞后。章内图中的示意性雪球概率也不是 Orr 和 Turelli 估计的每对约 10⁻⁶。
 
@@ -67,13 +68,16 @@
 
 ## A.6 图索引
 
-全书有 30 幅转载图，每幅都以 CC BY 4.0 发表并在图注中注明出处；另有 37 幅为本书绘制的图，脚本在 `book/scripts/` 中；此外还有下面的图 A.1。
+全书有 30 幅转载图，每幅都以 CC BY 4.0 发表并在图注中注明出处；另有 65 幅为本书绘制的图，脚本在 `book/scripts/` 中；还有 1 幅根据已发表数值重绘；此外还有下面的图 A.1。
 
 | 章 | 图 | 类型 | 文件 |
 |---|---|---|---|
 | [1](01-mendelian-inheritance.zh.md) | 1.1 | 转载（Massonnet 2020, Fig. 6） | [massonnet2020_fig6.png](../figures/ch01/published/massonnet2020_fig6.png) |
 | [1](01-mendelian-inheritance.zh.md) | 1.2 | 本书绘制 | [fig01_2_mendel_exceptions_schematic.png](../figures/ch01/fig01_2_mendel_exceptions_schematic.png) |
 | [1](01-mendelian-inheritance.zh.md) | 1.3 | 本书绘制 | [fig01_3_segregation_power_sim.png](../figures/ch01/fig01_3_segregation_power_sim.png) |
+| [1](01-mendelian-inheritance.zh.md) | 1.4 | 本书绘制 | [fig01_4_polygenic_convergence.png](../figures/ch01/fig01_4_polygenic_convergence.png) |
+| [1](01-mendelian-inheritance.zh.md) | 1.5 | 本书绘制 | [fig01_5_mendel_f2_counts.png](../figures/ch01/fig01_5_mendel_f2_counts.png) |
+| [1](01-mendelian-inheritance.zh.md) | 1.6 | 本书绘制 | [fig01_6_haldane_tetrasomic.png](../figures/ch01/fig01_6_haldane_tetrasomic.png) |
 | [2](02-hardy-weinberg.zh.md) | 2.1 | 转载（Stoeckel 2014, Fig. 1） | [stoeckel2014_fig1.png](../figures/ch02/published/stoeckel2014_fig1.png) |
 | [2](02-hardy-weinberg.zh.md) | 2.2 | 本书绘制 | [fig02_2_heterozygosity_departures_sim.png](../figures/ch02/fig02_2_heterozygosity_departures_sim.png) |
 | [2](02-hardy-weinberg.zh.md) | 2.3 | 本书绘制 | [fig02_3_reading_departures_schematic.png](../figures/ch02/fig02_3_reading_departures_schematic.png) |
