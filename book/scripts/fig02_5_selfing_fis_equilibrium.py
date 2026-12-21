@@ -102,8 +102,8 @@ def main():
     ax_a.set_yticks([0.0, 0.2, 0.4, 0.6, 0.8, 1.0])
     ax_a.set_xlabel("Selfing rate s")
     ax_a.set_ylabel("Equilibrium FIS = s/(2-s)")
-    ax_a.text(0.02, 0.96, "a", transform=ax_a.transAxes, fontsize=10,
-              fontweight="bold", va="top", ha="left")
+    ax_a.text(-0.02, 1.02, "a", transform=ax_a.transAxes, fontsize=10,
+              fontweight="bold", va="bottom", ha="left")
 
     colors = [bs.BLUE, bs.ORANGE, bs.GREEN, bs.RED]
     gens = np.arange(N_GEN + 1)
@@ -128,8 +128,8 @@ def main():
     ax_b.set_ylabel("FIS")
     ax_b.legend(loc="upper center", bbox_to_anchor=(0.50, -0.18), ncol=4,
                 frameon=False, fontsize=7, handlelength=1.4, columnspacing=0.8)
-    ax_b.text(0.02, 0.96, "b", transform=ax_b.transAxes, fontsize=10,
-              fontweight="bold", va="top", ha="left")
+    ax_b.text(-0.02, 1.02, "b", transform=ax_b.transAxes, fontsize=10,
+              fontweight="bold", va="bottom", ha="left")
 
     save_figure(fig, os.path.join(out, "fig02_5_selfing_fis_equilibrium"))
 
