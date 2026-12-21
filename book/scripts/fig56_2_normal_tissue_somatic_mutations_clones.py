@@ -156,7 +156,7 @@ def build_figure(outdir):
     # ------------------------------------------------------------------
     # Panel (b): Reported driver-mutated cell / clone frequencies (%)
     # ------------------------------------------------------------------
-    ax_b = fig.add_axes((0.620, 0.16, 0.295, 0.72))
+    ax_b = fig.add_axes((0.620, 0.21, 0.295, 0.67))
     ax_b.spines["top"].set_visible(False)
     ax_b.spines["right"].set_visible(False)
 
@@ -201,7 +201,7 @@ def build_figure(outdir):
     ax_b.tick_params(axis="x", labelsize=6.6, colors="black")
 
     fig.text(
-        0.805, 0.012,
+        0.805, 0.018,
         "Oesophageal clones approach total replacement\nin extreme old age " + _cite(51),
         fontsize=6.0, ha="center", va="bottom", color=GREY_TXT,
     )
