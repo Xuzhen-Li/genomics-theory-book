@@ -299,10 +299,12 @@ def main():
     ax_a.set_xlabel("Deleterious effect |s|")
     ax_a.set_ylabel("Relative fixation 2 Ne u")
     ax_a.legend(loc="upper right", frameon=False, fontsize=7, handlelength=2.0)
+    # Above the panel, clear of every dotted Ne boundary and every curve.
     ax_a.text(
-        1.3e-8,
-        3.2,
+        0.0,
+        1.02,
         "dotted: |s| = 1/(4 Ne)",
+        transform=ax_a.transAxes,
         fontsize=7,
         color="#333333",
         ha="left",
@@ -329,7 +331,9 @@ def main():
     ax_b.minorticks_off()
     ax_b.set_xlabel("Deleterious effect |s|")
     ax_b.set_ylabel("Density on log10 |s|")
-    ax_b.legend(loc="upper right", frameon=False, fontsize=7, handlelength=2.0)
+    # Upper right, with the handles starting right of the dashed Ne = 10,000 line.
+    ax_b.legend(loc="upper right", bbox_to_anchor=(1.045, 1.0), frameon=False,
+                fontsize=7, handlelength=1.2, handletextpad=0.5, borderaxespad=0.3)
 
     ne_curve = np.logspace(3, 7, 81)
     ne_fit = np.logspace(4, 6, 41)
