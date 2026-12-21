@@ -199,6 +199,10 @@ python -B fig56_1_multistage_clonal_evolution_heterogeneity.py ../figures/ch56
 python -B fig56_2_normal_tissue_somatic_mutations_clones.py ../figures/ch56
 python -B fig56_3_petos_paradox_scaling_defences.py ../figures/ch56
 python -B fig56_4_plant_somatic_variants_grapevine_chimerism.py ../figures/ch56
+python -B fig57_1_selection_force_evolutionary_theories.py ../figures/ch57
+python -B fig57_2_mortality_diversity_extrinsic_scaling.py ../figures/ch57
+python -B fig57_3_epigenetic_clocks_noise_mortality.py ../figures/ch57
+python -B fig57_4_hallmarks_interventions_plant_ageing.py ../figures/ch57
 python -B fig60_1_variation_graph_sv.py ../figures/ch60
 python -B fig60_2_complete_chromosome.py ../figures/ch60
 python -B fig60_3_sv_counts_technologies.py ../figures/ch60
