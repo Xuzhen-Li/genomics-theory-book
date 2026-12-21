@@ -22,6 +22,9 @@ A book about classic theories in genetics and genome evolution, and how well eac
 ```bash
 cd book/scripts
 python -B ch01_mendel_figures.py ../figures/ch01
+python -B fig01_4_polygenic_convergence.py ../figures/ch01
+python -B fig01_5_mendel_f2_counts.py ../figures/ch01
+python -B fig01_6_haldane_tetrasomic.py ../figures/ch01
 python -B ch02_hwe_figures.py ../figures/ch02
 python -B fig02_4_definetti_xlinked_hwe.py ../figures/ch02
 python -B fig02_5_selfing_fis_equilibrium.py ../figures/ch02
@@ -184,6 +187,10 @@ python -B fig54_1_viral_origin_hypotheses_chimeric.py ../figures/ch54
 python -B fig54_2_giant_virus_genomes_diversity.py ../figures/ch54
 python -B fig54_3_viral_megataxonomy_networks.py ../figures/ch54
 python -B fig54_4_plant_viroids_grapevine_mixed_infections.py ../figures/ch54
+python -B fig55_1_betalactamase_landscape_constrained_paths.py ../figures/ch55
+python -B fig55_2_drug_sequences_collateral_sensitivity_steering.py ../figures/ch55
+python -B fig55_3_community_assembly_family_convergence.py ../figures/ch55
+python -B fig55_4_vineyard_botrytis_fungicide_resistance.py ../figures/ch55
 python -B fig60_1_variation_graph_sv.py ../figures/ch60
 python -B fig60_2_complete_chromosome.py ../figures/ch60
 python -B fig60_3_sv_counts_technologies.py ../figures/ch60
