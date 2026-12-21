@@ -27,6 +27,8 @@ Several famous claims survive, but only after their scope was reduced. The neutr
 
 - **Effective size is not census size.** A crop grown on millions of hectares can have a small long-term effective size ([Chapters 3](03-neutral-theory.md), [4](04-nearly-neutral-theory.md) and [8](08-linked-selection.md)). Effective size estimated from diversity also depends on the mutation rate used to obtain it ([Chapter 18](18-drift-barrier-mutational-hazard.md)).
 - **Outliers need a null model.** Empirical outliers are not proof of selection without a simulated neutral distribution ([Chapter 9](09-hard-soft-sweeps.md)), and departures from Hardy–Weinberg proportions in clonal or structured samples are expected ([Chapter 2](02-hardy-weinberg.md)).
+- **A non-significant Hardy–Weinberg test is not proof of random mating.** At n = 200 and FIS = 0.05, the exact-test power in Figure 2.6a is 0.0955, and chi-square tests inflate type I error at low minor-allele frequency ([Chapter 2](02-hardy-weinberg.md)).
+- **Hardy–Weinberg departures can be the association signal.** Filtering cases, or a pooled case-control sample, by Hardy–Weinberg P values can discard markers whose departure reflects disease association, copy-number variation or collapsed paralogs ([Chapter 2](02-hardy-weinberg.md)).
 - **Clusters and FST are summaries, not histories.** FST is a good measure of structure but rarely gives an accurate number of migrants [15]; clustering bar plots can mislead when drift is strong or the model does not fit [16] ([Chapter 14](14-population-structure.md)).
 - **Species are not independent points.** Correlations between effective size and genome attributes lose significance once phylogeny is controlled [17] ([Chapters 15](15-c-value-enigma.md) and [18](18-drift-barrier-mutational-hazard.md)).
 - **Activity is not function.** Biochemical activity, a few co-opted transposons or one large-effect insertion do not show that most DNA is functional [2, 4] ([Chapters 16](16-junk-dna-encode.md) and [17](17-selfish-dna-transposable-elements.md)).
@@ -68,7 +70,7 @@ Several famous claims survive, but only after their scope was reduced. The neutr
 
 ## A.6 Figure index
 
-The book has 30 reproduced figures, each published under CC BY 4.0 and credited in its caption, 65 figures drawn for the book with scripts in `book/scripts/`, and 1 figure redrawn from reported values, plus Figure A.1 below.
+The book has 30 reproduced figures, each published under CC BY 4.0 and credited in its caption, 68 figures drawn for the book with scripts in `book/scripts/`, and 1 figure redrawn from reported values, plus Figure A.1 below.
 
 | Chapter | Figure | Kind | File |
 |---|---|---|---|
@@ -81,6 +83,9 @@ The book has 30 reproduced figures, each published under CC BY 4.0 and credited 
 | [2](02-hardy-weinberg.md) | 2.1 | Reproduced (Stoeckel 2014, Fig. 1) | [stoeckel2014_fig1.png](../figures/ch02/published/stoeckel2014_fig1.png) |
 | [2](02-hardy-weinberg.md) | 2.2 | Drawn for the book | [fig02_2_heterozygosity_departures_sim.png](../figures/ch02/fig02_2_heterozygosity_departures_sim.png) |
 | [2](02-hardy-weinberg.md) | 2.3 | Drawn for the book | [fig02_3_reading_departures_schematic.png](../figures/ch02/fig02_3_reading_departures_schematic.png) |
+| [2](02-hardy-weinberg.md) | 2.4 | Drawn for the book | [fig02_4_definetti_xlinked_hwe.png](../figures/ch02/fig02_4_definetti_xlinked_hwe.png) |
+| [2](02-hardy-weinberg.md) | 2.5 | Drawn for the book | [fig02_5_selfing_fis_equilibrium.png](../figures/ch02/fig02_5_selfing_fis_equilibrium.png) |
+| [2](02-hardy-weinberg.md) | 2.6 | Drawn for the book | [fig02_6_hwe_test_power.png](../figures/ch02/fig02_6_hwe_test_power.png) |
 | [3](03-neutral-theory.md) | 3.1 | Reproduced (Williamson 2014, Fig. 1) | [williamson2014_fig1.png](../figures/ch03/published/williamson2014_fig1.png) |
 | [3](03-neutral-theory.md) | 3.2 | Drawn for the book | [fig03_2_neutral_rate_sim.png](../figures/ch03/fig03_2_neutral_rate_sim.png) |
 | [3](03-neutral-theory.md) | 3.3 | Drawn for the book | [fig03_3_mk_test_schematic.png](../figures/ch03/fig03_3_mk_test_schematic.png) |

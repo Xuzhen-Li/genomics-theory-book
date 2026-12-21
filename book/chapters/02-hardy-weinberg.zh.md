@@ -8,19 +8,19 @@
 
 ### 2.1.1 理论的陈述
 
-哈迪–温伯格平衡（HWE）描述了一个无限大群体在经过一代离散随机交配后，常染色体位点上两个等位基因 A 和 a（频率分别为 p 和 q = 1 − p）的基因型频率：等位基因频率保持为 p 和 q，基因型 AA、Aa 和 aa 的频率分别为 p²、2pq 和 q² [1, 5, 70]。同一组比例可以画成 de Finetti 图上的一条抛物线，图中每个样本是一个点，坐标为三种基因型频率 [74]。随机交配是充分条件而非必要条件：Li 证明，被称为伪随机交配（pseudo-random mating）的特定非随机交配模式，在具有两个或多个等位基因的常染色体和性连锁系统中同样能产生哈迪–温伯格比例 [63]。该平衡可作为检测选择、连锁、突变、近交和随机性的参照点 [5]。
+哈迪–温伯格平衡（HWE）描述了一个无限大群体在经过一代离散随机交配后，常染色体位点上两个等位基因 A 和 a（频率分别为 p 和 q = 1 − p）的基因型频率：等位基因频率保持为 p 和 q，基因型 AA、Aa 和 aa 的频率分别为 p²、2pq 和 q² [1, 5, 70]。推导很短。把亲代基因型 AA、Aa 和 aa 的频率记为 D、H 和 R。配子中 A 的频率为 p = D + H/2。配子随机结合后，无论亲代的 D、H 和 R 取何值，子代频率都是 p²、2pq 和 q²。第二代仍保持这些子代频率，因为子代的等位基因频率仍是 p。同一组比例可以画成 de Finetti 图上的一条抛物线，图中每个样本是一个点，坐标为三种基因型频率 [74]。随机交配是充分条件而非必要条件：Li 证明，被称为伪随机交配（pseudo-random mating）的特定非随机交配模式，在具有两个或多个等位基因的常染色体和性连锁系统中同样能产生哈迪–温伯格比例 [63]。该平衡可作为检测选择、连锁、突变、近交和随机性的参照点 [5]。
 
 ### 2.1.2 历史与关键论文
 
 1903 年，Castle 纠正了 Yule 的一项计算，并表明在随机交配且适合度相等时，群体会停留在选择停止时所达到的基因型比例；这一论证已经涉及孟德尔基因型频率的稳定性，但尚未给出一般的双等位基因公式 [69]。1908 年，数学家 G. H. Hardy 回答了生物学家提出的一个问题：为什么显性等位基因不会一直扩散到群体的四分之三？他从亲代基因型比例 p : 2q : r 出发，证明下一代为 (p+q)² : 2(p+q)(q+r) : (q+r)²，并且当 q² = pr 时该分布稳定 [1]。Wilhelm Weinberg 在 1908 年 1 月 13 日的一次讲演中独立得到同一平衡，讲稿以 *Über den Nachweis der Vererbung beim Menschen* 发表 [70]；Stern 指出了 Weinberg 的优先权 [2]，Crow 和 Edwards 梳理了这段历史，包括 Castle、Yule 和 Pearson 更早的尝试 [3, 4]；Crow 还撰文探讨了 Hardy、Weinberg 与“语言障碍” [62]。Edwards 后来强调，等位基因频率不变来自孟德尔分离本身，而 Hardy 的随机交配步骤才产生基因型比例 [4]。Mayo 总结了这一定律一百年来的内容与用途 [5]。
 
-这一定律很快被推广。Wright 表明，近交在没有选择时会把等位基因重新分配到不同基因型中，而等位基因频率保持不变；他后来定义了近交系数 F，杂合度降为 2pq(1−F) [6, 71]。Wahlund 证明把等位基因频率不同的亚群体样本混在一起，会出现表观的杂合子不足 [7]。Haldane 推导了同源多倍体的配子系列和平衡，这时二倍体公式不再适用 [8]。Levene 和 Haldane 在给定观察等位基因计数的条件下，推导了随机交配的精确检验 [72, 73]。由于样本量或基因型频率较小时，大样本拟合优度检验可能得出虚假结果，Guo 和 Thompson 后来提出了用于多等位基因精确检验的快速算法 [64]，Wigginton、Cutler 和 Abecasis 则给出了适用于全基因组数据的高效双等位基因实现 [10]。
+这一定律很快被推广。Jennings 讨论了多种繁育系统的数值结果，Robbins 把同一套代数用于性连锁因子 [122, 123]。Wright 表明，近交在没有选择时会把等位基因重新分配到不同基因型中，而等位基因频率保持不变；他后来定义了近交系数 F，杂合度降为 2pq(1−F) [6, 71]。1951 年，他把这种偏离拆成 FIS、FST 和 FIT，因此杂合子不足可以是局部的、群体之间的，或二者兼有 [105]。Wahlund 证明把等位基因频率不同的亚群体样本混在一起，会出现表观的杂合子不足 [7]。Nei 后来把同一拆分写成群体内和群体间的基因多样性 [106]。Haldane 推导了同源多倍体的配子系列和平衡，这时二倍体公式不再适用 [8]。Muller 此前已经描述了四倍体报春花的一种新分离方式，Mather 则讨论了同源四倍体的分离与连锁 [126, 114]。Fisher 在多体遗传的基因型频率计算中计入了双减数，Geiringer 讨论了四倍体和六倍体的染色单体分离 [112, 113]。Levene 和 Haldane 在给定观察等位基因计数的条件下，推导了随机交配的精确检验 [72, 73]。Lewontin 和 Cockerham 表明，在随机交配群体中，用基因型频率做拟合优度检验来检测自然选择，功效很低 [92]。由于样本量或基因型频率较小时，大样本拟合优度检验可能得出虚假结果，Guo 和 Thompson 后来提出了用于多等位基因精确检验的快速算法 [64]，Wigginton、Cutler 和 Abecasis 则给出了适用于全基因组数据的高效双等位基因实现 [10]。
 
 ## 2.2 预测
 
 ### 2.2.1 对常染色体位点，无论起始基因型频率如何，一代随机交配就恢复 p²、2pq、q²
 
-在等位基因频率为 p 和 q 的常染色体位点上，无限大群体经过一代离散随机交配即可从任意起始基因型频率恢复为 p²、2pq 和 q² [1, 5]。这一“一代”表述假定两性等位基因频率相等。Graffelman 和 Weir 表明，若雌雄等位基因频率不同，第一代随机交配会使等位基因频率等于二者的平均值，但基因型频率尚未达到哈迪–温伯格比例，还需要第二代 [77]。他们还指出，通常的哈迪–温伯格比例检验假定两性等位基因频率相等，而通常的两性等位基因频率差异检验又假定哈迪–温伯格比例，并提出了把这两个假设分开的精确检验和似然比方法 [77]。
+在等位基因频率为 p 和 q 的常染色体位点上，无限大群体经过一代离散随机交配即可从任意起始基因型频率恢复为 p²、2pq 和 q² [1, 5]。若亲代基因型频率为 D、H 和 R，配子中 A 的频率为 p = D + H/2，下一代就已经是 p²、2p(1−p) 和 (1−p)²。这一“一代”表述假定两性等位基因频率相等。Graffelman 和 Weir 表明，若雌雄等位基因频率不同，第一代随机交配会使等位基因频率等于二者的平均值，但基因型频率尚未达到哈迪–温伯格比例，还需要第二代 [77]。他们还指出，通常的哈迪–温伯格比例检验假定两性等位基因频率相等，而通常的两性等位基因频率差异检验又假定哈迪–温伯格比例，并提出了把这两个假设分开的精确检验和似然比方法 [77]。X 连锁位点并不遵循常染色体的一代到位：雌雄等位基因频率以阻尼振荡收敛，如图 2.4b 所示 [11, 123]。
 
 ### 2.2.2 没有漂变、选择、突变和迁移时，等位基因频率不变
 
@@ -28,29 +28,29 @@
 
 ### 2.2.3 近交或自交按 (1−F) 的比例降低杂合子比例，但不改变等位基因频率
 
-近交或自交将杂合度降低至 2pq(1−F)，其中 F 为 Wright 的近交系数 [6]。Wright 指出，在随机交配、近交或选型交配下，遗传因子的相对频率保持不变，只有选择才会永久改变这些频率 [71]。因此，在没有选择和漂变时，近交把等位基因重新分配到纯合子中，而不改变等位基因频率 [6, 71]。在 de Finetti 图上，同一偏离表现为落在哈迪–温伯格抛物线下方的点，即 FIS > 0 的区域（图 2.4a）[74]。
+近交或自交将杂合度降低至 2pq(1−F)，其中 F 为 Wright 的近交系数 [6]。基因型频率变为 p² + Fpq、2pq(1−F) 和 q² + Fpq。Wright 指出，在随机交配、近交或选型交配下，遗传因子的相对频率保持不变，只有选择才会永久改变这些频率 [71]。因此，在没有选择和漂变时，近交把等位基因重新分配到纯合子中，而不改变等位基因频率 [6, 71]。在自交率为 s、其余交配随机的部分自交下，近交系数满足 F_{t+1} = (s/2)(1 + F_t)，并稳定在 FIS = s/(2−s) [109, 111]。图 2.5 画出了这一平衡及其趋近过程。当 s = 0.20、0.50、0.80、0.95 和 1.00 时，平衡值分别为 0.111、0.333、0.667、0.905 和 1.000。从 F = 0 出发，递推在 16 代后于 s = 0.20 达到 0.111111，于 s = 0.50 达到 0.333333；于 s = 0.99 达到 0.980185，而平衡值为 0.980198。Lande 和 Schemske 讨论了自交与近交衰退的共同演化，Ritland 给出了交配系统的多位点估计量 [109, 111]。Goodwillie、Kalisz 和 Eckert 综述了植物中的混合交配 [110]。Charlesworth 和 Willis 综述了使高自交率付出代价的近交衰退遗传学 [108]。Robertson 和 Hill 给出了偏离哈迪–温伯格比例的抽样方差，以及它们在估计近交系数中的用途 [95]。在 de Finetti 图上，同一偏离表现为落在哈迪–温伯格抛物线下方的点，即 FIS > 0 的区域（图 2.4a）[74]。
 
 ### 2.2.4 结构化群体的混合样本出现杂合子不足（Wahlund 效应）
 
-将等位基因频率不同的亚群体合并后，相对于合并频率下的期望值会出现表观的杂合子不足 [7]，这使得即便每个亚群体自身处于平衡状态，标记也无法通过标准的 HWE 检验 [33]。因此 Wahlund 不足是通向 FIS > 0 的另一条路径，单位点检验本身无法把它与群体内近交区分开（图 2.4a）[7, 15]。一旦识别出亚群体，层级 F 统计量可以把这两部分分开：FIS 度量局部随机交配的偏离，FST 度量亚群体间分化，FIT 则合并二者 [88]。
+将等位基因频率不同的亚群体合并后，相对于合并频率下的期望值会出现表观的杂合子不足 [7]，这使得即便每个亚群体自身处于平衡状态，标记也无法通过标准的 HWE 检验 [33]。若两个大小相等的群体等位基因频率为 p1 和 p2，合并后的杂合度是 2p1(1−p1) 与 2p2(1−p2) 的平均值，它比 2p̄(1−p̄) 小两倍的群体频率方差。因此 Wahlund 不足是通向 FIS > 0 的另一条路径，单位点检验本身无法把它与群体内近交区分开（图 2.4a）[7, 15]。一旦识别出亚群体，层级 F 统计量可以把这两部分分开：FIS 度量局部随机交配的偏离，FST 度量亚群体间分化，FIT 则合并二者 [88, 104, 105]。Weir 和 Cockerham 给出了现在用于这些 F 统计量的估计量 [104]。Holsinger 和 Weir 综述了在地理结构化群体中如何定义、估计和解释 FST [107]。
 
 ### 2.2.5 克隆繁殖冻结基因型
 
-克隆繁殖冻结基因型，杂合度可能高于 2pq [13]。部分克隆性会减缓 FIS 向零的渐近收敛，使得即使在中等克隆率下，正负 FIS 值也能短暂持续存在 [55]；而模拟研究表明，只有当克隆率超过 0.95 时，FIS 和连锁不平衡才会出现明显响应 [56]。
+克隆繁殖冻结基因型，杂合度可能高于 2pq [13]。部分克隆性会减缓 FIS 向零的渐近收敛，使得即使在中等克隆率下，正负 FIS 值也能短暂持续存在 [55]；而模拟研究表明，只有当克隆率超过 0.95 时，FIS 和连锁不平衡才会出现明显响应 [56]。Arnaud-Haond 等给出了在克隆群体研究中识别重复基因型的方法 [128]。杂合子过剩也可以在没有克隆性时出现。Workman 表明，部分负选型交配可以使杂合度维持在哈迪–温伯格期望之上 [130]。同样的过剩也可以来自隔离打破，即原先分开的群体开始交配，也可以来自造成假杂合子的基因型检测错误 [117, 118]。因此，负的 FIS 本身并不是选择的证据。
 
 ### 2.2.6 X 连锁位点、多倍体和受选择的位点各自需要不同的期望
 
-在 X 连锁位点上，半合子雄性具有信息价值，两性间等位基因频率的差异提示偏离 [11]。由于儿子的单条 X 染色体来自母亲，雌雄等位基因频率以阻尼振荡而非一代之内趋向共同值，雌性基因型频率也要等这一振荡减弱后才达到哈迪–温伯格比例（图 2.4b）[11]。因此 Graffelman 和 Weir 发展了同时使用两性的卡方、似然比、精确和置换检验 [11]。在多倍体中，多体遗传、四体遗传和双减数会改变平衡期望 [8, 52, 54]。对于两个以上等位基因，哈迪–温伯格比例推广为纯合子 pi² 和杂合子 2pi pj，精确检验必须枚举或抽取与观察等位基因计数相容的基因型阵列 [64, 72]。选择也会导致偏离，例如当隐性有害变异在纯合子中被清除或在杂合子中受青睐时 [16]。
+在 X 连锁位点上，半合子雄性具有信息价值，两性间等位基因频率的差异提示偏离 [11]。由于儿子的单条 X 染色体来自母亲，下一代雄性频率等于当前雌性频率，p_m,t+1 = p_f,t；女儿从父母各得到一条 X，因此 p_f,t+1 = (p_f,t + p_m,t)/2。于是两性频率之差每代改变符号并减半：(p_f,t+1 − p_m,t+1) = −(1/2)(p_f,t − p_m,t)。雌雄等位基因频率以阻尼振荡而非一代之内趋向共同值，雌性基因型频率也要等这一振荡减弱后才达到哈迪–温伯格比例（图 2.4b）[11, 123]。因此 Graffelman 和 Weir 发展了同时使用两性的卡方、似然比、精确和置换检验 [11]。Clayton 讨论了 X 染色体上的关联检验，雄性半合子会改变基因型编码 [124]。在多倍体中，多体遗传、四体遗传和双减数会改变平衡期望 [8, 52, 54]。在没有双减数的四体遗传下，随机染色体分离产生的配子等位基因计数服从二项分布，五种四倍体基因型由这些配子的随机结合得到。双减数把姐妹染色单体片段放进同一配子，使纯合度高于这一染色体期望 [112, 113, 116]。Stift 等给出了跨越二体、四体和中间遗传的分离模型 [115]。Huang 等推导了偶数倍性水平下存在双减数时的平衡基因型频率 [116]。对于两个以上等位基因，哈迪–温伯格比例推广为纯合子 pi² 和杂合子 2pi pj，精确检验必须枚举或抽取与观察等位基因计数相容的基因型阵列 [64, 72]。选择也会导致偏离，例如当隐性有害变异在纯合子中被清除或在杂合子中受青睐时 [16]。Lachance 表明，对现实的选择系数而言，这些由选择引起的偏离很小，需要大样本才能检测到 [121]。
 
 ## 2.3 支持证据
 
 ### 2.3.1 在大型随机交配样本中的拟合
 
-这一定律是孟德尔传递的定理，因此支持它的证据就是：在其假设成立的地方，推导都成立。大样本的随机交配群体，例如人类基因分型研究中的对照组，在绝大多数检测良好的位点上都符合它。这正是偏离哈迪–温伯格比例被用作基因型数据质控过滤条件的原因 [9, 10]。对 X 染色体，雄性样本也有信息，两性之间等位基因频率的差异就提示偏离 [11]。
+这一定律是孟德尔传递的定理，因此支持它的证据就是：在其假设成立的地方，推导都成立。大样本的随机交配群体，例如人类基因分型研究中的对照组，在绝大多数检测良好的位点上都符合它。这正是偏离哈迪–温伯格比例被用作基因型数据质控过滤条件的原因 [9, 10]。Wellcome Trust Case Control Consortium 对七种常见病的 14,000 个病例和 3,000 个共享对照进行了基因分型；后来的全基因组资源扩展到人类遗传变异的全球参考面板，以及 ExAC 中的 60,706 个外显子组 [101, 102, 103]。对 X 染色体，雄性样本也有信息，两性之间等位基因频率的差异就提示偏离 [11]。
 
 ### 2.3.2 已验证的推广：自交与群体结构（F 与 Wahlund 公式）
 
-推广形式同样得到验证。自交和群体结构造成的杂合子不足符合 F 和 Wahlund 公式；小规模、部分克隆群体中 FIS 的分布也已有精确理论 [12, 13]。
+推广形式同样得到验证。自交和群体结构造成的杂合子不足符合 F 和 Wahlund 公式；小规模、部分克隆群体中 FIS 的分布也已有精确理论 [12, 13]。图 2.5 是这一推广中的部分自交情形：平衡 FIS = s/(2−s) 从 F = 0 开始趋近，中等自交时很快，s 接近 1 时很慢。
 
 ## 2.4 反面证据与局限
 
@@ -58,33 +58,33 @@
 
 ### 2.4.1 功效不足
 
-Salanti 等发现 2002 年的多数遗传关联研究样本太小，连中等程度的近交都检测不到，而且对照组中的一些偏离没有报告 [14]。
+Salanti 等发现 2002 年的多数遗传关联研究样本太小，连中等程度的近交都检测不到，而且对照组中的一些偏离没有报告 [14]。Lewontin 和 Cockerham 此前已经表明，在随机交配群体中，用基因型频率做拟合优度检验来检测自然选择，功效很低 [92]。图 2.6a 把同一局限落实到近交的数值上。在次要等位基因频率 0.20、2,000 次重复、种子 20261126、双侧精确检验 α = 0.05 的条件下，FIS = 0.05 时的拒绝率在 n = 50 时为 0.0460，在 n = 200 时为 0.0955，在 n = 1,600 时为 0.4890。FIS = 0.20 时，拒绝率在 n = 50 时为 0.2315，在 n = 200 时为 0.7260，在 n = 800 时为 1.0000。因此，几百个个体的样本即使 FIS 为 0.05 或 0.10，也常常不能拒绝哈迪–温伯格比例。不能拒绝零假设，并不能说明交配是随机的，也不能说明选择不存在 [92, 121]。Lachance 同样发现，对现实的选择系数而言，由选择引起的偏离很小 [121]。
 
 ### 2.4.2 检验方法不对
 
-简单卡方检验在次要等位基因计数较少时 I 类错误率膨胀，即使样本有 1,000 个个体、次要等位基因约 100 份拷贝也是如此；精确检验解决了这个问题 [10]。给定等位基因计数时，杂合子计数的精确零分布由 Levene 和 Haldane 导出 [72, 73]。Graffelman 和 Moreno 后来表明，标准精确 P 值偏保守，在次要等位基因频率较低时尤其如此，而中位 P 值（mid P value）使 I 类错误更接近名义水平并提高功效 [76]。对于多等位基因位点，Guo 和 Thompson 的算法无需大样本近似即可估计精确显著性水平 [64]。Engels 把哈迪–温伯格比例的精确条件检验视为与 Fisher 精确检验类似的方法，并为先前方法无法处理的大样本提供了完全枚举和蒙特卡洛算法 [91]。
+简单卡方检验在次要等位基因计数较少时 I 类错误率膨胀，即使样本有 1,000 个个体、次要等位基因约 100 份拷贝也是如此；精确检验解决了这个问题 [10]。给定等位基因计数时，杂合子计数的精确零分布由 Levene 和 Haldane 导出 [72, 73]。Emigh 比较了哈迪–温伯格平衡的多种检验，发现若干方法的功效相近，而稀有等位基因会使一些检验无法检测远交 [94]。Rousset 和 Raymond 把杂合子过剩与不足的检验当作不同的备择假设来处理 [96]。Rohlfs 和 Weir 推导了哈迪–温伯格检验统计量的分布 [97]。Graffelman 和 Moreno 后来表明，标准精确 P 值偏保守，在次要等位基因频率较低时尤其如此，而中位 P 值（mid P value）使 I 类错误更接近名义水平并提高功效 [76]。图 2.6b 在 n = 200、哈迪–温伯格零假设下显示了这一对比。次要等位基因频率为 0.02 时，卡方、精确检验和中位 P 值的拒绝率分别为 0.0695、0.0105 和 0.0415。次要等位基因频率为 0.50 时，三者分别为 0.0530、0.0475 和 0.0475。对于多等位基因位点，Guo 和 Thompson 的算法无需大样本近似即可估计精确显著性水平 [64]。Engels 把哈迪–温伯格比例的精确条件检验视为与 Fisher 精确检验类似的方法，并为先前方法无法处理的大样本提供了完全枚举和蒙特卡洛算法 [91]。
 
 ### 2.4.3 原因混淆
 
-Waples 指出许多研究没有区分统计显著与生物学意义，也没有区分基因型检测错误与结构、选择和交配系统 [15]。在 ExAC 数据中，Chen 等发现杂合度增加提示基因型检测错误，而杂合度丢失则指向群体亚结构或常见缺失多态性 [31]。
+Waples 指出许多研究没有区分统计显著与生物学意义，也没有区分基因型检测错误与结构、选择和交配系统 [15]。在 ExAC 数据中，Chen 等发现杂合度增加提示基因型检测错误，而杂合度丢失则指向群体亚结构或常见缺失多态性 [31]。Wittke-Thompson、Pluzhnikov 和 Cox 说明了如何在不同疾病模型下，把病例、对照或二者中的偏离解读为基因型检测错误、选择或关联 [93]。Zou 和 Donner 论证，哈迪–温伯格平衡检验不应被用作识别基因型检测错误的工具，并且在非匹配病例–对照数据中，在检验等位基因与疾病关联之前先检验这一假设既无必要，也可能有害 [131]。Nielsen、Ehm 和 Weir 提出，可以通过检验标记位点上的哈迪–温伯格不平衡来检测标记–疾病关联 [125]。无效等位基因会造成表观的杂合子不足：Chakraborty 等在 DNA 分型数据中讨论了这一问题，De Meeûs 后来表明无效等位基因和 Wahlund 效应对 FIS 与 FST 的影响不同 [119, 87]。
 
 ### 2.4.4 杂合子过剩
 
-Abramovs 等在 137,842 个人类基因组中找到 161 个杂合子过剩的变异；分型质量和样本量限制了这一方法，但这些变异富集于隐性遗传病基因，并包括 HBB 和 CFTR 上已知的杂合子优势例子 [16]。
+Abramovs 等在 137,842 个人类基因组中找到 161 个杂合子过剩的变异；分型质量和样本量限制了这一方法，但这些变异富集于隐性遗传病基因，并包括 HBB 和 CFTR 上已知的杂合子优势例子 [16]。杂合度过剩也是负选型交配、克隆冻结基因型、隔离打破和假杂合子检出的预期特征 [13, 117, 118, 130]。因此，显著的过剩首先要求检查交配系统、近期混合和检出质量，然后才能提出平衡选择的说法。
 
 ### 2.4.5 旁系同源位点
 
-被合并的重复位点看起来像杂合子过多、读段比例偏斜的位点。McKinney 等利用这两个特征在简化基因组测序数据中标记旁系同源位点 [17]。
+被合并的重复位点看起来像杂合子过多、读段比例偏斜的位点。McKinney 等利用这两个特征在简化基因组测序数据中标记旁系同源位点 [17]。拷贝数变异会产生相近的假象：缺失可以去掉一个等位基因并造成表观的杂合度丢失，而被合并到同一参考位点上的重复旁系同源基因则造成表观的杂合度增加 [30, 31, 127]。
 
 ### 2.4.6 多倍体
 
-测序读段的基因型检测受等位基因偏差、过度离散和离群值影响 [18]，同源多倍体的平衡检验必须考虑双减数 [19]。低覆盖度进一步促使研究者开发适用于同源和异源多倍体的基因型似然模型 [50]，以及用于经验贝叶斯基因分型的中等灵活性先验 [51]。
+测序读段的基因型检测受等位基因偏差、过度离散和离群值影响 [18]，同源多倍体的平衡检验必须考虑双减数 [19]。低覆盖度进一步促使研究者开发适用于同源和异源多倍体的基因型似然模型 [50]，以及用于经验贝叶斯基因分型的中等灵活性先验 [51]。把二倍体哈迪–温伯格过滤用于四倍体检测，检验的是错误的零模型 [8, 19, 116]。
 
 ## 2.5 地位与理由
 
 ### 2.5.1 地位标签及其理由
 
-**作为零模型已验证。** 推导是精确的，在其假设成立处都得到确认。没有哪个自然群体完全满足所有假设，所以偏离提供的是信息，而不是反驳。真正有用的问题总是“哪条假设不成立”，答案取决于偏离的方向、有多少位点共享这种偏离，以及偏离是否随读段深度变化（图 2.3）。
+**作为零模型已验证。** 推导是精确的，在其假设成立处都得到确认。没有哪个自然群体完全满足所有假设，所以偏离提供的是信息，而不是反驳。真正有用的问题总是“哪条假设不成立”，答案取决于偏离的方向、有多少位点共享这种偏离，以及偏离是否随读段深度变化（图 2.3）。不显著的检验同样是关于功效的信息，而不是每条假设都成立的证明（图 2.6）[14, 92]。
 
 ### 2.5.2 什么结果会改变判断
 
@@ -94,7 +94,7 @@ Hardy 的推导从孟德尔分离出发：杂合子把每个等位基因传给�
 
 ### 2.6.1 自交作物
 
-自交作物在全基因组范围内表现出由自交率决定的杂合子不足；如果杂合子数恰好等于 2pq，反而值得怀疑 [6, 81]。Pavan 等指出，自花授粉作物的自然群体以及自交系群体高度纯合，因此即使杂合度不高也可能可疑，并建议用近交系数 FIT 过滤这类位点，而不是原样套用远交群体的哈迪–温伯格过滤 [81]。
+自交作物在全基因组范围内表现出由自交率决定的杂合子不足；如果杂合子数恰好等于 2pq，反而值得怀疑 [6, 81]。在部分自交下，预期的不足是图 2.5 中的平衡 FIS = s/(2−s)，而不是通用的远交过滤 [109, 110]。Pavan 等指出，自花授粉作物的自然群体以及自交系群体高度纯合，因此即使杂合度不高也可能可疑，并建议用近交系数 FIT 过滤这类位点，而不是原样套用远交群体的哈迪–温伯格过滤 [81]。
 
 ### 2.6.2 克隆和部分克隆物种
 
@@ -116,11 +116,11 @@ Balloux 等表明高比例的克隆繁殖会提高杂合度、降低 FST [13]；
 
 ### 2.7.2 工具
 
-二倍体用 PLINK `--hardy` 或 VCFtools `--hardy` 做精确检验；X 连锁标记用 R 包 `HardyWeinberg` [11]；同源多倍体用 `updog` 和 `hwep` 做基因型检测和平衡检验 [18, 19]。其他工具包括用于双等位基因标记的 `HardyWeinberg` 包 [66]、用于原始测序数据或基因型似然分析的 `ANGSD` [59]，以及用于 GWAS 质量控制的 PLINK 和 R 教程 [34]。
+二倍体用 PLINK `--hardy` 或 VCFtools `--hardy` 做精确检验 [98, 99, 100]；X 连锁标记用 R 包 `HardyWeinberg` [11]；同源多倍体用 `updog` 和 `hwep` 做基因型检测和平衡检验 [18, 19]。其他工具包括用于双等位基因标记的 `HardyWeinberg` 包 [66]、用于原始测序数据或基因型似然分析的 `ANGSD` [59]，以及用于 GWAS 质量控制的 PLINK 和 R 教程 [34]。Laurie 等给出了全基因组基因型数据的质量控制与质量保证步骤，包括任何关联检验之前的检查 [120]。
 
 ### 2.7.3 分析
 
-(1) 按状态同一性去除克隆和同物异名。(2) 按遗传类群拆分。(3) 在每个类群内做精确检验并计算每个位点的 FIS。(4) 把 FIS 对读段深度、对杂合子读段比例偏差作图：杂合子过多且读段比例偏斜的位点是旁系同源位点候选 [17]。(5) 把全基因组 FIS 分布与自交或克隆的期望比较。(6) 把每个位点放到 de Finetti 图上；对 X 连锁标记，比较样本中雌雄等位基因频率（图 2.4）。脚本 [`scripts/ch02_hwe_figures.py`](../scripts/ch02_hwe_figures.py) 模拟了杂合度偏离（图 2.2）。脚本 [`scripts/fig02_4_definetti_xlinked_hwe.py`](../scripts/fig02_4_definetti_xlinked_hwe.py) 绘制 de Finetti 图和 X 连锁递推（图 2.4）。
+(1) 按状态同一性去除克隆和同物异名。(2) 按遗传类群拆分。(3) 在每个类群内做精确检验并计算每个位点的 FIS。(4) 把 FIS 对读段深度、对杂合子读段比例偏差作图：杂合子过多且读段比例偏斜的位点是旁系同源位点候选 [17]。(5) 把全基因组 FIS 分布与自交或克隆的期望比较，包括图 2.5 中的部分自交平衡。(6) 把每个位点放到 de Finetti 图上；对 X 连锁标记，比较样本中雌雄等位基因频率（图 2.4）。(7) 在每一个不显著的检验旁报告样本量和次要等位基因频率，因为图 2.6 表明，在 n = 200 且 FIS = 0.05 时，功效可以仍低于 0.10。脚本 [`scripts/ch02_hwe_figures.py`](../scripts/ch02_hwe_figures.py) 模拟了杂合度偏离（图 2.2）。脚本 [`scripts/fig02_4_definetti_xlinked_hwe.py`](../scripts/fig02_4_definetti_xlinked_hwe.py) 绘制 de Finetti 图和 X 连锁递推（图 2.4）。脚本 [`scripts/fig02_5_selfing_fis_equilibrium.py`](../scripts/fig02_5_selfing_fis_equilibrium.py) 绘制部分自交平衡（图 2.5）。脚本 [`scripts/fig02_6_hwe_test_power.py`](../scripts/fig02_6_hwe_test_power.py) 绘制精确检验的功效和 I 类错误（图 2.6）。
 
 ### 2.7.4 什么结果会推翻它
 
@@ -132,9 +132,9 @@ Balloux 等表明高比例的克隆繁殖会提高杂合度、降低 FST [13]；
 
 2004 年，Hosking 等在来自 443 个 SNP 的 107,000 个基因型中发现，313 个次要等位基因频率高于 0.05 的检测中有 36 个（11.5%）偏离 HWE（P < 0.05），其中 21 个 SNP 存在基因型检测错误，5 个为非特异性检测 [65]。2015 年至 2026 年间，人类基因组资源扩展至约 500,000 名 UK Biobank 参与者 [35]、汇入 gnomAD 的 125,748 个外显子组和 15,708 个基因组，其中在过滤测序和注释伪影后鉴定出高置信度的预测失活变异 [36]，以及 TOPMed 的 53,831 个全基因组（包含超过 4 亿个变异，其中 97% 频率低于 1%）[37]。
 
-在千人基因组计划（1000 Genomes Project）的染色体中，Graffelman 等发现所有染色体上的不平衡均超出随机预期，其中约 60% 源于杂合子过剩 [30]。不平衡随极端读段深度变化，且在片段重复和简单串联重复区域高出 11 倍，显著不平衡的变异正集中于这些区域 [30]。在 3,204 个 ExAC 基因型分布中，Chen 等观察到 134 处 HWE 偏离——41 处（1.3%）为杂合度丢失，93 处（2.9%）为杂合度增加——杂合度增加与低基因分型率、插入/缺失变异和高次要等位基因频率相关，与插入/缺失的关联以及易发生交叉杂交区域的杂合子过剩在千人基因组数据中得到证实，而杂合度丢失则指向群体亚结构或常见缺失多态性等自然变异 [31]。
+在千人基因组计划（1000 Genomes Project）的染色体中，Graffelman 等发现所有染色体上的不平衡均超出随机预期，其中约 60% 源于杂合子过剩 [30]。不平衡随极端读段深度变化，且在片段重复和简单串联重复区域高出 11 倍，显著不平衡的变异正集中于这些区域 [30]。Sudmant 等发表了 2,504 个人类基因组中结构变异的整合图谱；若忽略拷贝数，这类变异可以模拟哈迪–温伯格偏离 [127]。在 3,204 个 ExAC 基因型分布中，Chen 等观察到 134 处 HWE 偏离——41 处（1.3%）为杂合度丢失，93 处（2.9%）为杂合度增加——杂合度增加与低基因分型率、插入/缺失变异和高次要等位基因频率相关，与插入/缺失的关联以及易发生交叉杂交区域的杂合子过剩在千人基因组数据中得到证实，而杂合度丢失则指向群体亚结构或常见缺失多态性等自然变异 [31]。
 
-HWE 过滤可能扭曲推断：在 RADseq 数据集中，Pearman 等表明将样本合并后移除偏离 HWE 的位点会显著降低推断出的群体结构 [32]。Hao 和 Storey 引入了结构化 HWE 检验（structural HWE）以考虑群体结构 [33]。在 150,119 个 UK Biobank 基因组中，Halldorsson 等排除了哈迪–温伯格 P 值低于 10⁻³⁰、或杂合子过剩超出 0.5–1.5 的 SNP 和 indel 变异，并报告了 895,055 个结构变异 [78]。Shyr 等指出，对 60,545 个多族群全基因组直接套用同质样本的 HWE 检验在统计上无效，他们预测同质祖源分组后在组内评估 HWE；在 P 值阈值 10⁻⁵ 下，其分组检验去除了 0.3% 的变异，而两种较粗的祖源划分分别去除了 19% 和 22% [84]。对于结构变异，Hickey 等表明 vg 工具包中的变异图为短读长结构变异基因分型提供了有效手段 [39]。Sirén 等提出了 Giraffe，可在标准计算资源下改进包含 SNP 和结构变异的多态性区域中的泛基因组比对 [38]。与基于 GRCh38 的流程相比，由 47 个分相二倍体组装构建的人类泛基因组参考草案将小变异发现错误降低了 34%，并将每个单倍型的结构变异检出率提高了 104% [40]。Ebler 等用 PanGenie 根据泛基因组单倍型和短读长 k-mer 计数对结构变异进行基因分型，并检验基因型预测是否符合 HWE [85]。Ma 和 Chaisson 用泛基因组对拷贝数可变基因进行基因分型，报告 99.25% 的亚组处于哈迪–温伯格平衡，而少数较短或标记不足的基因表现出广泛的不平衡 [86]。
+HWE 过滤可能扭曲推断：在 RADseq 数据集中，Pearman 等表明将样本合并后移除偏离 HWE 的位点会显著降低推断出的群体结构 [32]。Hao 和 Storey 引入了结构化 HWE 检验（structural HWE）以考虑群体结构 [33]。Hsu 综述了群体基因组学中的哈迪–温伯格过滤，并主张这一过滤应是结合假设的决定，而不是默认的质量控制步骤 [129]。在 150,119 个 UK Biobank 基因组中，Halldorsson 等排除了哈迪–温伯格 P 值低于 10⁻³⁰、或杂合子过剩超出 0.5–1.5 的 SNP 和 indel 变异，并报告了 895,055 个结构变异 [78]。Shyr 等指出，对 60,545 个多族群全基因组直接套用同质样本的 HWE 检验在统计上无效，他们预测同质祖源分组后在组内评估 HWE；在 P 值阈值 10⁻⁵ 下，其分组检验去除了 0.3% 的变异，而两种较粗的祖源划分分别去除了 19% 和 22% [84]。对于结构变异，Hickey 等表明 vg 工具包中的变异图为短读长结构变异基因分型提供了有效手段 [39]。Sirén 等提出了 Giraffe，可在标准计算资源下改进包含 SNP 和结构变异的多态性区域中的泛基因组比对 [38]。与基于 GRCh38 的流程相比，由 47 个分相二倍体组装构建的人类泛基因组参考草案将小变异发现错误降低了 34%，并将每个单倍型的结构变异检出率提高了 104% [40]。Ebler 等用 PanGenie 根据泛基因组单倍型和短读长 k-mer 计数对结构变异进行基因分型，并检验基因型预测是否符合 HWE [85]。Ma 和 Chaisson 用泛基因组对拷贝数可变基因进行基因分型，报告 99.25% 的亚组处于哈迪–温伯格平衡，而少数较短或标记不足的基因表现出广泛的不平衡 [86]。
 
 ### 2.8.2 从古基因组读取纯合片段和近交
 
@@ -146,7 +146,10 @@ HWE 过滤可能扭曲推断：在 RADseq 数据集中，Pearman 等表明将样
 
 - 在结构化或克隆样本中用 HWE 做过滤，从而丢掉真实位点。
 - 在排除旁系同源位点和分型错误之前，就把杂合子过剩解读为平衡选择。
-- 用一个毫无功效的检验报告“符合 HWE”。
+- 用一个毫无功效的检验报告“符合 HWE”。在图 2.6a 中，n = 200 且 FIS = 0.05 时，精确检验的功效为 0.0955。
+- 在次要等位基因频率较低时使用卡方检验。在图 2.6b 中，n = 200 且次要等位基因频率为 0.02 时，零假设下卡方拒绝率为 0.0695，而精确检验的拒绝率为 0.0105。
+- 用哈迪–温伯格 P 值过滤病例，或过滤合并后的病例–对照样本，从而丢掉偏离本身就是关联信号的标记 [93, 125, 131]。
+- 把二倍体哈迪–温伯格零模型用于同源四倍体基因型检测，忽略双减数 [19, 116]。
 - 仅在雌性中检验 X 连锁标记，忽略半合子雄性，从而漏掉两性等位基因频率差异和基因型检测错误 [11]。
 - 在 RADseq 数据集中应用未经详细记录的合并 HWE 过滤，这可能显著降低推断出的群体结构 [32]。
 
@@ -193,6 +196,14 @@ HWE 过滤被广泛用于去除基因型检测错误，但 Pearman 等在 RADseq
 ![图 2.4](../figures/ch02/fig02_4_definetti_xlinked_hwe.png)
 
 **图 2.4.** （a）基因型频率的 de Finetti 图。黑线是哈迪–温伯格抛物线。曲线下方的点 FIS > 0，符合近交或 Wahlund 混合的预期；曲线上方的点 FIS < 0，符合杂合子过剩的预期，包括被合并的旁系同源位点。绿色三角是等位基因频率分别为 0.20 和 0.80 的两个哈迪–温伯格群体的等量混合。（b）从雌性等位基因频率 0.15、雄性等位基因频率 0.85 出发的确定性 X 连锁递推。等位基因频率振荡趋向共同值，雌性杂合度趋向哈迪–温伯格期望 2pq。本书绘制；由 [`scripts/fig02_4_definetti_xlinked_hwe.py`](../scripts/fig02_4_definetti_xlinked_hwe.py) 生成，种子 20261126。几何关系参照 [74]；X 连锁递推参照 [11]。
+
+![图 2.5](../figures/ch02/fig02_5_selfing_fis_equilibrium.png)
+
+**图 2.5.** 部分自交平衡及其趋近过程。（a）平衡 FIS = s/(2−s) 随自交率 s 的变化。标出的值为：s = 0 时 0.000，s = 0.20 时 0.111，s = 0.50 时 0.333，s = 0.80 时 0.667，s = 0.95 时 0.905，s = 1 时 1.000。（b）从 F_0 = 0 出发、s = 0.20、0.50、0.90 和 0.99 的确定性递推 F_{t+1} = (s/2)(1 + F_t)。16 代后的值分别为 0.111111、0.333333、0.818180 和 0.980185，对应平衡值 0.111111、0.333333、0.818182 和 0.980198。本书绘制；由 [`scripts/fig02_5_selfing_fis_equilibrium.py`](../scripts/fig02_5_selfing_fis_equilibrium.py) 生成。递推遵循 [109, 111] 中的混合交配论证。
+
+![图 2.6](../figures/ch02/fig02_6_hwe_test_power.png)
+
+**图 2.6.** 哈迪–温伯格检验的功效与 I 类错误。种子 20261126；2,000 次重复；α = 0.05。（a）次要等位基因频率 0.20 时，双侧精确检验的功效随样本量变化，FIS = 0.05、0.10 和 0.20。n = 50 时拒绝率为 0.0460、0.0905 和 0.2315。n = 200 时为 0.0955、0.2575 和 0.7260。n = 800 时为 0.2820、0.7535 和 1.0000。n = 1,600 时为 0.4890、0.9645 和 1.0000。虚线标出功效 0.80。（b）n = 200、哈迪–温伯格比例下，卡方检验、标准精确检验和中位 P 值精确检验的 I 类错误。次要等位基因频率为 0.02 时，拒绝率为 0.0695、0.0105 和 0.0415。次要等位基因频率为 0.50 时，为 0.0530、0.0475 和 0.0475。虚线标出 0.05。本书绘制；由 [`scripts/fig02_6_hwe_test_power.py`](../scripts/fig02_6_hwe_test_power.py) 生成。精确检验遵循 [10, 72, 73]；中位 P 值遵循 [76]。
 
 ## 参考文献
 
@@ -287,3 +298,43 @@ HWE 过滤被广泛用于去除基因型检测错误，但 Pearman 等在 RADseq
 89. Kardos M, Waples RS (2025) Low-coverage sequencing and Wahlund effect severely bias estimates of inbreeding, heterozygosity and effective population size in North American wolves. *Molecular Ecology* 34:e17415. https://doi.org/10.1111/mec.17415
 90. Migicovsky Z, Sawler J, Money D, et al. (2016) Genomic ancestry estimation quantifies use of wild species in grape breeding. *BMC Genomics* 17:478. https://doi.org/10.1186/s12864-016-2834-8
 91. Engels WR (2009) Exact Tests for Hardy–Weinberg Proportions. *Genetics* 183:1431-1441. https://doi.org/10.1534/genetics.109.108977
+92. Lewontin RC, Cockerham CC (1959) The Goodness-of-Fit Test for Detecting Natural Selection in Random Mating Populations. *Evolution* 13:561-564. https://doi.org/10.1111/j.1558-5646.1959.tb03043.x
+93. Wittke-Thompson JK, Pluzhnikov A, Cox NJ (2005) Rational Inferences about Departures from Hardy-Weinberg Equilibrium. *The American Journal of Human Genetics* 76:967-986. https://doi.org/10.1086/430507
+94. Emigh TH (1980) A Comparison of Tests for Hardy-Weinberg Equilibrium. *Biometrics* 36:627-642. https://doi.org/10.2307/2556115
+95. Robertson A, Hill WG (1984) Deviations from Hardy-Weinberg Proportions: Sampling Variances and Use in Estimation of Inbreeding Coefficients. *Genetics* 107:703-718. https://doi.org/10.1093/genetics/107.4.703
+96. Rousset F, Raymond M (1995) Testing Heterozygote Excess and Deficiency. *Genetics* 140:1413-1419. https://doi.org/10.1093/genetics/140.4.1413
+97. Rohlfs RV, Weir BS (2008) Distributions of Hardy–Weinberg Equilibrium Test Statistics. *Genetics* 180:1609-1616. https://doi.org/10.1534/genetics.108.088005
+98. Purcell S, Neale B, Todd-Brown K, et al. (2007) PLINK: A Tool Set for Whole-Genome Association and Population-Based Linkage Analyses. *The American Journal of Human Genetics* 81:559-575. https://doi.org/10.1086/519795
+99. Chang CC, Chow CC, Tellier LC, et al. (2015) Second-generation PLINK: rising to the challenge of larger and richer datasets. *GigaScience* 4:7. https://doi.org/10.1186/s13742-015-0047-8
+100. Danecek P, Auton A, Abecasis G, et al. (2011) The variant call format and VCFtools. *Bioinformatics* 27:2156-2158. https://doi.org/10.1093/bioinformatics/btr330
+101. Wellcome Trust Case Control Consortium (2007) Genome-wide association study of 14,000 cases of seven common diseases and 3,000 shared controls. *Nature* 447:661-678. https://doi.org/10.1038/nature05911
+102. 1000 Genomes Project Consortium (2015) A global reference for human genetic variation. *Nature* 526:68-74. https://doi.org/10.1038/nature15393
+103. Lek M, Karczewski KJ, Minikel EV, et al. (2016) Analysis of protein-coding genetic variation in 60,706 humans. *Nature* 536:285-291. https://doi.org/10.1038/nature19057
+104. Weir BS, Cockerham CC (1984) Estimating F-Statistics for the Analysis of Population Structure. *Evolution* 38:1358-1370. https://doi.org/10.1111/j.1558-5646.1984.tb05657.x
+105. Wright S (1951) The Genetical Structure of Populations. *Annals of Eugenics* 15:323-354. https://doi.org/10.1111/j.1469-1809.1949.tb02451.x
+106. Nei M (1973) Analysis of Gene Diversity in Subdivided Populations. *Proceedings of the National Academy of Sciences* 70:3321-3323. https://doi.org/10.1073/pnas.70.12.3321
+107. Holsinger KE, Weir BS (2009) Genetics in geographically structured populations: defining, estimating and interpreting FST. *Nature Reviews Genetics* 10:639-650. https://doi.org/10.1038/nrg2611
+108. Charlesworth D, Willis JH (2009) The genetics of inbreeding depression. *Nature Reviews Genetics* 10:783-796. https://doi.org/10.1038/nrg2664
+109. Lande R, Schemske DW (1985) The Evolution of Self-Fertilization and Inbreeding Depression in Plants. I. Genetic Models. *Evolution* 39:24-40. https://doi.org/10.1111/j.1558-5646.1985.tb04077.x
+110. Goodwillie C, Kalisz S, Eckert CG (2005) The Evolutionary Enigma of Mixed Mating Systems in Plants: Occurrence, Theoretical Explanations, and Empirical Evidence. *Annual Review of Ecology, Evolution, and Systematics* 36:47-79. https://doi.org/10.1146/annurev.ecolsys.36.091704.175539
+111. Ritland K (2002) Extensions of models for the estimation of mating systems using n independent loci. *Heredity* 88:221-228. https://doi.org/10.1038/sj.hdy.6800029
+112. Fisher RA (1943) Allowance for Double Reduction in the Calculation of Genotype Frequencies with Polysomic Inheritance. *Annals of Eugenics* 12:169-171. https://doi.org/10.1111/j.1469-1809.1943.tb02320.x
+113. Geiringer H (1949) Chromatid Segregation of Tetraploids and Hexaploids. *Genetics* 34:665-684. https://doi.org/10.1093/genetics/34.6.665
+114. Mather K (1936) Segregation and linkage in autotetraploids. *Journal of Genetics* 32:287-314. https://doi.org/10.1007/BF02982683
+115. Stift M, Berenos C, Kuperus P, et al. (2008) Segregation Models for Disomic, Tetrasomic and Intermediate Inheritance in Tetraploids: A General Procedure Applied to Rorippa (Yellow Cress) Microsatellite Data. *Genetics* 179:2113-2123. https://doi.org/10.1534/genetics.107.085027
+116. Huang K, Wang T, Dunn DW, et al. (2019) Genotypic Frequencies at Equilibrium for Polysomic Inheritance Under Double-Reduction. *G3: Genes, Genomes, Genetics* 9:1693-1706. https://doi.org/10.1534/g3.119.400132
+117. Pompanon F, Bonin A, Bellemain E, et al. (2005) Genotyping errors: causes, consequences and solutions. *Nature Reviews Genetics* 6:847-859. https://doi.org/10.1038/nrg1707
+118. Bonin A, Bellemain E, Bronken Eidesen P, et al. (2004) How to track and assess genotyping errors in population genetics studies. *Molecular Ecology* 13:3261-3273. https://doi.org/10.1111/j.1365-294X.2004.02346.x
+119. Chakraborty R, De Andrade M, Daiger SP, et al. (1992) Apparent heterozygote deficiencies observed in DNA typing data and their implications in forensic applications. *Annals of Human Genetics* 56:45-57. https://doi.org/10.1111/j.1469-1809.1992.tb01128.x
+120. Laurie CC, Doheny KF, Mirel DB, et al. (2010) Quality control and quality assurance in genotypic data for genome-wide association studies. *Genetic Epidemiology* 34:591-602. https://doi.org/10.1002/gepi.20516
+121. Lachance J (2009) Detecting selection-induced departures from Hardy-Weinberg proportions. *Genetics Selection Evolution* 41:15. https://doi.org/10.1186/1297-9686-41-15
+122. Jennings HS (1916) The Numerical Results of Diverse Systems of Breeding. *Genetics* 1:53-89. https://doi.org/10.1093/genetics/1.1.53
+123. Robbins RB (1918) Some Applications of Mathematics to Breeding Problems III. *Genetics* 3:375-389. https://doi.org/10.1093/genetics/3.4.375
+124. Clayton D (2008) Testing for association on the X chromosome. *Biostatistics* 9:593-600. https://doi.org/10.1093/biostatistics/kxn007
+125. Nielsen DM, Ehm MG, Weir BS (1998) Detecting Marker-Disease Association by Testing for Hardy-Weinberg Disequilibrium at a Marker Locus. *The American Journal of Human Genetics* 63:1531-1540. https://doi.org/10.1086/302114
+126. Muller HJ (1914) A New Mode of Segregation in Gregory's Tetraploid Primulas. *The American Naturalist* 48:508-512. https://doi.org/10.1086/279426
+127. Sudmant PH, Rausch T, Gardner EJ, et al. (2015) An integrated map of structural variation in 2,504 human genomes. *Nature* 526:75-81. https://doi.org/10.1038/nature15394
+128. Arnaud-Haond S, Duarte CM, Alberto F, et al. (2007) Standardizing methods to address clonality in population studies. *Molecular Ecology* 16:5115-5139. https://doi.org/10.1111/j.1365-294X.2007.03535.x
+129. Hsu YH (2026) Hardy–Weinberg Equilibrium Filtering in Population Genomics: Empirical Review and Decision Framework for Improved Practice. *Ecology and Evolution* 16:e72688. https://doi.org/10.1002/ece3.72688
+130. Workman PL (1964) The Maintenance of Heterozygosity by Partial Negative Assortative Mating. *Genetics* 50:1369-1382. https://doi.org/10.1093/genetics/50.6.1369
+131. Zou GY, Donner A (2006) The Merits of Testing Hardy-Weinberg Equilibrium in the Analysis of Unmatched Case-Control Data: A Cautionary Note. *Annals of Human Genetics* 70:923-933. https://doi.org/10.1111/j.1469-1809.2006.00267.x
