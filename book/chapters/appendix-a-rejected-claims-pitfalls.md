@@ -68,7 +68,7 @@ Several famous claims survive, but only after their scope was reduced. The neutr
 
 ## A.6 Figure index
 
-The book has 30 reproduced figures, each published under CC BY 4.0 and credited in its caption, and 56 figures drawn for the book with scripts in `book/scripts/`, plus Figure A.1 below.
+The book has 30 reproduced figures, each published under CC BY 4.0 and credited in its caption, and 62 figures drawn for the book with scripts in `book/scripts/`, plus Figure A.1 below.
 
 | Chapter | Figure | Kind | File |
 |---|---|---|---|
