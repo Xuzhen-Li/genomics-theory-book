@@ -23,11 +23,11 @@ Highly expressed genes should use more preferred codons (Figure 24.2) [4, 6]. Ge
 ### 24.2.2 tRNA match
 
 Preferred codons should match the most abundant tRNAs [2, 9]. Altering the codon bias of highly expressed *E. coli* genes affected the translation of other genes depending on their codon demand, suggesting that such bias ensures translation integrity of the rest of the proteome [57].
+
 ![Figure 24.5](../figures/ch24/fig24_5_codon_usage_trna_translation_selection.png)
 
 **Figure 24.5. Codon usage bias: translational selection versus mutation bias and gBGC.** (a) Translational selection on synonymous codons [2, 3, 4, 7, 19]. Highly expressed genes are enriched for preferred codons matching abundant charged tRNAs, supporting faster elongation, higher translational accuracy, fewer misfolded proteins, and lower ribosome sequestration (stronger selection s). Lowly expressed genes carry a mix of rare, unpreferred, and common codons decoded by scarcer tRNAs, leading to slower elongation, ribosome pausing, and higher misincorporation risk under weak selection where genetic drift and mutation dominate. (b) Balance of evolutionary forces shaping observed synonymous codon frequencies [6, 8, 10, 13]. Translational selection (Ne·s, strongest in highly expressed genes and large-Ne species) competes with genome-wide mutational bias (AT vs. GC) and recombination-driven GC-biased gene conversion (gBGC, which raises GC3 in high-recombination regions independent of translation). Conceptual illustration generated for this book with Gemini Nano Banana.
 Data source: [2, 3, 4, 6, 7, 8, 10, 13, 19].
-
 
 ### 24.2.3 Population size
 
