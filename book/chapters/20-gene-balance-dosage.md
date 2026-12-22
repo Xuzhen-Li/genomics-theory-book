@@ -24,6 +24,11 @@ Changing part of the genome should alter expression more widely and harm more th
 
 Genes in complexes, signalling and transcription should be over-retained after whole-genome duplication and under-retained after small-scale duplication (Figure 20.2) [12, 13].
 
+![Figure 20.5](../figures/ch20/fig20_5_dosage_balance_complex_stoichiometry.png)
+
+**Figure 20.5. Gene balance and reciprocal retention: stoichiometric constraints on duplicate gene fate.** The three panels compare what happens to duplicates after whole-genome duplication (WGD) and after small-scale duplication (SSD) under the gene balance hypothesis [1, 6, 7]. (a) WGD doubles all subunits of a balanced 1:1:1 protein complex together, giving 2:2:2, so stoichiometry is preserved and the change is tolerated. If one duplicate subunit is later lost, for example one copy of B, the ratio becomes 2A : 1B : 2C, with excess unassembled A and C. This stoichiometric imbalance is deleterious, so purifying selection favours keeping all the co-duplicated subunits. (b) SSD duplicates only one subunit, for example A alone, giving 2A : 1B : 1C. The resulting unbalanced complex is deleterious, and the extra copy of A is quickly purged. (c) Dosage-insensitive genes, such as standalone monomer enzymes, have no stoichiometric constraint, so their duplicates are freely lost after WGD and freely retained after SSD. Dosage-sensitive subunits of complexes and signalling regulators are therefore preferentially retained after WGD but purged after SSD, whereas dosage-insensitive genes show the opposite pattern. This contrast is reciprocal retention [12, 13]. Conceptual illustration generated for this book with Gemini Nano Banana.
+Data source: [1, 6, 7, 12, 13].
+
 ### 20.2.3 Copy number variation
 
 Genes kept after whole-genome duplication should rarely vary in copy number in populations (Figure 20.4) [14].
