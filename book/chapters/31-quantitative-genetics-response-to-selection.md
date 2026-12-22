@@ -48,6 +48,11 @@ Barton, Etheridge, and Véber proved that as additive loci M → ∞, within-fam
 **Figure 31.2. Direct selection gradients and genetic-covariance deflection in two-trait evolution.** A two-dimensional trait space illustrating the additive genetic variance–covariance ellipse (G), the directional selection gradient vector (β), and the resulting single-generation response vector (Δz̄ = Gβ), showing how strong positive or negative genetic covariance deflects the evolutionary trajectory away from β. Schematic drawn for this book; made with [`scripts/ch31_quantitative_figures.py`](../scripts/ch31_quantitative_figures.py).
 Data source: Conceptual model from Lande (1979) and Lande and Arnold (1983).
 
+![Figure 31.5](../figures/ch31/fig31_5_g_matrix_response_deflection_concept.png)
+
+**Figure 31.5. Multivariate response to selection: the G matrix and evolutionary deflection.** (a) Lande’s multivariate breeder’s equation, Δz̄ = Gβ, in two-trait space (z₁, z₂) [3, 4]. The genetic variance–covariance matrix (G, teal ellipse) defines a major axis of greatest additive genetic variance, the genetic line of least resistance (g_max). When the selection gradient (β, coral arrow) points away from g_max, genetic covariance deflects the evolutionary response vector (Δz̄, navy arrow) toward g_max by a deflection angle θ. (b) Contrast between constrained and unconstrained responses [3, 4]. Strong genetic covariance unaligned with β yields a slow, strongly deflected response (top), whereas selection aligned with g_max or independent traits with a circular G matrix permit rapid evolution directly in the direction of selection (bottom). Conceptual illustration generated for this book with Gemini Nano Banana.
+Data source: [3, 4].
+
 ### 31.2.3 The G matrix and evolution along lines of least resistance
 
 The geometry of G describes multivariate additive genetic variance and can bias evolution [28]; Schluter examined adaptive radiation along genetic lines of least resistance [22]. Walsh and Blows argued a multivariate geometric view reconciles abundant single-trait variation with strong selection via substantial multivariate constraints [25].

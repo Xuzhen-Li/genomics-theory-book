@@ -24,6 +24,11 @@ Equilibrium GC content should increase with local crossover rate, in coding and 
 
 In meioses of AT/GC heterozygotes, GC alleles should be transmitted more than half of the time at conversion tracts [7, 8]. The bias need not be equal for crossovers and non-crossovers: in yeast it is concentrated on crossovers [18], whereas at some human hotspots it is confined to non-crossovers [70] (Figure 23.3).
 
+![Figure 23.5](../figures/ch23/fig23_5_gbgc_repair_bias_conversion_tract.png)
+
+**Figure 23.5. GC-biased gene conversion (gBGC): recombination-driven transmission bias toward G and C.** (a) Mechanism inside a meiotic recombination heteroduplex [2, 6, 7, 8]. At a recombination hotspot, a double-strand break and strand invasion between heterozygous parental duplexes (G:C vs. A:T) form a heteroduplex conversion tract carrying a G:T or A:C mismatch. Meiotic mismatch repair resolves the mismatch preferentially toward G:C (>50%), producing a non-Mendelian excess of G:C gametes (3 G:C : 1 A:T) more often than the reverse (1 G:C : 3 A:T). (b) Population-genetic consequence [1, 4, 5, 6, 13, 20]. Local GC content rises alongside local recombination rate (r) across recombination hotspots, while the fixation probability (u) of AT→GC mutations is elevated above the neutral baseline and that of GC→AT mutations is depressed. Because gBGC acts with an effective selection-like parameter B = 4Ne·b, it drives AT→GC substitutions even for neutral or weakly deleterious variants and can mimic positive selection in substitution patterns. Conceptual illustration generated for this book with Gemini Nano Banana.
+Data source: [1, 2, 4, 5, 6, 7, 8, 13, 20].
+
 ### 23.2.3 Population size and mating
 
 The strength of gBGC should rise with effective population size and with outcrossing, and fall with selfing or asexuality [9, 10].
