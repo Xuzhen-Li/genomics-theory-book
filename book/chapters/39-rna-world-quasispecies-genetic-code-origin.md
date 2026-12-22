@@ -22,6 +22,11 @@ The RNA world hypothesis relies on the premise that some RNA sequences can catal
 
 Molecular cooperation among RNAs would facilitate early evolution [2], and the contemporary ribosome retains an all-RNA peptide-bond active site [33]. Under non-enzymatic replication, the first heritable RNAs need not have improved replication, but could have been metabolic ribozymes or structural RNAs enhancing protocell survival or reproduction [78].
 
+![Figure 39.5](../figures/ch39/fig39_5_rna_world_ribozyme_replication.png)
+
+**Figure 39.5. The RNA world: dual informational and catalytic roles of RNA.** (a) In the RNA world hypothesis [1, 2, 10], a single RNA molecule performs both genotype and phenotype roles: its linear nucleotide sequence (A, U, G, C) encodes genetic information, while folding into a three-dimensional structure creates a catalytic ribozyme active site, as in self-splicing introns [13] and ribonuclease P [14]. In the modern DNA–RNA–protein world, this dual role is split into a division of labour that separates chemically stable DNA storage from protein enzyme catalysis, with RNA acting as an intermediary. (b) In a ribozyme-catalysed RNA replication cycle [1, 6], a folded ribozyme replicase binds a single-stranded RNA template and incorporates activated ribonucleotides (NTPs) by Watson–Crick base pairing (A–U, G–C) to extend a complementary strand in the 5′ → 3′ direction. After strand separation, the complementary strand serves as a template for a new copy of the original sequence; imperfect copying introduces heritable mutations that fuel molecular Darwinian selection. Conceptual illustration generated for this book with Gemini Nano Banana.
+Data source: [1, 2, 6, 10, 13, 14].
+
 ### 39.2.2 The error threshold limits genome length
 
 Quasispecies theory describes RNA virus populations as mutant clouds of related variants [36, 37]. Complementation or interference among variants within a mutant spectrum [38] can render the virus ensemble the unit of selection [36].
