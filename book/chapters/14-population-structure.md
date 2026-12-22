@@ -32,6 +32,11 @@ With local dispersal, pairwise differentiation rises with distance: linearly in 
 
 If migrants come from anywhere, all pairs are equally different and there is no relation with distance [2, 7].
 
+![Figure 14.5](../figures/ch14/fig14_5_population_structure_models_island_stepping_stone_ibd.png)
+
+**Figure 14.5. Classic spatial models of population structure and gene flow.** (a) In Wright's island model, every deme exchanges migrants at the same rate m through a shared migrant pool, whatever the distance between demes. There is no effect of spatial distance, and at equilibrium F_ST ≈ 1 / (4N_e m + 1) under idealised assumptions [1, 2, 20]. (b) In the stepping-stone model, gene flow is restricted to adjacent demes, shown in one dimension (for example a river or coastline) and in two dimensions (a grid of patches). In the one-dimensional drawing each arrow is labelled m/2, the share of migrants a deme receives from one neighbour. Differentiation grows with distance, most strongly in one dimension [4]. (c) Continuous isolation by distance: limited dispersal (σ) across continuous space produces a smooth gradient of ancestry. The local neighbourhood size is 4πDσ², and the genetic distance F_ST / (1 − F_ST) between pairs rises with geographic distance [2, 8]. (d) Continent–island model: one-way immigration at rate m from a large source population, where the allele has frequency p_0, reaches a small island where local selection has strength s. One-way gene flow can swamp local adaptation on the island unless s > m. Conceptual illustration generated for this book with Gemini Nano Banana.
+Data source: [1, 2, 4, 8, 20].
+
 ### 14.2.3 Plants differ by mating and dispersal
 
 Outcrossing and woody species should be less differentiated, and seed dispersal should set structure for maternally inherited markers [9, 10].
