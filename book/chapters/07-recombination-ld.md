@@ -58,6 +58,11 @@ A pedigree map from 1,257 meioses correlated recombination with cytogenetic band
 
 Studies in humans and mice identified the histone methyltransferase PRDM9 as a major determinant of meiotic recombination hotspots [13, 14, 96]. PRDM9 variation strongly influences hotspot activity and meiotic instability in humans [97]. Demography-aware maps for 26 human populations confirmed that PRDM9 variation drives differences in the recombination landscape among populations [15]. PRDM9 is a zinc finger protein that binds DNA at specific locations, trimethylates histone H3 at lysines 4 and 36, and facilitates the association of hotspots with the chromosome axis [40, 98]. In mice, recombination is directed away from functional genomic elements, consistent with PRDM9 targeting intergenic motifs rather than promoters [100].
 
+![Figure 7.6](../figures/ch07/fig07_6_prdm9_hotspot_designation.png)
+
+**Figure 7.6. PRDM9 hotspot designation, motif erosion and plant promoter hotspots.** Left: in mammals and other vertebrates with a complete *PRDM9* ortholog, the PRDM9 zinc-finger array binds a target sequence motif and its PR/SET domain deposits H3K4me3 and H3K36me3, and hotspots associate with the chromosome axis, where SPO11 makes the double-strand break [13, 14, 40]. Repair that uses a mutated ("cold") homologue as template can copy the inactivated motif over the active motif by biased gene conversion, driving motif erosion and favouring new PRDM9 zinc-finger alleles in a Red Queen-like cycle of rapid hotspot turnover [14, 15, 41]. Right: in plants such as *Arabidopsis thaliana* (and in vertebrates that have lost *PRDM9*), hotspots instead lie in open chromatin at gene promoters and terminators, marked by low nucleosome density, H2A.Z, H3K4me3 and low DNA methylation, and these hotspots are evolutionarily more stable [16, 42]. Conceptual illustration generated for this book with Gemini Nano Banana.
+Data source: [13, 14, 15, 16, 40, 41, 42].
+
 ### 7.3.4 Plants
 
 In Arabidopsis thaliana, which lacks PRDM9, crossovers increase towards gene promoters and terminators, and hotspots are associated with H2A.Z, H3K4me3, low nucleosome density and low DNA methylation [16]. LD among 19 accessions showed hotspots preferentially in intergenic regions [17]. In global samples LD decays within about 1 cM or 250 kb [18], and in a sample of 96 individuals within 50 kb [19]; an ultra-high-density map of more than 17,000 crossovers showed suppression over structural variants [20]. Tetrad resequencing in A. thaliana further distinguished crossover-associated gene conversions from shorter non-crossover gene conversions averaging about 25–50 bp [69]. In maize, recombination is stable and predictable across diverse lines and is associated with genetic load [123]. In potato, meiotic crossovers associate with open chromatin and are enriched with Stowaway transposons [124].
@@ -65,6 +70,11 @@ In Arabidopsis thaliana, which lacks PRDM9, crossovers increase towards gene pro
 ### 7.3.5 Molecular outcomes of a double-strand break
 
 Meiosis-specific double-strand breaks are catalysed by Spo11 [125]. The double-strand-break repair model accounts for both crossover and non-crossover products [87]. In yeast, non-crossovers and crossovers are differentiated in timing and control [88], and high-resolution mapping recovered both classes genome-wide [89]. Hunter reviewed meiotic recombination as the process that both repairs programmed breaks and shuffles alleles [90]. Gene conversion without crossing over can still move alleles between homologues, so a local conversion tract is not the same event as a crossover that changes the recombination map [69, 95].
+
+![Figure 7.5](../figures/ch07/fig07_5_dsb_repair_crossover_noncrossover.png)
+
+**Figure 7.5. Molecular outcomes of a meiotic double-strand break.** Programmed SPO11 cleavage on one homologue (blue, carrying flanking markers A and B), followed by 5′→3′ resection, exposes 3′ single-stranded DNA overhangs that invade the intact homologous duplex (orange, markers a and b) to form a D-loop and prime new DNA synthesis. Second-end capture produces a double Holliday junction (dHJ, pathway 3a), whose resolution can exchange flanking markers (A–b and a–B) alongside a local gene conversion tract [38, 69]. Alternatively, synthesis-dependent strand annealing (SDSA, pathway 3b) dissociates the extended strand and re-anneals it to the broken homologue, yielding a non-crossover (parental flanking markers A–B and a–b) with a local gene conversion tract [69]. Conceptual illustration generated for this book with Gemini Nano Banana.
+Data source: [38, 69].
 
 ## 7.4 Evidence against, and difficulties
 
