@@ -36,6 +36,11 @@ If family estimates are inflated by interactions or shared environment, methods 
 
 If the omnigenic model holds, association signals should cover most of the genome, and most heritability should come from genes outside core pathways [7, 8]. Interconnected regulatory networks are proposed to make all genes expressed in disease-relevant cells liable to affect core gene function [7]; stratified LD score regression detected heritability enrichment near tissue-specifically expressed genes for 34 of 48 traits [53]. In the formal model, phenotype depends on the expression of M core genes, Yi − Ȳ = Σ_j γ_j (x_ij − x̄_j) + ε_Yi, so that trait variance splits into cis variance at core genes, trans variance at core genes, and genetic covariances among core genes [8]. For typical genes, about 70% of expression heritability is trans, with a literature range of 60–90% (Figure 30.4) [8]. If core genes are not co-regulated, about 30% of trait heritability is cis to core genes and 70% is trans, mainly from peripheral genes; if core genes are co-regulated, the covariance terms can push the trans share toward nearly 100% [8].
 
+![Figure 30.5](../figures/ch30/fig30_5_omnigenic_core_peripheral_genes.png)
+
+**Figure 30.5. The omnigenic model: core genes, peripheral regulatory networks, and heritability.** (a) Cellular regulatory network inside a trait-relevant cell type [7, 8]. A small hub of core genes acts directly on biological pathways shaping a complex trait or disease phenotype via direct cis and coding effects, whereas thousands of peripheral genes expressed in the same cell exert weak trans-eQTL effects that converge onto core genes through densely interconnected regulatory networks (transcription factors, signalling pathways, and chromatin regulation). (b) Partition of genetic variance and narrow-sense heritability (h²) [7, 8]. Although core genes typically have larger per-SNP effect sizes and account for many top GWAS hits, they explain a minor share of total heritability (illustrative ~15–20%); when core genes are co-regulated, thousands of tiny peripheral trans effects spread across the genome are amplified and sum to dominate total heritability (illustrative ~80–85%). Conceptual illustration generated for this book with Gemini Nano Banana.
+Data source: [7, 8].
+
 ## 30.3 Evidence for
 
 ### 30.3.1 All SNPs together
