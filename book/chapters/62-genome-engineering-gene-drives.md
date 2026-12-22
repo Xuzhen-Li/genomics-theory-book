@@ -33,6 +33,11 @@ Data source: [3, 8, 23, 26, 32].
 
 Site-specific selfish genetic elements bias transmission above the 50% Mendelian expectation (Chapter 1; Chapter 46) [2, 38]. In a homing drive, a nuclease on one chromosome cleaves the homologous chromosome at the target site; homology-based repair copies the drive, converting heterozygotes to homozygotes in the germline for super-Mendelian inheritance [4, 39, 40]. Population-genetic theory predicts that such a drive can invade a population even from a small initial release [2]. Drives can aim at population suppression—imposing a genetic load by disrupting an essential or female-fertility gene, or shredding the X chromosome on a Y-linked drive to skew the sex ratio—or population modification, spreading antipathogen effector genes [2, 35, 36, 40]. Cleave and Rescue (ClvR) uses germline Cas9 and guide RNAs to disrupt an essential gene while carrying a cleavage-resistant rescue copy, so progeny lacking ClvR die [37].
 
+![Figure 62.4](../figures/ch62/fig62_4_homing_drive_cycle_resistance.png)
+
+**Figure 62.4. CRISPR homing gene drive cycle and resistance escape.** In a germline heterozygote carrying one drive allele (Cas9, guide RNA and cargo) and one wild-type allele, Cas9–gRNA introduces a double-strand break (DSB) at the wild-type target site [2, 38]. Homology-directed repair (HDR, pathway 2a) copies the drive cassette onto the homologous chromosome, converting heterozygotes to Drive/Drive homozygotes and biasing transmission above 50% (up to 91–99% in laboratory mosquito crosses) [4, 35, 39, 40]. By contrast, non-homologous end joining (NHEJ, pathway 2b) introduces a small indel that abolishes Cas9 recognition, creating a cleavage-resistant allele that blocks further drive spread [66, 67]. The bottom bars contrast Mendelian 50:50 inheritance with illustrative super-Mendelian drive transmission and NHEJ resistance escape; the bar proportions are illustrative, not measured values. Conceptual illustration generated for this book with Gemini Nano Banana.
+Data source: [2, 4, 35, 38, 39, 40, 66, 67].
+
 ## 62.3 Evidence for
 
 ### 62.3.1 Gene drive in Anopheles
@@ -56,6 +61,11 @@ Synthetic genomics tests what minimal gene set sustains a replicating bacterial 
 
 **Figure 62.3. Genome reduction and genes of unknown function in a minimal bacterial cell.** Panel (a) compares the 1,079-kb *Mycoplasma mycoides* JCVI-syn1.0 genome [5, 14] with the reduced 531-kb, 473-gene JCVI-syn3.0 minimal genome, highlighting the 149 genes of unknown function [5]. Panel (b) shows the 543-kbp, 493-gene JCVI-syn3A derivative restored with 19 genes, indicating the seven genes required together for normal cell division (*ftsZ*, *sepF*, an unknown-substrate hydrolase, and four uncharacterised membrane proteins) [53] and the 30 essential genes with unclear function beyond metabolism identified alongside a metabolic model with 98% enzymatic support [55]. Schematic drawn for this book from chapter concepts and cited literature [5, 14, 53, 55]; made with [`scripts/fig62_3_minimal_bacterial_genome_reduction.py`](../scripts/fig62_3_minimal_bacterial_genome_reduction.py).
 Data source: [5, 14, 53, 55].
+
+![Figure 62.5](../figures/ch62/fig62_5_synthetic_cell_division_jcvi.png)
+
+**Figure 62.5. Synthetic minimal cell: genome reduction, division defect and restoration.** Transplanting a chemically synthesised *Mycoplasma mycoides* genome into a recipient *Mycoplasma capricolum* cell produced JCVI-syn1.0 (1,079 kb), which forms uniform spherical cells undergoing regular binary fission [5, 14, 59]. Stepwise deletion of non-essential genes reduced the genome to JCVI-syn3.0 (531 kb, 473 genes, including 149 genes of unknown function) [5], yielding severely pleomorphic cells—swollen spheres, elongated filaments, multi-lobed vesicles and incomplete constrictions—due to loss of division-related genes [53]. Restoring 19 genes yielded JCVI-syn3A (543 kb, 493 genes), within which seven genes required together (*ftsZ*, *sepF*, one unknown-substrate hydrolase and four uncharacterised membrane proteins) re-established clean midcell constriction and uniform binary fission [53, 55]. Conceptual illustration generated for this book with Gemini Nano Banana.
+Data source: [5, 14, 53, 55, 59].
 
 ## 62.4 Evidence against, and difficulties
 
