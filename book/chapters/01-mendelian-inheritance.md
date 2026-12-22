@@ -96,6 +96,11 @@ Distortion is common in some mapping populations. Hall and Willis genotyped an F
 
 In maize endosperm, the R-mottled phenotype appears only when the R allele comes through the pollen parent, which Kermicle showed depends on the mode of sexual transmission and not only on dosage [28]. In the mouse, McGrath and Solter constructed diploid eggs with two maternal pronuclei or two paternal pronuclei; neither class completed embryogenesis, whereas eggs with one pronucleus of each parental origin did [125]. The two parental genomes are therefore not interchangeable, even though each still segregates as a Mendelian genome.
 
+![Figure 1.7](../figures/ch01/fig01_7_imprinting_paramutation_epigenetic_exceptions.png)
+
+**Figure 1.7. Non-Mendelian epigenetic exceptions: genomic imprinting and paramutation.** (a) Parent-of-origin genomic imprinting. Reciprocal crosses give offspring with the same genotype Aa that differ in expression depending on which parent transmitted A. When A comes from the mother (Cross 1), it is active and expression is full; when A comes from the father (Cross 2), it carries repressive methylation marks and expression is silenced or mottled. In maize endosperm the R-mottled phenotype appears only when R is transmitted through the pollen parent [28]. (b) Paramutation. In the F1 heterozygote, the silenced paramutagenic allele B′ converts the active paramutable allele B-I in trans, through small RNAs and chromatin marks, into the silenced state B′*. The converted B′* stays silenced when it is passed on and converts a fresh B-I allele in the next generation, so one allele heritably changes the expression state of its homologue [29, 30, 126]. Conceptual illustration generated for this book with Gemini Nano Banana.
+Data source: [28, 29, 30, 126].
+
 ### 1.4.4 Paramutation
 
 Brink described a directed and potentially reversible change at the maize R locus [29]. Coe described a regular conversion-type change at the maize B locus, in which one allele changes the heritable state of its homologue [126]. Paramutation is now understood as an epigenetic transfer of state from one allele to another, heritable for generations, with RNA as a mediator in maize and mice [30]. The DNA sequence of the changed allele need not change.
