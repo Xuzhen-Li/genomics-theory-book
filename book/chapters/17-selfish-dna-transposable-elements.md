@@ -28,6 +28,11 @@ A 2020 review noted that through diverse invasion strategies transposable elemen
 
 Elements should spread in sexual populations even when they lower fitness, and should be scarce or absent in old asexual lineages (Figure 17.2) [5, 11].
 
+![Figure 17.6](../figures/ch17/fig17_6_te_classes_structure_spread_by_sex.png)
+
+**Figure 17.6. Major transposable element classes and why sex enables selfish spread.** (a) Structures of the major TE classes. Class I retrotransposons move by copy-and-paste through an RNA intermediate. LTR retrotransposons carry *gag* and *pol*, which encodes reverse transcriptase and integrase, between long terminal repeats (LTRs) and target site duplications (TSDs). Autonomous LINEs have a 5′ UTR, ORF1, ORF2 encoding endonuclease and reverse transcriptase, and a poly(A) tail. Non-autonomous SINEs have an internal Pol III promoter and a poly(A) tail, and borrow the LINE ORF2 machinery for transposition. Class II DNA transposons move by cut-and-paste and carry a transposase gene between terminal inverted repeats (TIRs) and TSDs. (b) In a sexual population, outcrossing and recombination let a selfish TE copy onto chromosomes of uninfected hosts each generation, so it can spread through the gene pool despite the fitness cost to the host. In an old asexual or clonal lineage, inheritance is vertical only and there is no transfer between lineages, so harmful TEs stay trapped in infected lineages, which accumulate TE insertions, lose fitness and are removed by lineage selection [5, 11]. Conceptual illustration generated for this book with Gemini Nano Banana.
+Data source: [5, 11].
+
 ### 17.2.2 Most insertions are harmful
 
 Insertions should be rare in a population, and fewer near genes than expected from where elements insert [6, 12].
@@ -35,6 +40,11 @@ Insertions should be rare in a population, and fewer near genes than expected fr
 ### 17.2.3 Hosts fight back
 
 Hosts should evolve systems that silence elements, and these systems should carry costs [13, 14]. In animal gonadal cells, PIWI-interacting RNAs and PIWI proteins silence elements post-transcriptionally and transcriptionally [44]. Deposition of repressive epigenetic marks reduces selfish replication, yet inadvertent spread of those marks to neighbouring genes can jeopardise host fitness [45].
+
+![Figure 17.5](../figures/ch17/fig17_5_te_silencing_pirna_rdna.png)
+
+**Figure 17.5. Host silencing of transposable elements: animal piRNAs and plant RdDM.** (a) In the animal germline, antisense piRNAs from piRNA clusters load onto Aubergine/PIWI and guide cleavage of sense TE mRNA, a form of post-transcriptional silencing. The cleavage products become sense piRNAs, which load onto Ago3. Ago3 cleaves antisense transcripts, and the resulting antisense piRNAs return to Aubergine/PIWI, so the ping-pong cycle amplifies both kinds of piRNA. The PIWI–piRNA complex also enters the nucleus, where it guides H3K9me2/3 histone methylation at target TE loci and establishes silenced TE heterochromatin [13, 44]. (b) In plants, RNA-directed DNA methylation (RdDM) begins when Pol IV transcribes a TE locus. RDR2 and DCL3 turn these transcripts into 24-nt siRNAs, which load onto AGO4. The 24-nt siRNA–AGO4 complex pairs with a scaffold transcript made by Pol V and leads to DRM2, which deposits DNA methylation in the CG, CHG and CHH contexts, together with H3K9me2, so the TE becomes silenced heterochromatin [13, 24]. Bottom: repressive marks such as H3K9me2 and DNA methylation can spread from a silenced TE into a neighbouring host gene, lower that gene's expression and impose a fitness cost of silencing itself [14, 45, 47]. Conceptual illustration generated for this book with Gemini Nano Banana.
+Data source: [13, 14, 24, 44, 45, 47].
 
 ### 17.2.4 Invasions happen
 
