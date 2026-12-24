@@ -218,6 +218,10 @@ One caution applies to every entry. Grapevine cultivars are propagated by cuttin
 
 Start from the question, check that the data match the input column, and follow the section number for assumptions and limits. The source notes treat clones and close relatives as a problem for every method here, so remove them before applying any of these methods to a clonal crop such as grapevine.
 
+![Figure B.3](../figures/external/F_appB_methods_selection_overview.png)
+
+**Figure B.3. Decision-flow overview of population genomic methods covered in Appendix B.** Depending on the evolutionary question and data type (allele frequencies, multi-locus genotypes, or aligned DNA sequences), the guide routes readers to four method families: **(a) Neutral theory models (Section B.2)** for baseline drift and fixation expectations (infinite-alleles model $\theta = 4N_e\mu$, Kimura–Ohta mean fixation time $4N_e$, and Kimura's 1955 diffusion model); **(b) Diversity and genetic distance (Section B.3)** for within-population polymorphism and pairwise divergence (Nei–Li nucleotide diversity $\pi$, Nei genetic distance $D$ and unbiased heterozygosity $H$, Kimura two-parameter distance, and Tajima–Nei distance); **(c) Differentiation and gene flow (Section B.4)** for population structure, migration rate $N_m$, and outlier detection (Nei $G_{ST}$, Excoffier AMOVA, Slatkin conditional average frequency and private-allele estimators, and the Lewontin–Krakauer test); and **(d) Polymorphism, divergence, and genealogy tests (Section B.5)** for distinguishing neutrality from selection or demography (Hudson–Kreitman–Aguadé HKA test and Fu–Li $D$ and $F$ tests). Bottom panels summarize the primary assumptions and caveats for each family. Schematic prepared for this book. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
 ## Additional figures from open sources
 
 The figures below come from open-access papers, Wikimedia Commons and public-domain sources. Each caption gives the source and licence.
