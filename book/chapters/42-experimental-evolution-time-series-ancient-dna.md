@@ -152,6 +152,26 @@ Separating polygenic adaptation from genetic drift remains unresolved because se
 
 Degraded DNA from collections is technically demanding, with many potential pitfalls [67]. Custom, multiplexed exon capture of early twentieth-century alpine chipmunk skins, with filtering of misincorporations likely from postmortem damage, showed increased subdivision after range retraction but no change in overall diversity [68]. Herbarium and modern *Phytophthora infestans* genomes indicated US-1 replaced HERB-1 outside Mexico [71]. Ten *D. melanogaster* field populations tracked over 10 generations from summer to late autumn showed adaptive tracking [43]; rainfall manipulation of 517 *Arabidopsis thaliana* lines in Spain and Germany directly inferred selection [73]; *A. thaliana* drought-survival alleles showed polygenic adaptation signatures [72]. Pairing contemporary selection studies with museum transects while accounting for damage and demography could help clarify lasting genomic signatures.
 
+## Additional figures from open sources
+
+The figures below come from open-access papers, Wikimedia Commons and public-domain sources. Each caption gives the source and licence.
+
+![Figure 42.6](../figures/external/SCH_ch42_ancient_dna_ap_site_deamination.png)
+
+**Figure 42.6.** Ancient DNA damage: formation of AP sites during life and after death, and cytosine deamination. Reproduced from a review of ancient mitochondrial DNA analysis of human remains, *Journal of Genetic Engineering and Biotechnology* 24:100828 (2026), Fig. 3. https://doi.org/10.1016/j.jgeb.2026.100828. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
+![Figure 42.7](../figures/external/GAP_ch42_ancient_dna_workflow_extraction_to_analysis.jpg)
+
+**Figure 42.7.** Simplified ancient DNA workflow: extraction, library preparation, sequencing, damage and quality control, and downstream analysis, shown for human skeletal material. Reproduced from Childebayeva A, Zavala EI (2023) Review: Computational analysis of human skeletal remains in ancient DNA and forensic genetics. *iScience* 26:108066, Figure 2. https://doi.org/10.1016/j.isci.2023.108066. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
+![Figure 42.8](../figures/external/ancibd2024_fig2_ibd_performance.png)
+
+**Figure 42.8.** Performance of ancIBD for detecting identity-by-descent segments in ancient DNA on simulated data. Reproduced from Ringbauer H, Huang Y, Akbari A, et al. (2024) Accurate detection of identity-by-descent segments in human ancient DNA. *Nature Genetics* 56:143–151, Fig. 2. https://doi.org/10.1038/s41588-023-01582-w. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
+![Figure 42.9](../figures/external/adna2024_fig2_reference_bias.jpg)
+
+**Figure 42.9.** Reference bias in ancient DNA datasets. Reproduced from Dolenz S, van der Valk T, Jin C, et al. (2024) Unravelling reference bias in ancient DNA datasets. *Bioinformatics* 40:btae436, Fig. 2. https://doi.org/10.1093/bioinformatics/btae436. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
 ## References
 
 [1] Kawecki TJ, Lenski RE, Ebert D, et al. (2012) Experimental evolution. *Trends in Ecology & Evolution* 27:547-560. https://doi.org/10.1016/j.tree.2012.06.001

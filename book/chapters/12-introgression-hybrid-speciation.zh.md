@@ -243,6 +243,14 @@ Schrider 和 Kern 将监督式机器学习综述为计算群体基因组学的�
 
 **图 12.6.** 供体祖先成分以频率 0.25 脉冲进入后的渐渗清除，随机种子 20261126。供体染色体携带六个 s = 0.04 的有害等位基因。(a) 图谱长度 R = 0.10、0.40、1.00 和 2.00 摩尔根时，平均供体祖先成分在 40 代中的变化。第 40 代保留的祖先成分分别为 0.000、0.029、0.086 和 0.122。(b) 平均供体片段长度。第 10 代的平均长度分别为 27.06、10.65、5.60 和 4.07 个位点。(c) 第 40 代供体祖先成分对图谱长度作图，分别为仅有有害负荷，以及优势为 0.08 的适应性供体等位基因加上同样的负荷。适应性情形下第 40 代祖先成分分别为 0.013、0.082、0.145 和 0.192。(d) 在 R = 0.40 时，适应性等位基因从 0.250 上升到第 40 代的 0.487，背景供体祖先成分降到 0.074，仅有负荷的对照保留 0.029。由 [`scripts/fig12_6_purging_tracts.py`](../scripts/fig12_6_purging_tracts.py) 生成。
 
+## 补充图（开放来源）
+
+下面的图来自开放获取论文、Wikimedia Commons 和公有领域来源，每条图注都写明了出处和许可。
+
+![图 12.9](../figures/external/phytop2025_fig6_ils_ih_plant_trees.jpg)
+
+**图 12.9.** Phytop 对物种树中不完全谱系分选与杂交信号的可视化与识别。 原样转载自 Shang HY, Jia KH, Li NW 等 (2025) Phytop: a tool for visualizing and recognizing signals of incomplete lineage sorting and hybridization using species trees output from ASTRAL. *Horticulture Research* 12:uhae330, Fig. 6. https://doi.org/10.1093/hr/uhae330。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
 ## 参考文献
 
 1. Mallet J (2007) Hybrid speciation. *Nature* 446:279-283. https://doi.org/10.1038/nature05706

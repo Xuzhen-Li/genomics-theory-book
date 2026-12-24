@@ -156,6 +156,14 @@
 
 综述指出，植物防御启动涉及染色质改变 [77]，并可持续贯穿整个生命周期或传递给后代 [78]，而代内研究则将启动与非活跃防御基因启动子上的类激活组蛋白标记联系起来 [172]。在 *Arabidopsis thaliana* 中，经 β-氨基丁酸或 *Pseudomonas syringae* 启动的植株的后代发起了更快的水杨酸防御应答，并抵抗了强毒力 *P. syringae* 和 *Hyaloperonospora arabidopsidis* [88]。类似地，*P. syringae* DC3000 诱导了跨代系统获得抗性，并在一个无胁迫世代中得以维持 [173]。食草动物啃食或茉莉酸甲酯在 *A. thaliana* 和 *Solanum lycopersicum* 中启动了茉莉酸依赖性抗性，使毛虫生长减少高达 50% [171]，而 *A. thaliana* epiRIL 中的近着丝粒 DNA 低甲基化则赋予了对 *H. arabidopsidis* 的数量抗性 [89]。在异交作物和多年生植物中开展将表观基因组分析与病原体及食草动物挑战相结合的多代田间试验（见第 28 章），可能有助于解决跨代启动在受控实验室品系之外的持续普遍程度。
 
+## 补充图（开放来源）
+
+下面的图来自开放获取论文、Wikimedia Commons 和公有领域来源，每条图注都写明了出处和许可。
+
+![图 34.6](../figures/external/GAP_ch34_germinal_center_shm_affinity_maturation.jpg)
+
+**图 34.6.** 生发中心反应：B 细胞增殖、体细胞高频突变与亲和力选择。 原样转载自 Nakarin F, Sprenger KG (2025) A paradigm shift in simulating affinity maturation to elicit broadly neutralizing antibodies. *Frontiers in Immunology* 16:1627674, Figure 1. https://doi.org/10.3389/fimmu.2025.1627674。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
 ## 参考文献
 
 [1] Jerne NK (1955) THE NATURAL-SELECTION THEORY OF ANTIBODY FORMATION. *Proceedings of the National Academy of Sciences* 41:849-857. https://doi.org/10.1073/pnas.41.11.849

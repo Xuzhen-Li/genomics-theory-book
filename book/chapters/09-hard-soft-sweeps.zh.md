@@ -239,6 +239,14 @@ Schrider 和 Kern 将监督式机器学习综述为群体基因组学中的新�
 
 **图 9.6.** 标度轴 r/s 上的示意性空间足迹；除曲线另行标明外，4 N s = 1000。(a) 硬扫荡、具有 m = 3 条奠基单倍型的软扫荡，以及 4 N s = 100 和 10,000 的硬扫荡，相对中性基线的核苷酸多样性。在 r/s = 0.05 处，4 N s = 100、1000 和 10,000 的硬扫荡取值分别为 0.3690、0.4988 和 0.6019。(b) Tajima’s D。在 r/s = 0 处，硬扫荡取值为 −0.8780，软扫荡取值为 −0.3512。(c) H12。在 r/s = 0 处，硬扫荡取值为 1.0000，软扫荡取值为 0.5556。(d) H2/H1。在 r/s = 0 处，硬扫荡取值为 0.0000，软扫荡取值为 0.6667。灰色条带标出硬扫荡肩部，那里 0.25 < π/π_0 < 0.75；在 r/s = 0.0605 处，该肩部有 π/π_0 = 0.5665 和 H2/H1 = 0.3369。曲线为计算示意，不是经验数据集。由 [`scripts/fig09_6_spatial_rs_footprints.py`](../scripts/fig09_6_spatial_rs_footprints.py) 生成。
 
+## 补充图（开放来源）
+
+下面的图来自开放获取论文、Wikimedia Commons 和公有领域来源，每条图注都写明了出处和许可。
+
+![图 9.8](../figures/external/akbari2026_fig2_ancient_dna_selection_scan.png)
+
+**图 9.8.** 利用古 DNA 时间序列对西欧亚人群进行的定向选择全基因组扫描。 原样转载自 Akbari A, Perry A, Barton AR 等 (2026) Ancient DNA reveals pervasive directional selection across West Eurasia. *Nature* 654:419–428, Fig. 2. https://doi.org/10.1038/s41586-026-10358-1。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
 ## 参考文献
 
 1. Maynard Smith J, Haigh J (1974) The hitch-hiking effect of a favourable gene. *Genetical Research* 23:23-35. https://doi.org/10.1017/s0016672300014634

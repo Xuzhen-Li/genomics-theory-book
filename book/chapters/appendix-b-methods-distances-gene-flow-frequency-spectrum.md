@@ -218,6 +218,18 @@ One caution applies to every entry. Grapevine cultivars are propagated by cuttin
 
 Start from the question, check that the data match the input column, and follow the section number for assumptions and limits. The source notes treat clones and close relatives as a problem for every method here, so remove them before applying any of these methods to a clonal crop such as grapevine.
 
+## Additional figures from open sources
+
+The figures below come from open-access papers, Wikimedia Commons and public-domain sources. Each caption gives the source and licence.
+
+![Figure B.1](../figures/external/stdpopsim2020_fig2_human_ne_methods.jpg)
+
+**Figure B.1.** The stdpopsim library of standard models: comparison of human effective population size histories inferred by different methods. Reproduced from Adrion JR, Cole CB, Dukler N, et al. (2020) A community-maintained standard library of population genetic models. *eLife* 9:e54967, Fig. 2. https://doi.org/10.7554/eLife.54967. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
+![Figure B.2](../figures/external/admixgraph2023_fig2_method_comparison.png)
+
+**Figure B.2.** Comparison of methods for inferring admixture graphs. Reproduced from Nielsen SV, Vaughn AH, Leppälä K, et al. (2023) Bayesian inference of admixture graphs on Native American and Arctic populations. *PLOS Genetics* 19:e1010410, Fig. 2. https://doi.org/10.1371/journal.pgen.1010410. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
 ## References
 
 1. Kimura M, Crow JF (1964) The number of alleles that can be maintained in a finite population. *Genetics* 49:725-738. https://doi.org/10.1093/genetics/49.4.725

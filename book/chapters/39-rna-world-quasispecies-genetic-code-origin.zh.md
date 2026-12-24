@@ -210,6 +210,18 @@ MAFFT 第 7 版可执行多序列比对，提供序列添加、方向调整、�
 
 富含赖氨酸的肽或核糖体核心肽在原细胞内接近生理浓度的 Mg²⁺ 下增强了 RNA 聚合酶核酶的活性 [154]，而含鸟氨酸的短肽可从相分离转变为特异性双链 DNA 结合 [166]。核糖体结构表明，肽基转移酶中心附近无结构的原始肽伴随着出口通道的成熟而延长为折叠结构域 [59, 61, 167]，且跨越古老非同源折叠的 40 个保守片段在核酸结合和铁–硫结合方面富集 [168]。反向链合成酶编码促使提出一种互惠的肽–RNA 伙伴关系 [163]，而一种 RNA 世界模型则诉诸早期的非特异性分子伴侣 [15]。将 RNA 模板引导的肽合成与 RNA 复制保真度及折叠偶联起来的实验系统，将有助于阐明 RNA–肽共同进化是如何以及何时开始的。
 
+## 补充图（开放来源）
+
+下面的图来自开放获取论文、Wikimedia Commons 和公有领域来源，每条图注都写明了出处和许可。
+
+![图 39.6](../figures/external/P_james_watson_1960.jpg)
+
+**图 39.6.** 1960 年的詹姆斯·沃森。 Newspaper Enterprise Association 摄；美国国会图书馆。来源：Wikimedia Commons。许可：公有领域。
+
+![图 39.7](../figures/external/P_mccarty_crick_watson.jpg)
+
+**图 39.7.** 麦克林·麦卡蒂与弗朗西斯·克里克、詹姆斯·沃森。 摄影：Marjorie McCarty；出自 Lederberg J, Gotschlich EC (2005) *PLoS Biology* 3:e341, https://doi.org/10.1371/journal.pbio.0030341。来源：Wikimedia Commons。许可：CC BY 3.0（https://creativecommons.org/licenses/by/3.0/）。
+
 ## 参考文献
 
 [1] Joyce GF (2002) The antiquity of RNA-based evolution. *Nature* 418:214-221. https://doi.org/10.1038/418214a

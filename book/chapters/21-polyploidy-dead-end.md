@@ -223,6 +223,22 @@ Masking can help a new polyploid at first, but equilibrium load rises with the n
 
 **Figure 21.4.** Phylogenetic dates of younger whole-genome duplications in plants. (a) Penalized-likelihood dates from Table 1 of Fawcett, Maere and Van de Peer (2009) [23]. Shared events are plotted once: *Medicago* for the legume duplication, *Solanum* for tomato and potato, and *Oryza* for rice and sorghum. The dashed line marks 65 million years, the Cretaceous–Tertiary boundary used in that paper. The poplar date of 48 million years was reported as probably underestimated. (b) What the dates show. Made with [`scripts/fig21_4_kpg_wgd_dates.py`](../scripts/fig21_4_kpg_wgd_dates.py).
 
+## Additional figures from open sources
+
+The figures below come from open-access papers, Wikimedia Commons and public-domain sources. Each caption gives the source and licence.
+
+![Figure 21.6](../figures/external/SCH_ch21_polyploidization.png)
+
+**Figure 21.6.** Polyploidization: two diploid genomes combine to form a tetraploid. Author not stated. Source: Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Polyploidization.svg (rendered from SVG). Licence: Public domain.
+
+![Figure 21.7](../figures/external/SCH_ch21_allopolyploid_origin_routes.jpg)
+
+**Figure 21.7.** Alternative routes to allopolyploid origin. Reproduced from Burns R, Scott AD, Novikova PY (2026) Somatic genome-doubling is the most parsimonious route to allopolyploidy. *New Phytologist* 250:2845–2851, Fig. 1. https://doi.org/10.1111/nph.71179. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
+![Figure 21.8](../figures/external/poaceae2024_fig2_wgd_clusters.jpg)
+
+**Figure 21.8.** Phylogenomic profiles of whole-genome duplications in Poaceae and differential duplicate retention and loss among major Poaceae lineages. Reproduced from Zhang T, Huang W, Zhang L, et al. (2024) Phylogenomic profiles of whole-genome duplications in Poaceae and landscape of differential duplicate retention and losses among major Poaceae lineages. *Nature Communications* 15:3305, Fig. 2. https://doi.org/10.1038/s41467-024-47428-9. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
 ## References
 
 1. Soltis DE, Visger CJ, Soltis PS (2014) The polyploidy revolution then…and now: Stebbins revisited. *American Journal of Botany* 101:1057-1078. https://doi.org/10.3732/ajb.1400178

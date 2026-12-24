@@ -185,6 +185,22 @@ How many annotated lncRNAs function, and how to tell function from transcription
 
 Whether 3D genome organisation is conserved or diverges rapidly remains unsettled [151]. Across 24 eukaryotes, chromosome territories versus centromere clustering correlate with condensin II [144]; compartmental domains span eukaryotes while mammals add CTCF loop domains [26], and rice has thousands of TADs absent as prominent features in *Arabidopsis* [106]. Syntenic domains are conserved across four mammals with CTCF binding [148], chicken fibroblasts have TADs absent from erythrocytes [152], breakpoints cluster at vertebrate [147] and gibbon boundaries [154], and cell-type-stable human boundaries show constraint and heritability enrichment [150]. Yet 14% of human boundaries are shared across eight primates and rodents (15% human-specific) [149], human and chimpanzee iPSCs show lower TAD than pairwise contact conservation [153], *Drosophila* species diverged ~15 million years ago reorganised the majority of TADs [151], and mole rearrangements altered regulatory landscapes associated with adaptive intersexuality [79]. Comparative Hi-C and boundary perturbations across clades could help clarify how fragility, drift and selection shape 3D evolution.
 
+## Additional figures from open sources
+
+The figures below come from open-access papers, Wikimedia Commons and public-domain sources. Each caption gives the source and licence.
+
+![Figure 48.6](../figures/external/SCH_ch48_loop_extrusion_vs_strings_binders.png)
+
+**Figure 48.6.** Polymer-physics models of chromatin conformation: loop extrusion versus strings and binders. Reproduced from Di Pierno F, Di Carluccio C, Olimpo M, Marotta G, Nicodemi M, Conte M (2026) Polymer Physics Predicts Conformational Diversity of Individual Chromatin Molecules. *Molecules* 31:3870, Figure 1. https://doi.org/10.3390/molecules31213870. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
+![Figure 48.7](../figures/external/SCH_ch48_chromatin_loop_enhancer_promoter.png)
+
+**Figure 48.7.** Architectural, regulatory and epigenetic mechanisms of chromatin loop formation and enhancer–promoter communication. Reproduced from Du M, Mathison AJ, Chen HZ (2026) Molecular Mechanisms of Three-Dimensional Genome Architecture and Its Implications for Cancer. *Cancers* 18:3914, Figure 2. https://doi.org/10.3390/cancers18233914. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
+![Figure 48.8](../figures/external/hic2023_fig1_tad_contact_matrix.jpg)
+
+**Figure 48.8.** Cohesin- and ATM-dependent reinforcement of topologically associating domains (TADs) after DNA double-strand breaks, shown as differential Hi-C contact matrices. Reproduced from Arnould C, Rocher V, Saur F, et al. (2023) Chromatin compartmentalization regulates the response to DNA damage. *Nature* 623:183–192, Fig. 1. https://doi.org/10.1038/s41586-023-06635-y. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
 ## References
 
 [1] Banani SF, Lee HO, Hyman AA, et al. (2017) Biomolecular condensates: organizers of cellular biochemistry. *Nature Reviews Molecular Cell Biology* 18:285-298. https://doi.org/10.1038/nrm.2017.7

@@ -196,6 +196,14 @@ Plant cell-cycle and meiosis durations rise with DNA content; annuals carry less
 
 **Figure 15.4.** (a) Schematic of Petrov’s mutational-equilibrium argument: total DNA gain from large insertions rises as the quarter power of genome size, and total DNA loss from small deletions rises linearly, so the two rates meet at an equilibrium size. Axes are arbitrary; the exponents follow [60]. (b) Schematic of the nucleotype path: genome size sets a lower bound on cell size, smaller genomes allow smaller guard cells and denser stomata and veins, and the upper limit of area-based photosynthesis can rise [13, 64]. Made with [`scripts/fig15_4_equilibrium_and_nucleotype.py`](../scripts/fig15_4_equilibrium_and_nucleotype.py).
 
+## Additional figures from open sources
+
+The figures below come from open-access papers, Wikimedia Commons and public-domain sources. Each caption gives the source and licence.
+
+![Figure 15.6](../figures/external/GAP_ch15_te_dynamics_genome_expansion_contraction_simulation.png)
+
+**Figure 15.6.** PrinTE forward simulations of how transposable element insertions and deletions drive genome expansion and contraction (simulated data). Reproduced from Benson CW, Chen TH, Thomson SJ, Deng CH, Ou S (2026) PrinTE: a forward simulation framework for studying the role of transposable elements in genome expansion and contraction. *Nature Communications*, Fig. 3. https://doi.org/10.1038/s41467-026-78884-0. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
 ## References
 
 1. Mirsky AE, Ris H (1951) The desoxyribonucleic acid content of animal cells and its evolutionary significance. *Journal of General Physiology* 34:451-462. https://doi.org/10.1085/jgp.34.4.451

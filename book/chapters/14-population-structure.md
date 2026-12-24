@@ -224,6 +224,14 @@ Rousset’s regression slope estimates density times the second moment of parent
 
 **Figure 14.4.** Principal components under isolation by distance. (a) In a schematic one-dimensional sample of 240 haploid genomes and 800 loci, PC1 and PC2 are wave-like functions of position. PC1 accounts for 0.0305 of the variance and PC2 for 0.0260. (b) The same individuals in the plane of PC1 and PC2 form an arch, coloured by position: left third, middle third and right third. (c) When 70% of samples are drawn from the left third, the waves remain but the spacing of points changes. (d) Two discrete populations separate into two clouds on PC1. The simulation uses seed 20261126 and is not a fit to a published genotype matrix. The geometry follows Novembre and Stephens (2008) [34]. Made with [`scripts/fig14_4_pca_ibd_sinusoids.py`](../scripts/fig14_4_pca_ibd_sinusoids.py).
 
+## Additional figures from open sources
+
+The figures below come from open-access papers, Wikimedia Commons and public-domain sources. Each caption gives the source and licence.
+
+![Figure 14.6](../figures/external/gone2_2025_fig2_demographic_inference.png)
+
+**Figure 14.6.** GONE2 estimates of historical effective population size in simulated scenarios, showing how population structure, low depth and genotyping error distort LD-based demographic inference. Reproduced from Santiago E, Köpke C, Caballero A (2025) Accounting for population structure and data quality in demographic inference with linkage disequilibrium methods. *Nature Communications* 16:6054, Fig. 2. https://doi.org/10.1038/s41467-025-61378-w. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
 ## References
 
 1. Wright S (1931) Evolution in Mendelian populations. *Genetics* 16:97-159. https://doi.org/10.1093/genetics/16.2.97

@@ -223,6 +223,22 @@ Levin 的模型预测，除非生态位不同，稀有细胞型会被迅速排�
 
 **图 21.4.** 植物较年轻全基因组重复的系统发育年代。(a) Fawcett、Maere 和 Van de Peer（2009）表 1 中的惩罚似然年代 [23]。共享事件只画一次：*Medicago* 代表豆类重复，*Solanum* 代表番茄和马铃薯，*Oryza* 代表水稻和高粱。虚线标出该文所用的 6500 万年前白垩纪–第三纪界线。杨树 4800 万年的年代被报告为很可能被低估。(b) 这些年代说明了什么。用 [`scripts/fig21_4_kpg_wgd_dates.py`](../scripts/fig21_4_kpg_wgd_dates.py) 生成。
 
+## 补充图（开放来源）
+
+下面的图来自开放获取论文、Wikimedia Commons 和公有领域来源，每条图注都写明了出处和许可。
+
+![图 21.6](../figures/external/SCH_ch21_polyploidization.png)
+
+**图 21.6.** 多倍化：两个二倍体基因组结合形成四倍体的路线。 作者未注明。来源：Wikimedia Commons，https://commons.wikimedia.org/wiki/File:Polyploidization.svg（由 SVG 渲染）。许可：公有领域。
+
+![图 21.7](../figures/external/SCH_ch21_allopolyploid_origin_routes.jpg)
+
+**图 21.7.** 异源多倍体起源的不同路线。 原样转载自 Burns R, Scott AD, Novikova PY (2026) Somatic genome-doubling is the most parsimonious route to allopolyploidy. *New Phytologist* 250:2845–2851, Fig. 1. https://doi.org/10.1111/nph.71179。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
+![图 21.8](../figures/external/poaceae2024_fig2_wgd_clusters.jpg)
+
+**图 21.8.** 禾本科植物中全基因组加倍的系统基因组分布，以及不同禾本科支系间重复基因保留与丢失的差异。 原样转载自 Zhang T, Huang W, Zhang L 等 (2024) *Nature Communications* 15:3305, Fig. 2. https://doi.org/10.1038/s41467-024-47428-9。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
 ## 参考文献
 
 1. Soltis DE, Visger CJ, Soltis PS (2014) The polyploidy revolution then…and now: Stebbins revisited. *American Journal of Botany* 101:1057-1078. https://doi.org/10.3732/ajb.1400178

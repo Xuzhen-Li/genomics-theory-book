@@ -193,6 +193,18 @@ Evolution can be predicted in the short term from selection and inheritance, as 
 
 Separating environmental covariances and omitted traits from direct selection gradients in wild populations remains difficult [4, 42]. Wild GWAS identifies trait-associated regions in nature but faces challenges from spatial and temporal population structure [101]. Rockman argued that discoverable large-effect quantitative trait nucleotides may be unrepresentative of the small-effect polygenes often driving evolution [99], and Barrett and Hoekstra cautioned against labelling loci adaptive without testing fitness consequences in a genomic context [100]. Although de novo *Agouti* mutations drove rapid coat-colour adaptation in deer mice [102], most adaptive traits are polygenic [57]. Closing this gap requires combining wild genomic quantitative genetics [98] with experimental fitness tests of individual alleles [100].
 
+## Additional figures from open sources
+
+The figures below come from open-access papers, Wikimedia Commons and public-domain sources. Each caption gives the source and licence.
+
+![Figure 31.6](../figures/external/P_alfred_russel_wallace_bhl.jpg)
+
+**Figure 31.6.** Alfred Russel Wallace, who proposed natural selection independently of Darwin. From Wallace's letters and reminiscences, Biodiversity Heritage Library. Source: Wikimedia Commons. Licence: Public domain.
+
+![Figure 31.7](../figures/external/wang2026_fig2_pgs_portability.png)
+
+**Figure 31.7.** Portability of polygenic scores as a function of genetic distance from the GWAS sample, for height, weight and white blood cell count. Reproduced from Wang JY, Lin N, Zietz M, et al. (2026) Three open questions in polygenic score portability. *Nature Communications* 17:942, Fig. 2. https://doi.org/10.1038/s41467-026-68565-3. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
 ## References
 
 [1] Darwin C, Wallace AR (1858) On the tendency of species to form varieties; and on the perpetuation of varieties and species by natural means of selection. *Journal of the Proceedings of the Linnean Society of London. Zoology* 3:45-62. https://doi.org/10.1111/j.1096-3642.1858.tb02500.x

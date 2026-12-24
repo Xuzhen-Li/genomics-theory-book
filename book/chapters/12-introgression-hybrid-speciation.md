@@ -243,6 +243,14 @@ A sensitivity analysis of the D statistic was consistent with incomplete lineage
 
 **Figure 12.6.** Purging of introgressed ancestry after a pulse of donor ancestry at frequency 0.25, seed 20261126. Donor chromosomes carry six deleterious alleles with s = 0.04. (a) Mean donor ancestry through 40 generations at map lengths R = 0.10, 0.40, 1.00 and 2.00 morgans. At generation 40 the retained ancestry is 0.000, 0.029, 0.086 and 0.122. (b) Mean donor tract length. At generation 10 the mean lengths are 27.06, 10.65, 5.60 and 4.07 loci. (c) Donor ancestry at generation 40 against map length, under deleterious load alone and under an adaptive donor allele of advantage 0.08 plus the same load. Adaptive ancestry at generation 40 is 0.013, 0.082, 0.145 and 0.192. (d) At R = 0.40, the adaptive allele rises from 0.250 to 0.487 by generation 40, background donor ancestry falls to 0.074, and the load-only control retains 0.029. Made with [`scripts/fig12_6_purging_tracts.py`](../scripts/fig12_6_purging_tracts.py).
 
+## Additional figures from open sources
+
+The figures below come from open-access papers, Wikimedia Commons and public-domain sources. Each caption gives the source and licence.
+
+![Figure 12.9](../figures/external/phytop2025_fig6_ils_ih_plant_trees.jpg)
+
+**Figure 12.9.** Phytop visualisation and recognition of incomplete lineage sorting and hybridization signals in species trees. Reproduced from Shang HY, Jia KH, Li NW, et al. (2025) Phytop: a tool for visualizing and recognizing signals of incomplete lineage sorting and hybridization using species trees output from ASTRAL. *Horticulture Research* 12:uhae330, Fig. 6. https://doi.org/10.1093/hr/uhae330. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
 ## References
 
 1. Mallet J (2007) Hybrid speciation. *Nature* 446:279-283. https://doi.org/10.1038/nature05706

@@ -210,6 +210,22 @@ Tettelin 等测序了无乳链球菌（*Streptococcus agalactiae*）的六个菌
 
 **图 29.4.** 水平基因转移判定之前所需的检查。(a) 必须排除的四种替代解释：组装污染 [28, 63]；来自受体近缘种的渐渗；现已作为 NUMT 或 NUPT 位于细胞核中的细胞器 DNA [81]；以及通过嫁接或寄生物接触移动的 DNA [92, 94]。保留的判定随后要求在供体谱系中的系统发育嵌套、与受体 DNA 的物理连接，以及在受体近缘种中缺失 [16, 31]。(b) 三点注意：单靠系统发育不够，因为嵌套的基因树仍可能来自污染；共线性和组装语境有助于把污染物与受体 DNA 中的基因分开；差异丢失可以模拟近缘物种之间零散的分布 [5, 65]。用 [`scripts/fig29_4_hgt_call_criteria.py`](../scripts/fig29_4_hgt_call_criteria.py) 生成。
 
+## 补充图（开放来源）
+
+下面的图来自开放获取论文、Wikimedia Commons 和公有领域来源，每条图注都写明了出处和许可。
+
+![图 29.6](../figures/external/long2024_fig1_grapevine_pangenome.jpg)
+
+**图 29.6.** 葡萄泛基因组分析：17 个葡萄基因组中泛基因家族的存在/缺失矩阵及系统树。 原样转载自 Long Q, Cao S, Huang G 等 (2024) Population comparative genomics discovers gene gain and loss during grapevine domestication. *Plant Physiology* 195:1401–1413, Fig. 1. https://doi.org/10.1093/plphys/kiae039。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
+![图 29.7](../figures/external/GAP_ch29_pangenome_concept_construction_overview.jpg)
+
+**图 29.7.** 泛基因组的概念、构建方法与应用总览。 原样转载自 Gong Y 等 (2023) 泛基因组综述，*Journal of Animal Science and Biotechnology* 14:73, Fig. 3. https://doi.org/10.1186/s40104-023-00860-1。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
+![图 29.8](../figures/external/wildvitis2023_fig5_superpangenome_variants.png)
+
+**图 29.8.** 北美野生葡萄超级泛基因组图拓扑中的遗传变异：每个位点的 SNP、插入和缺失。 原样转载自 Cochetel N, Minio A, Guarracino A 等 (2023) A super-pangenome of the North American wild grape species. *Genome Biology* 24:290, Fig. 5. https://doi.org/10.1186/s13059-023-03133-2。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
 ## 参考文献
 
 1. Tettelin H, Masignani V, Cieslewicz MJ, et al. (2005) Genome analysis of multiple pathogenic isolates of Streptococcus agalactiae: Implications for the microbial “pan-genome”. *Proceedings of the National Academy of Sciences* 102:13950-13955. https://doi.org/10.1073/pnas.0506758102

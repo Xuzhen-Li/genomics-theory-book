@@ -161,6 +161,34 @@ Clonally propagated crops such as grapevine, apple, pear, potato, cassava and ba
 
 Building a self-replicating cell entirely from non-living chemical components remains an open goal (Chapter 51; Chapter 59) [5, 130, 134]. Top-down synthetic genomics has chemically synthesised and transplanted bacterial genomes into recipient cytoplasm [14, 59], reduced Mycoplasma mycoides to 473 genes in JCVI-syn3.0 [5] and 493 genes in JCVI-syn3A [53, 55], and computationally predicted smaller Mycoplasma genitalium genomes using whole-cell models [129]. Yet JCVI-syn3.0 still depends on natural recipient cytoplasm [5, 14] and has 149 genes of unknown function [5], while JCVI-syn3A retains 30 essential non-metabolic genes of unclear function [55]. Bottom-up efforts assembled cell-free transcription–translation cascades (limited by translation bottlenecks) [135], synthesised active phospholipid-biosynthesis enzymes GPAT and LPAAT inside liposomes [134], and built liposome-based synCells executing externally controlled cascades [130]. Assigning functions to the remaining unknown essential genes and coupling cell-free lipid synthesis with genome replication inside liposomes could help clarify whether a self-replicating cell can be assembled from scratch.
 
+## Additional figures from open sources
+
+The figures below come from open-access papers, Wikimedia Commons and public-domain sources. Each caption gives the source and licence.
+
+![Figure 62.6](../figures/external/P_jennifer_doudna_2016.jpg)
+
+**Figure 62.6.** Jennifer Doudna in 2016. With Emmanuelle Charpentier, she received the 2020 Nobel Prize in Chemistry for CRISPR-Cas9 gene editing. Photo: Jussi Puikkonen/KNAW. Source: Wikimedia Commons. Licence: CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/).
+
+![Figure 62.7](../figures/external/SCH_ch62_crispr_cas9_mechanism.jpg)
+
+**Figure 62.7.** Mechanism of CRISPR-Cas9-mediated gene editing. Reproduced from a review of CRISPR-Cas9 gene editing, *International Journal of Molecular Sciences* 27:6469 (2026), Figure 1. https://doi.org/10.3390/ijms27146469. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
+![Figure 62.8](../figures/external/SCH_ch62_base_editing_cbe_abe.jpg)
+
+**Figure 62.8.** Mechanisms of cytosine base editing (CBE) and adenine base editing (ABE). Reproduced from a review of CRISPR-Cas9 gene editing, *International Journal of Molecular Sciences* 27:6469 (2026), Figure 2. https://doi.org/10.3390/ijms27146469. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
+![Figure 62.9](../figures/external/SCH_ch62_prime_editing_mechanism.jpg)
+
+**Figure 62.9.** Mechanism of prime editing. Reproduced from a review of CRISPR-Cas9 gene editing, *International Journal of Molecular Sciences* 27:6469 (2026), Figure 3. https://doi.org/10.3390/ijms27146469. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
+![Figure 62.10](../figures/external/genedrive2024_fig4_cage_frequency.jpg)
+
+**Figure 62.10.** Spread of a multiplexed, confinable CRISPR/Cas9 gene drive in caged *Aedes aegypti* populations. Reproduced from Anderson MAE, Gonzalez E, Edgington MP, et al. (2024) A multiplexed, confinable CRISPR/Cas9 gene drive can propagate in caged Aedes aegypti populations. *Nature Communications* 15:729, Fig. 4. https://doi.org/10.1038/s41467-024-44956-2. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
+![Figure 62.11](../figures/external/primeedit2024_fig4_pe7_efficiency.png)
+
+**Figure 62.11.** Improving prime editing efficiency with an endogenous small RNA-binding protein (PE7). Reproduced from Yan J, Oyler-Castrillo P, Ravisankar P, et al. (2024) Improving prime editing with an endogenous small RNA-binding protein. *Nature* 628:639–647, Fig. 4. https://doi.org/10.1038/s41586-024-07259-6. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
 ## References
 
 [1] Jinek M, Chylinski K, Fonfara I, et al. (2012) A Programmable Dual-RNA–Guided DNA Endonuclease in Adaptive Bacterial Immunity. *Science* 337:816-821. https://doi.org/10.1126/science.1225829

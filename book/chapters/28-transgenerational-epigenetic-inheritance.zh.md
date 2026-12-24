@@ -227,6 +227,26 @@ Heard 和 Martienssen 指出，环境可以影响基因表达并导致疾病，�
 
 **图 28.4.** 把 DNA 序列变异与候选表观等位基因分开。(a) 一条判定路径：从序列差异很小而甲基化谱相反的亲本出发；去除诱导基因型；重测序以寻找 SNP、转座子插入和结构变异；跟踪未暴露世代，并分别评分父系和母系传递；然后区分遗传混杂、候选纯表观等位基因，以及受精后的重建。(b) 三条说明。表观重组近交系使序列几乎保持不变。连锁的转座子或 SNP 可以造成一种以遗传方式传递的甲基化差异。在把亲本效应或种子效应称为跨代之前，需要一个未暴露世代。用 [`scripts/fig28_4_sequence_vs_epiallele.py`](../scripts/fig28_4_sequence_vs_epiallele.py) 生成。
 
+## 补充图（开放来源）
+
+下面的图来自开放获取论文、Wikimedia Commons 和公有领域来源，每条图注都写明了出处和许可。
+
+![图 28.6](../figures/external/SCH_ch28_epigenetic_mechanisms.png)
+
+**图 28.6.** 表观遗传机制：DNA 甲基化、组蛋白修饰与染色质结构。 美国国立卫生研究院（NIH）。来源：Wikimedia Commons，https://commons.wikimedia.org/wiki/File:Epigenetic_mechanisms.png。许可：公有领域。
+
+![图 28.7](../figures/external/SCH_ch28_cytosine_5_methylcytosine.png)
+
+**图 28.7.** 胞嘧啶与 5-甲基胞嘧啶的结构比较，甲基基团已圈出。 作者：Innerstream。来源：Wikimedia Commons，https://commons.wikimedia.org/wiki/File:Cytosine_and_5-methylcytosine.svg（由 SVG 渲染）。许可：公有领域。
+
+![图 28.8](../figures/external/GAP_ch28_rddm_canonical_noncanonical_pathways.jpg)
+
+**图 28.8.** 植物中经典与非经典的 RNA 介导 DNA 甲基化（RdDM）通路。 原样转载自 Erdmann RM, Picard CL (2020) RNA-directed DNA Methylation. *PLoS Genetics* 16:e1009034, Fig. 3. https://doi.org/10.1371/journal.pgen.1009034。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
+![图 28.9](../figures/external/methylatlas2023_fig1_methylation_heatmap.png)
+
+**图 28.9.** 人类正常细胞类型 DNA 甲基化图谱的热图，显示不同细胞类型的甲基化模式。 原样转载自 Loyfer N, Magenheim J, Peretz A 等 (2023) A DNA methylation atlas of normal human cell types. *Nature* 613:355–364, Fig. 1. https://doi.org/10.1038/s41586-022-05580-6。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
 ## 参考文献
 
 1. Jablonka E, Raz G (2009) Transgenerational Epigenetic Inheritance: Prevalence, Mechanisms, and Implications for the Study of Heredity and Evolution. *The Quarterly Review of Biology* 84:131-176. https://doi.org/10.1086/598822

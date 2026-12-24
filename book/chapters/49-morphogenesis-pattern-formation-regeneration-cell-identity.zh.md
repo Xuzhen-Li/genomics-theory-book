@@ -157,6 +157,14 @@ Human Cell Atlas Project 旨在构建一个开放参考图谱，将人类各组�
 
 细胞类型是多细胞生命的基本单位，但最早的动物细胞类型如何出现并多样化仍然不明 [160]。单细胞图谱现已涵盖近 5 万个秀丽隐杆线虫幼虫细胞 [159]、成年水螅轨迹 [149]、涡虫转录组 [141] 和谱系树 [140]、斑马鱼胚胎图景 [150] 和轨迹 [151]、蛙胚胎 [152]、Tabula Muris 中的 20 个小鼠器官 [110]、Human Cell Atlas [88] 以及 Tabula Sapiens [108]。比较人类和小鼠肺图谱识别出肺进化过程中获得或丢失的 17 种分子细胞类型以及表达转换 [112]。猫鲨胸鳍和小鼠肢体似乎在空间上重组了一个保守的 Bmp–Sox9–Wnt 图灵网络 [64]，而墨西哥钝口螈基因组缺乏 *Pax3*，但其 *Pax7* 突变却类似于 *Pax3*−/− 和 *Pax7*−/− 小鼠的表型 [109]。在更多门类中将跨物种图谱与调控网络分析和谱系追踪整合起来，可能有助于阐明细胞类型如何产生和进化。
 
+## 补充图（开放来源）
+
+下面的图来自开放获取论文、Wikimedia Commons 和公有领域来源，每条图注都写明了出处和许可。
+
+![图 49.6](../figures/external/spatial2024_fig2_clustering_ari.jpg)
+
+**图 49.6.** 空间转录组聚类方法的比较，以调整兰德指数（ARI）评估。 原样转载自 Hu Y, Xie M, Li Y 等 (2024) Benchmarking clustering, alignment, and integration methods for spatial transcriptomics. *Genome Biology* 25:212, Fig. 2. https://doi.org/10.1186/s13059-024-03361-0。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
 ## 参考文献
 
 [1] Green JBA, Sharpe J (2015) Positional information and reaction-diffusion: two big ideas in developmental biology combine. *Development* 142:1203-1211. https://doi.org/10.1242/dev.114991

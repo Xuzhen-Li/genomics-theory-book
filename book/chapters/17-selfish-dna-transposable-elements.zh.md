@@ -249,6 +249,18 @@ McClintock 提出基因组会应对它没有准备的条件 [2]，但在拟南�
 
 **图 17.4.** 基因组大小、转座子含量与征用判据。(a) 已发表的基因组大小对注释的转座子或重复含量：葡萄 487 Mb 组装、41.4% 重复/转座子序列 [96]；玉米 B73 2.3 Gb、将近 85% 转座子，按 85% 作图 [97]；大麦 Morex 4.79 Gb 组装、80.8% 转座子 [95]；美西螈 32 Gb 基因组、重叠群组装中 65.6% 为重复序列 [94]。注释方法不同。(b) 在把一个插入称为被征用、而不是自私或中性之前使用的四条判据：当前有用还不够；实验活性不等于功能；少数被征用的拷贝仍只占插入的一小部分；失去移动能力后，存续可以是自私的或中性的 [17, 85, 103]。用 [`scripts/fig17_4_genome_size_te_bursts.py`](../scripts/fig17_4_genome_size_te_bursts.py) 生成。
 
+## 补充图（开放来源）
+
+下面的图来自开放获取论文、Wikimedia Commons 和公有领域来源，每条图注都写明了出处和许可。
+
+![图 17.7](../figures/external/P_mcclintock_lab_1947.jpg)
+
+**图 17.7.** 1947 年，芭芭拉·麦克林托克在纽约冷泉港卡内基研究所遗传学部的实验室里。她在玉米中发现了转座元件。 摄影：Smithsonian Institution/Science Service。来源：Wikimedia Commons。许可：公有领域。
+
+![图 17.8](../figures/external/GAP_ch17_solo_ltr_ectopic_recombination.png)
+
+**图 17.8.** LTR 反转录转座子通过同一元件两端 LTR 之间的异位重组形成 solo-LTR。 原样转载自 Kejnovsky 等 (2025) *Plant Biology*, Fig. 3. https://doi.org/10.1111/plb.70057。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
 ## 参考文献
 
 1. McClintock B (1950) The origin and behavior of mutable loci in maize. *Proceedings of the National Academy of Sciences* 36:344-355. https://doi.org/10.1073/pnas.36.6.344

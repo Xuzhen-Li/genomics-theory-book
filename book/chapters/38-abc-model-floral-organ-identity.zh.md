@@ -160,6 +160,14 @@ ABC 模型提出，三类同源异型基因在同心轮中单独或以重叠组�
 
 MADS-box 家族从绿藻中的一两个基因扩张到被子植物中的约 100 个，其中种子植物祖先中已存在至少 11–14 个 II 型基因 [54]，且 MIKCC 的多样化与花器官和果实相关 [157]。共线性和系统发育分析将被子植物特有的*FLC*类、*SQUA*类和*SEP*类支系追溯至种子植物祖先中的一次祖先串联重复 [53]。祖先蛋白重建提示，雄性器官四聚体在被子植物起源之前不久，通过重复和 SEPALLATA 的整合由双亚基复合体演化而来 [38]。生物物理和结构分析表明，一个保守的 K 结构域类亮氨酸拉链基序使 SEP3 能够发生四聚化 [36]，而 I 结构域稳定 DNA 结合并决定二聚化与靶标识别 [41]。在植物体内检验重建的祖先复合体并在天然染色质中测定协同 DNA 结合，可能有助于解决组合特异性是如何演化的。
 
+## 补充图（开放来源）
+
+下面的图来自开放获取论文、Wikimedia Commons 和公有领域来源，每条图注都写明了出处和许可。
+
+![图 38.6](../figures/external/P_arabidopsis_thaliana_plant.jpg)
+
+**图 38.6.** 拟南芥（*Arabidopsis thaliana*）的莲座叶丛。拟南芥是研究花器官决定 ABC 模型的主要模式植物。 摄影：Alex Abair（iNaturalist）。来源：Wikimedia Commons。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
 ## 参考文献
 
 [1] Bowman JL, Smyth DR, Meyerowitz EM (2012) The ABC model of flower development: then and now. *Development* 139:4095-4098. https://doi.org/10.1242/dev.083972

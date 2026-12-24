@@ -210,6 +210,18 @@ How early systems advanced to coupled nucleic-acid–protein biology remains ope
 
 Lysine-rich or ribosomal-core peptides enhance RNA polymerase ribozyme activity at near-physiological Mg²⁺ inside protocells [154], while short ornithine-containing peptides transition from phase separation to specific double-stranded DNA binding [166]. Ribosomal structures indicate unstructured proto-peptides near the peptidyl transferase centre lengthened into folded domains alongside exit-tunnel maturation [59, 61, 167], and 40 conserved fragments across ancient non-homologous folds are enriched for nucleic-acid and iron–sulphur binding [168]. Opposite-strand synthetase coding motivates a reciprocal peptide–RNA partnership [163], whereas an RNA-world model invokes early nonspecific chaperones [15]. Experimental systems coupling RNA-templated peptide synthesis to RNA replication fidelity and folding would clarify how and when RNA–peptide coevolution began.
 
+## Additional figures from open sources
+
+The figures below come from open-access papers, Wikimedia Commons and public-domain sources. Each caption gives the source and licence.
+
+![Figure 39.6](../figures/external/P_james_watson_1960.jpg)
+
+**Figure 39.6.** James D. Watson, 1960. Newspaper Enterprise Association; Library of Congress. Source: Wikimedia Commons. Licence: Public domain.
+
+![Figure 39.7](../figures/external/P_mccarty_crick_watson.jpg)
+
+**Figure 39.7.** Maclyn McCarty with Francis Crick and James D. Watson. Photo: Marjorie McCarty; from Lederberg J, Gotschlich EC (2005) *PLoS Biology* 3:e341, https://doi.org/10.1371/journal.pbio.0030341. Source: Wikimedia Commons. Licence: CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/).
+
 ## References
 
 [1] Joyce GF (2002) The antiquity of RNA-based evolution. *Nature* 418:214-221. https://doi.org/10.1038/418214a

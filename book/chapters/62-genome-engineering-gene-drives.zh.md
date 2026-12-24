@@ -161,6 +161,34 @@
 
 完全从非生命化学组分构建可自我复制的细胞仍是开放目标（第 51 章；第 59 章） [5, 130, 134]。自上而下的合成基因组学已化学合成细菌基因组并移植入受体细胞质 [14, 59]，将丝状支原体精简至JCVI-syn3.0的473个基因 [5] 与JCVI-syn3A的493个基因 [53, 55]，并利用全细胞模型预测了更小的生殖支原体基因组 [129]。但JCVI-syn3.0仍依赖天然受体细胞质 [5, 14] 且含149个功能未知基因 [5]，JCVI-syn3A也保留30个功能不明的非代谢必需基因 [55]。自下而上的工作构建了无细胞转录–翻译级联（受限于翻译瓶颈） [135]，在脂质体内原位合成了有活性的磷脂生物合成酶GPAT和LPAAT [134]，并构建了执行外部调控级联的脂质体合成最小细胞（synCells） [130]。阐明剩余未知必需基因的功能，并将脂质体内的无细胞脂质合成与基因组复制偶联，可能有助于澄清能否从零组装出自我复制的细胞。
 
+## 补充图（开放来源）
+
+下面的图来自开放获取论文、Wikimedia Commons 和公有领域来源，每条图注都写明了出处和许可。
+
+![图 62.6](../figures/external/P_jennifer_doudna_2016.jpg)
+
+**图 62.6.** 珍妮弗·杜德纳，2016 年。她与 Emmanuelle Charpentier 因 CRISPR-Cas9 基因编辑获得 2020 年诺贝尔化学奖。 摄影：Jussi Puikkonen/KNAW。来源：Wikimedia Commons。许可：CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）。
+
+![图 62.7](../figures/external/SCH_ch62_crispr_cas9_mechanism.jpg)
+
+**图 62.7.** CRISPR-Cas9 基因编辑机制。 原样转载自 CRISPR-Cas9 基因编辑综述，*International Journal of Molecular Sciences* 27:6469 (2026), Figure 1. https://doi.org/10.3390/ijms27146469。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
+![图 62.8](../figures/external/SCH_ch62_base_editing_cbe_abe.jpg)
+
+**图 62.8.** 胞嘧啶碱基编辑器（CBE）与腺嘌呤碱基编辑器（ABE）的机制。 原样转载自 CRISPR-Cas9 基因编辑综述，*International Journal of Molecular Sciences* 27:6469 (2026), Figure 2. https://doi.org/10.3390/ijms27146469。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
+![图 62.9](../figures/external/SCH_ch62_prime_editing_mechanism.jpg)
+
+**图 62.9.** 先导编辑（prime editing）机制。 原样转载自 CRISPR-Cas9 基因编辑综述，*International Journal of Molecular Sciences* 27:6469 (2026), Figure 3. https://doi.org/10.3390/ijms27146469。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
+![图 62.10](../figures/external/genedrive2024_fig4_cage_frequency.jpg)
+
+**图 62.10.** 一种多重、可限制的 CRISPR/Cas9 基因驱动在笼养埃及伊蚊群体中的传播频率。 原样转载自 Anderson MAE, Gonzalez E, Edgington MP 等 (2024) *Nature Communications* 15:729, Fig. 4. https://doi.org/10.1038/s41467-024-44956-2。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
+![图 62.11](../figures/external/primeedit2024_fig4_pe7_efficiency.png)
+
+**图 62.11.** 利用内源小 RNA 结合蛋白改进先导编辑（PE7）的编辑效率。 原样转载自 Yan J, Oyler-Castrillo P, Ravisankar P 等 (2024) Improving prime editing with an endogenous small RNA-binding protein. *Nature* 628:639–647, Fig. 4. https://doi.org/10.1038/s41586-024-07259-6。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
 ## 参考文献
 
 [1] Jinek M, Chylinski K, Fonfara I, et al. (2012) A Programmable Dual-RNA–Guided DNA Endonuclease in Adaptive Bacterial Immunity. *Science* 337:816-821. https://doi.org/10.1126/science.1225829

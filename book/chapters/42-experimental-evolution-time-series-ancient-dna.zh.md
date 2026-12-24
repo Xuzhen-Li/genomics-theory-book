@@ -152,6 +152,26 @@
 
 馆藏样本中的降解 DNA 在技术上要求很高且存在诸多陷阱 [67]。对 20 世纪初高山花鼠皮张标本进行的定制多重外显子捕获（并过滤了可能源于死后损伤的错误掺入）表明，分布范围收缩后亚分化加剧，但总体多样性没有变化 [68]。标本馆标本与现代 *Phytophthora infestans* 基因组表明，在墨西哥以外地区 US-1 取代了 HERB-1 [71]。从夏季到深秋跨 10 代追踪的 10 个 *D. melanogaster* 野外群体表现出了适应性追踪 [43]；在西班牙和德国对 517 个 *Arabidopsis thaliana* 品系进行的降水操控实验直接推断出了选择 [73]；*A. thaliana* 的耐旱存活等位基因表现出多基因适应信号 [72]。在考虑损伤与群体历史的前提下，将当代选择研究与博物馆样带相结合，可能有助于阐明持久的基因组信号。
 
+## 补充图（开放来源）
+
+下面的图来自开放获取论文、Wikimedia Commons 和公有领域来源，每条图注都写明了出处和许可。
+
+![图 42.6](../figures/external/SCH_ch42_ancient_dna_ap_site_deamination.png)
+
+**图 42.6.** 古 DNA 损伤：生前与死后 AP 位点的形成，以及胞嘧啶脱氨基。 原样转载自人类遗骸古线粒体 DNA 分析综述，*Journal of Genetic Engineering and Biotechnology* 24:100828 (2026), Fig. 3. https://doi.org/10.1016/j.jgeb.2026.100828。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
+![图 42.7](../figures/external/GAP_ch42_ancient_dna_workflow_extraction_to_analysis.jpg)
+
+**图 42.7.** 古 DNA 分析的简化流程：提取、建库、测序、损伤与质控、下游分析。图中以人类骨骼材料为例。 原样转载自 Childebayeva A, Zavala EI (2023) Review: Computational analysis of human skeletal remains in ancient DNA and forensic genetics. *iScience* 26:108066, Figure 2. https://doi.org/10.1016/j.isci.2023.108066。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
+![图 42.8](../figures/external/ancibd2024_fig2_ibd_performance.png)
+
+**图 42.8.** ancIBD 在模拟数据上检测古 DNA 中同源一致（IBD）片段的表现。 原样转载自 Ringbauer H, Huang Y, Akbari A 等 (2024) Accurate detection of identity-by-descent segments in human ancient DNA. *Nature Genetics* 56:143–151, Fig. 2. https://doi.org/10.1038/s41588-023-01582-w。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
+![图 42.9](../figures/external/adna2024_fig2_reference_bias.jpg)
+
+**图 42.9.** 古 DNA 数据中的参考基因组偏倚。 原样转载自 Dolenz S, van der Valk T, Jin C 等 (2024) Unravelling reference bias in ancient DNA datasets. *Bioinformatics* 40:btae436, Fig. 2. https://doi.org/10.1093/bioinformatics/btae436。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
 ## 参考文献
 
 [1] Kawecki TJ, Lenski RE, Ebert D, et al. (2012) Experimental evolution. *Trends in Ecology & Evolution* 27:547-560. https://doi.org/10.1016/j.tree.2012.06.001

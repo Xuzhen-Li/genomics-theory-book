@@ -185,6 +185,22 @@ Hi-C 测序读段可由 Juicer 处理为标准化接触图谱，生成多分辨�
 
 三维基因组组织究竟是保守的还是快速分化的，目前仍无定论 [151]。在 24 种真核生物中，染色体领地与着丝粒聚簇的差异同凝缩蛋白 II 相关 [144]；区室结构域广泛存在于真核生物中，而哺乳动物额外增加了 CTCF 环结构域 [26]，水稻则具有数千个在 *Arabidopsis* 中并不作为显著特征存在的 TAD [106]。同线性结构域在四种哺乳动物中伴随 CTCF 结合保持保守 [148]，鸡成纤维细胞具有红细胞中缺失的 TAD [152]，断裂点聚集于脊椎动物 [147] 与长臂猿边界处 [154]，且在细胞类型间稳定的人类边界表现出约束与遗传力富集 [150]。然而，14% 的人类边界在八种灵长类与啮齿类中共享（15% 为人类特有） [149]，人类与黑猩猩 iPSC 中 TAD 的保守性低于成对接触的保守性 [153]，约 1500 万年前分化的 *Drosophila* 物种重新组织了多数 TAD [151]，而鼹鼠基因组重排改变了与适应性间性相关的调控格局 [79]。跨演化支的比较 Hi-C 与边界扰动实验可能有助于阐明脆性、漂变与选择如何塑造三维基因组的进化。
 
+## 补充图（开放来源）
+
+下面的图来自开放获取论文、Wikimedia Commons 和公有领域来源，每条图注都写明了出处和许可。
+
+![图 48.6](../figures/external/SCH_ch48_loop_extrusion_vs_strings_binders.png)
+
+**图 48.6.** 染色质构象的两种聚合物物理模型：环挤出模型与 strings-and-binders 模型。 原样转载自 Di Pierno F, Di Carluccio C, Olimpo M, Marotta G, Nicodemi M, Conte M (2026) Polymer Physics Predicts Conformational Diversity of Individual Chromatin Molecules. *Molecules* 31:3870, Figure 1. https://doi.org/10.3390/molecules31213870。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
+![图 48.7](../figures/external/SCH_ch48_chromatin_loop_enhancer_promoter.png)
+
+**图 48.7.** 染色质环形成与增强子–启动子互作的结构、调控和表观遗传机制。 原样转载自 Du M, Mathison AJ, Chen HZ (2026) Molecular Mechanisms of Three-Dimensional Genome Architecture and Its Implications for Cancer. *Cancers* 18:3914, Figure 2. https://doi.org/10.3390/cancers18233914。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
+![图 48.8](../figures/external/hic2023_fig1_tad_contact_matrix.jpg)
+
+**图 48.8.** DNA 双链断裂后依赖 cohesin 和 ATM 的拓扑关联结构域（TAD）增强，以差异 Hi-C 接触矩阵显示。 原样转载自 Arnould C, Rocher V, Saur F 等 (2023) Chromatin compartmentalization regulates the response to DNA damage. *Nature* 623:183–192, Fig. 1. https://doi.org/10.1038/s41586-023-06635-y。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
 ## 参考文献
 
 [1] Banani SF, Lee HO, Hyman AA, et al. (2017) Biomolecular condensates: organizers of cellular biochemistry. *Nature Reviews Molecular Cell Biology* 18:285-298. https://doi.org/10.1038/nrm.2017.7

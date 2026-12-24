@@ -230,6 +230,14 @@ Tataru 等在不依赖种间分歧数据的情况下，从非折叠位点频率�
 
 **图 4.6.** 群体历史滞后、GC 偏倚基因转换和适应性替代作为 πN/πS 与 dN/dS 的混杂。(a) 历史：祖先 Ne = 1,000；瓶颈 Ne = 200，持续 1,000 代；扩张到 Ne = 2,000 并跟踪 4,000 代。平均 |s| = 1e-3；形状 0.25。(b) πN/πS 在瓶颈期间从 0.71630262 升至 0.83238888，在扩张后第 95 代达到峰值 0.83689503，到第 4,000 代降至 0.67719923。平衡比值：Ne = 200：0.89129919；Ne = 1000：0.71742684；Ne = 2000：0.63039106。该比值滞后于这些平衡值。(c) 把 s 换成转换偏倚 b 的 Kimura 公式，Ne = 10,000。在 B = 0.0、0.5、1.0、2.0 和 4.0 时，打印出的中性 2 Ne u 为 1.00000000、1.27073116、1.58193716、2.31291964 和 4.07422201。(d) 观测 omega = omega_nonadaptive + omega_adaptive。有效谱系 Ne = 1e7、形状 0.40、平均 |s| = 1e-4，omega_nonadaptive = 0.03118919。当 omega_adaptive = 0.20 时，omega_obs = 0.23118919，超过 omega_adaptive = 0、omega_obs = 0.19565300 的较低效谱系 Ne = 1e5。计算示意，不是拟合的 DFE 或经验数据；由 [`scripts/fig04_6_demography_gbgc_alpha.py`](../scripts/fig04_6_demography_gbgc_alpha.py) 生成。
 
+## 补充图（开放来源）
+
+下面的图来自开放获取论文、Wikimedia Commons 和公有领域来源，每条图注都写明了出处和许可。
+
+![图 4.8](../figures/external/P_ch03_kimura_1986_crop.png)
+
+**图 4.8.** 1986 年的木村资生。他后来提出略有害突变的观点，是近中性理论的核心。 摄影者不详；出自 Kumar S, Gojobori T (2023) *Molecular Biology and Evolution* 40:msad149, https://doi.org/10.1093/molbev/msad149，Commons 裁剪。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
 ## 参考文献
 
 1. Ohta T (1972) Population size and rate of evolution. *Journal of Molecular Evolution* 1:305-314. https://doi.org/10.1007/BF01653959

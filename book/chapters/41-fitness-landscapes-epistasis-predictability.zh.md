@@ -206,6 +206,14 @@ MaveDB（https://www.mavedb.org）是一个开源公共数据库，用于存储�
 
 上位性与加性效应各自对性状变异的贡献也存在争议（见第 31 章） [71, 72]。方差组分数据和理论发现，尽管存在非加性基因作用，加性方差通常占遗传方差的一半以上，且常常接近 100% [72]。相反，加性可以从导致隐藏变异的上位性网络中涌现出来 [71]：在*Drosophila melanogaster*中，生活史 SNP 未能在远交的 Flyland 群体与*Drosophila*遗传参考群体（DGRP）的近交系之间重复，但其中大多数参与了 DGRP 中的上位性相互作用 [73]，而在酵母中将相互作用纳入考量往往改进了多位点表型建模 [74]。野生基因组时间序列与杂交实验相结合，可能有助于解决可预测性在多细胞物种中能延伸多远。
 
+## 补充图（开放来源）
+
+下面的图来自开放获取论文、Wikimedia Commons 和公有领域来源，每条图注都写明了出处和许可。
+
+![图 41.6](../figures/external/anticrispr2024_fig5_fitness_landscape.jpg)
+
+**图 41.6.** 抗 CRISPR 蛋白 AcrIIA4 的深度突变扫描适合度景观。 原样转载自 Stadelmann T, Heid D, Jendrusch M 等 (2024) A deep mutational scanning platform to characterize the fitness landscape of anti-CRISPR proteins. *Nucleic Acids Research* 52:e103, Fig. 5. https://doi.org/10.1093/nar/gkae1052。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
 ## 参考文献
 
 [1] Kauffman S, Levin S (1987) Towards a general theory of adaptive walks on rugged landscapes. *Journal of Theoretical Biology* 128:11-45. https://doi.org/10.1016/s0022-5193(87)80029-2

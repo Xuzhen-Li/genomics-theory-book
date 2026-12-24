@@ -154,6 +154,14 @@ Viral polyphyly is widely accepted yet lacks consensus [23], leaving virosphere 
 
 An estimated 10³⁰ ocean viruses cause ~10²³ infections per second [4] within ~10³¹ globally [137], yet net biogeochemical impacts of lysis and reprogramming remain uncertain, and host physiology and environments are hard to replicate experimentally [140]. Virioplankton vary geographically and seasonally, affecting bacteria and phytoplankton [139]; cyanophages cross-infecting *Prochlorococcus* and *Synechococcus* suggest horizontal transfer [138]. Early surveys found >65% unknown marine sequences [11] and ~5,000 viral genotypes per 200 litres of seawater [137]. Global surveys supported an upper-ocean seed-bank hypothesis [136], mapped 15,222 dsDNA populations with 243 viral-encoded auxiliary metabolic genes (*dsrC*, *soxYZ*, P-II (*glnB*), *amoC* potentially manipulating sulphur and nitrogen cycling) [85], expanded catalogues to 195,728 DNA populations across five zones [90], found a ChoanoVirus proton-pumping rhodopsin [122], reconstructed 2,074 NCLDV genomes [83] and prompted doubling RNA phyla across ~28 terabases of ocean RNA [61], while Swedish permafrost viral abundances predicted methane dynamics [135]. Measuring mortality, host links and reprogramming *in situ* would clarify the ocean virome’s net biogeochemical role.
 
+## Additional figures from open sources
+
+The figures below come from open-access papers, Wikimedia Commons and public-domain sources. Each caption gives the source and licence.
+
+![Figure 54.6](../figures/external/P_viruses_t4_micrograph.png)
+
+**Figure 54.6.** Electron micrograph of *Escherichia coli* phages, scale bar 200 nm. The particle labelled 1 is T4. Šimoliūnas et al. (2015) *Viruses* 7:6163–6181, Figure 2. Source: Wikimedia Commons. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
 ## References
 
 [1] Koonin EV, Dolja VV (2013) A virocentric perspective on the evolution of life. *Current Opinion in Virology* 3:546-557. https://doi.org/10.1016/j.coviro.2013.06.008

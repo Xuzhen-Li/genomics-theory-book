@@ -281,6 +281,22 @@ Lynch 和 Force 提出，重复基因和其他基因组冗余可通过**分歧�
 
 **图 27.4.** 两两和高阶雪球。(a) *K* 次替换后的 *n* 位点组合数目。在 *K* = 10、20、30 和 40 时，C(K, 2) = 45、190、435 和 780；C(K, 3) = 120、1,140、4,060 和 9,880；C(K, 4) = 210、4,845、27,405 和 91,390。(b) 用示意性概率 *p*₂ = 0.001、*p*₃ = 2e-5 和 *p*₄ = 4e-7 得到的期望不亲和数目。在同样的 *K* 值上，两两期望是 0.0450、0.1900、0.4350 和 0.7800；三位点期望是 0.0024、0.0228、0.0812 和 0.1976；四位点期望是 0.0001、0.0019、0.0110 和 0.0366。按 *K* = 40 时的两两数目配平的线性参照给出 0.1950、0.3900、0.5850 和 0.7800。这些概率远大于 Orr 和 Turelli 的估计 [2]，数值仅作示意。用 [`scripts/fig27_4_higher_order_snowball.py`](../scripts/fig27_4_higher_order_snowball.py) 生成；计算是确定性的。
 
+## 补充图（开放来源）
+
+下面的图来自开放获取论文、Wikimedia Commons 和公有领域来源，每条图注都写明了出处和许可。
+
+![图 27.7](../figures/external/P_dobzhansky_brazil_1943.jpg)
+
+**图 27.7.** 1943 年，西奥多修斯·杜布赞斯基在巴西。Dobzhansky–Muller 不相容以他的名字命名。 摄影者不详。来源：Wikimedia Commons。许可：公有领域。
+
+![图 27.8](../figures/external/P_ernst_mayr_plos.jpg)
+
+**图 27.8.** 1994 年的恩斯特·迈尔，摄于他在康斯坦茨大学获得荣誉学位之后。 摄影：University of Konstanz；出自 Meyer A (2005) *PLoS Biology* 3:e152。来源：Wikimedia Commons。许可：CC BY 2.5（https://creativecommons.org/licenses/by/2.5/）。
+
+![图 27.9](../figures/external/GAP_ch27_hybrid_necrosis_bdm_model.jpg)
+
+**图 27.9.** 植物杂种坏死的 Bateson–Dobzhansky–Muller 负上位模型。 原样转载自 Calvo-Baltanás V, Wang J, Chae E (2021) Hybrid Incompatibility of the Plant Immune System. *Frontiers in Plant Science* 11:576796, Figure 1. https://doi.org/10.3389/fpls.2020.576796。许可：CC BY。
+
 ## 参考文献
 
 1. Orr HA (1995) The population genetics of speciation: the evolution of hybrid incompatibilities. *Genetics* 139:1805-1813. https://doi.org/10.1093/genetics/139.4.1805

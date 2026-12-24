@@ -153,6 +153,14 @@ Although lateral transfer introduces substantial foreign DNA into bacterial chro
 
 Single-gene trees could not uniquely root the primary groupings [13], and overlapping universal genes divide studies over whether eukaryotes share an ancestor with Archaea or evolved within Archaea [80], contrasting the three-domain proposal [8] with two-domain trees placing eukaryotes inside Archaea (Chapter 40) [135]. Multidomain topologies also shift with marker sets [76], uneven taxon sampling and potential composition artefacts [79], and DPANN–host core-gene exchange [123]. Duplication rootings of ATPase subunits [12] and elongation factors [13] grouped archaebacteria with eukaryotes rather than eubacteria, whereas indels in eight paralogous sets placed the root between Actinobacteria plus double-membrane prokaryotes and archaebacteria plus firmicutes, excluding primitive methanogenesis and hyperthermophily [136]. Recent phylogenomics nests eukaryotes inside Asgard archaea as sister to Hodarchaeales within Heimdallarchaeia [120], links a two-domain tree to a revised archaeal root [134], and roots Bacteria without an archaeal outgroup near Fusobacteriota [121], while uncultured sampling expanded the tree [56] and decade-long cultivation isolated *Candidatus* Prometheoarchaeum syntrophicum [122]. Testing paralogous markers, outgroup-free rooting and site-heterogeneous models across expanded lineages would clarify both the universal root and deep domain relationships.
 
+## Additional figures from open sources
+
+The figures below come from open-access papers, Wikimedia Commons and public-domain sources. Each caption gives the source and licence.
+
+![Figure 53.6](../figures/external/roary2015_fig1_runtime.jpg)
+
+**Figure 53.6.** Wall time of microbial pangenome analysis tools (LS-BSR, PanOCT, PGAP and Roary) against the number of samples. Reproduced from Page AJ, Cummins CA, Hunt M, et al. (2015) Roary: rapid large-scale prokaryote pan genome analysis. *Bioinformatics* 31:3691–3693, Fig. 1. https://doi.org/10.1093/bioinformatics/btv421. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
 ## References
 
 [1] Vernikos G, Medini D, Riley DR, et al. (2015) Ten years of pan-genome analyses. *Current Opinion in Microbiology* 23:148-154. https://doi.org/10.1016/j.mib.2014.11.016

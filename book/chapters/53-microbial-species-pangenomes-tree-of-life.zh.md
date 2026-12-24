@@ -153,6 +153,14 @@ CheckM 在公开分离株基因组中发现了多种错误，并在单细胞和�
 
 单基因树无法唯一确定主要类群的根位置 [13]，而重叠的普适基因使不同研究在真核生物究竟与古菌域共享祖先还是在古菌域内部演化这一问题上存在分歧 [80]，形成了三域假说 [8] 与将真核生物置于古菌域内部的两域树之间的对立（第 40 章） [135]。多域拓扑结构也会随标记基因集 [76]、不均衡的类群取样与潜在序列组成假象 [79]，以及 DPANN-宿主核心基因交换 [123] 而变化。ATP 酶亚基 [12] 和延伸因子 [13] 的基因重复定根均将古细菌与真核生物而非真细菌聚为一类，而 8 组旁系同源蛋白中的插入缺失则将根置于放线菌与双膜原核生物和古细菌与厚壁菌之间，排除了原始产甲烷作用与超嗜热起源 [136]。近期系统发育基因组学将真核生物嵌套在阿斯加德古菌内部，作为 Heimdallarchaeia 中 Hodarchaeales 的姐妹群 [120]，将两域树与修订后的古菌之根联系起来 [134]，并在不依赖古菌外群的情况下将细菌域之根定位于 Fusobacteriota 附近 [121]，同时未培养取样扩展了生命之树 [56]，长达十年的培养也分离出了 *Candidatus* Prometheoarchaeum syntrophicum [122]。在扩展后的谱系上检验旁系同源标记、无外群定根和位点异质模型，将有助于阐明普适之根以及深层域间关系。
 
+## 补充图（开放来源）
+
+下面的图来自开放获取论文、Wikimedia Commons 和公有领域来源，每条图注都写明了出处和许可。
+
+![图 53.6](../figures/external/roary2015_fig1_runtime.jpg)
+
+**图 53.6.** 微生物泛基因组分析工具（LS-BSR、PanOCT、PGAP 和 Roary）的运行时间随样本数的变化。 原样转载自 Page AJ, Cummins CA, Hunt M 等 (2015) Roary: rapid large-scale prokaryote pan genome analysis. *Bioinformatics* 31:3691–3693, Fig. 1. https://doi.org/10.1093/bioinformatics/btv421。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
 ## 参考文献
 
 [1] Vernikos G, Medini D, Riley DR, et al. (2015) Ten years of pan-genome analyses. *Current Opinion in Microbiology* 23:148-154. https://doi.org/10.1016/j.mib.2014.11.016

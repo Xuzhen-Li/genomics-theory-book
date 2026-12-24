@@ -253,6 +253,22 @@ Purging recessive deleterious alleles requires exposing them in homozygotes, yet
 
 **Figure 10.4.** Same equilibrium as Figure 10.3, loads for 5,000 loci. Masked load = L(F=1) − L(F=0). (a) Realised load against the inbreeding coefficient F. Mild additive class, s = 0.002, h = 0.5: realised load = 0.0999 at F = 0, 0.25, 0.5 and 1. Strong nearly recessive class, s = 0.5, h = 0.02: realised load = 0.0968 at F = 0; 0.6639 at F = 0.25; 1.2310 at F = 0.50; 2.3653 at F = 1. (b) Masked load at F = 0 against dominance h. Masked load for s = 0.5: 11.1057 at h = 0; 2.2685 at h = 0.02; 0.3793 at h = 0.10; 0.0000 at h = 0.50. Sums above 1, including 2.3653 and 11.1057, are on the log-fitness or lethal-equivalent scale, with mean fitness approximately e^(−L). (c) One-generation purging after F jumps from 0 to 1: fraction of alleles removed = 1.0000 for a recessive lethal (s = 1, h = 0) and 0.0020 for a mild additive allele (s = 0.002, h = 0.5). Made with [`scripts/fig10_4_inbreeding_masked_load.py`](../scripts/fig10_4_inbreeding_masked_load.py).
 
+## Additional figures from open sources
+
+The figures below come from open-access papers, Wikimedia Commons and public-domain sources. Each caption gives the source and licence.
+
+![Figure 10.7](../figures/external/setaria2023_fig4_domestication_selection_scans.png)
+
+**Figure 10.7.** Genomic selection signatures of foxtail millet domestication, including XP-CLR and related selection scans. Reproduced from He Q, Tang S, Zhi H, et al. (2023) A graph-based genome and pan-genome variation of the model plant Setaria. *Nature Genetics* 55:1232–1242, Fig. 4. https://doi.org/10.1038/s41588-023-01423-w. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
+![Figure 10.8](../figures/external/long2024_fig2_grapevine_domestication_pav.jpg)
+
+**Figure 10.8.** Gene gain and loss during grapevine domestication, from population comparative genomics of grapevine. Reproduced from Long Q, Cao S, Huang G, et al. (2024) Population comparative genomics discovers gene gain and loss during grapevine domestication. *Plant Physiology* 195:1401–1413, Fig. 2. https://doi.org/10.1093/plphys/kiae039. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
+![Figure 10.9](../figures/external/P_zea_mays_seneca_red_stalker.jpg)
+
+**Figure 10.9.** Ears of the maize (*Zea mays*) variety Seneca Red Stalker, with diverse kernel colours. Maize is a classic crop for studying domestication. Photo: Amada44. Source: Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Seneca_Red_Stalker_Maize.jpg. Licence: CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/).
+
 ## References
 
 1. Haldane JBS (1937) The Effect of Variation of Fitness. *The American Naturalist* 71:337-349. https://doi.org/10.1086/280722

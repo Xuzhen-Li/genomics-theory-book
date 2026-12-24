@@ -206,6 +206,14 @@ gBGC 只通过减数分裂起作用。克隆繁殖的品种在一代代扦插之
 
 **图 23.4.** 人类加速区，以及从转换偏向到假选择信号的路径。(a) 202 个人类加速区的分类：154 个为不含 gBGC 的加速，38 个仅有 gBGC，10 个两者兼有 [73]。(b) 示意图：偏向 G 或 C 的修复提高弱到强替换，并可使有害的 GC 等位基因固定，因此快速且偏向 GC 的区域可以看起来像正选择 [12, 20, 73]。用 [`scripts/fig23_4_har_gbgc_classes.py`](../scripts/fig23_4_har_gbgc_classes.py) 生成。
 
+## 补充图（开放来源）
+
+下面的图来自开放获取论文、Wikimedia Commons 和公有领域来源，每条图注都写明了出处和许可。
+
+![图 23.6](../figures/external/revbayes2024_fig5_posterior_params.jpg)
+
+**图 23.6.** RevBayes 中多态性感知模型的参数后验估计示例，涉及平衡选择与 GC 偏向基因转换的区分。 原样转载自 Braichenko S, Borges R, Kosiol C (2024) Polymorphism-Aware Models in RevBayes: Species Trees, Disentangling Balancing Selection, and GC-Biased Gene Conversion. *Molecular Biology and Evolution* 41:msae138, Fig. 5. https://doi.org/10.1093/molbev/msae138。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
 ## 参考文献
 
 1. Nagylaki T (1983) Evolution of a large population under gene conversion. *Proceedings of the National Academy of Sciences* 80:5941-5945. https://doi.org/10.1073/pnas.80.19.5941

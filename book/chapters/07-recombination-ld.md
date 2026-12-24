@@ -221,6 +221,26 @@ Meiotic crossover frequency varies along chromosomes and is determined by hierar
 
 **Figure 7.4.** Admixture LD decay and hotspot concentration. (a) After a 50:50 mixture with allele-frequency differences of 0.40 at both loci, D0 = 0.0400 and r²_0 = 0.0256. The half-life of r² is 346.4 generations at r = 0.001, 34.5 generations at r = 0.01 and 6.8 generations at r = 0.05. (b) Lorenz curves of recombination against sequence. Uniform rates follow the diagonal. A computed landscape with 50 hotspot windows of rate 20 among 1,000 windows places 51% of recombination in the hottest 5% of sequence; the Gini coefficient is 0.4628, against 0 for uniform rates. Computed values; made with [`scripts/fig07_4_admixture_ld_lorenz.py`](../scripts/fig07_4_admixture_ld_lorenz.py).
 
+## Additional figures from open sources
+
+The figures below come from open-access papers, Wikimedia Commons and public-domain sources. Each caption gives the source and licence.
+
+![Figure 7.7](../figures/external/P_ch01_thomas_hunt_morgan_1891.jpg)
+
+**Figure 7.7.** Thomas Hunt Morgan in 1891, before his Drosophila work. He later found sex-linked inheritance in Drosophila, evidence for linkage and the chromosome theory. Unknown author; U.S. National Library of Medicine. Source: Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Thomas_Hunt_Morgan.jpg. Licence: Public domain.
+
+![Figure 7.8](../figures/external/SCH_ch07_linkage_and_linkage_disequilibrium.png)
+
+**Figure 7.8.** Linkage within a family and linkage disequilibrium in a population. By William S. Bush and Jason H. Moore. Source: Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Linkage_and_Linkage_Disequilibrium.png; originally in *PLoS Computational Biology*, https://doi.org/10.1371/journal.pcbi.1002822. Licence: CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/).
+
+![Figure 7.9](../figures/external/SCH_ch07_dsb_repair_homologous_recombination.png)
+
+**Figure 7.9.** Models of DNA double-strand break repair that act through homologous recombination, including gene conversion. By Camille Gelot, Indiana Magdalou and Bernard S. Lopez. Source: Wikimedia Commons; originally in *Genes* (2015), https://doi.org/10.3390/genes6020267. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
+![Figure 7.10](../figures/external/GAP_ch07_crossover_interference_integrated_model.jpg)
+
+**Figure 7.10.** An integrated model of crossover interference: formation of one crossover lowers the chance of another nearby. Reproduced from Rafiei N, Ronceret A (2023) Crossover interference mechanism: New lessons from plants. *Frontiers in Cell and Developmental Biology* 11:1156766, Figure 1. https://doi.org/10.3389/fcell.2023.1156766. Licence: CC BY.
+
 ## References
 
 1. Lewontin RC (1964) The interaction of selection and linkage. I. General considerations; heterotic models. *Genetics* 49:49-67. https://doi.org/10.1093/genetics/49.1.49

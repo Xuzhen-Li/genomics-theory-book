@@ -249,6 +249,18 @@ Retrotransposition bursts can double a genome without polyploidy, as three famil
 
 **Figure 17.4.** Genome size, transposable-element content, and criteria for co-option. (a) Published genome size against annotated TE or repeat content: *Vitis vinifera*, 487 Mb assembly and 41.4% repetitive/TE sequence [96]; *Zea mays* B73, 2.3 Gb and nearly 85% TE, plotted at 85% [97]; *Hordeum vulgare* Morex, 4.79 Gb assembly and 80.8% TE [95]; *Ambystoma mexicanum*, 32 Gb genome and 65.6% repetitive sequence of the contig assembly [94]. Annotation methods differ. (b) Four criteria used before an insertion is called co-opted rather than selfish or neutral: current use is not enough; assay activity is not function; a few co-opted copies remain a small share of insertions; persistence can be selfish or neutral after mobility is lost [17, 85, 103]. Made with [`scripts/fig17_4_genome_size_te_bursts.py`](../scripts/fig17_4_genome_size_te_bursts.py).
 
+## Additional figures from open sources
+
+The figures below come from open-access papers, Wikimedia Commons and public-domain sources. Each caption gives the source and licence.
+
+![Figure 17.7](../figures/external/P_mcclintock_lab_1947.jpg)
+
+**Figure 17.7.** Barbara McClintock in her laboratory at the Department of Genetics, Carnegie Institution, Cold Spring Harbor, New York, 1947. She discovered transposable elements in maize. Photo: Smithsonian Institution/Science Service. Source: Wikimedia Commons. Licence: Public domain.
+
+![Figure 17.8](../figures/external/GAP_ch17_solo_ltr_ectopic_recombination.png)
+
+**Figure 17.8.** Formation of a solo LTR by ectopic recombination between the two LTRs of an LTR retrotransposon. Reproduced from Kejnovsky et al. (2025) *Plant Biology*, Fig. 3. https://doi.org/10.1111/plb.70057. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
 ## References
 
 1. McClintock B (1950) The origin and behavior of mutable loci in maize. *Proceedings of the National Academy of Sciences* 36:344-355. https://doi.org/10.1073/pnas.36.6.344

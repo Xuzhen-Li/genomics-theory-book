@@ -198,6 +198,18 @@ Wang 等测序了八个物种不同组织的 754 个基因组，发现多年生�
 
 **图 6.4.** 时间依赖的分子速率。(a) 表观速率随校准年代下降的示意，rate(t) = 1 + 7 exp(−t / 1.2)，单位为任意单位。虚线标出长期速率。该曲线示意 Ho 等所述从高短期速率到较低长期速率的下降 [19, 49]；它不是对他们数据的拟合。(b) 把速率用在错误时间尺度上造成的定年误差。把长期速率用于近期分歧会高估年代，把短期速率用于深层分歧会低估年代。年代是示意值。由 [`scripts/fig06_4_time_dependent_rates.py`](../scripts/fig06_4_time_dependent_rates.py) 生成。
 
+## 补充图（开放来源）
+
+下面的图来自开放获取论文、Wikimedia Commons 和公有领域来源，每条图注都写明了出处和许可。
+
+![图 6.6](../figures/external/P_linus_pauling_1962.jpg)
+
+**图 6.6.** 莱纳斯·鲍林（Linus Pauling）。他与 Zuckerkandl 一起提出了分子钟的概念。 诺贝尔基金会肖像。来源：Wikimedia Commons。许可：公有领域。
+
+![图 6.7](../figures/external/beastx2025_fig1_phylodynamic.png)
+
+**图 6.7.** BEAST X 的系统发育动力学分析示例，用带时间标定的谱系树推断进化速率和群体历史。 原样转载自 Baele G, Ji X, Hassler GW 等 (2025) BEAST X for Bayesian phylogenetic, phylogeographic and phylodynamic inference. *Nature Methods* 22:1653–1656, Fig. 1. https://doi.org/10.1038/s41592-025-02751-x。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
 ## 参考文献
 
 1. Margoliash E (1963) Primary structure and evolution of cytochrome c. *Proceedings of the National Academy of Sciences* 50:672-679. https://doi.org/10.1073/pnas.50.4.672
