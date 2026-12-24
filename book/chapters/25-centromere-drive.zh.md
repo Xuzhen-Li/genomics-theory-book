@@ -290,6 +290,14 @@ Henikoff、Ahmad 和 Malik 提出，快速进化的着丝粒组分之间的不�
 
 **图 25.6.** 卫星扩张、CENP-A 占据和抑制因子恢复。(a) 已发表的小卫星纤维长度为 CF-1 30 ± 13 μm 和 CHPO 4.7 ± 1.6 μm [9]；纤维长度比为 6.382979。占据模型 O(L) = L / (L + 8 μm) 给出 O(4.7) = 0.370079、O(30) = 0.789474、占据比 2.133259 以及模型 k = 0.680843。(b) 传递 k = rho / (rho + 1)：rho 取 1、1.5、2、3 和 6 时，k 分别为 0.500000、0.600000、0.666667、0.750000 和 0.857143。(c) 抑制因子缩小占据差异；在 r = 1 时，k 回到 0.500000。(d) 协同同质化在 8 轮中把一致性从 0.500000 提高到 0.971176，同时阵列长度保持 16 个区段。分层扩张产生的各层一致性为 0.589560、0.693600、0.816000 和 0.960000，均值为 0.764790。占据曲线和一致性曲线仅作示意，并不是对 CENP-A 表的拟合。用 [`scripts/fig25_6_satellite_cenpa_suppressor.py`](../scripts/fig25_6_satellite_cenpa_suppressor.py) 生成；计算是确定性的。
 
+## 补充图（开放来源）
+
+下面的图来自开放获取论文、Wikimedia Commons 和公有领域来源，每条图注都写明了出处和许可。
+
+![图 25.8](../figures/external/P_drosophila_melanogaster.jpg)
+
+**图 25.8.** 停在果实上的黑腹果蝇（*Drosophila melanogaster*）。果蝇是研究着丝粒驱动和减数分裂驱动的经典模式生物。 摄影：Alexis（iNaturalist）。来源：Wikimedia Commons。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
 ## 参考文献
 
 1. Henikoff S, Ahmad K, Malik HS (2001) The Centromere Paradox: Stable Inheritance with Rapidly Evolving DNA. *Science* 293:1098-1102. https://doi.org/10.1126/science.1062939

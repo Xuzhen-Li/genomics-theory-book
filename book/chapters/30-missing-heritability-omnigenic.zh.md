@@ -204,6 +204,18 @@ Boyle、Li 和 Pritchard 提出，互联的调控网络使在与疾病相关的�
 
 **图 30.4.** Liu、Li 和 Pritchard 全基因模型下的顺式与反式份额。(a) 典型基因约 30% 的表达遗传力为顺式、70% 为反式；反式份额的文献范围为 60–90%，该文采用 70%。如果核心基因不受共同调控，同样的 30/70 划分适用于性状遗传力，反式份额主要来自外周基因。(b) 核心基因直接作用于性状。外周基因以反式起作用。如果核心基因受到共同调控，反式效应可以承担几乎全部性状遗传力；该文把这一范围表述为 70% 到接近 100%，而不是单一的点估计。用 [`scripts/fig30_4_omnigenic_cis_trans.py`](../scripts/fig30_4_omnigenic_cis_trans.py) 生成。
 
+## 补充图（开放来源）
+
+下面的图来自开放获取论文、Wikimedia Commons 和公有领域来源，每条图注都写明了出处和许可。
+
+![图 30.6](../figures/external/grapegwas2024_fig3_manhattan.jpg)
+
+**图 30.6.** 葡萄（*Vitis vinifera*）采前与采后性状全基因组关联分析的环形汇总图，内圈为曼哈顿图。 原样转载自 García-Abadillo J, Barba P, Carvalho T 等 (2024) Dissecting the complex genetic basis of pre- and post-harvest traits in Vitis vinifera L. using genome-wide association studies. *Horticulture Research* 11:uhad283, Fig. 3. https://doi.org/10.1093/hr/uhad283。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
+![图 30.7](../figures/external/mvsusie2026_fig2_finemapping_benchmark.png)
+
+**图 30.7.** 模拟数据中多性状精细定位方法 mvSuSiE、SuSiE 和 CAFEH 的比较。 原样转载自 Zou Y, Carbonetto P, Xie D, Wang G, Stephens M (2026) Fast and flexible joint fine-mapping of multiple traits via the Sum of Single Effects model. *Nature Genetics* 58:454–462, Fig. 2. https://doi.org/10.1038/s41588-025-02486-7。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
 ## 参考文献
 
 1. Fisher RA (1919) The correlation between relatives on the supposition of Mendelian inheritance. *Transactions of the Royal Society of Edinburgh* 52:399-433. https://doi.org/10.1017/S0080456800012163

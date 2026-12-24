@@ -230,6 +230,14 @@ Transcriptomes of human, chimpanzee, macaque and mouse revealed over five thousa
 
 **Figure 19.6.** Walsh (1995) probability that a new function fixes before a null allele. The plotted formula is P = ([1 − e^(−S)]/[ρS] + 1)⁻¹, with S = 4Ne·s and s = 0.01. (a) P against Ne for ρ = 1e-4, 1e-3, 1e-2 and 1e-1. (b) The same curves against ρS; the dashed line marks ρS = 1. Distinct line styles and markers separate curves that overlap on this axis. (c) P at Ne = 10³, 10⁴, 10⁵ and 10⁶. For ρ = 1e-4, P is 0.0040, 0.0385, 0.2857 and 0.8000 at those four Ne values. For ρ = 1e-3, P is 0.0385, 0.2857, 0.8000 and 0.9756. (d) The complementary probability that a pseudogene fixes first. At s = 0.01 the formula gives P = 0.0385 for ρ = 1e-4 and Ne = 10⁴, where ρS = 0.0400. While ρS is well below 1, P stays low, and P approaches 1 when ρS ≫ 1, matching the abstract’s verbal threshold. Curves are computed from the cited formula, not from empirical samples. Made with [`scripts/fig19_6_walsh_neo_versus_pseudo.py`](../scripts/fig19_6_walsh_neo_versus_pseudo.py).
 
+## Additional figures from open sources
+
+The figures below come from open-access papers, Wikimedia Commons and public-domain sources. Each caption gives the source and licence.
+
+![Figure 19.8](../figures/external/sturgeon2023_fig4_ks_ridgeline.jpg)
+
+**Figure 19.8.** Distribution of synonymous divergence (Ks) between paralogue pairs in sturgeon and paddlefish genomes; peaks correspond to ancient whole-genome duplications. Reproduced from Redmond AK, Casey D, Gundappa MK, et al. (2023) Independent rediploidization masks shared whole genome duplication in the sturgeon-paddlefish ancestor. *Nature Communications* 14:2879, Fig. 4. https://doi.org/10.1038/s41467-023-38714-z. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
 ## References
 
 1. Ohno S (1970) Evolution by Gene Duplication. *Springer, Berlin*. https://doi.org/10.1007/978-3-642-86659-3

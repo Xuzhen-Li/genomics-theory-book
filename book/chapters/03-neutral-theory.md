@@ -211,6 +211,18 @@ In 2014, Comeron showed that background selection alone can explain up to 70% of
 
 **Figure 3.5.** Deleterious site-frequency spectra and the nearly neutral share. (a) Expected unfolded spectrum in a sample of 20 chromosomes. The neutral spectrum uses infinite-sites weights proportional to 1/i. The selected spectrum averages the diffusion frequency distribution over a gamma distribution of deleterious effects with shape 0.23 and mean |s| = 0.001, at Ne = 10,000. The singleton share is 0.2819 under neutrality and 0.3655 under that DFE. (b) Share of new deleterious mutations with |4 Ne s| < 1 under gamma distributions with the same mean and shapes 0.23 and 0.40. At Ne = 10,000 the shares are 0.3349 and 0.1781; at Ne = 10^6 they are 0.1162 and 0.0283. Computed illustration, not a fitted DFE; made with [`scripts/fig03_4_dfe_spectrum_nearly_neutral.py`](../scripts/fig03_4_dfe_spectrum_nearly_neutral.py).
 
+## Additional figures from open sources
+
+The figures below come from open-access papers, Wikimedia Commons and public-domain sources. Each caption gives the source and licence.
+
+![Figure 3.7](../figures/external/SCH_ch03_genetic_drift.png)
+
+**Figure 3.7.** Schematic of genetic drift: the frequency of the black allele falls over generations by chance. By Ultrabem. Source: Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Genetic_drift.png. Licence: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/).
+
+![Figure 3.8](../figures/external/P_ch03_kimura_nei_1986.png)
+
+**Figure 3.8.** Motoo Kimura (left) with Masatoshi Nei (right) in a restaurant in Mishima, Japan, 1986. Kimura proposed the neutral theory of molecular evolution. Photographer unknown; from Kumar S, Gojobori T (2023) Obituary: Masatoshi Nei (1931–2023). *Molecular Biology and Evolution* 40:msad149. https://doi.org/10.1093/molbev/msad149. Source: Wikimedia Commons. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
 ## References
 
 1. Kern AD, Hahn MW (2018) The Neutral Theory in Light of Natural Selection. *Molecular Biology and Evolution* 35:1366-1371. https://doi.org/10.1093/molbev/msy092

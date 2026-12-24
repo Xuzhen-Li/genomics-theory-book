@@ -149,6 +149,22 @@ Recent reviews emphasize that ARG inference is transforming empirical evolutiona
 
 Supervised machine learning and deep learning in population genetics depend on simulated training data because empirical evolutionary histories are rarely known directly [5, 39, 46]. Although msprime 1.0 [115], non-Wright–Fisher spatial forward simulators such as SLiM 3 [117], and community model catalogues such as stdpopsim [116] support increasingly complex training and benchmarking, models can still fail when simulated training distributions diverge from empirical data—the simulation misspecification problem [81]. Current studies evaluate robustness across held-out and misspecified simulation scenarios [42, 67], combine neural networks with approximate Bayesian computation [67], and apply domain-adaptive neural networks with gradient reversal layers (as in dadaSIA and domain-adaptive ReLERNN) to align simulated and empirical feature distributions while compensating for ARG inference error [81]. Combining cross-simulator out-of-distribution stress tests with empirical controls anchored by independent archaeological, pedigree or experimental evidence—and pairing domain adaptation with interpretable diagnostics—could help clarify how reliably simulation-trained models generalise to natural populations.
 
+## Additional figures from open sources
+
+The figures below come from open-access papers, Wikimedia Commons and public-domain sources. Each caption gives the source and licence.
+
+![Figure 61.6](../figures/external/P_frederick_sanger.jpg)
+
+**Figure 61.6.** Frederick Sanger. He received the Nobel Prize in Chemistry twice, for protein sequencing and for DNA sequencing. Unknown author; U.S. National Library of Medicine. Source: Wikimedia Commons. Licence: Public domain.
+
+![Figure 61.7](../figures/external/trails2024_fig5_output_chr1.png)
+
+**Figure 61.7.** Example TRAILS output reconstructing ancestry from incomplete lineage sorting (chromosome 1). Reproduced from Rivas-González I, Schierup MH, Wakeley J, et al. (2024) TRAILS: Tree reconstruction of ancestry using incomplete lineage sorting. *PLOS Genetics* 20:e1010836, Fig. 5. https://doi.org/10.1371/journal.pgen.1010836. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
+![Figure 61.8](../figures/external/singer2025_fig4_arg_ci_runtime.png)
+
+**Figure 61.8.** Properties of posterior ARG samples and runtimes for SINGER, ARGweaver and Relate, including credible intervals of pairwise coalescence times. Reproduced from Deng Y, Nielsen R, Song YS (2025) Robust and accurate Bayesian inference of genome-wide genealogies for hundreds of genomes. *Nature Genetics* 57:2124–2135, Fig. 4. https://doi.org/10.1038/s41588-025-02317-9. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
 ## References
 
 [1] Kelleher J, Wong Y, Wohns AW, et al. (2019) Inferring whole-genome histories in large population datasets. *Nature Genetics* 51:1330-1338. https://doi.org/10.1038/s41588-019-0483-y

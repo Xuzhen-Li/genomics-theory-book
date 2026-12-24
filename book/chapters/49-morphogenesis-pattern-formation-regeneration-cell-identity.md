@@ -157,6 +157,14 @@ In 1952, transplantation of living nuclei from blastula cells into enucleated fr
 
 Cell types are fundamental units of multicellular life, yet how the first animal cell types emerged and diversified remains obscure [160]. Single-cell atlases now span almost 50,000 *Caenorhabditis elegans* larval cells [159], adult *Hydra* trajectories [149], planarian transcriptomes [141] and lineage trees [140], zebrafish embryonic landscapes [150] and trajectories [151], frog embryos [152], 20 mouse organs in Tabula Muris [110], the Human Cell Atlas [88] and Tabula Sapiens [108]. Comparing human and mouse lung atlases identified 17 molecular cell types gained or lost in lung evolution alongside expression switches [112]. Catshark pectoral fins and mouse limbs appear to have spatially reorganised a conserved Bmp–Sox9–Wnt Turing network [64], while the axolotl genome lacks *Pax3* yet *Pax7* mutation resembles *Pax3*−/− and *Pax7*−/− mouse phenotypes [109]. Integrating cross-species atlases with regulatory-network analyses and lineage tracing across more phyla could help clarify how cell types arise and evolve.
 
+## Additional figures from open sources
+
+The figures below come from open-access papers, Wikimedia Commons and public-domain sources. Each caption gives the source and licence.
+
+![Figure 49.6](../figures/external/spatial2024_fig2_clustering_ari.jpg)
+
+**Figure 49.6.** Comparison of spatial transcriptomics clustering methods, evaluated by adjusted Rand index (ARI). Reproduced from Hu Y, Xie M, Li Y, et al. (2024) Benchmarking clustering, alignment, and integration methods for spatial transcriptomics. *Genome Biology* 25:212, Fig. 2. https://doi.org/10.1186/s13059-024-03361-0. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
 ## References
 
 [1] Green JBA, Sharpe J (2015) Positional information and reaction-diffusion: two big ideas in developmental biology combine. *Development* 142:1203-1211. https://doi.org/10.1242/dev.114991

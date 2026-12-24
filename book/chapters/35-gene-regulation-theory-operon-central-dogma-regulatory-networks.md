@@ -152,6 +152,18 @@ Yet connecting individual risk variants to their causal regulatory elements and 
 
 Pervasive transcription in mammalian genomes generates thousands of long non-coding RNAs and bidirectional transcripts from enhancers and promoters, making it difficult to separate functional interactions from transcriptional noise [56, 58]. FANTOM5 CAGE profiling catalogued 27,919 human lncRNA genes and combined conservation, eQTL and trait-overlap evidence to identify 19,175 potentially functional lncRNAs [65], and reviews document roles for lncRNAs in chromatin modulation, nuclear bodies, translation and cis-regulation [57, 58, 66]. Conversely, a CRISPRi screen of ∼17,000 lncRNAs across seven human cell lines found ∼500 affecting cell growth, mostly in a single cell type [67], and some putative lncRNAs encode functional micropeptides such as myoregulin [63] and SPAR [64]. Evolutionary critiques argue that biochemical activity far exceeds the less than 10% of the human genome under purifying selection (Chapter 16) [60] and propose junk as the appropriate null hypothesis for uncharacterised ncRNAs [59], while locus deletions remain hard to interpret in vivo [62]. Systematic perturbation frameworks that separate DNA-element effects, transcription itself and RNA-transcript activity across diverse cell types could help clarify what fraction of regulatory interactions is genuinely functional.
 
+## Additional figures from open sources
+
+The figures below come from open-access papers, Wikimedia Commons and public-domain sources. Each caption gives the source and licence.
+
+![Figure 35.6](../figures/external/P_oswald_avery_1937.jpg)
+
+**Figure 35.6.** Oswald T. Avery, 1937. The Avery–MacLeod–McCarty experiment showed that DNA is the genetic material. Photographer unknown; cropped from a Rockefeller Institute staff photograph, U.S. National Library of Medicine. Source: Wikimedia Commons. Licence: Public domain.
+
+![Figure 35.7](../figures/external/P_francis_crick_1969.jpg)
+
+**Figure 35.7.** Francis Crick lecturing in Mainz, Germany, 1969. Unknown author; Wellcome Collection. Source: Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Francis_Crick_1969.jpg. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
 ## References
 
 [1] Britten RJ, Davidson EH (1969) Gene Regulation for Higher Cells: A Theory. *Science* 165:349-357. https://doi.org/10.1126/science.165.3891.349

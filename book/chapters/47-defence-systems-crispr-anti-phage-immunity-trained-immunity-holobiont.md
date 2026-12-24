@@ -187,6 +187,14 @@ Whether a host and its microbes act as a unit of selection (the hologenome) or o
 
 Disentangling host genetics from environment and diet remains open across animals and plants. In humans, 154 twins and mothers (2009) showed comparable co-variation in monozygotic and dizygotic twins alongside a shared functional gene core [175], whereas UK twin cohorts (416 and 1,126 pairs) identified heritable taxa including *Christensenellaceae* and an *LCT*–*Bifidobacterium* association [76, 138]. Metagenomic, family and body-site studies reported associations with immunity and metabolic loci [139, 140, 141], and the 18,340-individual MiBioGen analysis found 31 genome-wide significant loci, only *LCT* study-wide significant [73]. Conversely, in 1,046 individuals sharing an environment, gut composition showed no significant association with genetic ancestry, while household, diet, drug and anthropometric factors explained over 20% of variability [72]. Across mammals, phylogeny correlates with recently diverged gut lineages and diet with ancient lineages [74, 78] (see also [75]), while maize and rice exhibit genotype-linked rhizosphere variation above soil and field effects [99, 102, 103]. Multi-ancestry and field studies with longitudinal strain-level and environmental data could help clarify host-genetic and environmental interactions.
 
+## Additional figures from open sources
+
+The figures below come from open-access papers, Wikimedia Commons and public-domain sources. Each caption gives the source and licence.
+
+![Figure 47.6](../figures/external/GAP_ch47_crispr_defence_adaptation_expression_interference.png)
+
+**Figure 47.6.** The three stages of CRISPR defence: adaptation (storing foreign sequences), expression (producing crRNA) and interference (Cas proteins cutting invading nucleic acids). By Domdomegg. Source: Wikimedia Commons, https://commons.wikimedia.org/wiki/File:CRISPR_defence_system_diagram.svg (rendered from SVG). Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
 ## References
 
 [1] Moran NA, Sloan DB (2015) The Hologenome Concept: Helpful or Hollow? *PLOS Biology* 13:e1002311. https://doi.org/10.1371/journal.pbio.1002311

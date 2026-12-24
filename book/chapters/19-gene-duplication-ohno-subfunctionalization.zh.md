@@ -230,6 +230,14 @@ Wolfe 和 Shields 发现，*Saccharomyces cerevisiae* 中重复基因的排列�
 
 **图 19.6.** Walsh（1995）中新功能先于无效等位基因被固定的概率。所绘公式是 P = ([1 − e^(−S)]/[ρS] + 1)⁻¹，其中 S = 4Ne·s，s = 0.01。(a) P 对 Ne，ρ = 1e-4、1e-3、1e-2 和 1e-1。(b) 同一组曲线对 ρS；虚线标出 ρS = 1。不同线型和标记用来分开在这一轴上重叠的曲线。(c) Ne = 10³、10⁴、10⁵ 和 10⁶ 时的 P。当 ρ = 1e-4 时，这四个 Ne 上的 P 分别为 0.0040、0.0385、0.2857 和 0.8000。当 ρ = 1e-3 时，P 分别为 0.0385、0.2857、0.8000 和 0.9756。(d) 假基因先被固定的互补概率。在 s = 0.01 时，公式在 ρ = 1e-4 且 Ne = 10⁴ 时给出 P = 0.0385，此时 ρS = 0.0400。当 ρS 明显低于 1 时 P 保持较低，并在 ρS ≫ 1 时趋近 1，与摘要中的文字阈值一致。曲线由所引公式计算，不是经验样本。用 [`scripts/fig19_6_walsh_neo_versus_pseudo.py`](../scripts/fig19_6_walsh_neo_versus_pseudo.py) 生成。
 
+## 补充图（开放来源）
+
+下面的图来自开放获取论文、Wikimedia Commons 和公有领域来源，每条图注都写明了出处和许可。
+
+![图 19.8](../figures/external/sturgeon2023_fig4_ks_ridgeline.jpg)
+
+**图 19.8.** 鲟鱼与匙吻鲟基因组旁系同源基因对的同义替换率（Ks）分布，峰对应古老的全基因组加倍事件。 原样转载自 Redmond AK, Casey D, Gundappa MK 等 (2023) Independent rediploidization masks shared whole genome duplication in the sturgeon-paddlefish ancestor. *Nature Communications* 14:2879, Fig. 4. https://doi.org/10.1038/s41467-023-38714-z。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
 ## 参考文献
 
 1. Ohno S (1970) Evolution by Gene Duplication. *Springer, Berlin*. https://doi.org/10.1007/978-3-642-86659-3

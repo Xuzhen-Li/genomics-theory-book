@@ -206,6 +206,14 @@ Divergence-based dating assumes stable substitution rates, yet both gBGC and mut
 
 **Figure 23.4.** Human accelerated regions and the path from conversion bias to a false selection signal. (a) Classification of 202 human accelerated regions: 154 acceleration without gBGC, 38 gBGC alone, and 10 both [73]. (b) Schematic: repair that favours G or C raises weak-to-strong substitution and can fix deleterious GC alleles, so a fast GC-biased region can look like positive selection [12, 20, 73]. Made with [`scripts/fig23_4_har_gbgc_classes.py`](../scripts/fig23_4_har_gbgc_classes.py).
 
+## Additional figures from open sources
+
+The figures below come from open-access papers, Wikimedia Commons and public-domain sources. Each caption gives the source and licence.
+
+![Figure 23.6](../figures/external/revbayes2024_fig5_posterior_params.jpg)
+
+**Figure 23.6.** Example posterior parameter estimates from polymorphism-aware models in RevBayes, which separate balancing selection and GC-biased gene conversion. Reproduced from Braichenko S, Borges R, Kosiol C (2024) Polymorphism-Aware Models in RevBayes: Species Trees, Disentangling Balancing Selection, and GC-Biased Gene Conversion. *Molecular Biology and Evolution* 41:msae138, Fig. 5. https://doi.org/10.1093/molbev/msae138. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
 ## References
 
 1. Nagylaki T (1983) Evolution of a large population under gene conversion. *Proceedings of the National Academy of Sciences* 80:5941-5945. https://doi.org/10.1073/pnas.80.19.5941

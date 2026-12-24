@@ -227,6 +227,26 @@ Separating genetic from epigenetic variation is challenging in plants because ep
 
 **Figure 28.4.** Separating DNA sequence variation from a candidate epiallele. (a) A decision path: start from parents with little sequence difference and contrasting methylation; remove the inducing genotype; resequence for SNPs, transposon insertions and structural variants; follow unexposed generations and score male and female transmission separately; then distinguish genetic confounding, a candidate pure epiallele, and reconstruction after fertilisation. (b) Three notes. epiRILs hold sequence nearly constant. A linked transposon or SNP can make a methylation difference that is inherited genetically. An unexposed generation is required before a parental or seed effect is called transgenerational. Made with [`scripts/fig28_4_sequence_vs_epiallele.py`](../scripts/fig28_4_sequence_vs_epiallele.py).
 
+## Additional figures from open sources
+
+The figures below come from open-access papers, Wikimedia Commons and public-domain sources. Each caption gives the source and licence.
+
+![Figure 28.6](../figures/external/SCH_ch28_epigenetic_mechanisms.png)
+
+**Figure 28.6.** Epigenetic mechanisms: DNA methylation, histone modification and chromatin. National Institutes of Health. Source: Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Epigenetic_mechanisms.png. Licence: Public domain.
+
+![Figure 28.7](../figures/external/SCH_ch28_cytosine_5_methylcytosine.png)
+
+**Figure 28.7.** Comparison of cytosine and 5-methylcytosine, with the methyl group circled. By Innerstream. Source: Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Cytosine_and_5-methylcytosine.svg (rendered from SVG). Licence: Public domain.
+
+![Figure 28.8](../figures/external/GAP_ch28_rddm_canonical_noncanonical_pathways.jpg)
+
+**Figure 28.8.** Canonical and non-canonical RNA-directed DNA methylation (RdDM) pathways in plants. Reproduced from Erdmann RM, Picard CL (2020) RNA-directed DNA Methylation. *PLoS Genetics* 16:e1009034, Fig. 3. https://doi.org/10.1371/journal.pgen.1009034. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
+![Figure 28.9](../figures/external/methylatlas2023_fig1_methylation_heatmap.png)
+
+**Figure 28.9.** Heatmap from a DNA methylation atlas of normal human cell types, showing cell-type-specific methylation patterns. Reproduced from Loyfer N, Magenheim J, Peretz A, et al. (2023) A DNA methylation atlas of normal human cell types. *Nature* 613:355–364, Fig. 1. https://doi.org/10.1038/s41586-022-05580-6. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
 ## References
 
 1. Jablonka E, Raz G (2009) Transgenerational Epigenetic Inheritance: Prevalence, Mechanisms, and Implications for the Study of Heredity and Evolution. *The Quarterly Review of Biology* 84:131-176. https://doi.org/10.1086/598822

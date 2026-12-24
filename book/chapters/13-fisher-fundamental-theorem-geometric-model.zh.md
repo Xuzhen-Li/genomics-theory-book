@@ -223,6 +223,22 @@ Simon 等表明，Fisher 几何模型拟合了多个经验数据集中的杂种�
 
 **图 13.2.** (a) 在 n 维空间中，离最适点距离为 d 的表型受到大小为 r 的随机突变时，突变有利的概率，横轴为标度后的大小 x = r√n/(2d)。点：n = 2、10 和 50 时每点 20,000 个随机突变；线：Fisher 的大 n 结果 1 − Φ(x)。n = 2 时近似较差，任何大于 2d 的突变都不可能有利。(b) 曲线的含义及其遗漏之处；漂变清除了大多数效应小的有利突变，所以最终被固定的步子比 Fisher 预想的大。用 [`scripts/ch13_fisher_geometric_figures.py`](../scripts/ch13_fisher_geometric_figures.py) 生成，随机种子 20261126。
 
+## 补充图（开放来源）
+
+下面的图来自开放获取论文、Wikimedia Commons 和公有领域来源，每条图注都写明了出处和许可。
+
+![图 13.6](../figures/external/P_darwin_cameron_1868.jpg)
+
+**图 13.6.** 朱莉娅·玛格丽特·卡梅伦约 1868 年拍摄的查尔斯·达尔文。 芝加哥艺术博物馆 Alfred Stieglitz 收藏，Adam Cuerden 修复。来源：Wikimedia Commons。许可：公有领域。
+
+![图 13.7](../figures/external/P_ch13_ronald_fisher_portrait_1953.jpg)
+
+**图 13.7.** 1953 年的罗纳德·费希尔。他提出了自然选择基本定理和几何模型。 摄影者不详；阿德莱德大学 Barr Smith 图书馆。来源：Wikimedia Commons，https://commons.wikimedia.org/wiki/File:Fisher_1953.jpg。许可：公有领域。
+
+![图 13.8](../figures/external/P_hms_beagle_conrad_martens.jpg)
+
+**图 13.8.** 小猎犬号（HMS Beagle）在火地岛的水道中。Conrad Martens 绘于贝格尔号航行期间（1831–1836）。 来源：Wikimedia Commons。许可：公有领域。
+
 ## 参考文献
 
 1. Price GR (1972) Fisher’s ‘fundamental theorem’ made clear. *Annals of Human Genetics* 36:129-140. https://doi.org/10.1111/j.1469-1809.1972.tb00764.x

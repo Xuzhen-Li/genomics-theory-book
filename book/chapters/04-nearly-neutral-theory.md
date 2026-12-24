@@ -230,6 +230,14 @@ Across 34 animal and 28 plant species, log(πN/πS) fell linearly with log(πS),
 
 **Figure 4.6.** Demographic lag, GC-biased gene conversion and adaptive substitutions as confounds of πN/πS and dN/dS. (a) History: ancestral Ne = 1,000; bottleneck Ne = 200 for 1,000 generations; expansion to Ne = 2,000 followed for 4,000 generations. Mean |s| = 1e-3; shape 0.25. (b) πN/πS rose during the bottleneck from 0.71630262 to 0.83238888, peaked at 0.83689503 at generation 95 after expansion, and fell to 0.67719923 by generation 4,000. Equilibrium ratios: Ne = 200: 0.89129919; Ne = 1000: 0.71742684; Ne = 2000: 0.63039106. The ratio lags those equilibria. (c) Kimura formula with s replaced by conversion bias b, Ne = 10,000. Printed neutral 2 Ne u values at B = 0.0, 0.5, 1.0, 2.0 and 4.0 are 1.00000000, 1.27073116, 1.58193716, 2.31291964 and 4.07422201. (d) Observed omega = omega_nonadaptive + omega_adaptive. Efficient lineage Ne = 1e7, shape 0.40, mean |s| = 1e-4, omega_nonadaptive = 0.03118919. With omega_adaptive = 0.20, omega_obs = 0.23118919, which exceeds the less-efficient lineage Ne = 1e5 with omega_adaptive = 0, omega_obs = 0.19565300. Computed illustration, not a fitted DFE or empirical data; made with [`scripts/fig04_6_demography_gbgc_alpha.py`](../scripts/fig04_6_demography_gbgc_alpha.py).
 
+## Additional figures from open sources
+
+The figures below come from open-access papers, Wikimedia Commons and public-domain sources. Each caption gives the source and licence.
+
+![Figure 4.8](../figures/external/P_ch03_kimura_1986_crop.png)
+
+**Figure 4.8.** Motoo Kimura in 1986. He later developed the idea of slightly deleterious mutations, which is central to the nearly neutral theory. Photographer unknown; from Kumar S, Gojobori T (2023) *Molecular Biology and Evolution* 40:msad149, https://doi.org/10.1093/molbev/msad149, cropped on Commons. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
 ## References
 
 1. Ohta T (1972) Population size and rate of evolution. *Journal of Molecular Evolution* 1:305-314. https://doi.org/10.1007/BF01653959

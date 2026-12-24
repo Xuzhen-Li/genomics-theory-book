@@ -163,6 +163,42 @@ A single reference genome is inadequate for many purposes [29], yet it remains u
 
 In *Streptococcus agalactiae*, mathematical extrapolation suggests unique genes will continue to be identified after sequencing hundreds of genomes [35], and bacterial modelling predicts new genes after hundreds of genomes [36]. Plant pan-genomes include core genes in all individuals and variable genes absent in some [93]. Crop pan-genomes include 26 maize lines [81], 26 soybean de novo assemblies [82], 33 rice accessions’ graph-based genome [83], 66 rice accessions with extensive presence and absence variation [89], and *Brassica oleracea* with nearly 20% of genes showing presence/absence variation [90]. In humans, 910 African-descent individuals yielded 296,485,284 bp missing from GRCh38 [24], 58 samples from 36 minority Chinese ethnic groups added 34,223 SVs not reported in a recently released pangenome reference [34], and the Human Pangenome Reference Consortium aims at global representation [33]. Empirical rarefaction curves across globally stratified diploid assemblies would clarify where sampling yields diminishing returns.
 
+## Additional figures from open sources
+
+The figures below come from open-access papers, Wikimedia Commons and public-domain sources. Each caption gives the source and licence.
+
+![Figure 60.6](../figures/external/SCH_ch60_pangenome_graph_variant_types.png)
+
+**Figure 60.6.** Variant types in pangenome graphs: SNPs, deletions, insertions, duplications and graph paths. Reproduced from Defining and cataloging variants in pangenome graphs. *Cell Genomics* 6:101327 (2026), Fig. 1. https://doi.org/10.1016/j.xgen.2026.101327. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
+![Figure 60.7](../figures/external/SCH_ch60_sv_detection_signatures.jpg)
+
+**Figure 60.7.** Signatures of deletions, novel sequence insertions, inversions and tandem duplications in read-count, read-pair, split-read and de novo assembly detection methods. By Lorenzo Tattini, Romina D'Aurizio and Alberto Magi. Source: Wikimedia Commons; originally in *Frontiers in Bioengineering and Biotechnology* (2015), https://doi.org/10.3389/fbioe.2015.00092. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
+![Figure 60.8](../figures/external/SCH_ch60_sv_formation_dsb_repair_fostes.jpg)
+
+**Figure 60.8.** Proposed mechanisms of structural variant formation: HR, NAHR, NHEJ, MMEJ, SSA and FoSTeS/MMBIR. Reproduced from a review of chromosome structural variation formation, *Epigenetics & Chromatin* 13:49 (2020), Fig. 1. https://doi.org/10.1186/s13072-020-00371-7. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
+![Figure 60.9](../figures/external/SCH_ch60_sv_formation_mechanisms_tomato.jpg)
+
+**Figure 60.9.** Molecular mechanisms that give rise to structural variants in tomato. Reproduced from a review of genomic structural variation in tomato and plant immunity, *Molecular Horticulture* 2:7 (2022), Fig. 1. https://doi.org/10.1186/s43897-022-00029-w. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
+![Figure 60.10](../figures/external/SCH_ch60_nanopore_sequencing.png)
+
+**Figure 60.10.** Principle of nanopore sequencing: an MspA pore sits in a lipid bilayer, an electric field drives ions through it, and DNA passing through changes the current. By Nova IC et al. Source: Wikimedia Commons; originally in Nova IC et al. (2017) *PLoS ONE* 12:e0181599, https://doi.org/10.1371/journal.pone.0181599. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
+![Figure 60.11](../figures/external/hansen2026_fig3_assembly_genome_benchmark.jpg)
+
+**Figure 60.11.** Five HG002 assemblies evaluated against the complete diploid genome benchmark, including contiguity, error rates and assembly quality. Reproduced from Hansen NF, Dwarshuis N, Ji HJ, et al. (2026) A complete diploid human genome benchmark for personalized genomics. *Cell* 189:4857–4875, Fig. 3. https://doi.org/10.1016/j.cell.2026.06.016. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
+![Figure 60.12](../figures/external/sniffles2_2024_fig2_giab_sv_benchmark.png)
+
+**Figure 60.12.** Sniffles2 compared with other long-read structural variant callers on GIAB benchmarks. Reproduced from Smolka M, Paulin LF, Grochowski CM, et al. (2024) Detection of mosaic and population-level structural variants with Sniffles2. *Nature Biotechnology* 42:1571–1580, Fig. 2. https://doi.org/10.1038/s41587-023-02024-y. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
+![Figure 60.13](../figures/external/liu2024_fig2_longread_sv_benchmark.png)
+
+**Figure 60.13.** Comparison of alignment-based and assembly-based structural variant detection from HiFi and Nanopore long reads. Reproduced from Liu YH, Luo C, Golding S, Ioffe J, Zhou XM (2024) Tradeoffs in alignment and assembly-based methods for structural variant detection with long-read sequencing data. *Nature Communications* 15:2447, Fig. 2. https://doi.org/10.1038/s41467-024-46614-z. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
 ## References
 
 [1] Feuk L, Carson AR, Scherer SW (2006) Structural variation in the human genome. *Nature Reviews Genetics* 7:85-97. https://doi.org/10.1038/nrg1767

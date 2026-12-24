@@ -223,6 +223,22 @@ Read as the partial change in mean fitness due to selection, Fisher’s fundamen
 
 **Figure 13.2.** (a) Probability that a random mutation of size r is beneficial for a phenotype at distance d from the optimum in n dimensions, against the scaled size x = r√n/(2d). Points: 20,000 random mutations per point for n = 2, 10 and 50; line: Fisher’s large-n result 1 − Φ(x). For n = 2 the approximation is poor and no mutation larger than 2d can be beneficial. (b) What the curve means and what it leaves out; drift removes most small beneficial mutations, so the steps that fix are larger than Fisher expected. Made with [`scripts/ch13_fisher_geometric_figures.py`](../scripts/ch13_fisher_geometric_figures.py), seed 20261126.
 
+## Additional figures from open sources
+
+The figures below come from open-access papers, Wikimedia Commons and public-domain sources. Each caption gives the source and licence.
+
+![Figure 13.6](../figures/external/P_darwin_cameron_1868.jpg)
+
+**Figure 13.6.** Charles Darwin, photographed by Julia Margaret Cameron around 1868. Alfred Stieglitz Collection, Art Institute of Chicago; restored by Adam Cuerden. Source: Wikimedia Commons. Licence: Public domain.
+
+![Figure 13.7](../figures/external/P_ch13_ronald_fisher_portrait_1953.jpg)
+
+**Figure 13.7.** Ronald A. Fisher in 1953. He proposed the fundamental theorem of natural selection and the geometric model. Unknown photographer; Barr Smith Library, University of Adelaide. Source: Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Fisher_1953.jpg. Licence: Public domain.
+
+![Figure 13.8](../figures/external/P_hms_beagle_conrad_martens.jpg)
+
+**Figure 13.8.** HMS Beagle in the seaways of Tierra del Fuego, painted by Conrad Martens during the voyage of the Beagle (1831–1836). Source: Wikimedia Commons. Licence: Public domain.
+
 ## References
 
 1. Price GR (1972) Fisher’s ‘fundamental theorem’ made clear. *Annals of Human Genetics* 36:129-140. https://doi.org/10.1111/j.1469-1809.1972.tb00764.x

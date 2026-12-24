@@ -218,6 +218,18 @@
 
 从问题出发，核对数据是否符合输入栏的要求，并按节号查阅前提条件与局限。来源说明将克隆和近亲视为此处每一种方法的共同问题，因此在对葡萄这类无性繁殖作物应用其中任何一种方法之前，都应先将它们剔除。
 
+## 补充图（开放来源）
+
+下面的图来自开放获取论文、Wikimedia Commons 和公有领域来源，每条图注都写明了出处和许可。
+
+![图 B.1](../figures/external/stdpopsim2020_fig2_human_ne_methods.jpg)
+
+**图 B.1.** stdpopsim 标准模型库：不同方法推断的人类有效群体大小历史的比较。 原样转载自 Adrion JR, Cole CB, Dukler N 等 (2020) A community-maintained standard library of population genetic models. *eLife* 9:e54967, Fig. 2. https://doi.org/10.7554/eLife.54967。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
+![图 B.2](../figures/external/admixgraph2023_fig2_method_comparison.png)
+
+**图 B.2.** 混合图（admixture graph）推断方法的比较。 原样转载自 Nielsen SV, Vaughn AH, Leppälä K 等 (2023) Bayesian inference of admixture graphs on Native American and Arctic populations. *PLOS Genetics* 19:e1010410, Fig. 2. https://doi.org/10.1371/journal.pgen.1010410。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
 ## 参考文献
 
 1. Kimura M, Crow JF (1964) The number of alleles that can be maintained in a finite population. *Genetics* 49:725-738. https://doi.org/10.1093/genetics/49.4.725

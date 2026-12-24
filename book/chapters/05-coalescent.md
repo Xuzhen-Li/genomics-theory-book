@@ -224,6 +224,22 @@ Partial self-fertilisation can be incorporated into neutral ancestral recombinat
 
 **Figure 5.5.** Pairwise inverse instantaneous coalescence rate (IICR) under size change and under structure. Time runs into the past in units of 2 N_0 generations. (a) Relative size N(t)/N_0 for a constant population, a bottleneck of relative size 0.2 from t = 0.5 to t = 1.0, and growth with N(t)/N_0 = exp(−t). (b) Pairwise IICR for those three panmictic histories, and for two demes of constant size with scaled migration M = 4Nm = 1 when both sampled lineages start in the same deme. In the panmictic cases the IICR equals relative size. The island IICR rises from 1.00 at t = 0 to 2.13 at t = 1 and 2.62 at t = 4, although deme sizes do not change. The island curve is calculated in the script; it is not a replot of Figure 5.1. Made with [`scripts/fig05_5_iicr_demography_structure.py`](../scripts/fig05_5_iicr_demography_structure.py).
 
+## Additional figures from open sources
+
+The figures below come from open-access papers, Wikimedia Commons and public-domain sources. Each caption gives the source and licence.
+
+![Figure 5.7](../figures/external/GAP_ch05_incomplete_lineage_sorting_gene_tree_species_tree.png)
+
+**Figure 5.7.** Incomplete lineage sorting (ILS): the gene tree topology disagrees with the species tree. By Sun Jiao (Interaccoonale). Source: Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Incomplete_Lineage_Sorting.svg (rendered from SVG). Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
+![Figure 5.8](../figures/external/SCH_ch05_arg_recombination_events.png)
+
+**Figure 5.8.** Examples of recombination events in an ancestral recombination graph (ARG). Reproduced from a review of ancestral recombination graph approaches to human ancestry simulation and inference, *Frontiers in Bioinformatics* 6:1878981 (2026), Figure 2. https://doi.org/10.3389/fbinf.2026.1878981. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
+![Figure 5.9](../figures/external/singer2025_fig2_arg_benchmark_tmrca.png)
+
+**Figure 5.9.** Benchmark of SINGER against ARGweaver, Relate and tsinfer+tsdate on simulated data, including inferred versus true pairwise coalescence times. Reproduced from Deng Y, Nielsen R, Song YS (2025) Robust and accurate Bayesian inference of genome-wide genealogies for hundreds of genomes. *Nature Genetics* 57:2124–2135, Fig. 2. https://doi.org/10.1038/s41588-025-02317-9. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
 ## References
 
 1. Ewens WJ (1972) The sampling theory of selectively neutral alleles. *Theoretical Population Biology* 3:87-112. https://doi.org/10.1016/0040-5809(72)90035-4

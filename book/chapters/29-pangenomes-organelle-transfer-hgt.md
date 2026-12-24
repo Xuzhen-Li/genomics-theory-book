@@ -210,6 +210,22 @@ Contamination repeatedly confounds horizontal transfer inference. A tardigrade g
 
 **Figure 29.4.** Checks required before a horizontal gene transfer call. (a) Four alternative explanations that must be ruled out: contamination of the assembly [28, 63]; introgression from a close relative of the recipient; organelle DNA now in the nucleus as a NUMT or NUPT [81]; and DNA moved by grafting or parasite contact [92, 94]. A retained call then requires phylogenetic nesting in the donor lineage, physical linkage to recipient DNA, and absence from close relatives of the recipient [16, 31]. (b) Three cautions: phylogeny alone is not enough, because a nested gene tree can still come from contamination; synteny and assembly context help separate contaminants from genes in recipient DNA; and differential loss can mimic patchy distribution among related species [5, 65]. Made with [`scripts/fig29_4_hgt_call_criteria.py`](../scripts/fig29_4_hgt_call_criteria.py).
 
+## Additional figures from open sources
+
+The figures below come from open-access papers, Wikimedia Commons and public-domain sources. Each caption gives the source and licence.
+
+![Figure 29.6](../figures/external/long2024_fig1_grapevine_pangenome.jpg)
+
+**Figure 29.6.** Grapevine pan-genome analyses: presence/absence matrix of pan gene families across 17 grape genomes, with a phylogeny. Reproduced from Long Q, Cao S, Huang G, et al. (2024) Population comparative genomics discovers gene gain and loss during grapevine domestication. *Plant Physiology* 195:1401–1413, Fig. 1. https://doi.org/10.1093/plphys/kiae039. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
+![Figure 29.7](../figures/external/GAP_ch29_pangenome_concept_construction_overview.jpg)
+
+**Figure 29.7.** Overview of the pangenome concept, construction methods and applications. Reproduced from Gong Y et al. (2023), a review of the pangenome, *Journal of Animal Science and Biotechnology* 14:73, Fig. 3. https://doi.org/10.1186/s40104-023-00860-1. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
+![Figure 29.8](../figures/external/wildvitis2023_fig5_superpangenome_variants.png)
+
+**Figure 29.8.** Genetic variants from the graph topology of the North American wild grape super-pangenome: SNP, insertion and deletion sites. Reproduced from Cochetel N, Minio A, Guarracino A, et al. (2023) A super-pangenome of the North American wild grape species. *Genome Biology* 24:290, Fig. 5. https://doi.org/10.1186/s13059-023-03133-2. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
 ## References
 
 1. Tettelin H, Masignani V, Cieslewicz MJ, et al. (2005) Genome analysis of multiple pathogenic isolates of Streptococcus agalactiae: Implications for the microbial “pan-genome”. *Proceedings of the National Academy of Sciences* 102:13950-13955. https://doi.org/10.1073/pnas.0506758102

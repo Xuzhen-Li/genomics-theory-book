@@ -160,6 +160,14 @@ Classic ABC mutants defined core combinatorial logic in *Arabidopsis* [4], yet *
 
 The MADS-box family expanded from one or two genes in green algae to around 100 in angiosperms, with at least 11–14 Type II genes already present in the seed-plant ancestor [54] and MIKCC diversification linked to floral organs and fruits [157]. Synteny and phylogenetics trace the angiosperm-specific *FLC*-, *SQUA*- and *SEP*-like clades to a single ancestral tandem duplication in a seed-plant ancestor [53]. Ancestral protein reconstruction suggests male-organ quartets evolved from two-subunit complexes through duplication and SEPALLATA integration just before angiosperm origin [38]. Biophysical and structural analyses show that a conserved K-domain leucine-zipper-like motif enables SEP3 tetramerisation [36], while the I domain stabilises DNA binding and specifies dimerisation and target recognition [41]. Testing reconstructed ancestral complexes in planta and measuring cooperative DNA binding in native chromatin could help resolve how combinatorial specificity evolved.
 
+## Additional figures from open sources
+
+The figures below come from open-access papers, Wikimedia Commons and public-domain sources. Each caption gives the source and licence.
+
+![Figure 38.6](../figures/external/P_arabidopsis_thaliana_plant.jpg)
+
+**Figure 38.6.** Rosette of thale cress (*Arabidopsis thaliana*). Arabidopsis is the main model plant for the ABC model of floral organ identity. Photo: Alex Abair (iNaturalist). Source: Wikimedia Commons. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
 ## References
 
 [1] Bowman JL, Smyth DR, Meyerowitz EM (2012) The ABC model of flower development: then and now. *Development* 139:4095-4098. https://doi.org/10.1242/dev.083972

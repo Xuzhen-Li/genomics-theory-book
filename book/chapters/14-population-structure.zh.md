@@ -224,6 +224,14 @@ Rousset 的回归斜率估计的是密度与亲代扩散距离二阶矩的乘积
 
 **图 14.4.** 距离隔离下的主成分。(a) 在 240 个单倍体基因组和 800 个位点的示意性一维样本中，PC1 和 PC2 是位置的波形函数。PC1 解释方差的 0.0305，PC2 解释 0.0260。(b) 同样这些个体在 PC1 和 PC2 平面上形成一段弧，并按位置着色：左三分之一、中三分之一和右三分之一。(c) 当 70% 的样本取自左三分之一时，波形仍然存在，但点的间距改变。(d) 两个离散群体在 PC1 上分成两团云。模拟使用种子 20261126，并不是对已发表基因型矩阵的拟合。几何格局遵循 Novembre 和 Stephens（2008） [34]。用 [`scripts/fig14_4_pca_ibd_sinusoids.py`](../scripts/fig14_4_pca_ibd_sinusoids.py) 生成。
 
+## 补充图（开放来源）
+
+下面的图来自开放获取论文、Wikimedia Commons 和公有领域来源，每条图注都写明了出处和许可。
+
+![图 14.6](../figures/external/gone2_2025_fig2_demographic_inference.png)
+
+**图 14.6.** GONE2 在模拟情景下对历史有效群体大小的估计，显示群体结构、低测序深度和基因分型错误会扭曲基于连锁不平衡的群体历史推断。 原样转载自 Santiago E, Köpke C, Caballero A (2025) Accounting for population structure and data quality in demographic inference with linkage disequilibrium methods. *Nature Communications* 16:6054, Fig. 2. https://doi.org/10.1038/s41467-025-61378-w。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
 ## 参考文献
 
 1. Wright S (1931) Evolution in Mendelian populations. *Genetics* 16:97-159. https://doi.org/10.1093/genetics/16.2.97

@@ -163,6 +163,42 @@
 
 在 *Streptococcus agalactiae* 中，数学外推提示即使测序数百个基因组后仍会不断识别出独特基因 [35]，细菌建模也预测测序数百个基因组后仍会出现新基因 [36]。植物泛基因组包括存在于所有个体中的核心基因以及在部分个体中缺失的可变基因 [93]。作物泛基因组包括 26 个玉米品系 [81]、26 个大豆从头组装 [82]、33 份水稻种质的基于图的基因组 [83]、具有广泛有无变异的 66 份水稻种质 [89]，以及近 20% 基因表现出有无变异的 *Brassica oleracea* [90]。在人类中，910 名非洲裔个体产生了 GRCh38 中缺失的 296,485,284 bp [24]，来自中国 36 个少数民族的 58 个样本新增了近期发布的一个泛基因组参考中未曾报道的 34,223 个 SV [34]，而人类泛基因组参考联盟则以全球代表性为目标 [33]。跨越全球分层二倍体组装的经验稀释曲线将有助于阐明抽样在何处出现边际收益递减。
 
+## 补充图（开放来源）
+
+下面的图来自开放获取论文、Wikimedia Commons 和公有领域来源，每条图注都写明了出处和许可。
+
+![图 60.6](../figures/external/SCH_ch60_pangenome_graph_variant_types.png)
+
+**图 60.6.** 泛基因组图中的变异类型：SNP、缺失、插入、重复与图路径。 原样转载自 Defining and cataloging variants in pangenome graphs. *Cell Genomics* 6:101327 (2026), Fig. 1. https://doi.org/10.1016/j.xgen.2026.101327。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
+![图 60.7](../figures/external/SCH_ch60_sv_detection_signatures.jpg)
+
+**图 60.7.** 缺失、新序列插入、倒位和串联重复在读段深度、读段对、拆分读段和从头组装等检测方法中的信号特征。 作者：Lorenzo Tattini, Romina D'Aurizio, Alberto Magi。来源：Wikimedia Commons；原载 *Frontiers in Bioengineering and Biotechnology* (2015), https://doi.org/10.3389/fbioe.2015.00092。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
+![图 60.8](../figures/external/SCH_ch60_sv_formation_dsb_repair_fostes.jpg)
+
+**图 60.8.** 结构变异的形成机制：HR、NAHR、NHEJ、MMEJ、SSA 与 FoSTeS/MMBIR。 原样转载自染色体结构变异形成机制综述，*Epigenetics & Chromatin* 13:49 (2020), Fig. 1. https://doi.org/10.1186/s13072-020-00371-7。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
+![图 60.9](../figures/external/SCH_ch60_sv_formation_mechanisms_tomato.jpg)
+
+**图 60.9.** 番茄中结构变异的多种分子形成机制。 原样转载自番茄基因组结构变异与植物免疫综述，*Molecular Horticulture* 2:7 (2022), Fig. 1. https://doi.org/10.1186/s43897-022-00029-w。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
+![图 60.10](../figures/external/SCH_ch60_nanopore_sequencing.png)
+
+**图 60.10.** 纳米孔测序原理：MspA 孔蛋白嵌入脂双层，电场驱动离子通过孔道，DNA 过孔时引起电流变化。 作者：Nova IC 等。来源：Wikimedia Commons；原载 Nova IC 等 (2017) *PLoS ONE* 12:e0181599, https://doi.org/10.1371/journal.pone.0181599。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
+![图 60.11](../figures/external/hansen2026_fig3_assembly_genome_benchmark.jpg)
+
+**图 60.11.** 五个 HG002 组装与完整二倍体基因组基准的比较，包括连续性、错误率和组装质量值。 原样转载自 Hansen NF, Dwarshuis N, Ji HJ 等 (2026) A complete diploid human genome benchmark for personalized genomics. *Cell* 189:4857–4875, Fig. 3. https://doi.org/10.1016/j.cell.2026.06.016。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
+![图 60.12](../figures/external/sniffles2_2024_fig2_giab_sv_benchmark.png)
+
+**图 60.12.** Sniffles2 与其他长读长结构变异检测工具在 GIAB 基准上的比较。 原样转载自 Smolka M, Paulin LF, Grochowski CM 等 (2024) Detection of mosaic and population-level structural variants with Sniffles2. *Nature Biotechnology* 42:1571–1580, Fig. 2. https://doi.org/10.1038/s41587-023-02024-y。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
+![图 60.13](../figures/external/liu2024_fig2_longread_sv_benchmark.png)
+
+**图 60.13.** HiFi 与 Nanopore 长读长数据中基于比对和基于组装的结构变异检测方法的比较。 原样转载自 Liu YH, Luo C, Golding S, Ioffe J, Zhou XM (2024) Tradeoffs in alignment and assembly-based methods for structural variant detection with long-read sequencing data. *Nature Communications* 15:2447, Fig. 2. https://doi.org/10.1038/s41467-024-46614-z。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
 ## 参考文献
 
 [1] Feuk L, Carson AR, Scherer SW (2006) Structural variation in the human genome. *Nature Reviews Genetics* 7:85-97. https://doi.org/10.1038/nrg1767

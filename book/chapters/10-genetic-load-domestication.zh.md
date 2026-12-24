@@ -253,6 +253,22 @@ T2T-CHM13 补全了人类基因组剩余的 8%，提供了除 Y 染色体外所�
 
 **图 10.4.** 与图 10.3 相同的平衡，5,000 个位点的负荷。掩蔽负荷 = L(F=1) − L(F=0)。(a) 实现负荷对近交系数 F。轻度加性类，s = 0.002，h = 0.5：在 F = 0、0.25、0.5 和 1 时实现负荷 = 0.0999。强有害近隐性类，s = 0.5，h = 0.02：在 F = 0 时实现负荷 = 0.0968；在 F = 0.25 时为 0.6639；在 F = 0.50 时为 1.2310；在 F = 1 时为 2.3653。(b) F = 0 时的掩蔽负荷对显性度 h。对 s = 0.5 的掩蔽负荷：h = 0 时为 11.1057；h = 0.02 时为 2.2685；h = 0.10 时为 0.3793；h = 0.50 时为 0.0000。大于 1 的合计，包括 2.3653 和 11.1057，处于对数适合度或致死当量尺度，平均适合度约为 e^(−L)。(c) F 从 0 跳到 1 之后的一代清除：清除的等位基因比例，对隐性致死（s = 1，h = 0）为 1.0000，对轻度加性等位基因（s = 0.002，h = 0.5）为 0.0020。由 [`scripts/fig10_4_inbreeding_masked_load.py`](../scripts/fig10_4_inbreeding_masked_load.py) 生成。
 
+## 补充图（开放来源）
+
+下面的图来自开放获取论文、Wikimedia Commons 和公有领域来源，每条图注都写明了出处和许可。
+
+![图 10.7](../figures/external/setaria2023_fig4_domestication_selection_scans.png)
+
+**图 10.7.** 谷子驯化的基因组选择信号，包括 XP-CLR 等选择扫描结果。 原样转载自 He Q, Tang S, Zhi H 等 (2023) A graph-based genome and pan-genome variation of the model plant Setaria. *Nature Genetics* 55:1232–1242, Fig. 4. https://doi.org/10.1038/s41588-023-01423-w。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
+![图 10.8](../figures/external/long2024_fig2_grapevine_domestication_pav.jpg)
+
+**图 10.8.** 葡萄泛基因组中与驯化相关的基因获得与丢失。 原样转载自 Long Q, Cao S, Huang G 等 (2024) Population comparative genomics discovers gene gain and loss during grapevine domestication. *Plant Physiology* 195:1401–1413, Fig. 2. https://doi.org/10.1093/plphys/kiae039。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
+![图 10.9](../figures/external/P_zea_mays_seneca_red_stalker.jpg)
+
+**图 10.9.** 玉米（*Zea mays*）品种 Seneca Red Stalker 的果穗，籽粒颜色多样。玉米是研究驯化的经典作物。 摄影：Amada44。来源：Wikimedia Commons，https://commons.wikimedia.org/wiki/File:Seneca_Red_Stalker_Maize.jpg。许可：CC BY 3.0（https://creativecommons.org/licenses/by/3.0/）。
+
 ## 参考文献
 
 1. Haldane JBS (1937) The Effect of Variation of Fitness. *The American Naturalist* 71:337-349. https://doi.org/10.1086/280722

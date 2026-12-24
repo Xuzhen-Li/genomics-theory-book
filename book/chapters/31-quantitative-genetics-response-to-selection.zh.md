@@ -193,6 +193,18 @@ G 在数百至数千代内有多稳定，以及宏观进化分化在多大程度
 
 在野生群体中将环境协方差和遗漏性状与直接选择梯度分离开来仍然很困难 [4, 42]。野外 GWAS 能在自然界中鉴定与性状相关的区域，但面临空间和时间群体结构的挑战 [101]。Rockman 认为，可发现的大效应数量性状核苷酸可能无法代表通常驱动进化的小效应多基因 [99]，Barrett 和 Hoekstra 也警告在未于基因组背景下检验适合度后果之前不要将位点标记为适应性的 [100]。尽管从头发生的 *Agouti* 突变驱动了鹿鼠毛色的快速适应 [102]，但大多数适应性性状是多基因的 [57]。弥合这一差距需要将野外基因组数量遗传学 [98] 与单个等位基因的实验适合度检验 [100] 结合起来。
 
+## 补充图（开放来源）
+
+下面的图来自开放获取论文、Wikimedia Commons 和公有领域来源，每条图注都写明了出处和许可。
+
+![图 31.6](../figures/external/P_alfred_russel_wallace_bhl.jpg)
+
+**图 31.6.** 阿尔弗雷德·拉塞尔·华莱士（Alfred Russel Wallace），与达尔文同时提出自然选择学说。 出自 Wallace 书信与回忆录，Biodiversity Heritage Library。来源：Wikimedia Commons。许可：公有领域。
+
+![图 31.7](../figures/external/wang2026_fig2_pgs_portability.png)
+
+**图 31.7.** 多基因评分跨群体可移植性随与 GWAS 样本遗传距离的变化，按身高、体重和白细胞计数分别显示。 原样转载自 Wang JY, Lin N, Zietz M 等 (2026) Three open questions in polygenic score portability. *Nature Communications* 17:942, Fig. 2. https://doi.org/10.1038/s41467-026-68565-3。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
 ## 参考文献
 
 [1] Darwin C, Wallace AR (1858) On the tendency of species to form varieties; and on the perpetuation of varieties and species by natural means of selection. *Journal of the Proceedings of the Linnean Society of London. Zoology* 3:45-62. https://doi.org/10.1111/j.1096-3642.1858.tb02500.x

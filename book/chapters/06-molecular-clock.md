@@ -198,6 +198,18 @@ Grapevine clone sequencing has documented substantial somatic diversity: 1,620 m
 
 **Figure 6.4.** Time-dependent molecular rates. (a) Schematic decline of an apparent rate with calibration age, rate(t) = 1 + 7 exp(−t / 1.2), in arbitrary units. The dashed line marks the long-term rate. The curve illustrates the decline from a high short-term rate to a lower long-term rate described by Ho and colleagues [19, 49]; it is not fitted to their data. (b) Dating error from using a rate on the wrong timescale. A long-term rate applied to a recent split overestimates the age, and a short-term rate applied to a deep split underestimates the age. The ages are schematic. Made with [`scripts/fig06_4_time_dependent_rates.py`](../scripts/fig06_4_time_dependent_rates.py).
 
+## Additional figures from open sources
+
+The figures below come from open-access papers, Wikimedia Commons and public-domain sources. Each caption gives the source and licence.
+
+![Figure 6.6](../figures/external/P_linus_pauling_1962.jpg)
+
+**Figure 6.6.** Linus Pauling. With Zuckerkandl, he proposed the molecular clock concept. Nobel Foundation portrait. Source: Wikimedia Commons. Licence: Public domain.
+
+![Figure 6.7](../figures/external/beastx2025_fig1_phylodynamic.png)
+
+**Figure 6.7.** Example phylodynamic analysis with BEAST X, using time-calibrated genealogies to infer evolutionary rates and population history. Reproduced from Baele G, Ji X, Hassler GW, et al. (2025) BEAST X for Bayesian phylogenetic, phylogeographic and phylodynamic inference. *Nature Methods* 22:1653–1656, Fig. 1. https://doi.org/10.1038/s41592-025-02751-x. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
 ## References
 
 1. Margoliash E (1963) Primary structure and evolution of cytochrome c. *Proceedings of the National Academy of Sciences* 50:672-679. https://doi.org/10.1073/pnas.50.4.672

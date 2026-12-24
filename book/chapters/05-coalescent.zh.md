@@ -224,6 +224,22 @@ Schiffels 等对剑桥附近从铁器时代晚期到盎格鲁-撒克逊中期的
 
 **图 5.5.** 群体大小变化和结构下的两两逆瞬时溯祖速率（IICR）。时间以 2 N_0 代为单位向过去推进。(a) 恒定群体、t = 0.5 到 t = 1.0 之间相对大小为 0.2 的瓶颈，以及 N(t)/N_0 = exp(−t) 的扩张，三者的相对大小 N(t)/N_0。(b) 这三种随机交配历史的两两 IICR，以及大小恒定、标度迁移率 M = 4Nm = 1、两条抽样谱系起初位于同一 deme 的两个 deme。在随机交配情形中，IICR 等于相对大小。岛模型的 IICR 从 t = 0 时的 1.00 上升到 t = 1 时的 2.13 和 t = 4 时的 2.62，尽管 deme 大小不变。岛模型曲线由脚本计算，不是对图 5.1 的重绘。由 [`scripts/fig05_5_iicr_demography_structure.py`](../scripts/fig05_5_iicr_demography_structure.py) 生成。
 
+## 补充图（开放来源）
+
+下面的图来自开放获取论文、Wikimedia Commons 和公有领域来源，每条图注都写明了出处和许可。
+
+![图 5.7](../figures/external/GAP_ch05_incomplete_lineage_sorting_gene_tree_species_tree.png)
+
+**图 5.7.** 不完全谱系分选（ILS）：基因树的拓扑与物种树不一致。 作者：Sun Jiao (Interaccoonale)。来源：Wikimedia Commons，https://commons.wikimedia.org/wiki/File:Incomplete_Lineage_Sorting.svg（由 SVG 渲染）。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
+![图 5.8](../figures/external/SCH_ch05_arg_recombination_events.png)
+
+**图 5.8.** 祖先重组图（ARG）中重组事件的示例。 原样转载自人类祖先模拟与推断的 ARG 方法综述，*Frontiers in Bioinformatics* 6:1878981 (2026), Figure 2. https://doi.org/10.3389/fbinf.2026.1878981。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
+![图 5.9](../figures/external/singer2025_fig2_arg_benchmark_tmrca.png)
+
+**图 5.9.** SINGER 与 ARGweaver、Relate、tsinfer+tsdate 在模拟数据上的比较，包括推断的两两溯祖时间与真实值的对照。 原样转载自 Deng Y, Nielsen R, Song YS (2025) Robust and accurate Bayesian inference of genome-wide genealogies for hundreds of genomes. *Nature Genetics* 57:2124–2135, Fig. 2. https://doi.org/10.1038/s41588-025-02317-9。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
 ## 参考文献
 
 1. Ewens WJ (1972) The sampling theory of selectively neutral alleles. *Theoretical Population Biology* 3:87-112. https://doi.org/10.1016/0040-5809(72)90035-4

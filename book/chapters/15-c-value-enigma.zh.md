@@ -196,6 +196,14 @@ Gregory 指出，真核生物基因组大小变异及其非随机分布的来源
 
 **图 15.4.** (a) Petrov 突变平衡论证的示意图：较长插入造成的 DNA 总增加按基因组大小的四分之一次幂上升，小缺失造成的 DNA 总丢失线性上升，因此两种速率在一个平衡大小处相遇。坐标为任意单位；指数依据 [60]。(b) 核型效应路径的示意图：基因组大小为细胞大小设定下限，较小的基因组允许更小的保卫细胞以及更密的气孔和叶脉，单位叶面积光合速率的上限可以升高 [13, 64]。用 [`scripts/fig15_4_equilibrium_and_nucleotype.py`](../scripts/fig15_4_equilibrium_and_nucleotype.py) 生成。
 
+## 补充图（开放来源）
+
+下面的图来自开放获取论文、Wikimedia Commons 和公有领域来源，每条图注都写明了出处和许可。
+
+![图 15.6](../figures/external/GAP_ch15_te_dynamics_genome_expansion_contraction_simulation.png)
+
+**图 15.6.** PrinTE 前向模拟：转座元件的插入与删除如何推动基因组大小的扩张与收缩（模拟结果）。 原样转载自 Benson CW, Chen TH, Thomson SJ, Deng CH, Ou S (2026) PrinTE: a forward simulation framework for studying the role of transposable elements in genome expansion and contraction. *Nature Communications*, Fig. 3. https://doi.org/10.1038/s41467-026-78884-0。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
 ## 参考文献
 
 1. Mirsky AE, Ris H (1951) The desoxyribonucleic acid content of animal cells and its evolutionary significance. *Journal of General Physiology* 34:451-462. https://doi.org/10.1085/jgp.34.4.451

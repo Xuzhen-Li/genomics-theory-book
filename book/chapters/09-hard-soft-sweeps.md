@@ -239,6 +239,14 @@ Beneficial alleles acquired from related lineages may accelerate adaptation in n
 
 **Figure 9.6.** Illustrative spatial footprints on the scaled axis r/s, with 4 N s = 1000 unless a curve states otherwise. (a) Nucleotide diversity relative to the neutral baseline for a hard sweep, a soft sweep with m = 3 founding haplotypes, and hard sweeps with 4 N s = 100 and 10,000. At r/s = 0.05 the hard-sweep values are 0.3690, 0.4988 and 0.6019 for 4 N s = 100, 1000 and 10,000. (b) Tajima’s D. At r/s = 0 the hard-sweep value is −0.8780 and the soft-sweep value is −0.3512. (c) H12. At r/s = 0 the hard-sweep value is 1.0000 and the soft-sweep value is 0.5556. (d) H2/H1. At r/s = 0 the hard-sweep value is 0.0000 and the soft-sweep value is 0.6667. The grey band marks the hard-sweep shoulder, where 0.25 < π/π_0 < 0.75; at r/s = 0.0605 that shoulder has π/π_0 = 0.5665 and H2/H1 = 0.3369. Curves are computed illustrations, not empirical datasets. Made with [`scripts/fig09_6_spatial_rs_footprints.py`](../scripts/fig09_6_spatial_rs_footprints.py).
 
+## Additional figures from open sources
+
+The figures below come from open-access papers, Wikimedia Commons and public-domain sources. Each caption gives the source and licence.
+
+![Figure 9.8](../figures/external/akbari2026_fig2_ancient_dna_selection_scan.png)
+
+**Figure 9.8.** Genome-wide scan for directional selection across West Eurasia using ancient DNA time series. Reproduced from Akbari A, Perry A, Barton AR, et al. (2026) Ancient DNA reveals pervasive directional selection across West Eurasia. *Nature* 654:419–428, Fig. 2. https://doi.org/10.1038/s41586-026-10358-1. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
 ## References
 
 1. Maynard Smith J, Haigh J (1974) The hitch-hiking effect of a favourable gene. *Genetical Research* 23:23-35. https://doi.org/10.1017/s0016672300014634

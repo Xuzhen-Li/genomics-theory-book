@@ -149,6 +149,22 @@
 
 群体遗传学中的监督机器学习和深度学习依赖于模拟训练数据，因为实证进化历史很少能直接获知 [5, 39, 46]。尽管 msprime 1.0 [115]、SLiM 3 等非 Wright–Fisher 空间前向模拟器 [117] 以及 stdpopsim 等社区模型目录 [116] 支持日益复杂的训练与基准测试，但当模拟训练分布偏离实证数据时——即模拟误设问题——模型仍然可能失效 [81]。当前研究在留出和误设的模拟情景下评估稳健性 [42, 67]，将神经网络与近似贝叶斯计算相结合 [67]，并应用带梯度反转层的领域自适应神经网络（如 dadaSIA 和领域自适应 ReLERNN），在补偿 ARG 推断误差的同时对齐模拟特征分布与实证特征分布 [81]。将跨模拟器的分布外压力测试与以独立考古、系谱或实验证据为锚点的实证对照结合起来——并将领域自适应与可解释诊断相结合——可能有助于阐明基于模拟训练的模型向自然群体泛化的可靠程度。
 
+## 补充图（开放来源）
+
+下面的图来自开放获取论文、Wikimedia Commons 和公有领域来源，每条图注都写明了出处和许可。
+
+![图 61.6](../figures/external/P_frederick_sanger.jpg)
+
+**图 61.6.** 弗雷德里克·桑格。他两次获得诺贝尔化学奖，分别因为蛋白质测序和 DNA 测序。 摄影者不详；美国国家医学图书馆。来源：Wikimedia Commons。许可：公有领域。
+
+![图 61.7](../figures/external/trails2024_fig5_output_chr1.png)
+
+**图 61.7.** TRAILS 利用不完全谱系分选重建祖先关系的输出示例（1 号染色体）。 原样转载自 Rivas-González I, Schierup MH, Wakeley J 等 (2024) TRAILS: Tree reconstruction of ancestry using incomplete lineage sorting. *PLOS Genetics* 20:e1010836, Fig. 5. https://doi.org/10.1371/journal.pgen.1010836。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
+![图 61.8](../figures/external/singer2025_fig4_arg_ci_runtime.png)
+
+**图 61.8.** SINGER、ARGweaver 和 Relate 后验 ARG 样本的性质与运行时间，包括两两溯祖时间的可信区间。 原样转载自 Deng Y, Nielsen R, Song YS (2025) Robust and accurate Bayesian inference of genome-wide genealogies for hundreds of genomes. *Nature Genetics* 57:2124–2135, Fig. 4. https://doi.org/10.1038/s41588-025-02317-9。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
 ## 参考文献
 
 [1] Kelleher J, Wong Y, Wohns AW, et al. (2019) Inferring whole-genome histories in large population datasets. *Nature Genetics* 51:1330-1338. https://doi.org/10.1038/s41588-019-0483-y

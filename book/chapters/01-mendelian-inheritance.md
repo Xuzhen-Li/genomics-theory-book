@@ -261,6 +261,26 @@ Selfish drivers often act to the detriment of the rest of the genome and the ind
 
 **Figure 1.6.** Two quantitative departures from the simplest Mendelian ratios. Panel (a): Morgan’s linear rule and Haldane’s flexible-chromosome relation r = (1 − exp(−2d))/2 [119]. At 0.10, 0.50 and 2.00 morgan the Haldane fractions are 0.090635, 0.316060 and 0.490842. The dashed line marks 1/2. Panel (b): expected recessive shares from Blakeslee, Belling and Farnham [128]: diploid self 25.00% (3:1), duplex self 2.78% (35:1), duplex backcross 16.67% (5:1), simplex self 25.00% (3:1) and simplex backcross 50.00% (1:1). Made with [`scripts/fig01_6_haldane_tetrasomic.py`](../scripts/fig01_6_haldane_tetrasomic.py).
 
+## Additional figures from open sources
+
+The figures below come from open-access papers, Wikimedia Commons and public-domain sources. Each caption gives the source and licence.
+
+![Figure 1.8](../figures/external/P_ch01_mendel_1862.jpg)
+
+**Figure 1.8.** Gregor Mendel in 1862. His pea crosses in the monastery garden at Brno led to the laws of segregation and independent assortment. Unknown photographer; scan from the Wellcome Collection (L0067074). Source: Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Gregor_Mendel,_1862,_Wellcome_L0067074.jpg. Licence: Public domain.
+
+![Figure 1.9](../figures/external/P_ch01_pea_seeds_shelled.jpg)
+
+**Figure 1.9.** Shelled garden pea seeds. Two of the seven characters Mendel scored are seed characters: seed shape (round or wrinkled) and cotyledon colour (yellow or green). Photo: Potatohai. Source: Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Pea-shelled.JPG. Licence: CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/).
+
+![Figure 1.10](../figures/external/GAP_ch01_mendelian_segregation_independent_assortment.png)
+
+**Figure 1.10.** Segregation of homologous chromosomes and independent assortment of non-homologous chromosomes in meiosis, with the gamete combinations laid out as a grid. By LadyofHats. Source: Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Independent_assortment_%26_segregation.svg (rendered from SVG). Licence: Public domain.
+
+![Figure 1.11](../figures/external/P_hugo_de_vries.jpg)
+
+**Figure 1.11.** The Dutch botanist Hugo de Vries (1848–1935), about 1930. He was one of the scientists who rediscovered Mendel's laws in 1900. Photo: Willem van de Poll (Dutch National Archives). Source: Wikimedia Commons. Licence: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/).
+
 ## References
 
 1. van Dijk PJ, Weissing FJ, Ellis THN (2018) How Mendel’s Interest in Inheritance Grew out of Plant Improvement. *Genetics* 210:347-355. https://doi.org/10.1534/genetics.118.300916

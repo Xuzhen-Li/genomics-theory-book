@@ -204,6 +204,18 @@ In 2008–2017, 67% of polygenic-scoring studies used exclusively European-ances
 
 **Figure 30.4.** Cis and trans shares under the omnigenic model of Liu, Li and Pritchard. (a) About 30% of expression heritability of a typical gene is cis and 70% is trans; the literature range for the trans share is 60–90%, and the paper uses 70%. If core genes are not co-regulated, the same 30/70 split applies to trait heritability, with the trans share coming mainly from peripheral genes. (b) Core genes act directly on the trait. Peripheral genes act in trans. If core genes are co-regulated, trans effects can account for nearly all trait heritability, a range the paper states as 70% to nearly 100% rather than as a single point estimate. Made with [`scripts/fig30_4_omnigenic_cis_trans.py`](../scripts/fig30_4_omnigenic_cis_trans.py).
 
+## Additional figures from open sources
+
+The figures below come from open-access papers, Wikimedia Commons and public-domain sources. Each caption gives the source and licence.
+
+![Figure 30.6](../figures/external/grapegwas2024_fig3_manhattan.jpg)
+
+**Figure 30.6.** Circular summary of genome-wide association studies for pre- and post-harvest traits in *Vitis vinifera*; the inner circle is a Manhattan plot. Reproduced from García-Abadillo J, Barba P, Carvalho T, et al. (2024) Dissecting the complex genetic basis of pre- and post-harvest traits in Vitis vinifera L. using genome-wide association studies. *Horticulture Research* 11:uhad283, Fig. 3. https://doi.org/10.1093/hr/uhad283. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
+![Figure 30.7](../figures/external/mvsusie2026_fig2_finemapping_benchmark.png)
+
+**Figure 30.7.** Comparison of the multi-trait fine-mapping methods mvSuSiE, SuSiE and CAFEH in simulated data. Reproduced from Zou Y, Carbonetto P, Xie D, Wang G, Stephens M (2026) Fast and flexible joint fine-mapping of multiple traits via the Sum of Single Effects model. *Nature Genetics* 58:454–462, Fig. 2. https://doi.org/10.1038/s41588-025-02486-7. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
 ## References
 
 1. Fisher RA (1919) The correlation between relatives on the supposition of Mendelian inheritance. *Transactions of the Royal Society of Edinburgh* 52:399-433. https://doi.org/10.1017/S0080456800012163

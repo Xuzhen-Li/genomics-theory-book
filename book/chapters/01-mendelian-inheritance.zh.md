@@ -261,6 +261,26 @@ Sandler 和 Novitski 表明，配子的不等传递可以改变群体基因频�
 
 **图 1.6.** 对最简单孟德尔比例的两种定量偏离。图 (a)：Morgan 的线性规则与 Haldane 的柔性染色体关系 r = (1 − exp(−2d))/2 [119]。在 0.10、0.50 和 2.00 摩根处，Haldane 比例为 0.090635、0.316060 和 0.490842。虚线标出 1/2。图 (b)：Blakeslee、Belling 和 Farnham 给出的期望隐性份额 [128]：二倍体自交 25.00%（3:1），双显性自交 2.78%（35:1），双显性回交 16.67%（5:1），单显性自交 25.00%（3:1），单显性回交 50.00%（1:1）。图中文字为英文。由 [`scripts/fig01_6_haldane_tetrasomic.py`](../scripts/fig01_6_haldane_tetrasomic.py) 生成。
 
+## 补充图（开放来源）
+
+下面的图来自开放获取论文、Wikimedia Commons 和公有领域来源，每条图注都写明了出处和许可。
+
+![图 1.8](../figures/external/P_ch01_mendel_1862.jpg)
+
+**图 1.8.** 1862 年的格雷戈尔·孟德尔。他在布尔诺修道院的菜园里用豌豆做杂交实验，由此得出分离定律和自由组合定律。 摄影者不详；Wellcome Collection 扫描件（L0067074）。来源：Wikimedia Commons，https://commons.wikimedia.org/wiki/File:Gregor_Mendel,_1862,_Wellcome_L0067074.jpg。许可：公有领域。
+
+![图 1.9](../figures/external/P_ch01_pea_seeds_shelled.jpg)
+
+**图 1.9.** 剥出豆荚的豌豆种子。孟德尔记录的七个性状中有两个是种子性状：种子形状（圆或皱）和子叶颜色（黄或绿）。 拍摄：Potatohai。来源：Wikimedia Commons，https://commons.wikimedia.org/wiki/File:Pea-shelled.JPG。许可：CC BY 3.0（https://creativecommons.org/licenses/by/3.0/）。
+
+![图 1.10](../figures/external/GAP_ch01_mendelian_segregation_independent_assortment.png)
+
+**图 1.10.** 减数分裂中同源染色体的分离与非同源染色体的自由组合。图中以棋盘形式列出配子的组合。 作者：LadyofHats。来源：Wikimedia Commons，https://commons.wikimedia.org/wiki/File:Independent_assortment_%26_segregation.svg（由 SVG 渲染）。许可：公有领域。
+
+![图 1.11](../figures/external/P_hugo_de_vries.jpg)
+
+**图 1.11.** 荷兰植物学家雨果·德弗里斯（Hugo de Vries，1848–1935），约 1930 年。他是 1900 年重新发现孟德尔定律的学者之一。 摄影：Willem van de Poll（荷兰国家档案馆）。来源：Wikimedia Commons。许可：CC0 1.0（https://creativecommons.org/publicdomain/zero/1.0/）。
+
 ## 参考文献
 
 1. van Dijk PJ, Weissing FJ, Ellis THN (2018) How Mendel’s Interest in Inheritance Grew out of Plant Improvement. *Genetics* 210:347-355. https://doi.org/10.1534/genetics.118.300916

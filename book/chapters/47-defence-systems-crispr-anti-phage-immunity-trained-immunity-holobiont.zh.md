@@ -187,6 +187,14 @@ CRISPR–Cas 变体也被招募用于防御以外的功能 [96, 144]。细菌 Tn
 
 在动物和植物中将宿主遗传与环境及饮食区分开来仍属开放问题。在人类中，对 154 名双胞胎及其母亲的研究（2009 年）表明，同卵与异卵双胞胎具有相当的共变异，同时共享功能基因核心 [175]，而英国双胞胎队列（416 对和 1126 对）则识别出包括 *Christensenellaceae* 在内的可遗传类群以及 *LCT*–*Bifidobacterium* 关联 [76, 138]。宏基因组、家系和身体部位研究报道了与免疫及代谢位点的关联 [139, 140, 141]，而涵盖 18,340 名个体的 MiBioGen 分析发现了 31 个全基因组显著位点，其中仅有 *LCT* 达到全研究显著性 [73]。相反，在共享环境的 1046 名个体中，肠道组成与遗传祖源没有显著关联，而家庭、饮食、药物和人体测量因素解释了超过 20% 的变异 [72]。跨越哺乳动物，系统发育与近期分化的肠道谱系相关，饮食则与古老谱系相关 [74, 78]（另见 [75]），而玉米和水稻表现出超越土壤和田间效应的与基因型相关的根际变异 [99, 102, 103]。结合纵向菌株水平数据与环境数据的多祖源及田间研究，可能有助于阐明宿主遗传与环境的相互作用。
 
+## 补充图（开放来源）
+
+下面的图来自开放获取论文、Wikimedia Commons 和公有领域来源，每条图注都写明了出处和许可。
+
+![图 47.6](../figures/external/GAP_ch47_crispr_defence_adaptation_expression_interference.png)
+
+**图 47.6.** CRISPR 防御的三个阶段：适应（储存外源序列）、表达（生成 crRNA）和干扰（Cas 蛋白切割入侵核酸）。 作者：Domdomegg。来源：Wikimedia Commons，https://commons.wikimedia.org/wiki/File:CRISPR_defence_system_diagram.svg（由 SVG 渲染）。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
 ## 参考文献
 
 [1] Moran NA, Sloan DB (2015) The Hologenome Concept: Helpful or Hollow? *PLOS Biology* 13:e1002311. https://doi.org/10.1371/journal.pbio.1002311

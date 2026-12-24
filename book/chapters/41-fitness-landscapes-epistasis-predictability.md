@@ -206,6 +206,14 @@ Multicellular locus reuse includes >2-million-year-old *Eda* haplotypes [62] and
 
 The contribution of epistasis versus additive effects to trait variation is also controversial (see Chapter 31) [71, 72]. Variance-component data and theory find additive variance typically accounts for over half, and often close to 100%, of genetic variance despite non-additive gene action [72]. Conversely, additivity can emerge from epistatic networks causing hidden variation [71]: in *Drosophila melanogaster*, life-history SNPs failed to replicate between the outbred Flyland population and the inbred lines of the *Drosophila* Genetic Reference Panel (DGRP), yet the majority participated in DGRP epistatic interactions [73], and accounting for interactions often improved multilocus phenotype modelling in yeast [74]. Wild genomic time series paired with crosses could help settle how far predictability extends in multicellular species.
 
+## Additional figures from open sources
+
+The figures below come from open-access papers, Wikimedia Commons and public-domain sources. Each caption gives the source and licence.
+
+![Figure 41.6](../figures/external/anticrispr2024_fig5_fitness_landscape.jpg)
+
+**Figure 41.6.** Deep mutational scanning fitness landscape of the anti-CRISPR protein AcrIIA4. Reproduced from Stadelmann T, Heid D, Jendrusch M, et al. (2024) A deep mutational scanning platform to characterize the fitness landscape of anti-CRISPR proteins. *Nucleic Acids Research* 52:e103, Fig. 5. https://doi.org/10.1093/nar/gkae1052. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
 ## References
 
 [1] Kauffman S, Levin S (1987) Towards a general theory of adaptive walks on rugged landscapes. *Journal of Theoretical Biology* 128:11-45. https://doi.org/10.1016/s0022-5193(87)80029-2

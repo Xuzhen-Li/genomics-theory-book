@@ -211,6 +211,18 @@ Zhou 等推断驯化前存在长期的群体衰退，并发现栽培葡萄比野
 
 **图 3.5.** 有害突变的位点频率谱与近中性比例。(a) 样本量为 20 条染色体时的期望非折叠频率谱。中性谱使用与 1/i 成正比的无限位点权重。受选择谱把扩散频率分布按形状 0.23、平均 |s| = 0.001 的有害效应伽马分布平均，Ne = 10,000。独有突变比例在中性下为 0.2819，在该 DFE 下为 0.3655。(b) 在相同均值、形状分别为 0.23 和 0.40 的伽马分布下，满足 |4 Ne s| < 1 的新有害突变比例。Ne = 10,000 时比例为 0.3349 和 0.1781；Ne = 10^6 时为 0.1162 和 0.0283。计算示意，不是拟合的 DFE；由 [`scripts/fig03_4_dfe_spectrum_nearly_neutral.py`](../scripts/fig03_4_dfe_spectrum_nearly_neutral.py) 生成。
 
+## 补充图（开放来源）
+
+下面的图来自开放获取论文、Wikimedia Commons 和公有领域来源，每条图注都写明了出处和许可。
+
+![图 3.7](../figures/external/SCH_ch03_genetic_drift.png)
+
+**图 3.7.** 遗传漂变示意：黑色等位基因的频率在群体中因偶然因素逐代下降。 作者：Ultrabem。来源：Wikimedia Commons，https://commons.wikimedia.org/wiki/File:Genetic_drift.png。许可：CC0 1.0（https://creativecommons.org/publicdomain/zero/1.0/）。
+
+![图 3.8](../figures/external/P_ch03_kimura_nei_1986.png)
+
+**图 3.8.** 1986 年，木村资生（左）与根井正利（右）在日本三岛的一家餐馆。木村提出了分子进化的中性理论。 摄影者不详；出自 Kumar S, Gojobori T (2023) Obituary: Masatoshi Nei (1931–2023). *Molecular Biology and Evolution* 40:msad149. https://doi.org/10.1093/molbev/msad149。来源：Wikimedia Commons。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
 ## 参考文献
 
 1. Kern AD, Hahn MW (2018) The Neutral Theory in Light of Natural Selection. *Molecular Biology and Evolution* 35:1366-1371. https://doi.org/10.1093/molbev/msy092

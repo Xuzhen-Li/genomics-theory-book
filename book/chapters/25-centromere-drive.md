@@ -290,6 +290,14 @@ Adaptive evolution of *Drosophila* Cid [2], the Arabidopsis HTR12 N-terminal tai
 
 **Figure 25.6.** Satellite expansion, CENP-A occupancy and suppressor restoration. (a) Published minor-satellite fibre lengths are CF-1 30 ± 13 μm and CHPO 4.7 ± 1.6 μm [9]; the fibre-length ratio is 6.382979. The occupancy model O(L) = L / (L + 8 μm) gives O(4.7) = 0.370079, O(30) = 0.789474, an occupancy ratio of 2.133259 and a model k = 0.680843. (b) Transmission k = rho / (rho + 1): rho 1, 1.5, 2, 3 and 6 give k 0.500000, 0.600000, 0.666667, 0.750000 and 0.857143. (c) A suppressor reduces the occupancy difference; at r = 1, k returns to 0.500000. (d) Concerted homogenisation raises identity from 0.500000 to 0.971176 in 8 rounds while array length stays 16 blocks. Layered expansion produces layer identities 0.589560, 0.693600, 0.816000 and 0.960000, with mean 0.764790. Occupancy and identity curves are illustrations, not fits to a CENP-A table. Made with [`scripts/fig25_6_satellite_cenpa_suppressor.py`](../scripts/fig25_6_satellite_cenpa_suppressor.py); the calculation is deterministic.
 
+## Additional figures from open sources
+
+The figures below come from open-access papers, Wikimedia Commons and public-domain sources. Each caption gives the source and licence.
+
+![Figure 25.8](../figures/external/P_drosophila_melanogaster.jpg)
+
+**Figure 25.8.** A common fruit fly (*Drosophila melanogaster*) on a fruit. Drosophila is a classic model for centromere drive and meiotic drive. Photo: Alexis (iNaturalist). Source: Wikimedia Commons. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
 ## References
 
 1. Henikoff S, Ahmad K, Malik HS (2001) The Centromere Paradox: Stable Inheritance with Rapidly Evolving DNA. *Science* 293:1098-1102. https://doi.org/10.1126/science.1062939

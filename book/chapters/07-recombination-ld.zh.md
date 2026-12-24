@@ -221,6 +221,26 @@ r² 衰减用 PLINK 或 PopLDdecay；精细图谱用 LDhat、LDhelmet 或 pyrho 
 
 **图 7.4.** 混合 LD 衰减与热点集中。(a) 两个位点的等位基因频率差都是 0.40、按 50:50 混合后，D0 = 0.0400，r²_0 = 0.0256。r² 的半衰期在 r = 0.001 时为 346.4 代，在 r = 0.01 时为 34.5 代，在 r = 0.05 时为 6.8 代。(b) 重组对序列的 Lorenz 曲线。均匀速率沿对角线。一个计算景观在 1,000 个窗口中有 50 个速率为 20 的热点窗口，把 51% 的重组放在最热的 5% 序列中；基尼系数为 0.4628，均匀速率为 0。计算值；由 [`scripts/fig07_4_admixture_ld_lorenz.py`](../scripts/fig07_4_admixture_ld_lorenz.py) 生成。
 
+## 补充图（开放来源）
+
+下面的图来自开放获取论文、Wikimedia Commons 和公有领域来源，每条图注都写明了出处和许可。
+
+![图 7.7](../figures/external/P_ch01_thomas_hunt_morgan_1891.jpg)
+
+**图 7.7.** 1891 年的托马斯·亨特·摩尔根。他后来在果蝇中发现伴性遗传，为连锁和染色体遗传理论提供了证据。照片摄于他开展果蝇研究之前。 摄影者不详；美国国家医学图书馆。来源：Wikimedia Commons，https://commons.wikimedia.org/wiki/File:Thomas_Hunt_Morgan.jpg。许可：公有领域。
+
+![图 7.8](../figures/external/SCH_ch07_linkage_and_linkage_disequilibrium.png)
+
+**图 7.8.** 家系内的连锁与群体中的连锁不平衡。 作者：William S. Bush, Jason H. Moore。来源：Wikimedia Commons，https://commons.wikimedia.org/wiki/File:Linkage_and_Linkage_Disequilibrium.png；原载 *PLoS Computational Biology*, https://doi.org/10.1371/journal.pcbi.1002822。许可：CC BY 3.0（https://creativecommons.org/licenses/by/3.0/）。
+
+![图 7.9](../figures/external/SCH_ch07_dsb_repair_homologous_recombination.png)
+
+**图 7.9.** 经同源重组进行的 DNA 双链断裂修复模型，包括基因转换等途径。 作者：Camille Gelot, Indiana Magdalou, Bernard S. Lopez。来源：Wikimedia Commons；原载 *Genes* (2015), https://doi.org/10.3390/genes6020267。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
+![图 7.10](../figures/external/GAP_ch07_crossover_interference_integrated_model.jpg)
+
+**图 7.10.** 交换干涉的整合模型：一次交换的形成会降低邻近区域再发生交换的概率。 原样转载自 Rafiei N, Ronceret A (2023) Crossover interference mechanism: New lessons from plants. *Frontiers in Cell and Developmental Biology* 11:1156766, Figure 1. https://doi.org/10.3389/fcell.2023.1156766。许可：CC BY。
+
 ## 参考文献
 
 1. Lewontin RC (1964) The interaction of selection and linkage. I. General considerations; heterotic models. *Genetics* 49:49-67. https://doi.org/10.1093/genetics/49.1.49

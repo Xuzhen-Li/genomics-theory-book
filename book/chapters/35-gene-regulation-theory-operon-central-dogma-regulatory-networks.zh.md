@@ -152,6 +152,18 @@ ENCODE III 期编目了 926,535 个人类和 339,815 个小鼠候选顺式调控
 
 哺乳动物基因组中的普遍转录从增强子和启动子产生数千种长非编码 RNA 和双向转录本，使人们难以将功能性相互作用与转录噪声区分开来 [56, 58]。FANTOM5 CAGE 图谱分析编目了 27,919 个人类 lncRNA 基因，并结合保守性、eQTL 和性状重叠证据识别出 19,175 个潜在功能性 lncRNA [65]，而综述文献记录了 lncRNA 在染色质调节、核体、翻译和顺式调控中的作用 [57, 58, 66]。相反，跨越七种人类细胞系对约 17,000 个 lncRNA 进行的 CRISPRi 筛选发现约 500 个影响细胞生长，且大多仅在单一细胞类型中起作用 [67]，而一些推定的 lncRNA 编码功能性微肽，如 myoregulin [63] 和 SPAR [64]。演化领域的质疑认为，生化活性远远超过人类基因组中处于净化选择下的不足 10% 区域（见第 16 章） [60]，并提出垃圾序列是未表征 ncRNA 的恰当零假设 [59]，而位点缺失在体内仍然难以解释 [62]。跨越多种细胞类型区分 DNA 元件效应、转录过程本身和 RNA 转录本活性的系统扰动框架，可能有助于阐明调控相互作用中究竟有多大比例是真正具有功能的。
 
+## 补充图（开放来源）
+
+下面的图来自开放获取论文、Wikimedia Commons 和公有领域来源，每条图注都写明了出处和许可。
+
+![图 35.6](../figures/external/P_oswald_avery_1937.jpg)
+
+**图 35.6.** 奥斯瓦尔德·埃弗里，1937 年。Avery–MacLeod–McCarty 实验表明 DNA 是遗传物质。 摄影者不详；裁自洛克菲勒医学研究所职工合影，美国国家医学图书馆。来源：Wikimedia Commons。许可：公有领域。
+
+![图 35.7](../figures/external/P_francis_crick_1969.jpg)
+
+**图 35.7.** 1969 年，弗朗西斯·克里克在德国美因茨讲学。 摄影者不详；Wellcome Collection。来源：Wikimedia Commons，https://commons.wikimedia.org/wiki/File:Francis_Crick_1969.jpg。许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+
 ## 参考文献
 
 [1] Britten RJ, Davidson EH (1969) Gene Regulation for Higher Cells: A Theory. *Science* 165:349-357. https://doi.org/10.1126/science.165.3891.349

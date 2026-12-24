@@ -281,6 +281,22 @@ Reviews point to genetic conflict as a source of hybrid dysfunction [25], includ
 
 **Figure 27.4.** Pairwise and higher-order snowball. (a) Number of n-locus combinations after K substitutions. At K = 10, 20, 30 and 40, C(K, 2) = 45, 190, 435 and 780; C(K, 3) = 120, 1,140, 4,060 and 9,880; C(K, 4) = 210, 4,845, 27,405 and 91,390. (b) Expected incompatibilities with illustrative probabilities p2 = 0.001, p3 = 2e-5 and p4 = 4e-7. At the same K values, the pairwise expectations are 0.0450, 0.1900, 0.4350 and 0.7800; the three-locus expectations are 0.0024, 0.0228, 0.0812 and 0.1976; the four-locus expectations are 0.0001, 0.0019, 0.0110 and 0.0366. A linear reference matched to the pairwise count at K = 40 gives 0.1950, 0.3900, 0.5850 and 0.7800. The probabilities are much larger than the estimate of Orr and Turelli [2] and are illustrative. Made with [`scripts/fig27_4_higher_order_snowball.py`](../scripts/fig27_4_higher_order_snowball.py); the calculation is deterministic.
 
+## Additional figures from open sources
+
+The figures below come from open-access papers, Wikimedia Commons and public-domain sources. Each caption gives the source and licence.
+
+![Figure 27.7](../figures/external/P_dobzhansky_brazil_1943.jpg)
+
+**Figure 27.7.** Theodosius Dobzhansky in Brazil, 1943. Dobzhansky–Muller incompatibilities are named partly after him. Photographer unknown. Source: Wikimedia Commons. Licence: Public domain.
+
+![Figure 27.8](../figures/external/P_ernst_mayr_plos.jpg)
+
+**Figure 27.8.** Ernst Mayr in 1994, after receiving an honorary degree at the University of Konstanz. Photo: University of Konstanz; from Meyer A (2005) *PLoS Biology* 3:e152. Source: Wikimedia Commons. Licence: CC BY 2.5 (https://creativecommons.org/licenses/by/2.5/).
+
+![Figure 27.9](../figures/external/GAP_ch27_hybrid_necrosis_bdm_model.jpg)
+
+**Figure 27.9.** Bateson–Dobzhansky–Muller negative epistasis model of hybrid necrosis in plants. Reproduced from Calvo-Baltanás V, Wang J, Chae E (2021) Hybrid Incompatibility of the Plant Immune System. *Frontiers in Plant Science* 11:576796, Figure 1. https://doi.org/10.3389/fpls.2020.576796. Licence: CC BY.
+
 ## References
 
 1. Orr HA (1995) The population genetics of speciation: the evolution of hybrid incompatibilities. *Genetics* 139:1805-1813. https://doi.org/10.1093/genetics/139.4.1805

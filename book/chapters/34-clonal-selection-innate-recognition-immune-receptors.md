@@ -156,6 +156,14 @@ Trained immunity is shorter-lived and less specific than adaptive lymphocyte mem
 
 Reviews note that plant defence priming involves chromatin alterations [77] and can persist across a life cycle or pass to subsequent generations [78], while within-generation studies link priming to active-like promoter histone marks on inactive defence genes [172]. In *Arabidopsis thaliana*, descendants of β-aminobutyric-acid- or *Pseudomonas syringae*-primed plants mounted faster salicylic-acid defence responses and resisted virulent *P. syringae* and *Hyaloperonospora arabidopsidis* [88]. Similarly, *P. syringae* DC3000 induced transgenerational systemic acquired resistance sustained over one stress-free generation [173]. Herbivory or methyl jasmonate primed jasmonic-acid-dependent resistance in *A. thaliana* and in *Solanum lycopersicum*, reducing caterpillar growth by up to 50% [171], while pericentromeric DNA hypomethylation in *A. thaliana* epiRILs conferred quantitative *H. arabidopsidis* resistance [89]. Multi-generation field trials pairing epigenome profiling with pathogen and herbivore challenges across outcrossing crops and perennials (see Chapter 28) could help settle how widely transgenerational priming persists outside controlled laboratory lines.
 
+## Additional figures from open sources
+
+The figures below come from open-access papers, Wikimedia Commons and public-domain sources. Each caption gives the source and licence.
+
+![Figure 34.6](../figures/external/GAP_ch34_germinal_center_shm_affinity_maturation.jpg)
+
+**Figure 34.6.** The germinal centre reaction: B cell proliferation, somatic hypermutation and affinity-based selection. Reproduced from Nakarin F, Sprenger KG (2025) A paradigm shift in simulating affinity maturation to elicit broadly neutralizing antibodies. *Frontiers in Immunology* 16:1627674, Figure 1. https://doi.org/10.3389/fimmu.2025.1627674. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
 ## References
 
 [1] Jerne NK (1955) THE NATURAL-SELECTION THEORY OF ANTIBODY FORMATION. *Proceedings of the National Academy of Sciences* 41:849-857. https://doi.org/10.1073/pnas.41.11.849
