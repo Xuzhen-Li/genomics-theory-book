@@ -1,200 +1,200 @@
 # Appendix B. Methods: distances, gene flow and the frequency spectrum
 
-This appendix describes fifteen methods and models that have source notes in the repository but are not described in the chapters. Each entry gives the question the method answers, the data it needs, what it computes, where it fails and which chapters, if any, use it.
+This appendix covers fifteen methods and models documented in the repository source notes that are omitted from the main chapters. Each entry sets out the question addressed, the required data, the quantity computed, the failure modes, and which chapters (if any) draw on the method.
 
 ## B.1 How to use this appendix
 
-The entries are tools, not stand-alone theories: models of allele number and drift, measures of diversity and distance, estimators of differentiation and gene flow, and two neutrality tests. Each has five parts. **Purpose** states the question. **Input** lists the data. **What it computes** gives the calculation in words, defining each symbol. **Assumptions and where it fails** lists what the method needs and how it misleads when that is missing. **Where it is used in this book** names the chapters that use the method or its output, and says so plainly when no chapter does. A number in square brackets marks a statement taken from the cited paper; a statement without one is the judgement of the source note linked in that entry. Section B.6 puts all fifteen methods in one table.
+These entries are analytical tools, not stand-alone theories. They span models of allele number and drift, measures of diversity and genetic distance, estimators of differentiation and gene flow, and two tests of neutrality. Every entry follows a five-part layout. **Purpose** states the biological question. **Input** specifies the required data. **What it computes** explains the calculation in words and defines each symbol. **Assumptions and where it fails** sets out the underlying conditions and explains how violations distort inference. **Where it is used in this book** identifies chapters that apply the method or its output, stating plainly when none do. Bracketed numbers mark claims drawn from the cited papers; unnumbered statements reflect the judgement of the linked source note. Section B.6 summarizes all fifteen methods in a single lookup table.
 
-One caution applies to every entry. Grapevine cultivars are propagated by cuttings, so several vines of one cultivar are copies of one genotype, not independent draws from a sexual gene pool. People have also moved lineages between regions, and grapevine was domesticated in two places [2]. The source notes use only the wild *Vitis sylvestris* accessions of Dong et al. [2], after clones and close relatives are filtered out, as a contrast set; the notes state that Dong et al. did not run these methods. The last clause of each “Assumptions” part names the distortion that matters for that method.
+One caveat runs through every entry. Cultivated grapevines are propagated by cuttings, so multiple vines of a given cultivar are copies of a single genotype, not independent draws from a sexual gene pool. Human movement has also carried lineages across regions, and grapevine underwent two separate domestications [2]. After filtering out clones and close relatives, the source notes retain only the wild *Vitis sylvestris* accessions of Dong et al. [2] as a contrast set, noting explicitly that Dong et al. did not apply these methods. The closing clause of each “Assumptions” section flags the specific distortion most damaging to that method.
 
 ## B.2 Models and tools from neutral theory
 
 ### B.2.1 Infinite-alleles model
 
-**Purpose.** The model predicts how many neutral alleles a finite population can maintain at one locus when every mutation creates a new allele [1].
+**Purpose.** Predicts how many neutral alleles a finite population can sustain at a single locus when every mutation generates a previously unseen allele [1].
 
-**Input.** The effective population size *N*e (the size of an ideal random-mating population with the same drift) and the mutation rate *u* per locus per generation [1].
+**Input.** The effective population size *N*e (the size of an idealized random-mating population experiencing the same rate of drift) and the per-locus, per-generation mutation rate *u* [1].
 
-**What it computes.** Under neutrality the effective number of alleles is 4*N*e*u* + 1 [1]. The number of possible alleles is taken to be astronomical, so no two mutations give the same allele. Two gene copies identical in state (the same observable form) are therefore identical by descent (copies of one ancestral gene) [1].
+**What it computes.** At neutrality, the effective number of alleles equals 4*N*e*u* + 1 [1]. Because the pool of possible allelic states is treated as astronomical, recurrent mutation to an identical state never occurs. Two gene copies that are identical in state (sharing the same observable form) must therefore be identical by descent (derived from the same ancestral gene copy) [1].
 
-**Assumptions and where it fails.** The model needs a finite sexual population with a defined *N*e and negligible back or recurrent mutation [1]. SNP chips score a finite, mostly biallelic set of states, and same-site SNPs and repeated insertions of one transposable-element family recur, so the model fits them badly. In a cultivar collection there is no single *N*e, and identity by state between clones is not identity by descent.
+**Assumptions and where it fails.** The model requires a finite sexual population with a well-defined *N*e and negligible back or recurrent mutation [1]. SNP arrays assay a finite, predominantly biallelic state space where same-site SNPs and repeated insertions of a single transposable-element family recur, making the model a poor fit for such data. A cultivar collection has no single *N*e, and clonal identity by state cannot be equated with identity by descent.
 
-**Where it is used in this book.** No chapter describes this model by name, but the sampling theory of Ewens (1972) in [Chapter 5](05-coalescent.md) and the Ewens sampling formula behind Figure 9.2a of [Chapter 9](09-hard-soft-sweeps.md) assume it. The rest of Chapter 5 uses the infinite-sites model, which is a different mutation model. Source note: [infinite-alleles](../../theories/infinite-alleles/THEORY.md).
+**Where it is used in this book.** No chapter introduces the model by name. Even so, both the sampling theory of Ewens (1972) in [Chapter 5](05-coalescent.md) and the Ewens sampling formula underlying Figure 9.2a in [Chapter 9](09-hard-soft-sweeps.md) rest upon it. Elsewhere in Chapter 5 the text shifts to the infinite-sites model, a distinct mutational framework. Source note: [infinite-alleles](../../theories/infinite-alleles/THEORY.md).
 
 ### B.2.2 Kimura–Ohta mean time to fixation
 
-**Purpose.** The formula gives the mean number of generations a new mutant gene takes to reach fixation (frequency one), counting only mutants that do fix [3].
+**Purpose.** Computes the mean number of generations a newly arisen mutant requires to reach fixation (frequency one), conditioned strictly on mutations that eventually fix [3].
 
-**Input.** The effective population size *N*e and the starting frequency *p* of the mutant [3].
+**Input.** The effective population size *N*e and the mutant’s initial frequency *p* [3].
 
-**What it computes.** With a diffusion approximation, Kimura and Ohta obtained the mean time to fixation excluding cases of loss, and separately the mean time to loss excluding cases of fixation [3]. For a neutral mutant starting at frequency *p*, the mean time to fixation is minus 4*N*e times (1 − *p*)/*p* times the natural logarithm of (1 − *p*). As *p* approaches zero this tends to 4*N*e generations. Monte Carlo runs checked the neutral and the genic-selection cases [3].
+**What it computes.** Using a diffusion approximation, Kimura and Ohta derived both the mean time to fixation conditional on non-loss and, separately, the mean time to loss conditional on non-fixation [3]. For a neutral mutation entering at frequency *p*, the mean time to fixation equals minus 4*N*e times (1 − *p*)/*p* times the natural logarithm of (1 − *p*). As *p* tends to zero, this limit converges on 4*N*e generations. Monte Carlo simulations verified the results under both neutrality and genic selection [3].
 
-**Assumptions and where it fails.** The 4*N*e result needs neutrality and a finite, randomly mating population with a meaningful *N*e [3]. Grafted cuttings skip the sexual walk to fixation, clone age is not the fixation clock, and clone-private variants are not substitutions on their way to fixation.
+**Assumptions and where it fails.** The 4*N*e expectation requires neutrality alongside a finite, randomly mating population with a meaningful *N*e [3]. Grafted cuttings bypass the sexual random walk to fixation, clone age tracks no fixation clock, and clone-private variants represent no substitutions en route to fixation.
 
-**Where it is used in this book.** No chapter uses this formula. Chapter 3 discusses a later Kimura and Ohta paper (1971) on the polymorphism phase, and Chapter 4 uses the fixation probability of a new mutation (Figure 4.2), not the time to fixation. Source note: [kimura-ohta-time-to-fixation](../../theories/kimura-ohta-time-to-fixation/THEORY.md).
+**Where it is used in this book.** This formula does not appear in the main chapters. Chapter 3 reviews a subsequent Kimura and Ohta paper (1971) addressing the polymorphism phase, whereas Chapter 4 relies on the fixation probability of a new mutation (Figure 4.2), leaving fixation time aside. Source note: [kimura-ohta-time-to-fixation](../../theories/kimura-ohta-time-to-fixation/THEORY.md).
 
 ### B.2.3 Kimura random genetic drift (1955)
 
-**Purpose.** The model describes how the distribution of allele frequencies and the heterozygosity change through time under random drift alone [4].
+**Purpose.** Traces how both the allele-frequency distribution and heterozygosity evolve over time under random genetic drift alone [4].
 
-**Input.** The effective population size *N*e (Kimura wrote this size as *N*; it is written *N*e here to match the rest of the appendix), the starting allele frequency *p* (or starting heterozygosity *H*0), and the time *t* in generations [4].
+**Input.** The effective population size *N*e (denoted *N* in Kimura’s original paper, written *N*e here for consistency across the appendix), the initial allele frequency *p* (or initial heterozygosity *H*0), and elapsed time *t* in generations [4].
 
-**What it computes.** Fisher and Wright had treated the final state of steady decay; Kimura solved the full time-dependent process that leads into it [4]. In a continuous (diffusion) model, the density of allele frequency among unfixed classes is a sum of Gegenbauer polynomial terms, each decaying exponentially with *t*/*N*e [4]. Under that diffusion approximation, heterozygosity declines at the rate 1/(2*N*e) per generation: *H*t = *H*0 e^(−*t*/2*N*e) [4]. The corresponding discrete-generation factor is (1 − 1/(2*N*e))^t. When the process starts at *p* = 0.5, the distribution among unfixed classes is nearly flat after about 2*N*e generations [4].
+**What it computes.** Earlier work by Fisher and Wright characterized the asymptotic state of steady decay; Kimura solved the complete time-dependent trajectory leading into it [4]. Under a continuous (diffusion) formulation, the allele-frequency density across unfixed classes expands as a series of Gegenbauer polynomial terms, each decaying exponentially with *t*/*N*e [4]. In this diffusion approximation, heterozygosity falls at a per-generation rate of 1/(2*N*e): *H*t = *H*0 e^(−*t*/2*N*e) [4]. The matching discrete-generation factor is (1 − 1/(2*N*e))^t. Starting from *p* = 0.5, the distribution across unfixed classes flattens almost completely after roughly 2*N*e generations [4].
 
-**Assumptions and where it fails.** The solution needs a random-mating diploid population of effective size *N*e, non-overlapping generations, and no selection, mutation or migration [4]. Grafted clones skip the random sampling of gametes, clone age is not generation time *t*, and clone identity by descent fakes heterozygosity.
+**Assumptions and where it fails.** The solution requires a randomly mating diploid population of effective size *N*e with non-overlapping generations and no selection, mutation, or migration [4]. Grafted clones bypass random gamete sampling, clone age does not measure generation time *t*, and clonal identity by descent inflates apparent heterozygosity.
 
-**Where it is used in this book.** No chapter cites this paper or uses the heterozygosity-decay formula. Chapter 14 cites Kimura and Weiss on stepping-stone models, which is a different paper. Source note: [kimura-stochastic-drift](../../theories/kimura-stochastic-drift/THEORY.md).
+**Where it is used in this book.** The main text neither cites this paper nor applies the heterozygosity-decay equation. Chapter 14 cites Kimura and Weiss on stepping-stone models, a separate study. Source note: [kimura-stochastic-drift](../../theories/kimura-stochastic-drift/THEORY.md).
 
 ## B.3 Diversity and distance
 
 ### B.3.1 Nei–Li nucleotide diversity
 
-**Purpose.** The measure describes DNA polymorphism within a population (nucleotide diversity, *π*) and net divergence between two populations [5].
+**Purpose.** Quantifies DNA polymorphism within a population (nucleotide diversity, *π*) and net divergence between a pair of populations [5].
 
-**Input.** Homologous DNA sequences from one or two populations, the frequency *x*i of each sequence, and the proportion *r*ij of sites that differ between sequences *i* and *j* [5]. The paper was written for restriction-site data in mitochondrial DNA [5].
+**Input.** Homologous DNA sequences sampled from one or two populations, the frequency *x*i of each sequence, and the proportion *r*ij of differing sites between sequences *i* and *j* [5]. Nei and Li originally developed the framework for mitochondrial DNA restriction-site data [5].
 
-**What it computes.** *π* is the average number of nucleotide differences per site between two randomly chosen sequences: the sum over all pairs of *x*i × *x*j × *r*ij [5]. As written here this is the population form (weights *x*i *x*j). The unbiased estimator from a sample of *n* sequences multiplies that quantity by *n*/(*n* − 1). The two forms differ by a factor of 10/9 when *n* = 10. The chapters, and tools such as pixy, report the mean number of differences among distinct pairs, which is the sample form. For two closely related populations *X* and *Y*, shared ancestral polymorphism is removed by the net difference *δ* = *π*XY − (*π*X + *π*Y)/2 [5].
+**What it computes.** *π* equals the mean number of nucleotide differences per site between two randomly drawn sequences, calculated as the sum of *x*i × *x*j × *r*ij across all sequence pairs [5]. Written this way, the expression represents the population form weighted by *x*i *x*j. Obtaining an unbiased estimator from a sample of *n* sequences requires multiplying by *n*/(*n* − 1), a correction that separates the two forms by a factor of 10/9 when *n* = 10. Both the main chapters and programs such as pixy average differences across distinct sequence pairs, which yields the sample form. For two closely related populations *X* and *Y*, net divergence *δ* = *π*XY − (*π*X + *π*Y)/2 strips out shared ancestral polymorphism [5].
 
-**Assumptions and where it fails.** The method needs homologous sequences, not ascertained SNP-chip genotypes. Clones fake pairwise identity and so distort *π*, and a nursery block is not a population.
+**Assumptions and where it fails.** Calculation requires homologous sequences, excluding ascertained SNP-array genotypes. Clones create spurious pairwise identity that distorts *π*, and a nursery block does not constitute a population.
 
-**Where it is used in this book.** Chapters [4](04-nearly-neutral-theory.md), [5](05-coalescent.md) and [8](08-linked-selection.md) use *π*: Chapter 4 computes *π*N and *π*S per population, Chapter 5 computes *π* beside Watterson’s *θ* and Tajima’s *D*, and Chapter 8 computes *π* in windows and correlates it with recombination. None cites Nei and Li. Source note: [nei-li-nucleotide-diversity](../../theories/nei-li-nucleotide-diversity/THEORY.md).
+**Where it is used in this book.** *π* appears in Chapters [4](04-nearly-neutral-theory.md), [5](05-coalescent.md) and [8](08-linked-selection.md). Chapter 4 calculates *π*N and *π*S by population, Chapter 5 pairs *π* with Watterson’s *θ* and Tajima’s *D*, and Chapter 8 tracks *π* across genomic windows against recombination rate. None of those chapters cites Nei and Li. Source note: [nei-li-nucleotide-diversity](../../theories/nei-li-nucleotide-diversity/THEORY.md).
 
 ### B.3.2 Nei genetic distance
 
-**Purpose.** The distance measures divergence between populations from allele frequencies, so that it grows with the time of isolation [6].
+**Purpose.** Quantifies genetic divergence between populations from allele frequencies so that distance increases with time since isolation [6].
 
-**Input.** Allele frequencies from random samples of individuals in two or more populations [6].
+**Input.** Allele frequencies obtained from random samples of individuals across two or more populations [6].
 
-**What it computes.** *D* = −ln *I*, where *I* is the normalized identity of genes between the two populations [6]. *D* measures accumulated allele differences per locus. If the rate of gene substitution per year is constant, *D* is linear in divergence time under sexual isolation, and in some migration models it is linear in geographic distance or area [6]. It applies to any organism, whatever its ploidy or mating scheme [6].
+**What it computes.** Distance is defined as *D* = −ln *I*, where *I* denotes the normalized identity of genes between the two populations [6]. *D* tracks accumulated allelic differences per locus. When the annual rate of gene substitution stays constant, *D* scales linearly with divergence time under sexual isolation and, in certain migration models, linearly with geographic distance or area [6]. The measure applies to any organism regardless of ploidy or mating system [6].
 
-**Assumptions and where it fails.** The time-linearity needs a constant substitution rate [6]. A principal-component plot of cultivars is not a distance tree, a cultivar panel is not a pair of random populations, and clones fake gene identity.
+**Assumptions and where it fails.** Linearity with divergence time depends on a constant substitution rate [6]. A principal-component plot of cultivars is no distance tree, a cultivar panel does not form a pair of random populations, and clonal propagation generates spurious gene identity.
 
-**Where it is used in this book.** No chapter names this distance. Figure 14.1 of [Chapter 14](14-population-structure.md) plots pairwise genetic distance among *Arabidopsis thaliana* accessions, reproduced from a published figure. Source note: [nei-genetic-distance](../../theories/nei-genetic-distance/THEORY.md).
+**Where it is used in this book.** This distance is not discussed by name in the chapters. Figure 14.1 of [Chapter 14](14-population-structure.md) shows pairwise genetic distances among *Arabidopsis thaliana* accessions, reproduced from published work. Source note: [nei-genetic-distance](../../theories/nei-genetic-distance/THEORY.md).
 
 ### B.3.3 Nei unbiased heterozygosity and distance (1978)
 
-**Purpose.** The estimators correct the systematic bias in average heterozygosity and genetic distance estimated from few individuals [7].
+**Purpose.** Removes the systematic bias introduced when average heterozygosity and genetic distance are estimated from small individual sample sizes [7].
 
-**Input.** Allele frequencies at many loci from a small sample of individuals [7].
+**Input.** Allele frequencies scored across many loci from a small sample of individuals [7].
 
-**What it computes.** Nei evaluates the bias in sample heterozygosity and in sample genetic distance and derives formulas that give unbiased estimates of both [7]. Few individuals are enough for average heterozygosity if many loci are studied and heterozygosity is low. Likewise few individuals are enough for genetic distance if the distance is large and the heterozygosity of the two groups is low [7].
+**What it computes.** Nei analyzed the small-sample bias in sample heterozygosity and sample genetic distance, then derived unbiased formulas for both quantities [7]. A small number of individuals suffices for average heterozygosity whenever many loci are assayed and heterozygosity is low. Under low heterozygosity in both groups and large genetic distance, a small sample likewise suffices for estimating genetic distance [7].
 
-**Assumptions and where it fails.** The method needs a random sample of individuals and many loci [7]. Linked or ascertained chip markers do not meet this, clones fake heterozygosity, and a nursery name list is not a small sexual sample.
+**Assumptions and where it fails.** Reliable estimation demands a random sample of individuals alongside many loci [7]. Linked or ascertained array markers fail that standard, clones manufacture spurious heterozygosity, and a nursery accession list is no small sexual sample.
 
-**Where it is used in this book.** No chapter cites or uses this estimator. Source note: [nei-unbiased-distance](../../theories/nei-unbiased-distance/THEORY.md).
+**Where it is used in this book.** No chapter cites or applies these estimators. Source note: [nei-unbiased-distance](../../theories/nei-unbiased-distance/THEORY.md).
 
 ### B.3.4 Kimura two-parameter distance
 
-**Purpose.** The distance estimates evolutionary distance and the rate of base substitution between two homologous sequences, treating transitions and transversions separately [8].
+**Purpose.** Estimates evolutionary distance and base-substitution rate between two homologous sequences while treating transitions and transversions separately [8].
 
-**Input.** Two aligned homologous sequences. *P* is the fraction of sites that differ by a transition (purine to purine or pyrimidine to pyrimidine) and *Q* the fraction that differ by a transversion (purine and pyrimidine interchanged). The divergence time *T* is needed for a rate [8].
+**Input.** Two aligned homologous sequences. *P* is the proportion of sites showing a transition difference (purine to purine, or pyrimidine to pyrimidine) and *Q* is the proportion showing a transversion difference (purine interchanged with pyrimidine). Computing an annual rate additionally requires the divergence time *T* [8].
 
-**What it computes.** The distance per site is *K* = −½ ln[(1 − 2*P* − *Q*) × √(1 − 2*Q*)] [8]. The rate per year is *k* = *K*/(2*T*) [8]. For synonymous change at third codon positions, the component *K*′S is −½ ln(1 − 2*P* − *Q*) [8]. In globin genes synonymous substitutions occur at much higher rates than amino-acid-altering ones [8].
+**What it computes.** Per-site distance equals *K* = −½ ln[(1 − 2*P* − *Q*) × √(1 − 2*Q*)] [8]. The yearly substitution rate is *k* = *K*/(2*T*) [8]. For synonymous changes at third codon positions, the corresponding component *K*′S equals −½ ln(1 − 2*P* − *Q*) [8]. In globin genes, synonymous substitutions accumulate far faster than amino-acid-altering substitutions [8].
 
-**Assumptions and where it fails.** The method needs homologous sequences, not chip genotypes, and *T* must be the divergence time of separated lineages [8]. Grafted clones skip the germline time *T*, clone age is not *T*, and clone identity by state fakes *P* and *Q*.
+**Assumptions and where it fails.** The formula requires aligned homologous sequences, excluding chip genotypes, and *T* must represent the divergence time of separated lineages [8]. Grafted clones skip germline time *T*, clone age cannot stand in for *T*, and clonal identity by state distorts both *P* and *Q*.
 
-**Where it is used in this book.** No chapter names this distance. Figure 6.2 of [Chapter 6](06-molecular-clock.md) uses pairwise distance with simulated clock variation, but not this formula. Source note: [kimura-two-parameter-distance](../../theories/kimura-two-parameter-distance/THEORY.md).
+**Where it is used in this book.** No chapter mentions this distance. Figure 6.2 of [Chapter 6](06-molecular-clock.md) incorporates pairwise distances when simulating molecular-clock variation, without invoking this formula. Source note: [kimura-two-parameter-distance](../../theories/kimura-two-parameter-distance/THEORY.md).
 
 ### B.3.5 Tajima–Nei distance
 
-**Purpose.** The distance estimates the average number of substitutions per site between two homologous sequences when substitution rates differ among nucleotide pairs [9].
+**Purpose.** Estimates the mean number of substitutions per site between two homologous sequences when substitution rates vary among nucleotide pairs [9].
 
 **Input.** Two aligned homologous DNA sequences [9].
 
-**What it computes.** The formula gives the average number of substitutions per site, *δ*, allowing unequal rates among nucleotide pairs [9]. It is derived for the equal-input model, and simulations show a reasonably good estimate over a wide range of substitution patterns as long as *δ* is 1 or smaller; cases where it cannot be applied are rarer than for similar methods proposed at the time [9]. A companion method estimates nucleotide changes due to insertions and deletions [9].
+**What it computes.** Allowing unequal rates across nucleotide pairs, the estimator yields the average number of substitutions per site, *δ* [9]. Derived under the equal-input model, it performs well in simulations across diverse substitution patterns whenever *δ* does not exceed 1, breaking down in fewer cases than comparable methods proposed at the time [9]. A companion procedure estimates nucleotide changes caused by insertions and deletions [9].
 
-**Assumptions and where it fails.** The simulations support the estimate only for *δ* of 1 or smaller [9]. SNP chips are not sequences, a cultivar pair is not two species, and clone age is not divergence time.
+**Assumptions and where it fails.** Simulation support covers only values of *δ* up to 1 [9]. SNP chips are not DNA sequences, two cultivars are not two species, and clone age does not measure divergence time.
 
-**Where it is used in this book.** No chapter uses this distance. Chapter 5 cites Tajima’s 1983 and 1989 work on pairwise differences and Tajima’s *D*, which is different. Source note: [tajima-nei-distance](../../theories/tajima-nei-distance/THEORY.md).
+**Where it is used in this book.** None of the chapters applies this distance. Chapter 5 cites Tajima’s 1983 and 1989 papers on pairwise differences and Tajima’s *D*, which address distinct statistics. Source note: [tajima-nei-distance](../../theories/tajima-nei-distance/THEORY.md).
 
 ## B.4 Differentiation and gene flow
 
 ### B.4.1 Nei gene-diversity partition (*G*ST)
 
-**Purpose.** The partition splits the gene diversity of a subdivided population into within-subpopulation and between-subpopulation parts, giving absolute and relative measures of differentiation [10].
+**Purpose.** Decomposes the total gene diversity of a subdivided population into within-subpopulation and between-subpopulation components, yielding both absolute and relative indices of differentiation [10].
 
-**Input.** Allele frequencies from two or more subpopulations, and optionally from nested groups [10].
+**Input.** Allele frequencies from two or more subpopulations, with optional nested groupings [10].
 
-**What it computes.** Total gene diversity *H*T (the probability that two random genes differ) equals the mean within-subpopulation diversity *H*S plus the between-subpopulation diversity *D*ST [10]. The relative coefficient *G*ST is *D*ST/*H*T, equivalent to a weighted-average *F*ST when there are two alleles [10]. The partition holds for any number of alleles, any mating system and any mix of mutation, selection and migration [10]. The source note also records, as definitions, the absolute between-subpopulation diversity excluding self-comparisons, *D*m = *s* *D*ST/(*s* − 1) for *s* subpopulations, and the *R*ST of Nei, *D*m/*H*S. That *R*ST is not the microsatellite *R*ST of Slatkin (1995), which is a different statistic. For deeper hierarchies the same note records *H*T = *H*C + *D*CS + *D*ST.
+**What it computes.** Total gene diversity *H*T (the probability that two randomly drawn genes differ) equals mean within-subpopulation diversity *H*S plus between-subpopulation diversity *D*ST [10]. The relative differentiation coefficient *G*ST = *D*ST/*H*T reduces to a weighted average of *F*ST for biallelic loci [10]. This identity holds for any number of alleles, any mating system, and any combination of mutation, selection, and migration [10]. As definitional extensions, the source note also lists the absolute between-subpopulation diversity excluding self-comparisons, *D*m = *s* *D*ST/(*s* − 1) for *s* subpopulations, along with Nei’s *R*ST = *D*m/*H*S. That *R*ST differs from Slatkin’s (1995) microsatellite *R*ST, a separate statistic. For deeper hierarchical nesting, the same source note records *H*T = *H*C + *D*CS + *D*ST.
 
-**Assumptions and where it fails.** The algebra needs no equilibrium or particular mating system [10], but the subpopulations must be real sexual demes. A vineyard or cultivar name is not a subpopulation, clones fake gene identity, and dual domestication is two origins, not one hierarchy.
+**Assumptions and where it fails.** Although the algebra requires neither equilibrium nor a fixed mating system [10], the subpopulations must represent genuine sexual demes. A vineyard or cultivar label is no subpopulation, clones fabricate spurious gene identity, and dual domestication reflects two origins that cannot be forced into a single hierarchy.
 
-**Where it is used in this book.** No chapter uses *G*ST. [Chapter 14](14-population-structure.md) measures differentiation with Wright’s *F*ST. Source note: [nei-gst](../../theories/nei-gst/THEORY.md).
+**Where it is used in this book.** *G*ST does not appear in the chapters. [Chapter 14](14-population-structure.md) quantifies differentiation with Wright’s *F*ST. Source note: [nei-gst](../../theories/nei-gst/THEORY.md).
 
 ### B.4.2 Excoffier analysis of molecular variance (AMOVA)
 
-**Purpose.** AMOVA partitions molecular variation within a species across hierarchical levels of subdivision, using the divergence among DNA haplotypes [11].
+**Purpose.** Partitions molecular variation within a species across nested levels of population subdivision by incorporating divergence among DNA haplotypes [11].
 
-**Input.** A matrix of squared distances among all pairs of sampled haplotypes (for example mitochondrial DNA haplotypes) and a grouping of populations into levels [11].
+**Input.** A matrix of squared distances between all pairs of sampled haplotypes (such as mitochondrial DNA haplotypes), paired with a hierarchical assignment of populations to groups [11].
 
-**What it computes.** Pairwise haplotype distances are put into an analysis-of-variance format, giving variance components and *F*-statistic analogs called phi-statistics, which reflect the correlation of haplotypic diversity at each level [11]. Other distance matrices, for other data types or evolutionary assumptions, leave the framework unchanged [11]. Significance is tested by permutation, which avoids the normality assumption of conventional analysis of variance [11]. In human mitochondrial DNA, adding molecular differences among haplotypes resolved population subdivision better [11].
+**What it computes.** Pairwise haplotype distances enter an analysis-of-variance framework to produce variance components and *F*-statistic analogs termed phi-statistics, capturing the correlation of haplotypic diversity at each level [11]. Substituting alternative distance matrices for different data types or evolutionary assumptions leaves the framework intact [11]. Significance is assessed by permutation, bypassing the normality requirement of standard analysis of variance [11]. In human mitochondrial DNA, incorporating molecular divergence among haplotypes sharpened resolution of population subdivision [11].
 
-**Assumptions and where it fails.** The grouping must be a biologically meaningful hierarchy. Dual domestication gives two origins, not one nested hierarchy, clonal identity by descent fakes shared haplotypes, and a vineyard is not a deme.
+**Assumptions and where it fails.** The grouping scheme must mirror a biologically meaningful hierarchy. Dual domestication represents two independent origins instead of a single nested hierarchy, clonal identity by descent creates false shared haplotypes, and a vineyard does not form a deme.
 
-**Where it is used in this book.** No chapter uses AMOVA. [Chapter 14](14-population-structure.md) mentions tests of hierarchy only in its list of common mistakes. Source note: [excoffier-amova](../../theories/excoffier-amova/THEORY.md).
+**Where it is used in this book.** No chapter runs AMOVA. [Chapter 14](14-population-structure.md) refers to tests of hierarchical structure only within its list of common pitfalls. Source note: [excoffier-amova](../../theories/excoffier-amova/THEORY.md).
 
 ### B.4.3 Slatkin conditional average frequency
 
-**Purpose.** The statistic gives a rough estimate of the overall level of gene flow among local populations [12].
+**Purpose.** Provides an approximate estimate of overall gene flow among local populations [12].
 
-**Input.** Allele frequencies in several local populations and the number of local populations in which each allele occurs [12].
+**Input.** Allele frequencies across multiple local populations and the count of local populations in which each allele appears [12].
 
-**What it computes.** For each number of populations an allele occupies, the conditional average frequency is the mean frequency of the alleles found in that many populations [12]. In simulations of selection, mutation and drift under the infinite-alleles model it is approximately independent of selection intensity and mutation rate, but depends strongly on the level of gene flow [12]. Among 16 species it differed widely, with low gene flow in some, particularly salamanders [12].
+**What it computes.** Grouped by the number of local populations an allele occupies, the conditional average frequency is the mean frequency of all alleles present in exactly that many populations [12]. In infinite-alleles simulations combining selection, mutation, and drift, this curve remains nearly invariant to selection strength and mutation rate while responding strongly to gene flow [12]. Across 16 species the metric varied substantially, revealing very low gene flow in several taxa, especially salamanders [12].
 
-**Assumptions and where it fails.** The method assumes the infinite-alleles mutation model [12]. Biallelic SNP chips violate it, clones fake occupancy and private alleles, and a nursery block is not a deme.
+**Assumptions and where it fails.** The approach presupposes the infinite-alleles mutation model [12]. Biallelic SNP chips violate that assumption, clonal copies distort occupancy counts and generate false private alleles, and a nursery block does not function as a deme.
 
-**Where it is used in this book.** No chapter uses this statistic. Chapter 14 gives the island-model relation between *F*ST and the number of migrants, which is a different estimate. Source note: [slatkin-conditional-frequency-gene-flow](../../theories/slatkin-conditional-frequency-gene-flow/THEORY.md).
+**Where it is used in this book.** This statistic is unused in the main text. Chapter 14 instead presents the island-model relation linking *F*ST to migrant number, a separate estimator. Source note: [slatkin-conditional-frequency-gene-flow](../../theories/slatkin-conditional-frequency-gene-flow/THEORY.md).
 
 ### B.4.4 Slatkin private-allele estimator
 
-**Purpose.** The estimator gives the average number of migrants *N*m exchanged among local populations [13].
+**Purpose.** Estimates the mean number of migrants *N*m exchanged among local populations [13].
 
-**Input.** Allele frequencies in several local populations, in particular those of private alleles (alleles found in one population only), and the number of individuals sampled per population [13].
+**Input.** Allele frequencies across several local populations, focusing on private alleles (those restricted to a single population), together with the number of sampled individuals per population [13].
 
-**What it computes.** In simulations the logarithm of *N*m is approximately linear in the logarithm of the average frequency of private alleles, *p*(1) [13]. Rarer private alleles mean larger *N*m. The relation is relatively insensitive to parameters other than *N*m and sample size, and the dependence on sample size gives a rough correction [13]. In 16 species, estimated *N*m ranged from much greater than 1 to less than 0.1, confirming the qualitative analysis of Slatkin (1981) [12, 13].
+**What it computes.** Simulations show an approximately linear relationship between the logarithm of *N*m and the logarithm of the mean private-allele frequency, *p*(1) [13]. Rarer private alleles imply higher *N*m. Aside from *N*m and sample size, the relationship changes little across other parameters, and sample-size dependence admits a rough correction [13]. Across 16 species, estimated *N*m spanned values from well above 1 to below 0.1, corroborating Slatkin’s (1981) qualitative findings [12, 13].
 
-**Assumptions and where it fails.** The estimator needs samples of known size from local populations of one subdivided species [13]. Clonal identity by descent and nursery sports fake private alleles, and a vineyard block is not a local population.
+**Assumptions and where it fails.** Estimation requires samples of known size drawn from local populations of a single subdivided species [13]. Clonal identity by descent and nursery sports manufacture spurious private alleles, and a vineyard block does not represent a local population.
 
-**Where it is used in this book.** No chapter uses this estimator, and no chapter discusses private alleles. Source note: [slatkin-private-allele-gene-flow](../../theories/slatkin-private-allele-gene-flow/THEORY.md).
+**Where it is used in this book.** No chapter applies this estimator or treats private alleles. Source note: [slatkin-private-allele-gene-flow](../../theories/slatkin-private-allele-gene-flow/THEORY.md).
 
 ### B.4.5 Lewontin–Krakauer test
 
-**Purpose.** The test asks whether differentiation among populations varies among loci more than a shared breeding structure allows, which would be evidence for selection [14].
+**Purpose.** Evaluates whether among-population differentiation varies more widely across loci than a common breeding structure permits, treating excess variance as evidence of selection [14].
 
-**Input.** Allele frequencies at several polymorphic loci in several populations, or at several times in one population [14].
+**Input.** Allele frequencies at multiple polymorphic loci across several populations, or across multiple time points within one population [14].
 
-**What it computes.** For each locus the apparent inbreeding coefficient is *F* = *s*(*p*)²/(*p*(1 − *p*)), where *s*(*p*)² is the variance of allele frequency among populations and *p* the mean frequency [14]. This appendix takes the denominator of *s*(*p*)² to be *n*, the number of populations. Both *n* and *n* − 1 appear in the literature; with only two populations the two forms differ by a factor of two. That choice is a convention used here and is not attributed to the 1973 paper. Breeding structure should affect all loci alike, so significant heterogeneity of *F* among loci is taken as evidence for selection; the paper gives the statistical properties of *F* and tests of heterogeneity [14]. Human polymorphic genes showed highly significant heterogeneity worldwide, whereas temporal variation in *Dacus oleae* did not [14].
+**What it computes.** For each locus, the apparent inbreeding coefficient equals *F* = *s*(*p*)²/(*p*(1 − *p*)), where *s*(*p*)² is the among-population variance in allele frequency and *p* is the mean frequency [14]. In this appendix, *s*(*p*)² uses denominator *n*, the number of populations. Literature usage splits between *n* and *n* − 1, a difference of a factor of two when only two populations are compared; the choice here is an editorial convention not attributed to the 1973 paper. Because shared breeding structure affects every locus alike, significant heterogeneity of *F* across loci indicates selection, and the original paper supplies both the statistical properties of *F* and heterogeneity tests [14]. Global human polymorphic genes exhibited highly significant heterogeneity, whereas temporal allele-frequency series in *Dacus oleae* did not [14].
 
-**Assumptions and where it fails.** The groups must share one breeding structure [14]. Dual domestication and human transport break that, grafted cultivars and vineyards are not demes, clonal identity by descent fakes *F*, and a principal-component plot is not a table of outlier loci.
+**Assumptions and where it fails.** Sampled groups must share one uniform breeding structure [14]. Dual domestication and human translocation break that premise, grafted cultivars and vineyards do not act as demes, clonal identity by descent distorts *F*, and a principal-component plot cannot substitute for a table of outlier loci.
 
-**Where it is used in this book.** No chapter names this test. [Chapter 14](14-population-structure.md) warns against using a non-spatial island model as the null for tests of hierarchy or outlier loci when there is isolation by distance. [Chapter 9](09-hard-soft-sweeps.md) discusses empirical outlier scans and, in its list of common mistakes, using empirical outliers as proof of selection without a simulated neutral distribution. [Chapter 12](12-introgression-hybrid-speciation.md) notes that *D* outliers cluster in regions of low diversity. [Appendix A](appendix-a-rejected-claims-pitfalls.md) likewise states that empirical outliers are not proof of selection without a simulated neutral distribution. Source note: [lewontin-krakauer-fst-outliers](../../theories/lewontin-krakauer-fst-outliers/THEORY.md).
+**Where it is used in this book.** No chapter cites this test by name. [Chapter 14](14-population-structure.md) cautions against adopting a non-spatial island model as the null for hierarchical or outlier tests under isolation by distance. [Chapter 9](09-hard-soft-sweeps.md) examines empirical outlier scans and lists treating empirical outliers as proof of selection without a simulated neutral distribution among its common mistakes. [Chapter 12](12-introgression-hybrid-speciation.md) observes that *D* outliers cluster inside low-diversity regions. [Appendix A](appendix-a-rejected-claims-pitfalls.md) likewise states that empirical outliers cannot establish selection absent a simulated neutral distribution. Source note: [lewontin-krakauer-fst-outliers](../../theories/lewontin-krakauer-fst-outliers/THEORY.md).
 
 ## B.5 Tests on polymorphism, divergence and the genealogy
 
 ### B.5.1 Hudson–Kreitman–Aguadé (HKA) test
 
-**Purpose.** The test checks the neutral-theory prediction that genome regions that evolve fast between species also vary more within species [15].
+**Purpose.** Evaluates the neutral-theory prediction that genomic regions evolving quickly between species should also carry greater polymorphism within species [15].
 
-**Input.** Sequence data from at least two genome regions: an interspecific comparison for divergence, and an intraspecific sample for polymorphism in the same regions from at least one species [15].
+**Input.** Sequence data spanning at least two genomic regions: an interspecific comparison measuring divergence, paired with an intraspecific polymorphism sample covering the same regions in at least one species [15].
 
-**What it computes.** Under a constant-rate neutral model, regions with high divergence between species should show high polymorphism within species, and the HKA test is a conservative statistical test of that prediction [15]. In *Drosophila melanogaster* and *D. sechellia* it rejected the model for the region around *Adh* and its 5′ flanking sequence, in a direction consistent with balanced polymorphism in the coding region [15].
+**What it computes.** Under a constant-rate neutral model, loci with elevated interspecific divergence should display elevated intraspecific polymorphism; the HKA test provides a conservative statistical check of that proportionality [15]. Comparing *Drosophila melanogaster* and *D. sechellia*, the test rejected neutrality across *Adh* and its 5′ flanking region in a direction consistent with balanced polymorphism in the coding sequence [15].
 
-**Assumptions and where it fails.** The test needs comparable homologous regions, an intraspecific sample and a real interspecific comparison [15]. A cultivar panel is not two species plus a random sample, clonal identity by descent fakes polymorphism, and domestication is not a species split.
+**Assumptions and where it fails.** Application requires comparable homologous regions, an intraspecific sample, and a genuine interspecific comparison [15]. A cultivar panel equates neither to two species nor to a random sample, clonal identity by descent generates spurious polymorphism, and domestication is no species split.
 
-**Where it is used in this book.** No chapter uses this test. Chapter 3 uses the McDonald–Kreitman test (Figure 3.3), a different comparison of polymorphism and divergence. Source note: [hka-test](../../theories/hka-test/THEORY.md).
+**Where it is used in this book.** No chapter applies the HKA test. Chapter 3 relies on the McDonald–Kreitman test (Figure 3.3), a distinct comparison of polymorphism and divergence. Source note: [hka-test](../../theories/hka-test/THEORY.md).
 
 ### B.5.2 Fu–Li tests of neutrality
 
-**Purpose.** The tests ask whether all mutations in a DNA sample are neutral, by comparing mutations on the external and internal branches of the sample genealogy [16].
+**Purpose.** Tests whether all mutations in a DNA sample conform to neutrality by contrasting variants on external versus internal branches of the sample genealogy [16].
 
-**Input.** A random sample of DNA sequences from one population [16].
+**Input.** A random sample of DNA sequences drawn from a single population [16].
 
-**What it computes.** External mutations arose on branches leading to single sequences, internal mutations on branches shared by several [16]. Under neutrality the expected number of external mutations is *θ* = 4*N*e*μ*, where *μ* is the mutation rate per gene per generation, independent of sample size [16]. Selection moves the external count away from this value, while the internal count is less affected [16]. Combined with two common estimates of *θ*, these properties give several tests, including Fu and Li’s *D* and *F* [16].
+**What it computes.** External mutations sit on terminal branches leading to single sequences, whereas internal mutations lie on branches shared by multiple sequences [16]. Under neutrality, the expected number of external mutations equals *θ* = 4*N*e*μ* (with *μ* the mutation rate per gene per generation), independent of sample size [16]. Selection shifts the external-mutation count away from this expectation while affecting internal counts far less [16]. Pairing these properties with two standard estimators of *θ* yields a family of statistics, including Fu and Li’s *D* and *F* [16].
 
-**Assumptions and where it fails.** The tests need a random sample from one population [16]. Demography that mimics selection also shifts the external count. Clone-private SNPs are not external mutations, and clonal identity by descent fakes them.
+**Assumptions and where it fails.** Valid inference requires a random sample from a single population [16]. Demographic histories that mimic selection also shift external mutation counts. Clone-private SNPs do not qualify as external mutations, and clonal identity by descent manufactures them artificially.
 
-**Where it is used in this book.** No chapter uses these tests. [Chapter 5](05-coalescent.md) computes Tajima’s *D*, which has no external–internal split. Source note: [fu-li-tests](../../theories/fu-li-tests/THEORY.md).
+**Where it is used in this book.** None of the chapters applies these tests. [Chapter 5](05-coalescent.md) computes Tajima’s *D*, which does not separate external from internal branches. Source note: [fu-li-tests](../../theories/fu-li-tests/THEORY.md).
 
 ## B.6 Choosing among methods
 
@@ -216,7 +216,7 @@ One caution applies to every entry. Grapevine cultivars are propagated by cuttin
 | Do polymorphism and divergence scale together across regions? | HKA [15] | B.5.1 | sequences, two species |
 | Do external-branch mutations differ from the neutral expectation? | Fu–Li [16] | B.5.2 | sequences |
 
-Start from the question, check that the data match the input column, and follow the section number for assumptions and limits. The source notes treat clones and close relatives as a problem for every method here, so remove them before applying any of these methods to a clonal crop such as grapevine.
+Begin with the biological question, verify that the available data satisfy the input column, and turn to the listed section for assumptions and failure modes. Because the source notes identify clones and close relatives as a hazard for every method listed here, filter them out before applying any of these tools to a clonal crop such as grapevine.
 
 ![Figure B.3](../figures/external/F_appB_methods_selection_overview.png)
 
@@ -224,7 +224,7 @@ Start from the question, check that the data match the input column, and follow 
 
 ## Additional figures from open sources
 
-The figures below come from open-access papers, Wikimedia Commons and public-domain sources. Each caption gives the source and licence.
+The figures below are drawn from open-access papers, Wikimedia Commons, and public-domain collections. Each caption states the original source and licence.
 
 ![Figure B.1](../figures/external/stdpopsim2020_fig2_human_ne_methods.jpg)
 
