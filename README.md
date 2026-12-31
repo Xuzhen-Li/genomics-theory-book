@@ -2,9 +2,13 @@
 
 English | [中文](README.zh.md)
 
-[Read the book](https://github.com/Xuzhen-Li/genomics-theory-book/wiki) on the Wiki, or open the [chapter index](book/INDEX.md) in this repository. The Wiki is updated from this repository when main changes. To change a chapter, edit the file here; edits made on the Wiki website are overwritten.
-
 A book about classic theories in genetics and genome evolution, and how well each one has held up. Every chapter states the theory and its history, lists what it predicts, weighs the evidence for and against, and gives a status label: Verified, Partly verified, Contested or Rejected. Each chapter also covers plants and crops, including grapevine and other clonally propagated perennials, and explains how to test the theory with public data.
+
+![Status labels of the book chapters: verified, partly verified, contested and rejected.](book/figures/appA/figA_1_status_overview.png)
+
+*Status labels of the chapters, from Appendix A.*
+
+[Read the book](https://github.com/Xuzhen-Li/genomics-theory-book/wiki) on the Wiki, or open the [chapter index](book/INDEX.md) in this repository. The Wiki is updated from this repository when main changes. To change a chapter, edit the file here; edits made on the Wiki website are overwritten.
 
 Source files: [book/README.md](book/README.md). Status table: [book/STATUS.md](book/STATUS.md).
 
